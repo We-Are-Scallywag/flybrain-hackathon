@@ -1,0 +1,407 @@
+{
+ "phase_convention": "resume",
+ "physics": "MuJoCo 3.3.7",
+ "model_revision": "e00a6ab1495c421c0ed522cdf4eb1d3fc436c249",
+ "physics_timestep_ms": 2,
+ "gait_frame_ms": 20,
+ "available_actions": [
+  "forward",
+  "left"
+ ],
+ "primitives": [
+  {
+   "command": "forward",
+   "gait": "wkF",
+   "on_ms": 250,
+   "dx_m": 0.002117574742554235,
+   "dy_m": -0.0013480153149912312,
+   "yaw_deg": 2.4646230665202733,
+   "path_m": 0.014794759802418827,
+   "forward_speed_m_s": 0.00847029897021694,
+   "mean_yaw_rad_s_wrapped": 0.17206314932551198,
+   "command_stop_delay_ms": 0,
+   "after_1s_path_mm": 25.34390549224152,
+   "after_1s_max_excursion_mm": 19.600831244438474,
+   "tail_final_pose": [
+    0.015443853277281122,
+    0.009293982429808568,
+    0.02329084007610303
+   ],
+   "wall_seconds_excluding_initial_settle": 0.013871782000023813
+  },
+  {
+   "command": "forward",
+   "gait": "wkF",
+   "on_ms": 500,
+   "dx_m": 0.0006262880072673515,
+   "dy_m": 0.0035421909241286132,
+   "yaw_deg": -2.8263445243364935,
+   "path_m": 0.027476201313028036,
+   "forward_speed_m_s": 0.001252576014534703,
+   "mean_yaw_rad_s_wrapped": -0.09865803549076962,
+   "command_stop_delay_ms": 0,
+   "after_1s_path_mm": 19.23457673653969,
+   "after_1s_max_excursion_mm": 5.800561632354514,
+   "tail_final_pose": [
+    -0.0010455494347460573,
+    0.005332253857184132,
+    -0.10417853675957431
+   ],
+   "wall_seconds_excluding_initial_settle": 0.018346765000387677
+  },
+  {
+   "command": "forward",
+   "gait": "wkF",
+   "on_ms": 5000,
+   "dx_m": 0.16751076044254803,
+   "dy_m": 0.004844293644552986,
+   "yaw_deg": 0.3382822742825975,
+   "path_m": 0.28819266068720495,
+   "forward_speed_m_s": 0.03350215208850961,
+   "mean_yaw_rad_s_wrapped": 0.001180827897473173,
+   "command_stop_delay_ms": 0,
+   "after_1s_path_mm": 13.297256277600644,
+   "after_1s_max_excursion_mm": 11.425665044559004,
+   "tail_final_pose": [
+    0.17533044281911886,
+    0.012961594630513449,
+    0.03441433344861231
+   ],
+   "wall_seconds_excluding_initial_settle": 0.09611340199990082
+  },
+  {
+   "command": "left",
+   "gait": "vtL",
+   "on_ms": 250,
+   "dx_m": -0.0030132988499050693,
+   "dy_m": -0.0035588068234069813,
+   "yaw_deg": 2.8581154750951163,
+   "path_m": 0.014921880604036054,
+   "forward_speed_m_s": -0.012053195399620277,
+   "mean_yaw_rad_s_wrapped": 0.1995341017704471,
+   "command_stop_delay_ms": 0,
+   "after_1s_path_mm": 5.983023389428176,
+   "after_1s_max_excursion_mm": 3.1297782777941494,
+   "tail_final_pose": [
+    -8.100077217746557e-05,
+    -0.002732858961762771,
+    0.032593251399878634
+   ],
+   "wall_seconds_excluding_initial_settle": 0.014198069000485702
+  },
+  {
+   "command": "left",
+   "gait": "vtL",
+   "on_ms": 500,
+   "dx_m": -0.009847567411876056,
+   "dy_m": -0.0031818709903641963,
+   "yaw_deg": 4.0510223831110395,
+   "path_m": 0.03093468334174951,
+   "forward_speed_m_s": -0.01969513482375211,
+   "mean_yaw_rad_s_wrapped": 0.14140735731454954,
+   "command_stop_delay_ms": 0,
+   "after_1s_path_mm": 7.9275284215922674,
+   "after_1s_max_excursion_mm": 6.077178656472571,
+   "tail_final_pose": [
+    -0.004303033274037391,
+    -0.0010058752911203635,
+    0.127441725215503
+   ],
+   "wall_seconds_excluding_initial_settle": 0.016570913000578003
+  },
+  {
+   "command": "left",
+   "gait": "vtL",
+   "on_ms": 5000,
+   "dx_m": -0.014937134249595254,
+   "dy_m": 0.01180474667746886,
+   "yaw_deg": 30.094929439009384,
+   "path_m": 0.33137440864902123,
+   "forward_speed_m_s": -0.0029874268499190506,
+   "mean_yaw_rad_s_wrapped": 0.10505112137321676,
+   "command_stop_delay_ms": 0,
+   "after_1s_path_mm": 8.656598296079732,
+   "after_1s_max_excursion_mm": 4.866054759706453,
+   "tail_final_pose": [
+    -0.010169635713654757,
+    0.011502378234196595,
+    0.5399309249018004
+   ],
+   "wall_seconds_excluding_initial_settle": 0.07166191299984348
+  }
+ ],
+ "scenarios": {
+  "aligned": {
+   "fly": {
+    "outcome": "arrival",
+    "trial_end_ms": 9050,
+    "command_before_cutoff": "forward",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "stop_override",
+    "source_xy_relative_m": [
+     0.24,
+     0.0
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.6236911661097944,
+    "closest_m": 0.0698698715193118,
+    "end_relative_pose": [
+     0.1701448882701544,
+     -0.0014360749757332165,
+     0.34367871448595005
+    ],
+    "receiver_cutoff_delay_after_event_ms": 0,
+    "transmitter_silence_to_detection_ms": null,
+    "after_1s_path_mm": 41.73920421356381,
+    "after_1s_max_excursion_mm": 22.81596150045664,
+    "tail_final_pose": [
+     0.1823409150971953,
+     -0.00031370213530747227,
+     0.29972614697379
+    ],
+    "wall_seconds_including_settle_and_tail": 0.4344201069998235,
+    "simulated_ms_including_settle_and_tail": 11050
+   },
+   "probe": {
+    "outcome": "arrival",
+    "trial_end_ms": 9050,
+    "command_before_cutoff": "forward",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "stop_override",
+    "source_xy_relative_m": [
+     0.24,
+     0.0
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.6236911661097944,
+    "closest_m": 0.0698698715193118,
+    "end_relative_pose": [
+     0.1701448882701544,
+     -0.0014360749757332165,
+     0.34367871448595005
+    ],
+    "receiver_cutoff_delay_after_event_ms": 0,
+    "transmitter_silence_to_detection_ms": null,
+    "after_1s_path_mm": 41.73920421356381,
+    "after_1s_max_excursion_mm": 22.81596150045664,
+    "tail_final_pose": [
+     0.1823409150971953,
+     -0.00031370213530747227,
+     0.29972614697379
+    ],
+    "wall_seconds_including_settle_and_tail": 0.14964598900041892,
+    "simulated_ms_including_settle_and_tail": 11050
+   }
+  },
+  "lateral": {
+   "fly": {
+    "outcome": "timeout",
+    "trial_end_ms": 12000,
+    "command_before_cutoff": "stop",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "lease_expired",
+    "source_xy_relative_m": [
+     0.0,
+     0.24
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.8468103863091622,
+    "closest_m": 0.22231755128573777,
+    "end_relative_pose": [
+     0.2075703159552846,
+     0.0384397288677466,
+     0.6456631281152776
+    ],
+    "receiver_cutoff_delay_after_event_ms": null,
+    "transmitter_silence_to_detection_ms": null,
+    "after_1s_path_mm": 0.24092856142543528,
+    "after_1s_max_excursion_mm": 0.24057446098039734,
+    "tail_final_pose": [
+     0.20727626697026685,
+     0.038322316727516376,
+     0.6457143119498598
+    ],
+    "wall_seconds_including_settle_and_tail": 0.5280569540000215,
+    "simulated_ms_including_settle_and_tail": 14000
+   },
+   "probe": {
+    "outcome": "timeout",
+    "trial_end_ms": 12000,
+    "command_before_cutoff": "stop",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "lease_expired",
+    "source_xy_relative_m": [
+     0.0,
+     0.24
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.8186392165162321,
+    "closest_m": 0.22231755128573777,
+    "end_relative_pose": [
+     0.1772133143687112,
+     0.002896320610130862,
+     0.26364473747200085
+    ],
+    "receiver_cutoff_delay_after_event_ms": null,
+    "transmitter_silence_to_detection_ms": null,
+    "after_1s_path_mm": 0.09371830169968565,
+    "after_1s_max_excursion_mm": 0.05625415416884719,
+    "tail_final_pose": [
+     0.17706936999657905,
+     0.0029132277808337306,
+     0.2632180778188555
+    ],
+    "wall_seconds_including_settle_and_tail": 0.19204312499914522,
+    "simulated_ms_including_settle_and_tail": 14000
+   }
+  },
+  "obstacle": {
+   "fly": {
+    "outcome": "obstacle",
+    "trial_end_ms": 1120,
+    "command_before_cutoff": "forward",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "obstacle",
+    "source_xy_relative_m": [
+     0.8,
+     0.0
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.00924989105055007,
+    "closest_m": 0.7977683117005261,
+    "end_relative_pose": [
+     0.002234517005356684,
+     0.002124451889605607,
+     0.06957903451137916
+    ],
+    "receiver_cutoff_delay_after_event_ms": 0,
+    "transmitter_silence_to_detection_ms": null,
+    "after_1s_path_mm": 22.251954818192008,
+    "after_1s_max_excursion_mm": 8.324820748353536,
+    "tail_final_pose": [
+     -0.0016757918100029881,
+     0.006394001638897307,
+     0.07000559712236185
+    ],
+    "wall_seconds_including_settle_and_tail": 0.07506388999991032,
+    "simulated_ms_including_settle_and_tail": 3120
+   },
+   "probe": {
+    "outcome": "obstacle",
+    "trial_end_ms": 1120,
+    "command_before_cutoff": "forward",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "obstacle",
+    "source_xy_relative_m": [
+     0.8,
+     0.0
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.00924989105055007,
+    "closest_m": 0.7977683117005261,
+    "end_relative_pose": [
+     0.002234517005356684,
+     0.002124451889605607,
+     0.06957903451137916
+    ],
+    "receiver_cutoff_delay_after_event_ms": 0,
+    "transmitter_silence_to_detection_ms": null,
+    "after_1s_path_mm": 22.251954818192008,
+    "after_1s_max_excursion_mm": 8.324820748353536,
+    "tail_final_pose": [
+     -0.0016757918100029881,
+     0.006394001638897307,
+     0.07000559712236185
+    ],
+    "wall_seconds_including_settle_and_tail": 0.030114200000753044,
+    "simulated_ms_including_settle_and_tail": 3120
+   }
+  },
+  "loss": {
+   "fly": {
+    "outcome": "signal_loss",
+    "trial_end_ms": 2000,
+    "command_before_cutoff": "stop",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "signal_loss",
+    "source_xy_relative_m": [
+     0.8,
+     0.0
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.07131419933966165,
+    "closest_m": 0.7774349200171184,
+    "end_relative_pose": [
+     0.017793558627838785,
+     0.015890477942049442,
+     -0.047365436508374215
+    ],
+    "receiver_cutoff_delay_after_event_ms": 0,
+    "transmitter_silence_to_detection_ms": 900,
+    "after_1s_path_mm": 0.6755875141966072,
+    "after_1s_max_excursion_mm": 0.4428121306096559,
+    "tail_final_pose": [
+     0.017641829174432723,
+     0.016324198446415736,
+     -0.04729727410282054
+    ],
+    "wall_seconds_including_settle_and_tail": 0.10208243099987158,
+    "simulated_ms_including_settle_and_tail": 4000
+   },
+   "probe": {
+    "outcome": "signal_loss",
+    "trial_end_ms": 2000,
+    "command_before_cutoff": "stop",
+    "command_at_cutoff": "stop",
+    "receiver_reason": "signal_loss",
+    "source_xy_relative_m": [
+     0.8,
+     0.0
+    ],
+    "decoy_xy_relative_m": [
+     -0.16,
+     -0.05
+    ],
+    "path_to_end_m": 0.07131419933966165,
+    "closest_m": 0.7774349200171184,
+    "end_relative_pose": [
+     0.017793558627838785,
+     0.015890477942049442,
+     -0.047365436508374215
+    ],
+    "receiver_cutoff_delay_after_event_ms": 0,
+    "transmitter_silence_to_detection_ms": 900,
+    "after_1s_path_mm": 0.6755875141966072,
+    "after_1s_max_excursion_mm": 0.4428121306096559,
+    "tail_final_pose": [
+     0.017641829174432723,
+     0.016324198446415736,
+     -0.04729727410282054
+    ],
+    "wall_seconds_including_settle_and_tail": 0.042300688000068476,
+    "simulated_ms_including_settle_and_tail": 4000
+   }
+  }
+ }
+}
