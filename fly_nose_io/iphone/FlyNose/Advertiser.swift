@@ -5,17 +5,32 @@ import UIKit
 // The UI, scene notifications and peripheral delegate all run on the main queue.
 @MainActor
 final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheralManagerDelegate {
-    @Published private var session = AdvertisingSession<CBPeripheralManager>()
+    /// The only value this app stores. It holds the service UUID text and nothing else.
+    private static let storageKey = "serviceUUID"
+
+    @Published private var session: AdvertisingSession<CBPeripheralManager>
     @Published private(set) var status = "Ready to start."
     var phase: AdvertisingPhase { session.phase }
-    var sessionID: String? { session.sessionID }
+    var sessionID: String { session.sessionID }
 
     override init() {
+        // Created once on first launch, then reused until Refresh UUID is confirmed.
+        session = AdvertisingSession(sessionID: Self.storedID() ?? Self.storeNewID())
         super.init()
         NotificationCenter.default.addObserver(
-            self, selector: #selector(enteredBackground),
-            name: UIScene.didEnterBackgroundNotification, object: nil
+            self, selector: #selector(enteredForeground),
+            name: UIScene.willEnterForegroundNotification, object: nil
         )
+    }
+
+    private static func storedID() -> UUID? {
+        UserDefaults.standard.string(forKey: storageKey).flatMap(UUID.init(uuidString:))
+    }
+
+    private static func storeNewID() -> UUID {
+        let id = UUID()
+        UserDefaults.standard.set(id.uuidString.lowercased(), forKey: storageKey)
+        return id
     }
 
     func activate() {
@@ -32,21 +47,35 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
     }
 
     func end() {
-        retire(keepEnrollment: false, message: "Session ended.")
+        retire(paused: false, message: "Session ended. Start uses the same UUID.")
     }
 
     func pause(_ message: String = "Paused. Tap Resume to use the same UUID.") {
         guard session.radio != nil else { return }
-        retire(keepEnrollment: true, message: message)
+        retire(paused: true, message: message)
     }
 
-    @objc private func enteredBackground() {
-        pause("Paused in the background. Tap Resume to use the same UUID.")
+    /// Replaces the stored UUID. Receivers enrolled on the old one must be enrolled again.
+    func refreshUUID() {
+        let wasRunning = session.radio != nil
+        if wasRunning { retire(paused: true, message: "Paused to change the UUID.") }
+        guard session.replaceID(Self.storeNewID()) else { return }
+        if wasRunning { activate() }
     }
 
-    private func retire(keepEnrollment: Bool, message: String) {
+    /// In the background iOS advertises the service UUID only in Apple's overflow area.
+    /// Ask again on return so the UUID is back in the ordinary advertisement, and let
+    /// `peripheralManagerDidStartAdvertising` confirm it before the status says so.
+    @objc private func enteredForeground() {
+        guard let radio = session.radio, radio.state == .poweredOn, session.restart(radio) else { return }
+        radio.stopAdvertising()
+        status = "Restarting advertising."
+        radio.startAdvertising([CBAdvertisementDataServiceUUIDsKey: [CBUUID(string: sessionID)]])
+    }
+
+    private func retire(paused: Bool, message: String) {
         let retiring = session.radio
-        let restoreIdleTimer = session.retire(keepEnrollment: keepEnrollment)
+        let restoreIdleTimer = session.retire(paused: paused)
         retiring?.delegate = nil
         if let retiring, retiring.state == .poweredOn {
             retiring.stopAdvertising()
@@ -57,19 +86,14 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
     }
 
     private func accepts(_ sender: CBPeripheralManager) -> Bool {
-        guard sender === session.radio else { return false }
-        guard UIApplication.shared.applicationState != .background else {
-            enteredBackground()
-            return false
-        }
-        return true
+        sender === session.radio
     }
 
     func peripheralManagerDidUpdateState(_ peripheral: CBPeripheralManager) {
         guard accepts(peripheral) else { return }
         switch peripheral.state {
         case .poweredOn:
-            guard session.advance(peripheral, from: .waitingForBluetooth), let sessionID else { return }
+            guard session.advance(peripheral, from: .waitingForBluetooth) else { return }
             status = "Publishing the session service."
             let service = CBMutableService(type: CBUUID(string: sessionID), primary: true)
             // A static, read-only protocol version. Only the service UUID is advertised.
@@ -99,7 +123,7 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
                            error: Error?) {
         guard accepts(peripheral), phase == .addingService else { return }
         guard error == nil, peripheral.state == .poweredOn,
-              let sessionID, service.uuid == CBUUID(string: sessionID) else {
+              service.uuid == CBUUID(string: sessionID) else {
             pause("Could not publish the service. Check Bluetooth, then tap Resume.")
             return
         }
