@@ -78,3 +78,17 @@ on odour profiles; here it is worse than a tie for real. DEV only, 20 seeds, not
 
 `confirm_lane3.py` now runs glom_shuffle as a fourth variant and prints connectome-glom_shuffle
 and glom_shuffle-rewired paired CIs. Still gated by --go; not run.
+
+## Confirm runner additions (8e's second ask), not run on CONFIRM
+
+`confirm_lane3.py` now also runs: dose configs `detect1.0` / `detect0.4` (the fixed config with
+p_detect 1.0 / 0.4, all four variants); the `glom_cos` matcher (no circuit, same noisy per-ORN
+drive averaged per glomerulus) at each of the three noise levels; a pooled metric (per seed top-1
+over all 80 trials) with the four paired CIs; the dose trend per seed, (connectome-rewired at
+detect0.4) minus (same at detect1.0), also for connectome-glom_shuffle; `--workers N`.
+Hidden `--dev-smoke DIR` runs the identical pipeline on DEV 61090-61091 into DIR. Smoke run once:
+output in `results/hill-climb/lane1-audit/confirm_lane3_dev_smoke.log` (2 seeds: a plumbing check,
+not a result). Checks on the smoke: 3360 trial rows and 32 selftest rows as expected; candidate
+and unfixed rows equal `replicate.py`'s rows for the same seeds, trial by trial (640 + 640);
+glom_cos equals `lane3/run_glommatch.py 6.0 0.7` per seed (0.500/0.825, 0.500/0.875);
+`--workers 3` and `--workers 5` give byte-identical CSVs. No 63xxx seed has been touched.
