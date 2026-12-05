@@ -2,6 +2,16 @@
 
 [Watch the narrated judging cut](../../docs/research/fly-nose-film-final/fly-nose-judging-cut.mp4) · [Film evidence and phone insert](../../docs/research/fly-nose-film-final/README.md) · [Team plan](../../PLAN.md)
 
+## The odor station result
+
+The 4,337-cell FlyWire olfactory model identified 95.0% of held-out chemical-profile queries after one example per odor, compared with 8.5% for role-shuffled and 8.4% for random wiring. Simple receptor-class averaging reached 99.3%. The profiles came from electrophysiology. Complementary receptor samples and presentation noise were simulated. Projection-neuron activity drove this readout. The tested circuit is a selected olfactory subnetwork of one reconstructed fly. [Held-out results](olfactory_reliability/README.md) · [Independent recount and refuter](olfactory_audit/REFUTER.md)
+
+In the scanned venue, the simulated Bittle walked a fixed lane past two odor stations. The nose decided whether to stop at each. Native wiring stopped at the enrolled odor in both orders in **39 of 40** fresh odor episodes. Across both placements and six calibrations, correct stops were 468/480 for native, 25/480 for shuffled, 37/480 for random and 480/480 for receptor-class means. The audit rebuilt the final body pose from every joint-state record and found that all 1,920 behavioral outcomes followed the sensory decision. [Watch the 60-second evidence film](../../docs/research/fly-nose-odor-dog-film/odor-dog-evidence.mp4) · [Independent pose audit](odor_dog/audit/AUDIT.md)
+
+The GPU ablation retained glomerular identity while rearranging individual partners. In the full circuit, the native-minus-swapped difference was +0.14 percentage points on development data, with a paired 95% interval of −0.52 to +0.85. Only 9–11% of edges from the sampled receptor classes changed. An independent GPU study varied sensor corruption and readout across 144 combinations. [Full recurrent ablation](glomerular_control/README.md) · [One-layer sweep](olfactory_gpu/README.md) · [Training-budget comparison with an artificial neural network](learned_nose/README.md)
+
+The physical XIAO separately recognized a real enrolled iPhone 16 Pro and output diagnostic LED intent. Hardware verification covers raw BLE windows, on-chip scores and USB readback. The physical dog’s circle entry was a separate operator-triggered walk. [Physical XIAO data and replay](../evidence/xiao-sense/README.md) · [Research and comparisons behind the design](../../docs/research/hill-climb/odor-topology-sources.md)
+
 ## What drives the robot?
 
 Brian’s circuit uses 4,337 selected right-hemisphere FlyWire v783 neurons, 46,665 signed connections and a calibrated rate model. Enrolled BLE service UUIDs map to artificial olfactory inputs. After teaching, the model compares Kenyon-cell patterns to the stored pattern using weights derived from KC-to-MBON connectivity. Engineered search logic and a local command receiver turn the output into bounded commands. One RSSI reading supplies no bearing. The experiments below test different points in that loop. [Circuit and data provenance](../../flybrain/demos/fly-nose/README.md) · [Sensor and action contract](../README.md) · [Robot adapter](../integration/README.md)
