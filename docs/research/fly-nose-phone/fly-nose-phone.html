@@ -17,7 +17,7 @@ table{width:100%;border-collapse:collapse}td,th{padding:7px 0;border-bottom:1px 
 <p id="status" role="status">Ready to calculate 16 rate updates per observation.</p>
 <section id="results" hidden><h2>Signal recognition</h2><table>
 <thead><tr><th>Window</th><th>Active KCs</th><th>Similarity</th></tr></thead><tbody id="rows"></tbody></table>
-<p id="timing"></p><small>Median and p95 cover 30 single-window inferences after six warm-up windows. Timing includes input encoding and scoring. Calibration ran offline.</small></section>
+<p id="timing"></p><small>Median and p95 cover 30 single-window inferences after six warm-up windows. Timing includes input encoding and scoring. Calibration ran offline.</small><p><button type="button" id="save" disabled>Save run receipt</button></p></section>
 <details><summary>Model and attribution</summary>
 <p>This replays synthetic samples through a sparse JavaScript translation of Brian’s rate model. The target pattern is learned on each run. Every Kenyon-cell activation bit and similarity score is compared with the Python reference after inference. The page measures computation only. It does not scan Bluetooth or control a robot.</p>
 <p>FlyWire v783, Dorkenwald et al. (2024) and Schlegel et al. (2024). Signed, thresholded weights selected from the right olfactory subcircuit, then repacked for sparse multiplication. <a href="https://doi.org/10.5281/zenodo.10676866">Dataset</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
@@ -101,11 +101,24 @@ function buildEngine(data) {
 }
 </script>
 <script>
-const engine = buildEngine(JSON.parse(document.getElementById("pack").textContent));
+const pack = JSON.parse(document.getElementById("pack").textContent);
+const engine = buildEngine(pack);
+const saveButton = document.getElementById("save");
+let receipt = null;
+saveButton.onclick = () => {
+  if (!receipt) return;
+  const url = URL.createObjectURL(new Blob([JSON.stringify(receipt, null, 2)], {type:"application/json"}));
+  const link = document.createElement("a");
+  link.href = url; link.download = "fly-nose-device-run.json";
+  document.body.appendChild(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+};
 const button = document.getElementById("run");
 const statusLine = document.getElementById("status");
 button.onclick = async () => {
   button.disabled = true;
+  saveButton.disabled = true;
+  receipt = null;
   document.getElementById("results").hidden = true;
   statusLine.textContent = "Running the circuit…";
   try {
@@ -126,6 +139,12 @@ button.onclick = async () => {
     }
     const times = measured.map(m => m.elapsed).sort((a,b) => a-b);
     document.getElementById("timing").textContent = "Local inference latency · median " + ((times[14]+times[15])/2).toFixed(2) + " ms · p95 " + times[28].toFixed(2) + " ms";
+    receipt = {source:"fixed synthetic BLE windows, computed in this browser", recorded_utc:new Date().toISOString(),
+      browser:navigator.userAgent, pack_sha256:pack.pack_sha256, neurons:pack.n, edges:pack.edges,
+      matched_python:!mismatch, score_tolerance:1e-5, teaching:"first target window of each pass",
+      warmup_windows:6, rows:measured.map(row => ({window:row.name, score:row.score,
+      active_kcs:row.count, kc_bit_errors:row.mismatches, score_absolute_error:row.scoreError, elapsed_ms:row.elapsed}))};
+    saveButton.disabled = false;
     document.getElementById("results").hidden = false;
   } catch (e) { statusLine.textContent = "Replay failed. " + e.message; }
   finally { button.disabled = false; }
