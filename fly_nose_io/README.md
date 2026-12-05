@@ -26,6 +26,8 @@ The fixture's three target windows contain 0, 2 and 0 reports. The middle median
 | Brian's model | [Circuit adapter](integration/README.md) | Uses Brian's existing `fly_nose` package and pack. This directory is `fly_nose_io` so both packages can load in one process. |
 | Safe action interface | [Mock and restrained bench procedure](actuator/README.md) | Virtual receiver enforces leases and independent overrides. Physical UART, firmware and receiver-side cutoff need an identified robot. |
 | Trial record | [Room and controller hook](simulation/README.md) | Full records include controller/version, geometry, observations, actions, outcome, arrival time, traveled path, wrong-target locks and interventions. Success in the simulation uses coordinates. |
+| Captured room | [OpenPlan3D archive, drawings and replay instructions](rooms/50x10kh6/README.md) | The capture supplies the geometry. Trial poses and radio observations are synthetic. |
+| Robot geometry | [V2 SolidCraft and STEP model](models/bittle_x_v2/README.md) and [articulated V1 GLBs](models/bittle_x/README.md) | The V2 exterior is estimated from product photos. The V1 GLBs reproduce the pinned MuJoCo geometry in two poses. |
 | Post-command motion | [Bittle dynamics](dynamics/README.md) | Headless Bittle X simulation distinguishes the last requested gait from subsequent body motion. |
 | Sources and compute | [Prior work and emulator evidence](evidence/README.md) | Licenses, versions, measured conditions and transfer limits. Includes a saved virtual capture. |
 
