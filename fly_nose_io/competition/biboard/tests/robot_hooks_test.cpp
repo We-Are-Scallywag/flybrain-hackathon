@@ -17,6 +17,9 @@ bool elig = false;
 bool armed = false;
 bool stopped = false;
 namespace flynose {
+Contact contact = Contact::wait;
+Contact contactState() { return contact; }
+const char *contactName(Contact) { return "contact_guard"; }
 Follow status = Follow::wait;
 Follow followState() { return status; }
 const char *followName(Follow) { return "sensor_guard"; }
@@ -156,6 +159,63 @@ int main() {
   flyBeforeReaction();
   levelcheck::live = false;
   us = 10000;
+  flyBeforeReaction();
+  assert(stopped && token == T_REST && gaitFrames == 1);
+
+  auto stageContact = [] {
+    flyMode = NoseMode::off;
+    stopped = false;
+    armed = false;
+    gaitFrames = 0;
+    newCmdIdx = 0;
+    us = 0;
+    cmd(T_SKILL, "up");
+    flyUsbCommand(true, 0);
+    cmd('?', "contact");
+    assert(flyUsbCommand(true, T_SKILL));
+  };
+  levelcheck::live = false;
+  stageContact();
+  assert(!armed);
+  levelcheck::live = true;
+  stageContact();
+  assert(armed);
+  flynose::contact = flynose::Contact::advance;
+  flyBeforeReaction();
+  assert(contactFrame == 1 && gaitFrames == 1);
+  us = 15000;
+  flyBeforeReaction();
+  assert(contactFrame == 2 && gaitFrames == 2);
+  us = 30000;
+  flynose::contact = flynose::Contact::slow;
+  flyBeforeReaction();
+  assert(contactSlow && contactFrame == 2 && gaitFrames == 2);
+  us = 50000;
+  flyBeforeReaction();
+  assert(contactFrame == 3 && gaitFrames == 3);
+  flynose::contact = flynose::Contact::advance; // slow remains latched
+  for (int ms = 51; ms <= 8000; ++ms) {
+    us = ms * 1000;
+    const auto phase = contactFrame;
+    flyBeforeReaction();
+    assert(contactFrame == phase || contactFrame == (phase + 1) % 116);
+  }
+  assert(stopped && token == T_REST && gaitFrames == 230);
+  for (auto guard : {flynose::Contact::loss, flynose::Contact::decoy,
+                     flynose::Contact::stale}) {
+    stageContact();
+    flynose::contact = flynose::Contact::slow;
+    flyBeforeReaction();
+    assert(gaitFrames == 1);
+    flynose::contact = guard;
+    us = 35000;
+    flyBeforeReaction();
+    assert(stopped && token == T_REST && gaitFrames == 1);
+  }
+  stageContact();
+  flynose::contact = flynose::Contact::advance;
+  flyBeforeReaction();
+  newCmdIdx = 2; token = T_REST;
   flyBeforeReaction();
   assert(stopped && token == T_REST && gaitFrames == 1);
 }
