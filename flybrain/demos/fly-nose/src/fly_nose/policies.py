@@ -24,10 +24,12 @@ Signals (all are ~0..1.5 so the controller's fixed DELTA = 0.02 means the same t
   blend; sniffing the blend made the match unreadable in testing: Spearman vs distance +0.24 for
   the connectome in the open room, vs -0.75 per device) and the best signal wins. Here the
   nose must also tell target from the same-manufacturer decoy: compare with rssi_naive.
-  ``nose_nolearn`` stores the pattern of a random odor instead of the target (ablation).
+  ``nose_nolearn`` stores the pattern of a random odor instead of the target. Caveat: its signal
+  is then nearly flat, so the controller mostly stays in surge and hits walls (39-54 a trial);
+  it is a no-signal control, not a fair test of what one-shot learning is worth.
 * code="pop" (``fly-nose-trials --code pop``, second attempt): with identity given, the
-  intensity signal above is a near-monotone copy of the RSSI, so the controller made the same
-  choices as rssi_filtered (168/225 identical held-out trials). Here the target's median RSSI is
+  intensity signal above is a near-monotone copy of the RSSI, so it was not expected to steer
+  differently from rssi_filtered (only 11/225 held-out runs share its exact path, though). Here the target's median RSSI is
   a population code instead: level tokens ``lvl:-100 .. lvl:-40`` every 4 dB, each at Gaussian
   strength (sigma 8 dB, fixed before any trial from the approach-vs-RSSI curve) around the
   reading, capped at the learned 1 m level. The signal is the KC match with the pattern learned

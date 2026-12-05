@@ -1,5 +1,7 @@
 # fly-nose results
 
+**Corrections (2026-12-05, after an outside review; numbers unchanged).** The column "failed, ended nearer decoy" (was "wrong-target") counts failed runs that ended at the decoy or spent their last 30 s closer to the decoy than to the target; it does not mean the dog locked onto the decoy, and policies given the target id get it too. nose_nolearn is a no-signal control (its learned odor is unrelated, so its signal is nearly flat and it hits walls 39 times a run), not a fair measure of one-shot learning. Only 11 of 225 connectome runs share the filtered baseline's exact path; 157 more just both time out.
+
 Held-out: 1350 trials on 75 fields (new seeds, plus the unseen two_walls layout); tuning: 1944 trials on 18 train fields. Run took 859s. Every trial is in trials.csv (split column). 180 s limit; success = within 0.5 m.
 **What is being compared.** Primary rows (nose_connectome/rewired/random/nolearn, rssi_filtered) get exactly Interface v1: the target's median RSSI per window, identity given by the session id. Target selection is therefore already solved for them, and any nose-vs-rssi_filtered difference is steering-signal quality under noise and missing windows, not identity. The *_blind rows and rssi_naive get no identity (all devices heard) and are the only place identity is tested.
 
@@ -7,7 +9,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Held-out, per policy (nose rows pool 3 net seeds)
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome | 225 | 19.1% (14.5-24.8) | 180.0 | 117.0 | 19.59 | 44.4% | 8.2 |
 | nose_rewired | 225 | 20.4% (15.7-26.2) | 180.0 | 117.5 | 19.35 | 36.9% | 7.8 |
@@ -20,7 +22,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Held-out, per policy and seed
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome s0 | 75 | 18.7% (11.5-28.9) | 180.0 | 104.8 | 20.24 | 46.7% | 8.3 |
 | nose_connectome s1 | 75 | 17.3% (10.4-27.4) | 180.0 | 118.5 | 18.88 | 45.3% | 7.9 |
@@ -43,7 +45,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Venue (RoomPlan scan of the hackathon room), held-out only, own rows
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome | 45 | 2.2% (0.4-11.6) | 180.0 | 78.0 | 19.65 | 31.1% | 10.0 |
 | nose_rewired | 45 | 15.6% (7.7-28.8) | 180.0 | 136.0 | 18.49 | 26.7% | 11.0 |
@@ -56,7 +58,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Held-out, per layout
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | open / nose_connectome | 45 | 62.2% (47.6-74.9) | 132.5 | 82.0 | 15.58 | 24.4% | 5.1 |
 | partial / nose_connectome | 45 | 24.4% (14.2-38.7) | 180.0 | 163.5 | 19.81 | 48.9% | 8.1 |
@@ -125,7 +127,7 @@ Same comparisons on the venue fields only:
 
 ## Train split (tuning grid, selected settings only)
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome | 54 | 40.7% (28.7-54.0) | 180.0 | 126.2 | 20.08 | 29.6% | 5.7 |
 | nose_rewired | 54 | 33.3% (22.2-46.6) | 180.0 | 122.2 | 18.44 | 38.9% | 7.5 |
