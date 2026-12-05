@@ -38,7 +38,43 @@ Verdict: the candidate replicates (third DEV sample), but the gain over shuffled
 shuffled control getting worse under orn_noise (0.746 -> 0.490), not real getting better
 (0.610 -> 0.639), and real stays far below a plain token-overlap matcher.
 
-NOT DONE (successor): glomerulus-preserving shuffle control (8e ADD 1; Brett's version: swaps
-only within (pre glomerulus, post glomerulus) groups, run.py swaps()/weights_for() on
-origin/bbopen/sim-competition fly_nose_io/competition/olfactory_gpu/run.py) on DEV 61080-61099
-and as a variant in confirm_lane3.py.
+## Glomerulus-preserving shuffle control (8e ADD 1), DEV 61080-61099
+
+Variant `glom_shuffle` (`model._glom_shuffle`, reached only through
+`load_variant("glom_shuffle", seed)`): the role shuffle ("rewired", same seed) everywhere except
+ORN->PN. That block is the real one after degree-preserving double-edge swaps restricted to
+edges with the same (ORN glomerulus, PN glomerulus) labels, empty label = own group, 20 attempts
+per edge, own RNG stream `default_rng([seed, 1])`. Built like Brett's `swaps()`/`weights_for()`
+(origin/bbopen/sim-competition, olfactory_gpu/run.py). Asserted on every build: PN in-degree
+unchanged, each edge's PN glomerulus label unchanged, block synapse total unchanged. Checked on
+61080/61081: everything outside ORN->PN equals rewired; ORN out-degree kept; deterministic.
+
+Limits, stated: only about 350 of the 2100 ORN->PN edges can move (344 and 373 on the two seeds
+checked), because most (glomerulus, glomerulus) groups are nearly complete, so there are few legal
+swaps. Synapse counts travel with the ORN end, so per-PN synapse totals from a glomerulus are not
+exactly real; the edge pattern at glomerulus level is. And glom_shuffle differs from real in two
+ways at once (ORN->PN shuffled within glomerulus, all other blocks role-shuffled), so
+real - glom_shuffle does not isolate the ORN->PN block; glom_shuffle - rewired does (they differ
+only in ORN->PN).
+
+Same run as above with the variant added (`replicate.py`, one command; the 12800 rows of the
+other variants reproduce the b2f569d CSV exactly; noise RNG end state identical across all four
+variants for every config and seed). Paired per seed, bootstrap 95%, pp:
+| config | regime | real | shuffled | glom_shuffle | real-glom | glom-shuf |
+|---|---|---|---|---|---|---|
+| base | rec_hi | 0.310 | 0.370 | 0.355 | -4.5 (-6.7,-2.4) | -1.5 (-5.0,+2.0) |
+| base | rec_lo | 0.610 | 0.746 | 0.685 | -7.5 (-10.0,-5.0) | -6.1 (-8.5,-3.6) |
+| split+orn_noise | rec_hi | 0.312 | 0.263 | 0.352 | -4.0 (-6.4,-1.6) | +9.0 (+5.4,+12.9) |
+| split+orn_noise | rec_lo | 0.639 | 0.490 | 0.690 | -5.1 (-7.5,-2.3) | +20.0 (+17.0,+23.4) |
+(Bootstrap ends differ by 0.1 from the table above
+in places: same data, the resampling stream is shared across more pairs.)
+
+Verdict: under the candidate, a circuit that keeps only "which glomerulus feeds which PN" and
+shuffles everything else scores higher than the real wiring in both regimes (CIs exclude 0), and
+beats the role shuffle by more than real does (+9.0 / +20.0 vs +5.0 / +14.9). So the candidate's
+real-over-shuffled gap is explained by glomerular ORN->PN convergence alone; nothing in this run
+shows the rest of the real wiring helping, and it is consistent with it hurting. Brett saw a tie
+on odour profiles; here it is worse than a tie for real. DEV only, 20 seeds, not a CONFIRM.
+
+`confirm_lane3.py` now runs glom_shuffle as a fourth variant and prints connectome-glom_shuffle
+and glom_shuffle-rewired paired CIs. Still gated by --go; not run.

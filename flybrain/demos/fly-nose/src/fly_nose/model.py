@@ -36,8 +36,59 @@ def load_variant(variant: str = "connectome", seed: int = 0) -> CircuitPack:
         return pack
     role = np.array(pack.metadata["role"])
     coarse = dataclasses.replace(pack, cell_type=role)
-    out = make_control(coarse, variant, seed=seed)
+    if variant == "glom_shuffle":
+        out = _glom_shuffle(pack, make_control(coarse, "rewired", seed=seed), seed)
+    else:
+        out = make_control(coarse, variant, seed=seed)
     return dataclasses.replace(out, cell_type=pack.cell_type)
+
+
+def _glom_shuffle(real: CircuitPack, rewired: CircuitPack, seed: int) -> CircuitPack:
+    """The role shuffle ("rewired", same seed) everywhere except ORN->PN. That block is the real
+    one after degree-preserving double-edge swaps restricted to edges with the same (ORN
+    glomerulus, PN glomerulus) labels; an empty label is its own group. So every PN keeps its
+    in-degree from every glomerulus: which glomerulus feeds which PN is real, which ORN of that
+    glomerulus does it is scrambled. Counts travel with the presynaptic end, as in rewire()."""
+    role = np.array(real.metadata["role"])
+    glom = np.array(real.metadata["glomerulus"])
+    orn, pn = np.flatnonzero(role == "ORN"), np.flatnonzero(role == "PN")
+    block = real.counts[np.ix_(pn, orn)]
+    r, c = np.nonzero(block)
+    pre, post = orn[c], pn[r]
+    groups: dict[tuple[str, str], list[int]] = {}
+    for i, (a, b) in enumerate(zip(pre, post, strict=True)):
+        groups.setdefault((glom[a], glom[b]), []).append(i)
+    rng = np.random.default_rng([seed, 1])  # own stream: the role shuffle's draws are untouched
+    new_post = post.copy()
+    present = set(zip(post.tolist(), pre.tolist(), strict=True))
+    accepted = 0
+    for edges in groups.values():
+        e = np.asarray(edges)
+        if len(e) < 2:
+            continue
+        for i, j in rng.choice(e, (20 * len(e), 2)):
+            a, b, c2, d = pre[i], new_post[i], pre[j], new_post[j]
+            if a == c2 or b == d or (d, a) in present or (b, c2) in present:
+                continue
+            present -= {(b, a), (d, c2)}
+            present |= {(d, a), (b, c2)}
+            new_post[i], new_post[j] = d, b
+            accepted += 1
+    assert len(present) == len(pre)
+    assert np.array_equal(np.bincount(post), np.bincount(new_post))  # PN in-degree
+    assert np.array_equal(glom[new_post], glom[post])  # each edge still lands in its glomerulus
+    counts = rewired.counts.copy()
+    counts[np.ix_(pn, orn)] = 0
+    counts[new_post, pre] = real.counts[post, pre]
+    assert counts[np.ix_(pn, orn)].sum() == block.sum()
+    return rewired.replace_counts(
+        counts,
+        variant="glom_shuffle",
+        control="rewired (role shuffle) except ORN->PN: real block, glomerulus-preserving swaps",
+        glom_swaps_accepted=accepted,
+        glom_edges_moved=int((new_post != post).sum()),
+        glom_edges=len(pre),
+    )
 
 
 @dataclass

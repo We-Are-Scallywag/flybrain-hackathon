@@ -23,6 +23,8 @@ from fly_nose.model import FlyNose, load_variant  # noqa: E402
 
 SEEDS = tuple(range(61080, 61100))
 CONFIGS = ("base", "split+orn_noise")
+# glom_shuffle: role shuffle except ORN->PN, which keeps which glomerulus feeds which PN
+VARIANTS = ("connectome", "rewired", "random", "glom_shuffle")
 REGIMES = (("rec_hi", 0.3, 0.2, 0), ("rec_lo", 0.1, 0.05, 50))
 OUT = Path(__file__).resolve().parent
 
@@ -53,7 +55,7 @@ def run(task):
 
 
 def main() -> int:
-    tasks = [(c, s, v) for c in CONFIGS for s in SEEDS for v in ("connectome", "rewired", "random")]
+    tasks = [(c, s, v) for c in CONFIGS for s in SEEDS for v in VARIANTS]
     tasks += [("base", s, m) for s in SEEDS for m in ("match", "jaccard")]
     with mp.Pool(3) as pool:
         rows = [r for rs in pool.imap_unordered(run, tasks) for r in rs]
@@ -71,11 +73,11 @@ def main() -> int:
         for reg in ("rec_hi", "rec_lo"):
             x = d[(d.config == cfg) & (d.regime == reg)]
             acc = x.groupby(["variant", "seed"]).correct.mean().unstack(0)
-            line = f"{cfg:<16}{reg}: " + " ".join(f"{v} {acc[v].mean():.3f}" for v in ("connectome", "rewired", "random"))
-            for o in ("rewired", "random"):
-                diff = (acc["connectome"] - acc[o]).values
+            line = f"{cfg:<16}{reg}: " + " ".join(f"{v} {acc[v].mean():.3f}" for v in VARIANTS)
+            for a, o in (("connectome", "rewired"), ("connectome", "random"), ("connectome", "glom_shuffle"), ("glom_shuffle", "rewired")):
+                diff = (acc[a] - acc[o]).values
                 b = [diff[rng.integers(0, len(diff), len(diff))].mean() for _ in range(5000)]
-                line += f" | real-{o} {100 * diff.mean():+.1f} ({100 * np.percentile(b, 2.5):+.1f},{100 * np.percentile(b, 97.5):+.1f})"
+                line += f" | {a}-{o} {100 * diff.mean():+.1f} ({100 * np.percentile(b, 2.5):+.1f},{100 * np.percentile(b, 97.5):+.1f})"
             print(line)
     for reg in ("rec_hi", "rec_lo"):
         x = d[(d.config == "base") & (d.regime == reg)]

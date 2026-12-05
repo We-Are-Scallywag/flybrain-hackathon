@@ -2,7 +2,9 @@
 its PREREG is committed). Needs the lane 3 model code (branch hill-climb-lane3).
 
 Fixed: lane3 = {split_apl: True, encoding: "orn_noise", rssi_sd_db: 6.0, p_detect: 0.7,
-noise_seed: trial_base + 99}. Variants connectome / rewired / random. CONFIRM control seeds
+noise_seed: trial_base + 99}. Variants connectome / rewired / random / glom_shuffle (the role
+shuffle except ORN->PN, which keeps which glomerulus feeds which PN; model._glom_shuffle; reported
+with its own paired diffs connectome-glom_shuffle and glom_shuffle-rewired). CONFIRM control seeds
 63030-63089 (60; tdr used 63000-63029). trial_base = 630000 + (seed - 63000) * 100, so trial seeds
 633000-638999. Per seed, the same protocol as lane3/run_lane3.py: the selftest block (5 targets
 x 20 decoys from default_rng(trial_base)), then rec_hi = 40 trials at offsets 0-39 with P_DROP 0.3
@@ -34,7 +36,9 @@ from fly_nose.model import FlyNose, load_variant
 from fly_nose.selftest import _device
 
 SEEDS = tuple(range(63030, 63090))
-VARIANTS = ("connectome", "rewired", "random")
+VARIANTS = ("connectome", "rewired", "random", "glom_shuffle")
+PAIRS = (("connectome", "rewired"), ("connectome", "random"), ("connectome", "glom_shuffle"),
+         ("glom_shuffle", "rewired"))
 FIXED = {"split_apl": True, "encoding": "orn_noise", "rssi_sd_db": 6.0, "p_detect": 0.7}
 CONFIGS = {"split+orn_noise": FIXED, "unfixed": None}
 REGIMES = (("rec_hi", 0.3, 0.2, 0), ("rec_lo", 0.1, 0.05, 50))
@@ -119,12 +123,12 @@ def main(argv=None) -> int:
         for reg, *_ in REGIMES:
             acc = d[(d.config == cfg) & (d.regime == reg)].groupby(["variant", "seed"]).correct.mean().unstack(0)
             line = f"{cfg:<16}{reg}: " + " ".join(f"{v} {acc[v].mean():.3f}" for v in VARIANTS)
-            for o in ("rewired", "random"):
-                diff = (acc["connectome"] - acc[o]).values
+            for a, o in PAIRS:
+                diff = (acc[a] - acc[o]).values
                 rng = np.random.default_rng(0)
                 b = [diff[rng.integers(0, len(diff), len(diff))].mean() for _ in range(5000)]
                 lo, hi = np.percentile(b, [2.5, 97.5])
-                line += f" | real-{o} {100 * diff.mean():+.1f} pp ({100 * lo:+.1f}, {100 * hi:+.1f})"
+                line += f" | {a}-{o} {100 * diff.mean():+.1f} pp ({100 * lo:+.1f}, {100 * hi:+.1f})"
             print(line)
     for reg, *_ in REGIMES:
         x = d[(d.config == "scorer") & (d.regime == reg)]
