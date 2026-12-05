@@ -16,7 +16,7 @@ from flybrain_data.controls import make_control
 from flybrain_data.pack import CircuitPack
 
 from .build import ROLES, pack_file
-from .encoder import Advert, orn_drive
+from .encoder import Advert, orn_drive, orn_drive_lane3
 
 STEPS = 16  # ORN -> PN -> KC -> MBON takes 3 steps; the rest lets LN/APL feedback settle
 LEAK = 0.5  # rate update r <- (1-LEAK) r + LEAK f(pre); damps the delayed APL/LN feedback
@@ -48,9 +48,14 @@ class Smell:
 
 
 class FlyNose:
-    def __init__(self, pack: CircuitPack, seed: int = 0):
+    def __init__(self, pack: CircuitPack, seed: int = 0, lane3: dict | None = None):
+        """lane3 (hill-climb lane 3; None = original model). Keys:
+        split_apl: bool, PN divisive normalisation scales only PN->KC input, not APL->KC.
+        encoding: "glom" (default) | "orn_norm" | "orn_noise"; rssi_sd_db, p_detect, noise_seed."""
         self.pack = pack
         self.seed = seed
+        self.lane3 = dict(lane3 or {})
+        self._noise_rng = np.random.default_rng(self.lane3.get("noise_seed", 0))
         role = np.array(pack.metadata["role"])
         glom = np.array(pack.metadata["glomerulus"])
         self.idx = {r: np.flatnonzero(role == r) for r in ROLES}
@@ -60,6 +65,7 @@ class FlyNose:
         self.W = pack.W  # dense copy: used only for the weight slices below and the equality test
         n = pack.n_neurons
         self.Wsp = sp.csr_matrix(self.W)  # 46k edges: the stepping loop uses this
+        self.W_kc_pn = sp.csr_matrix(self.W[np.ix_(self.idx["KC"], self.idx["PN"])])
         self.use_sparse = True
         self.role_of = np.zeros(n, dtype=np.int8)
         for i, r in enumerate(ROLES):
@@ -87,14 +93,26 @@ class FlyNose:
             inp = self.Wsp @ r if self.use_sparse else self.W @ r
             if self.pn_ref > 0:  # divisive normalisation of Kenyon-cell input by total PN activity
                 total = r[self.idx["PN"]].sum(0)
-                inp[self.idx["KC"]] *= np.minimum(self.pn_ref / np.maximum(total, 1e-6), NORM_MAX)
+                scale = np.minimum(self.pn_ref / np.maximum(total, 1e-6), NORM_MAX)
+                if self.lane3.get("split_apl"):  # lane 3 fix (a): scale only the PN->KC part
+                    inp[self.idx["KC"]] += (scale - 1.0) * (self.W_kc_pn @ r[self.idx["PN"]])
+                else:
+                    inp[self.idx["KC"]] *= scale
             pre = self.gain[:, None] * inp
             pre[self.idx["ORN"]] = drive
             r = (1 - LEAK) * r + LEAK * np.clip(pre - self.theta[:, None], 0.0, RATE_MAX)
         return r, pre
 
     def _drive(self, adverts_batch: list[list[Advert]]) -> np.ndarray:
-        cols = [orn_drive(a, self.orn_glom, len(self.glomeruli)) for a in adverts_batch]
+        enc = self.lane3.get("encoding", "glom")
+        if enc == "glom":
+            cols = [orn_drive(a, self.orn_glom, len(self.glomeruli)) for a in adverts_batch]
+        else:
+            kw = {k: self.lane3[k] for k in ("rssi_sd_db", "p_detect") if k in self.lane3}
+            cols = [
+                orn_drive_lane3(a, self.orn_glom, len(self.glomeruli), enc, self._noise_rng, **kw)
+                for a in adverts_batch
+            ]
         return np.stack(cols, axis=1).astype(np.float32)
 
     # ---- calibration (identical for every variant) --------------------------------------

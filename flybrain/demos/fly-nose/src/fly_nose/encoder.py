@@ -57,3 +57,41 @@ def orn_drive(
     ok = orn_glomerulus_index >= 0
     out[ok] = g[orn_glomerulus_index[ok]]
     return out
+
+
+def orn_drive_lane3(
+    adverts: Sequence[Advert],
+    orn_glomerulus_index: np.ndarray,
+    n_glomeruli: int,
+    mode: str,
+    rng: np.random.Generator | None = None,
+    rssi_sd_db: float = 6.0,
+    p_detect: float = 0.7,
+) -> np.ndarray:
+    """Hill-climb lane 3 encodings (flag-gated; the default path is orn_drive above).
+
+    mode "orn_norm": each ORN gets its glomerulus's concentration / that glomerulus's ORN count,
+        so every glomerulus sends the same total drive whatever its 5-66 ORNs.
+    mode "orn_noise": every ORN samples its own noisy copy: RSSI + N(0, rssi_sd_db) per ORN and
+        per advert, and each token is detected by each ORN independently with p_detect. Pooling
+        many ORNs onto one PN can then average the noise.
+    """
+    ok = orn_glomerulus_index >= 0
+    n = len(orn_glomerulus_index)
+    if mode == "orn_norm":
+        counts = np.bincount(orn_glomerulus_index[ok], minlength=n_glomeruli).astype(float)
+        out = orn_drive(adverts, orn_glomerulus_index, n_glomeruli)
+        out[ok] /= np.maximum(counts[orn_glomerulus_index[ok]], 1.0)
+        return out
+    if mode != "orn_noise":
+        raise ValueError(mode)
+    out = np.zeros(n)
+    for adv in adverts:
+        noise = rng.normal(0.0, rssi_sd_db, n)
+        conc = np.clip((adv.rssi_dbm + noise - RSSI_FLOOR_DBM) / RSSI_SPAN_DB, 0.0, 1.0)
+        hit = np.zeros(n, dtype=bool)
+        for tok in adv.tokens:
+            in_tok = ok & np.isin(orn_glomerulus_index, token_glomeruli(tok, n_glomeruli))
+            hit |= in_tok & (rng.random(n) < p_detect)
+        out += hit * conc
+    return out
