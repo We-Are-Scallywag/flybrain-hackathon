@@ -81,7 +81,7 @@ def session(port, log, mode):
     reading = expect(r"Voltage: [\d.]+ V", 4)
     if mode == "status":
         return
-    if mode in {"head", "trail", "follow"} and float(reading.split()[1]) < 7.0:
+    if mode in {"head", "trail", "follow", "contact"} and float(reading.split()[1]) < 7.0:
         raise RuntimeError("Motor session requires a charged Petoi battery")
     if mode == "rest":
         send("d\n")
@@ -92,21 +92,21 @@ def session(port, log, mode):
         expect(r"FN bench (?:accepted|active).*", 5)
         send("d\n")
         expect("d", 6)
-        if mode in {"level", "follow"}:
+        if mode in {"level", "follow", "contact"}:
             time.sleep(2)  # Let the rest movement settle before the stationary measurement.
             verify_level()
             if mode == "level":
                 return
-        if mode in {"trail", "follow"}:
+        if mode in {"trail", "follow", "contact"}:
             send("kup\n")
             expect("up", 5)
             expect("k", 5)
-        command = {"sniff": "sniff", "head": "nose", "trail": "trail", "follow": "follow"}[mode]
+        command = {"sniff": "sniff", "head": "nose", "trail": "trail", "follow": "follow", "contact": "contact"}[mode]
         send(f"?{command}\n")
         ack = expect(rf"FN {command} (?:accepted|denied).*", 5)
         if "denied" in ack:
             raise RuntimeError(ack)
-        expect(r"FN (?:ended=|trail ended=|follow ended=).*", 70)
+        expect(r"FN (?:ended=|trail ended=|follow ended=|contact ended=).*", 70)
     finally:
         send("d\n")
         if mode != "sniff":
@@ -116,7 +116,7 @@ def session(port, log, mode):
 def main():
     import serial
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["status", "rest", "level", "sniff", "head", "trail", "follow"])
+    parser.add_argument("mode", choices=["status", "rest", "level", "sniff", "head", "trail", "follow", "contact"])
     parser.add_argument("--port", default=PORT)
     parser.add_argument("--log", type=Path, help="new file for timestamped USB messages")
     args = parser.parse_args()
