@@ -1,0 +1,34 @@
+[project]
+name = "fly-nose"
+version = "0.0.1"
+description = "flybrain demo template: connect, say hello, wag the head, rest"
+requires-python = ">=3.11"
+dependencies = [
+    "flybrain-demo-api",
+    "flybrain-edge",
+    "flybrain-data",
+    "numpy",
+    "pandas",
+    "pyarrow",
+]
+
+[project.scripts]
+fly-nose = "fly_nose.cli:main"
+fly-nose-build = "fly_nose.build:main"
+fly-nose-selftest = "fly_nose.selftest:main"
+
+# This line makes the demo appear in Flydeck (after `uv sync`).
+[project.entry-points."flybrain.demos"]
+fly-nose = "fly_nose.flydeck:SPEC"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fly_nose"]
+
+[tool.uv.sources]
+flybrain-demo-api = { workspace = true }
+flybrain-edge = { workspace = true }
+flybrain-data = { workspace = true }

@@ -4,3 +4,4 @@ external/
 __pycache__/
 .ipynb_checkpoints/
 firmware/*/build/
+.claude/dod/

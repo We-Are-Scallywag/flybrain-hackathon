@@ -25,6 +25,7 @@ dependencies = [
     "stable-baselines3>=2.9.2",
     "torch>=2.15.0",
     "torchvision>=0.29.2",
+    "z3-solver>=5.5.0.0",
 ]
 
 # CUDA builds on Windows/Linux (AI PC 4090); default PyPI (MPS) on macOS.
