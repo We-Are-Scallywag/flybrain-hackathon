@@ -50,9 +50,10 @@
     ]
   },
   {
-    "id": "room3",
+    "id": "venue_wall",
     "lines": [
-      "In a separate scripted test, an obstacle stops the robot while packets still arrive."
+      "In physics simulation, the scanned wall triggers a stop when the torso comes within sixteen centimeters. Target and decoy packets are still arriving.",
+      "Remove only that wall, and the signal-strength probe keeps walking through the same pose."
     ]
   },
   {

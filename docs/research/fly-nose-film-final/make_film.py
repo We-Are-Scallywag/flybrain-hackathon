@@ -1,6 +1,7 @@
 """Assemble the evidence cut using recorded clips, saved results and line-aligned audio."""
 import argparse
 import csv
+import gzip
 import json
 import math
 import subprocess
@@ -23,8 +24,7 @@ TOP = 612
 BG, WHITE, INK = '#0e2626', '#f2f1db', '#142f2d'
 TEAL, GOLD, QUIET = '#80debf', '#f4c86c', '#b6c7bd'
 PAPER, RULE = '#e6e8d7', '#59736a'
-CLIPS = {'room1':('fly-nose-replay.mp4',0,10),'room2':('fly-nose-replay.mp4',10,8),
-         'room3':('fly-nose-replay.mp4',18,7),'gait':('bittle-gait-stop.mp4',0,12), 'hero':('heldout-3d.mp4',0,24), 'duel':('two-phone-trials.mp4',0,23)}
+CLIPS = {'hero':('heldout-3d.mp4',0,24), 'duel':('two-phone-trials.mp4',0,23)}
 
 @lru_cache(None)
 def font(size, family='sans'):
@@ -49,6 +49,30 @@ def frame(scene):
         put(d,57,268,'fly’s nose',102,WHITE,'serif')
         put(d,64,428,'BLE recognition and robot search',29,QUIET)
         put(d,679,519,'Bittle X V2   /   photo-based model',21,QUIET)
+        return img
+    if scene == 'venue_wall':
+        venue = ROOT/'fly_nose_io/competition/venue_body'
+        summary = json.loads((venue/'results/summary.json').read_text())['results']['wall']['fly']
+        with gzip.open(venue/'results/traces.jsonl.gz','rt') as raw:
+            trial = next(row for row in map(json.loads,raw) if row['scene']=='wall' and row['method']=='fly')
+        target = summary['last_observed_target']['target_id']
+        last = {p['session_id']:p for p in trial['radio'] if p['type']=='packet'}
+        decoy, = (sid for sid in last if sid != target)
+        # The source's right panel is the recorded cutoff. Preserve its gold dimension line.
+        with Image.open(venue/'venue-cutoffs.png') as still:
+            wall = still.crop((646,172,1266,533)).resize((682,397), Image.Resampling.LANCZOS)
+        put(d,46,32,'ROOM SCAN   /   MUJOCO CONTACT DYNAMICS',19,TEAL,'mono')
+        put(d,44,74,'A scanned wall stops the walk',55,WHITE,'serif')
+        img.paste(wall,(46,159))
+        put(d,47,575,f"Gold = clearance at cutoff  ·  torso moved another {100*summary['tail_max_excursion_m']:.2f} cm",19,QUIET)
+        put(d,766,173,'Torso to wall',25,QUIET)
+        put(d,763,212,f"{100*summary['cutoff_clearance_m']:.2f} cm",64,GOLD,'serif')
+        put(d,766,302,f"Stop at {summary['end_ms']/1000:.3f} simulated seconds",23,WHITE)
+        d.line((766,358,1216,358),fill=RULE)
+        put(d,766,383,'Last synthetic packets',23,QUIET)
+        put(d,766,425,f"Target {last[target]['rssi_dbm']} dBm   ·   Decoy {last[decoy]['rssi_dbm']} dBm",23,WHITE)
+        put(d,766,490,'Same pose with wall removed',22,QUIET)
+        put(d,766,533,'RSSI probe keeps moving',27,TEAL,'bold')
         return img
     if scene == 'cells':
         source=Image.open(SOURCE/'kenyon-replay.png').convert('RGB')

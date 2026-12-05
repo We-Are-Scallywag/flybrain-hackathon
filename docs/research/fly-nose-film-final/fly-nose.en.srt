@@ -123,58 +123,68 @@ With severe simulated radio distortion, the
 unchanged fit reached zero of forty-eight.
 
 27
-00:01:47,222 --> 00:01:52,307
-In a separate scripted test, an obstacle stops
-the robot while packets still arrive.
+00:01:47,222 --> 00:01:52,854
+In physics simulation, the scanned wall
+triggers a stop when the torso comes within
 
 28
-00:01:52,847 --> 00:01:58,057
+00:01:52,854 --> 00:01:56,475
+sixteen centimeters. Target and decoy packets
+are still arriving.
+
+29
+00:01:56,595 --> 00:02:02,063
+Remove only that wall, and the signal-strength
+probe keeps walking through the same pose.
+
+30
+00:02:02,597 --> 00:02:07,807
 Now the body moves in physics simulation. A
 target starts twenty-four centimeters straight
 
-29
-00:01:58,057 --> 00:02:01,264
+31
+00:02:07,807 --> 00:02:11,014
 ahead. Both robots run the same fly circuit.
 
-30
-00:02:01,384 --> 00:02:07,673
+32
+00:02:11,134 --> 00:02:17,423
 After each stop, the left gait restarts and
 times out. The right resumes and arrives in
 
-31
-00:02:07,673 --> 00:02:09,639
+33
+00:02:17,423 --> 00:02:19,389
 nine point zero five seconds.
 
-32
-00:02:10,180 --> 00:02:15,606
+34
+00:02:19,930 --> 00:02:25,356
 The signal-strength probe arrived at the same
 time. Both timed out on the side target. The
 
-33
-00:02:15,606 --> 00:02:18,319
+35
+00:02:25,356 --> 00:02:28,069
 gait timing of a real robot remains
 unmeasured.
 
-34
-00:02:18,847 --> 00:02:24,232
+36
+00:02:28,597 --> 00:02:33,982
 On the Spark’s ARM processor, sparse weights
 cut median inference time to under a
 
-35
-00:02:24,232 --> 00:02:24,617
+37
+00:02:33,982 --> 00:02:34,367
 millisecond.
 
-36
-00:02:25,138 --> 00:02:31,511
+38
+00:02:34,888 --> 00:02:41,261
 On Linux, our iPhone app’s Swift core matched
 Python on every cell decision across forty-two
 
-37
-00:02:31,511 --> 00:02:36,609
+39
+00:02:41,261 --> 00:02:46,359
 synthetic windows. A physical phone recording
 and live radio measurements are pending.
 
-38
-00:02:37,138 --> 00:02:42,096
+40
+00:02:46,888 --> 00:02:51,846
 Fly Nose turns reconstructed fly wiring into
 an experiment you can run.
