@@ -1,0 +1,2 @@
+{"kind":"start","source":"physical-linux","adapter":"hci0","driver":"btusb","utc":"2026-12-05T22:02:33.226079+00:00","duration_ms":28000,"session_id":"69f6aee6-9264-4773-b227-e8c8d79f6db5","bleak":"3.1.0","dbus_fast":"5.2.0","bluez_filter":"explicit enrolled UUID, DuplicateData=true"}
+{"kind":"end","elapsed_ms":28000,"utc":"2026-12-05T22:03:01.236705+00:00","counts":{"extended_primary":2008,"extended_scan_response":427,"hci_events_valid":2435},"enrolled_reports":{"hci_primary":0,"hci_scan_response":0,"bluez_merged":0}}
