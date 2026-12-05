@@ -14,7 +14,9 @@ Tracking: SPM epic [wu_GbW73aHoF0](https://pm.wearescallywag.com/workunits/wu_Gb
   smell sensors (ORNs) → first relay station (antennal lobe: PNs, LNs) → learning center (mushroom body: KCs, MBONs) and innate center (lateral horn) → turn and walk commands.
 - The mushroom body learns the target in **one shot**: show it Brett's phone once, and every other device is a different smell.
 - The dog moves the way a fly tracks a scent: **surge** forward when the smell gets stronger, **cast** side to side when it loses it.
-- Demo: two phones in the room. The dog walks to the target phone and ignores the decoy.
+- Demo: one of us takes a phone and goes to stand in a nearby office. The dog sniffs us out. The other phone, held by someone else, is the decoy.
+- Get it working in one room first (the trials and numbers come from there), then do the office search as the video showpiece.
+- Through walls and doorways the strongest signal can point straight at a wall. A "turn toward strongest" baseline walks into it; the fly's casting may not. That is where we expect the fly circuit to win, and also the main risk.
 
 ## How it meets the rules
 
@@ -47,7 +49,8 @@ Two lanes: **A** = steps 1 and 3 (circuit, simulator). **B** = steps 2 and 4 (se
 |---|---|
 | Petoi Bittle X | The dog. BiBoard V1 (classic ESP32, BLE, Wi-Fi, IMU). Takes text commands (`kwkF`, `kwkL`, `d` …) over USB, BLE or UART. Battery about 1 hour. The kit already runs a 348-neuron fly circuit on it as a firmware module (fly-escape). |
 | Seeed XIAO ESP32-S3 | The nose. BLE 5 + Wi-Fi signal strength, fast enough for a few thousand neurons. Wired to the dog over UART. |
-| iPhone 16 Pro + iPhone 17 Pro Max | Target and decoy. Also video for the submission. |
+| iPhone 16 Pro + iPhone 17 Pro Max | Target (carried by the person the dog hunts) and decoy. Also video for the submission. |
+| Second Bittle X | Spare dog (battery is about 1 hour), and an easy fixed beacon for testing: an idle dog advertises BLE on its own (verify). |
 | MacBook Pro M1 Max, 64 GB | Simulator, controls, Flydeck, flashing the XIAO. |
 | RTX Spark laptop / RTX 4090 AI PC | Probably not needed; the circuit is small. |
 
@@ -55,6 +58,8 @@ Two lanes: **A** = steps 1 and 3 (circuit, simulator). **B** = steps 2 and 4 (se
 
 - **iPhones rotate their Bluetooth address** every few minutes and advertise irregularly. Run nRF Connect or LightBlue as a fixed advertiser, screen on. Use a spare XIAO beacon for repeatable trials.
 - **iPhone hotspot** (the Wi-Fi smell) only stays visible while its settings screen is open.
+- **iPhone beacon must stay in the foreground.** A backgrounded advertiser has its name stripped by iOS.
+- **Pick a close office**: door open, clear path, under about 10 m. The dog walks maybe 10–20 cm/s.
 - **Signal noise** indoors is about 5–10 dB at one spot. Measure it in the first hour; it decides how hard the task is.
 - **Don't flash the dog's firmware** without an organizer's OK. Wiring the XIAO to the dog avoids flashing it.
 - **Close the Petoi phone app**: the robot takes one connection at a time.
