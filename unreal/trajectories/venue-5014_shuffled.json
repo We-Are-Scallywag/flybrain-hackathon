@@ -1,0 +1,15 @@
+{
+ "controller": "shuffled",
+ "target": [
+  -3.410111044967799,
+  7.4480193408092
+ ],
+ "decoy": [
+  -12.160111044967799,
+  2.6980193408092
+ ],
+ "success": true,
+ "collisions": 32,
+ "time_s": 147.5,
+ "field_seed": 5014
+}

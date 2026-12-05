@@ -1,0 +1,7 @@
+[0:v]scale=960:540,tpad=stop_mode=clone:stop_duration=180[c];
+[1:v]scale=960:540,tpad=stop_mode=clone:stop_duration=180[b];
+[2:v]scale=960:540,tpad=stop_mode=clone:stop_duration=180[s];
+[3:v]scale=960:540,tpad=stop_mode=clone:stop_duration=180[r];
+[c][b]hstack=inputs=2[top];
+[s][r]hstack=inputs=2[bot];
+[top][bot]vstack=inputs=2,trim=duration=180,setpts=PTS-STARTPTS,drawtext=fontfile='C\:/Windows/Fonts/arial.ttf':text='Fly Nose - one randomly drawn test room':fontcolor=white:fontsize=26:box=1:boxcolor=black@0.78:boxborderw=8:x=(w-tw)/2:y=10,drawtext=fontfile='C\:/Windows/Fonts/arial.ttf':text='Across 75 held-out rooms\: filtered-signal baseline 25 percent  fly circuit 18 percent  shuffled 18 percent':fontcolor=white:fontsize=18:box=1:boxcolor=black@0.72:boxborderw=6:x=(w-tw)/2:y=50
