@@ -1,0 +1,126 @@
+{
+  "license": "CC BY-SA 4.0",
+  "mapping_sha256": "1197c492e769b1b587c907c5b750ffa2507d7e6c9fe9dfcb2ee8603871e00912",
+  "revision": "db323a496577c4b4a72b5c2fcd1859e07521ffb5",
+  "source": "https://github.com/ropensci/DoOR.data",
+  "source_files": {
+    "DA3": {
+      "receptor": "Or23a",
+      "sha256": "1f0af5d6b5c1aa3c3c50298446f6b6c3fe395111a0ff5ea807bb6748651e2c6f"
+    },
+    "DA4l": {
+      "receptor": "Or43a",
+      "sha256": "689d5a9b92e64967c33ebec64e07cd964d4527361f58d6c498b01d6d681bc4f8"
+    },
+    "DA4m": {
+      "receptor": "Or2a",
+      "sha256": "496c9597a03fdb84dcb5d58981aa92c9ddd5cdedc7d344502c3965c6796e58c8"
+    },
+    "DC1": {
+      "receptor": "Or19a",
+      "sha256": "e08c6308c97664d20261db7339bc94cc543ca3b6b1893d6042d6f8b76214e241"
+    },
+    "DL1": {
+      "receptor": "Or10a",
+      "sha256": "202d34ee36ecc8d5c8a1912dd01d93cd4d99f0963a3460e6738b5c6e68919826"
+    },
+    "DL3": {
+      "receptor": "Or65a",
+      "sha256": "40dfbd5bf9734f95852c350e407e6967cf79d2c573f69fe099f4df79ecf5e2d2"
+    },
+    "DL4": {
+      "receptor": "Or85f",
+      "sha256": "c57d820ac51a492d39df1d2e09a684fcd200ae95bd4865a627e790fa76c14dc9"
+    },
+    "DL5": {
+      "receptor": "Or7a",
+      "sha256": "148e6f174d8c7cc3d97190ca75c47dab92feeeb0998e76d6c50a2b1bcf040c93"
+    },
+    "DM2": {
+      "receptor": "Or22a",
+      "sha256": "60a869fbe0412b706b3b39d3ca3adca9d8ea5831196225b4f7c3e9419df97ebe"
+    },
+    "DM3": {
+      "receptor": "Or47a",
+      "sha256": "cf41c23a3be6ef46c974cf27c8731f5da5d84eb2f24cf2a77c2153644953ebed"
+    },
+    "DM4": {
+      "receptor": "Or59b",
+      "sha256": "0fbbdec3b79e3386962306a57e9cc74b1efb3d62a2b65bafa6612d8124495a2f"
+    },
+    "DM5": {
+      "receptor": "Or85a",
+      "sha256": "996c38e0c068c813b7082d81818d26af8c136f82bbf14b528b1a58594de6b310"
+    },
+    "DM6": {
+      "receptor": "Or67a",
+      "sha256": "de28ad66f225ece29084a46ed4a51274f2e4176ee8b0d3d7a98aa7e6d5e490de"
+    },
+    "VA1d": {
+      "receptor": "Or88a",
+      "sha256": "081d9afbb9bc143da3a35578ac9a1ffd5a530f504d801474b2b63d0b59dc0378"
+    },
+    "VA1v": {
+      "receptor": "Or47b",
+      "sha256": "f7f5b7adac77fa0291d2d22633c82437bfea99dd7f0cd9b3b39da8fc51928f20"
+    },
+    "VA5": {
+      "receptor": "Or49b",
+      "sha256": "2dc0bd43d801e05a8272c1999c4c6fdbaf04694d84b15da0dc0a270c38b57423"
+    },
+    "VA6": {
+      "receptor": "Or82a",
+      "sha256": "0c01fbc19266a8c6415600cfb2f2f98bb24b897d6f6cb365333a142bb8bc0162"
+    },
+    "VC3": {
+      "receptor": "Or35a",
+      "sha256": "2b2b2311d3994fe1c452602a4bd18fae28886042aae3b9918f738649e8498dcc"
+    },
+    "VC4": {
+      "receptor": "Or67c",
+      "sha256": "4143b695659a91dc0e30d64ee4ed8448f470b0d12577a40f5c373588ab2092a1"
+    },
+    "VM2": {
+      "receptor": "Or43b",
+      "sha256": "0d5913f6684c33f4c542fce942baae8f8938d34150564678a8a176b85cfd095d"
+    },
+    "VM3": {
+      "receptor": "Or9a",
+      "sha256": "fbc51043fe93f4aaa0e2d79830f3c9ce89de131d3ee86e1a237197b25b56d62f"
+    },
+    "VM5d": {
+      "receptor": "Or85b",
+      "sha256": "fe7c53f8c343a3120d47a18bb08f485739e9ca830285d2179266d6fbb169f174"
+    },
+    "VM5v": {
+      "receptor": "Or98a",
+      "sha256": "2201ea181f4bd0706b2805d9ea92cefdb9ac5d2e1497e89960c42446d95c8d17"
+    }
+  },
+  "spontaneous_spikes_per_s": {
+    "DA3": 9.0,
+    "DA4l": 21.0,
+    "DA4m": 8.0,
+    "DC1": 29.0,
+    "DL1": 14.0,
+    "DL3": 18.0,
+    "DL4": 7.0,
+    "DL5": 17.0,
+    "DM2": 4.0,
+    "DM3": 1.0,
+    "DM4": 2.0,
+    "DM5": 14.0,
+    "DM6": 11.0,
+    "VA1d": 26.0,
+    "VA1v": 47.0,
+    "VA5": 8.0,
+    "VA6": 16.0,
+    "VC3": 17.0,
+    "VC4": 6.0,
+    "VM2": 2.0,
+    "VM3": 3.0,
+    "VM5d": 13.0,
+    "VM5v": 12.0
+  },
+  "study": "Hallem.2006.EN"
+}
