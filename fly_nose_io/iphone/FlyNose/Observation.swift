@@ -57,10 +57,17 @@ struct WindowAccumulator {
         samples[slot, default: []].append(rssi)
     }
 
-    /// Closes the open window and opens the next one.
-    mutating func close() -> (index: Int, samples: [Slot: [Int]]) {
-        defer { index += 1; samples = [:] }
-        return (index, samples)
+    /// Before a callback can add any new samples, every intervening window is empty.
+    /// Only the buffered window can teach, and only the latest completed window is displayed.
+    mutating func close(before openIndex: Int) -> [(index: Int, samples: [Slot: [Int]])] {
+        guard openIndex > index else { return [] }
+        let buffered = (index: index, samples: samples)
+        index = openIndex
+        samples = [:]
+        let latest = openIndex - 1
+        if latest == buffered.index { return [buffered] }
+        if buffered.samples.isEmpty { return [(latest, [:])] }
+        return [buffered, (latest, [:])]
     }
 }
 
@@ -134,8 +141,7 @@ struct Responder {
 
 /// A synthetic, pre-start preview of how the circuit separates the enrolled sessions. It
 /// replays the export's fixed RSSI levels (teach at -68 dBm, test at -77 dBm) through the
-/// same inference. It uses no radio data and is no substitute for the live response; it only
-/// flags session pairs worth replacing with a fresh advertiser Start before filming.
+/// same inference. Keep the assigned pair and report its live result, including poor separation.
 struct PairPreview: Equatable {
     static let teachRSSI = -68.0
     static let testRSSI = -77.0
@@ -158,7 +164,7 @@ struct PairPreview: Equatable {
         }
     }
 
-    /// True when the preview suggests a clearer pair is likely with a new session UUID.
+    /// True when the assigned pair separates poorly at these fixed synthetic levels.
     var weak: Bool {
         heldOutTarget < 0.3 || sharedGlomeruli > 0 || (decoy.map { $0 >= heldOutTarget - 0.2 } ?? false)
     }

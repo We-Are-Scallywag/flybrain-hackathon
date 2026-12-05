@@ -7,7 +7,7 @@ repo_dir=$(CDPATH= cd -- "$tests_dir/../../.." && pwd)
 workspace=$(mktemp -d)
 trap 'rm -rf -- "$workspace"' EXIT
 mkdir -p "$workspace/Sources/CircuitCheck"
-cp "$app_dir/Circuit.swift" "$app_dir/Observation.swift" "$tests_dir/CircuitCheck.swift" "$workspace/Sources/CircuitCheck/"
+cp "$app_dir/Circuit.swift" "$app_dir/Observation.swift" "$tests_dir/CircuitCheck.swift" "$tests_dir/ObservationCheck.swift" "$workspace/Sources/CircuitCheck/"
 cp "$tests_dir/linux-Package.swift" "$workspace/Package.swift"
 cp "$tests_dir/linux-Package.resolved" "$workspace/Package.resolved"
 swift --version

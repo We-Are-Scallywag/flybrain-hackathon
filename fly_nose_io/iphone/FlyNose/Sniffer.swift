@@ -127,30 +127,37 @@ final class Sniffer: NSObject, ObservableObject, @preconcurrency CBCentralManage
     }
 
     private func scheduleClose(after delay: TimeInterval) {
+        timer?.invalidate()
         timer = Timer.scheduledTimer(timeInterval: max(0, delay), target: self,
-                                     selector: #selector(timerFired), userInfo: nil, repeats: false)
+                                     selector: #selector(timerFired(_:)), userInfo: nil, repeats: false)
     }
 
-    @objc private func timerFired() {
-        closeWindows()
+    @objc private func timerFired(_ sender: Timer) {
+        guard sender === timer, let manager, accepts(manager) else { return }
+        timer = nil
+        closeWindows(at: ProcessInfo.processInfo.systemUptime)
     }
 
-    /// Closes every window whose end has passed, in order. Packets are attributed by the
-    /// time their callback runs on the main queue, so a stalled main queue delays both.
-    private func closeWindows() {
+    /// Packet timestamps are main-queue callback times. When the queue stalls, preserve
+    /// buffered reports and advance directly across the intervening empty windows.
+    private func closeWindows(at now: TimeInterval) {
         guard phase == .scanning, let clock, var responder else { return }
-        let now = ProcessInfo.processInfo.systemUptime
-        while clock.end(of: accumulator.index) <= now {
-            let closed = accumulator.close()
+        let current = clock.index(at: now)
+        for closed in accumulator.close(before: current) {
             let started = ProcessInfo.processInfo.systemUptime
             let result = responder.respond(window: closed.index, samples: closed.samples)
-            lastInferenceMilliseconds = (ProcessInfo.processInfo.systemUptime - started) * 1000
-            readings = result
-            windowsClosed = closed.index + 1
-            cueIfNeeded(result[.target], at: now)
+            if closed.index == current - 1 {
+                lastInferenceMilliseconds = (ProcessInfo.processInfo.systemUptime - started) * 1000
+                readings = result
+                windowsClosed = current
+                if UIApplication.shared.applicationState == .active,
+                   clock.index(at: ProcessInfo.processInfo.systemUptime) == current {
+                    cueIfNeeded(result[.target], at: now)
+                }
+            }
         }
         self.responder = responder
-        scheduleClose(after: clock.end(of: accumulator.index) - now)
+        scheduleClose(after: clock.end(of: accumulator.index) - ProcessInfo.processInfo.systemUptime)
     }
 
     private func cueIfNeeded(_ reading: SlotReading?, at now: TimeInterval) {
@@ -201,9 +208,9 @@ final class Sniffer: NSObject, ObservableObject, @preconcurrency CBCentralManage
               let rssi = Enrollment.usableRSSI(RSSI.intValue) else { return }
         // A report processed after its window's end but before the timer fired belongs to
         // the window that is now open; close overdue windows first.
-        if clock.index(at: ProcessInfo.processInfo.systemUptime) > accumulator.index {
-            timer?.invalidate()
-            closeWindows()
+        let received = ProcessInfo.processInfo.systemUptime
+        if clock.index(at: received) > accumulator.index {
+            closeWindows(at: received)
         }
         accumulator.add(rssi, to: slot)
     }

@@ -2,11 +2,11 @@
 // goldens. On a Mac, from fly_nose_io/iphone:
 //
 //   swiftc -O -parse-as-library FlyNose/Circuit.swift FlyNose/Observation.swift \
-//     tests/CircuitCheck.swift -o "$TMPDIR/circuit-check"
+//     tests/CircuitCheck.swift tests/ObservationCheck.swift -o "$TMPDIR/circuit-check"
 //   "$TMPDIR/circuit-check" ../../docs/research/fly-nose-phone/fly-nose-phone.html tests/live_vectors.json
 import Foundation
 
-private struct Vectors: Decodable {
+struct Vectors: Decodable {
     struct Window: Decodable {
         let name: String
         let slot: String?
@@ -71,10 +71,15 @@ struct CircuitCheck {
         check(windows.end(of: 2) == 101.5, "window end")
         var acc = WindowAccumulator()
         acc.add(-60, to: .target)
-        let first = acc.close()
-        let second = acc.close()
-        check(first.index == 0 && first.samples[.target] == [-60] && second.index == 1 && second.samples.isEmpty, "accumulator")
+        let first = acc.close(before: 1)
+        let second = acc.close(before: 2)
+        check(first.count == 1 && first.first?.index == 0, "first closed index: \(first)")
+        check(first.first?.samples[.target] == [-60], "first window retains reports: \(first)")
+        check(second.count == 1 && second.first?.index == 1, "next closed index: \(second)")
+        check(second.first?.samples.isEmpty == true, "next window has no reports: \(second)")
         check(Circuit.median([-78, -76, -77]) == -77 && Circuit.median([-60, -61, -59, -58]) == -59.5 && Circuit.median([]) == nil, "median")
+
+        checkObservationHistories(circuit: circuit, vectors: vectors)
 
         // Real-format session UUIDs against Python, through the app's Responder.
         var count = 0

@@ -11,6 +11,28 @@ Each window contains 2,597 cell states. The comparator allows a score error of 1
 
 The observation tests also exercised ambiguous and unenrolled packets, unavailable RSSI, half-open 500 ms windows, accumulator reset, even and odd medians, and pre-enrollment preview scores. For each assigned pair the test first delivered a target at −112 and −106 dBm with a decoy present. No target cells fired. Both readings stayed unknown. The next valid target window taught the same enrollment. Running the same executable checks with the previous responder produced 36 failures and a maximum score error of 1. That responder stored the empty pattern and reported a similarity of 1 for the first weak target.
 
+## Bounded enrollment and observation check
+
+[ObservationCheck.swift](ObservationCheck.swift) runs the production enrollment filter, accumulator, circuit and responder. The independent oracle specifies target/decoy reading kinds, the taught flag, pair ID and open-window index. Python-generated fixture masks, counts and scores supply the expected Kenyon-cell output. The test checks every prefix of every four-event history using this alphabet.
+
+| Event | Input or transition |
+|---|---|
+| Empty | Close one window with no reports. |
+| Weak target | Receive two target reports at −112 and −106 dBm. |
+| Decoy only | Receive three equal-level decoy reports with median −77 dBm. |
+| Viable target | Receive three target reports with median −68 dBm. |
+| Target and decoy | Receive the decoy first, then the viable target in the same window. |
+| Strong decoy | Receive three decoy reports with median −55 dBm. |
+| Foreign reports | Receive the other pair’s UUID and an unavailable target RSSI of 127. |
+| Restart | Discard the responder and accumulator. Start with the other fixed pair. |
+| Stall | Buffer a viable target, then advance six windows before handling a callback. |
+
+The bounds are two assigned version-4 UUID pairs from the Python fixture, two enrollment modes (target only and target plus decoy), nine input classes and four events per history. The full search passed all 13,122 histories and 14,760 prefix transitions. The ARM64 release executable completed the state, clock and Python parity checks together in 8.58 seconds. For each transition, the test checks the stored target mask against Python, the window index, enrollment, per-slot unknown/empty/teaching/response results and, when applicable, packet count, median, active-cell count and similarity. A restart in this test models the creation of fresh portable state. Apple delegate delivery and notification timing remain outside the model.
+
+A separate clock check covers 135 combinations of initial and next window index and buffered samples. A jump of one million windows with a pending report produces exactly two outputs, the buffered window and the most recent empty window. The app timestamps reports when their delegates run on the main queue. With that convention the intermediate windows contain no samples and cannot alter the learned pattern. The open index still advances across all elapsed windows. In a disposable build that dropped the buffered input during catch-up, the same executable reported 5,877 failed assertions. The repaired version reported zero.
+
+The scanner lifecycle review followed Start, Stop, background entry, radio loss, one-shot timer replacement and haptic emission in [Sniffer.swift](../FlyNose/Sniffer.swift). End clears the active manager before detaching the delegate, invalidates the current timer and discards the observation state. New code checks a timer callback’s identity, coalesces delayed empty windows, and permits a haptic only for the latest completed window while the app is active. The scanner supplies the main dispatch queue for central events. Its timer selector now takes the timer argument Apple documents. The Apple-facing source was syntax-parsed. Scheduling, radio delivery and haptic behavior on iOS still require an observed device run. [Apple timer selector](https://developer.apple.com/documentation/foundation/timer/scheduledtimer%28timeinterval%3Atarget%3Aselector%3Auserinfo%3Arepeats%3A%29) · [Apple central event queue](https://developer.apple.com/documentation/corebluetooth/cbcentralmanager/init%28delegate%3Aqueue%3Aoptions%3A%29)
+
 ## Run from the repository root
 
 The release test ran with Swift 6.2.3 in Swift 5 language mode on Linux `aarch64-unknown-linux-gnu`. The script copies the app sources into a temporary Swift package, parses the six app source files and compiles the numerical and observation sources along with the test harness. The Docker command mounts the checkout read-only.

@@ -89,7 +89,7 @@ struct ScannerView: View {
     }
 
     private var footer: String {
-        var text = "Each \(Int(Sniffer.windowLength * 1000)) ms window presents each enrolled session to the circuit separately. The first window with target reports teaches the pattern; similarity is the weighted Kenyon-cell overlap with it."
+        var text = "Each \(Int(Sniffer.windowLength * 1000)) ms window presents each enrolled session to the circuit separately. The first target window with active Kenyon cells teaches the pattern. Similarity is the weighted overlap with that pattern."
         if let ms = sniffer.lastInferenceMilliseconds {
             text += String(format: " Last window's inference took %.1f ms on this phone.", ms)
         }
