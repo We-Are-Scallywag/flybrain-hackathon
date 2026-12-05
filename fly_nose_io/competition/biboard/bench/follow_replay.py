@@ -18,10 +18,14 @@ EDGE = MODULE.parents[1] / "edge"
 
 def replay(trace):
     events, samples, ids = [], [[],[]], None
+    interval = None
     # Input is the independently score-checked one-second USB observer JSONL.
     for line in trace.read_text().splitlines():
         row = json.loads(line).get("rx","")
-        if row.startswith("FN ready "):
+        if row.startswith("FN interval_ms="):
+            interval = int(row.split("=")[1])
+            if interval not in (1000,1500): raise ValueError("unsupported continuous interval")
+        elif row.startswith("FN ready "):
             if ids is not None: raise ValueError("duplicate boot")
             ids = tuple(x.split("=")[1] for x in row.split()[2:])
         elif m := PACKET.fullmatch(row):
@@ -37,7 +41,7 @@ def replay(trace):
             kind = ["none","teaching","target","decoy","tie"].index(sel)
             events.append((pub, f"W {pub} {end} {kind} {nt} {nd} {t} {d} {s0} {s1}"))
             samples=[[],[]]
-    if ids is None or not events or any(samples): raise ValueError("incomplete trace")
+    if interval is None or ids is None or not events or any(samples): raise ValueError("incomplete trace")
     with tempfile.TemporaryDirectory() as tmp:
         dest=Path(tmp)
         generate(dest, ids)
@@ -47,9 +51,9 @@ def replay(trace):
         h=stage/'window.h'; s=h.read_text()
         needle="constexpr unsigned windowMs = 500, capacity = 128;"
         if s.count(needle)!=1: raise ValueError("unexpected graph clock")
-        h.write_text(s.replace(needle,needle.replace("500","1000")))
+        h.write_text(s.replace(needle,needle.replace("500",str(interval))))
         exe=dest/'follow'
-        subprocess.run(["c++","-std=c++11","-Wall","-Werror","-O2","-DFLYNOSE_DOG_WINDOW_MS=1000",
+        subprocess.run(["c++","-std=c++11","-Wall","-Werror","-O2",f"-DFLYNOSE_DOG_WINDOW_MS={interval}",
                         "-I",str(MODULE),"-I",str(stage),"-I",str(dest),str(MODULE/'tests/follow_driver.cpp'),"-o",str(exe)],check=True)
         stream="".join(e+"\n" for _,e in sorted(events))
         run=subprocess.run([exe],input=stream,text=True,capture_output=True,check=True)

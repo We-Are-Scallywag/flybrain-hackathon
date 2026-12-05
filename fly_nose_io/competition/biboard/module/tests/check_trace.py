@@ -40,7 +40,7 @@ def check(lines, target, control):
         if line.startswith("FN interval_ms="):
             if ready: raise ValueError("session clock changed after startup")
             interval_ms = next_end = int(line.split("=")[1])
-            if interval_ms not in (500, 1000): raise ValueError("unsupported window size")
+            if interval_ms not in (500, 1000, 1500): raise ValueError("unsupported window size")
         elif line.startswith("FN ready "):
             if ready or line != f"FN ready target={target} control={control}":
                 raise ValueError("unexpected enrollment or second boot")

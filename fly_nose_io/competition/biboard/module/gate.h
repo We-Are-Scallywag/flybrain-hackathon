@@ -37,7 +37,7 @@ class Gate {
             previousPairEnd = windowEnd;
             // Limit the age of the neural result. The radio guard independently
             // checks four packets received during or after this computation.
-            pairUntil = intervalMs == 500 ? pairedReport + 750 : windowEnd + 1500;
+            pairUntil = intervalMs == 500 ? pairedReport + 750 : windowEnd + intervalMs + 500;
         } else {
             pairedWindows = 0;
             pairUntil = 0;

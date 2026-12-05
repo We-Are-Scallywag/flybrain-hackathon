@@ -1,7 +1,13 @@
 #include "fly_nose.h"
 #include "gate.h"
 #include "session.h"
+// Optimize the sparse rate updates specifically. Floating point reassociation,
+// approximations and contraction stay off; the runtime known-vector self-test
+// executes these same functions before the receiver can issue a decision.
+#pragma GCC push_options
+#pragma GCC optimize("O2","no-fast-math","fp-contract=off")
 #include "follow.h"
+#pragma GCC pop_options
 
 #include <Arduino.h>
 #include <esp_bt.h>

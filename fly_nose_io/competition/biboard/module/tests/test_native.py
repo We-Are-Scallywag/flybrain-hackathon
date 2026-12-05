@@ -34,12 +34,13 @@ class Native(unittest.TestCase):
             original = w.read_text()
             needle = "constexpr unsigned windowMs = 500, capacity = 128;"
             self.assertEqual(original.count(needle), 1)
-            w.write_text(original.replace(needle, needle.replace("500", "1000")))
-            subprocess.run(["c++", "-std=c++11", "-O2", "-Wall", "-Werror",
-                            "-DFLYNOSE_DOG_WINDOW_MS=1000", "-I", str(MODULE),
-                            "-I", str(staged), "-I", tmp, str(MODULE / "tests/slow_gate.cpp"),
-                            "-o", str(binary)], check=True)
-            subprocess.run([binary], check=True)
+            for interval, source in [(1000,"slow_gate.cpp"),(1500,"floor_interval.cpp")]:
+                w.write_text(original.replace(needle, needle.replace("500", str(interval))))
+                subprocess.run(["c++", "-std=c++11", "-O2", "-Wall", "-Werror",
+                                f"-DFLYNOSE_DOG_WINDOW_MS={interval}", "-I", str(MODULE),
+                                "-I", str(staged), "-I", tmp, str(MODULE / "tests" / source),
+                                "-o", str(binary)], check=True)
+                subprocess.run([binary], check=True)
 
 
 if __name__ == "__main__":

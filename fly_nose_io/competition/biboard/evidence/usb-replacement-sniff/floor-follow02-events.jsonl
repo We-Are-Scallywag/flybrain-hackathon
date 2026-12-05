@@ -1,0 +1,658 @@
+{"elapsed_ms":4000,"tx":"?"}
+{"elapsed_ms":4516,"rx":"d"}
+{"elapsed_ms":4530,"rx":"Bittle X"}
+{"elapsed_ms":4530,"rx":"B10_250717"}
+{"elapsed_ms":4531,"tx":"P~"}
+{"elapsed_ms":4541,"tx":"?bench"}
+{"elapsed_ms":4548,"rx":"FN bench accepted optional_inputs=off"}
+{"elapsed_ms":4549,"tx":"d"}
+{"elapsed_ms":4589,"rx":"d"}
+{"elapsed_ms":6589,"tx":"?level"}
+{"elapsed_ms":6594,"rx":"FN level start"}
+{"elapsed_ms":6605,"rx":"FN level ms=6091 pitch=-2.50 roll=0.80 ax=-0.44 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":6611,"rx":"FN level ms=6098 pitch=-2.51 roll=0.78 ax=-0.44 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":6618,"rx":"FN level ms=6105 pitch=-2.52 roll=0.83 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":6626,"rx":"FN level ms=6112 pitch=-2.55 roll=0.81 ax=-0.44 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":6633,"rx":"FN level ms=6119 pitch=-2.56 roll=0.83 ax=-0.44 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":6639,"rx":"FN level ms=6126 pitch=-2.57 roll=0.83 ax=-0.42 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":6646,"rx":"FN level ms=6133 pitch=-2.56 roll=0.88 ax=-0.43 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":6654,"rx":"FN level ms=6140 pitch=-2.56 roll=0.92 ax=-0.43 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":6662,"rx":"FN level ms=6147 pitch=-2.60 roll=0.88 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":6667,"rx":"FN level ms=6154 pitch=-2.63 roll=0.86 ax=-0.44 ay=0.12 az=10.08 imu=0"}
+{"elapsed_ms":6674,"rx":"FN level ms=6161 pitch=-2.46 roll=0.81 ax=-0.42 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":6681,"rx":"FN level ms=6168 pitch=-2.48 roll=0.80 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":6689,"rx":"FN level ms=6175 pitch=-2.42 roll=0.90 ax=-0.45 ay=0.16 az=10.05 imu=0"}
+{"elapsed_ms":6696,"rx":"FN level ms=6182 pitch=-2.42 roll=0.93 ax=-0.43 ay=0.14 az=10.02 imu=0"}
+{"elapsed_ms":6703,"rx":"FN level ms=6189 pitch=-2.61 roll=0.82 ax=-0.44 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":6709,"rx":"FN level ms=6196 pitch=-2.61 roll=0.84 ax=-0.46 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":6717,"rx":"FN level ms=6203 pitch=-2.52 roll=0.65 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":6723,"rx":"FN level ms=6210 pitch=-2.55 roll=0.66 ax=-0.45 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":6731,"rx":"FN level ms=6217 pitch=-2.39 roll=0.72 ax=-0.44 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":6738,"rx":"FN level ms=6224 pitch=-2.43 roll=0.68 ax=-0.43 ay=0.12 az=10.02 imu=0"}
+{"elapsed_ms":6744,"rx":"FN level ms=6231 pitch=-2.40 roll=0.73 ax=-0.44 ay=0.12 az=10.10 imu=0"}
+{"elapsed_ms":6752,"rx":"FN level ms=6238 pitch=-2.42 roll=0.72 ax=-0.45 ay=0.13 az=10.10 imu=0"}
+{"elapsed_ms":6759,"rx":"FN level ms=6245 pitch=-2.43 roll=0.75 ax=-0.43 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":6766,"rx":"FN level ms=6252 pitch=-2.45 roll=0.80 ax=-0.45 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":6773,"rx":"FN level ms=6259 pitch=-2.48 roll=0.79 ax=-0.46 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":6782,"rx":"FN level ms=6266 pitch=-2.52 roll=0.74 ax=-0.43 ay=0.11 az=10.01 imu=0"}
+{"elapsed_ms":6786,"rx":"FN level ms=6273 pitch=-2.59 roll=0.78 ax=-0.46 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":6792,"rx":"FN level ms=6280 pitch=-2.50 roll=0.69 ax=-0.42 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":6800,"rx":"FN level ms=6287 pitch=-2.53 roll=0.78 ax=-0.42 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":6808,"rx":"FN level ms=6294 pitch=-2.51 roll=0.80 ax=-0.45 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":6815,"rx":"FN level ms=6301 pitch=-2.45 roll=0.73 ax=-0.42 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":6823,"rx":"FN level ms=6308 pitch=-2.55 roll=0.70 ax=-0.42 ay=0.11 az=10.04 imu=0"}
+{"elapsed_ms":6828,"rx":"FN level ms=6315 pitch=-2.57 roll=0.67 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":6835,"rx":"FN level ms=6322 pitch=-2.45 roll=0.63 ax=-0.43 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":6843,"rx":"FN level ms=6329 pitch=-2.52 roll=0.70 ax=-0.43 ay=0.15 az=10.01 imu=0"}
+{"elapsed_ms":6850,"rx":"FN level ms=6336 pitch=-2.43 roll=0.72 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":6855,"rx":"FN level ms=6343 pitch=-2.45 roll=0.74 ax=-0.43 ay=0.12 az=10.02 imu=0"}
+{"elapsed_ms":6862,"rx":"FN level ms=6350 pitch=-2.53 roll=0.73 ax=-0.46 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":6869,"rx":"FN level ms=6357 pitch=-2.50 roll=0.74 ax=-0.44 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":6878,"rx":"FN level ms=6364 pitch=-2.47 roll=0.75 ax=-0.41 ay=0.14 az=10.02 imu=0"}
+{"elapsed_ms":6885,"rx":"FN level ms=6371 pitch=-2.48 roll=0.73 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":6890,"rx":"FN level ms=6378 pitch=-2.42 roll=0.74 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":6899,"rx":"FN level ms=6385 pitch=-2.49 roll=0.71 ax=-0.46 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":6906,"rx":"FN level ms=6392 pitch=-2.50 roll=0.84 ax=-0.46 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":6913,"rx":"FN level ms=6399 pitch=-2.49 roll=0.81 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":6919,"rx":"FN level ms=6406 pitch=-2.45 roll=0.91 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":6926,"rx":"FN level ms=6413 pitch=-2.43 roll=0.88 ax=-0.44 ay=0.14 az=10.09 imu=0"}
+{"elapsed_ms":6934,"rx":"FN level ms=6420 pitch=-2.41 roll=0.83 ax=-0.43 ay=0.14 az=10.02 imu=0"}
+{"elapsed_ms":6941,"rx":"FN level ms=6427 pitch=-2.42 roll=0.86 ax=-0.45 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":6947,"rx":"FN level ms=6434 pitch=-2.44 roll=0.87 ax=-0.45 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":6954,"rx":"FN level ms=6441 pitch=-2.42 roll=0.83 ax=-0.42 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":6961,"rx":"FN level ms=6448 pitch=-2.49 roll=0.89 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":6968,"rx":"FN level ms=6455 pitch=-2.46 roll=0.85 ax=-0.45 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":6976,"rx":"FN level ms=6462 pitch=-2.46 roll=0.86 ax=-0.43 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":6982,"rx":"FN level ms=6469 pitch=-2.46 roll=0.87 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":6989,"rx":"FN level ms=6476 pitch=-2.37 roll=0.77 ax=-0.41 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":6996,"rx":"FN level ms=6483 pitch=-2.37 roll=0.78 ax=-0.43 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":7003,"rx":"FN level ms=6490 pitch=-2.36 roll=0.78 ax=-0.44 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":7010,"rx":"FN level ms=6497 pitch=-2.36 roll=0.79 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":7018,"rx":"FN level ms=6504 pitch=-2.36 roll=0.81 ax=-0.42 ay=0.12 az=10.02 imu=0"}
+{"elapsed_ms":7024,"rx":"FN level ms=6511 pitch=-2.36 roll=0.83 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":7031,"rx":"FN level ms=6518 pitch=-2.33 roll=0.75 ax=-0.44 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":7038,"rx":"FN level ms=6525 pitch=-2.35 roll=0.79 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":7045,"rx":"FN level ms=6532 pitch=-2.37 roll=0.80 ax=-0.42 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":7052,"rx":"FN level ms=6539 pitch=-2.38 roll=0.77 ax=-0.43 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":7060,"rx":"FN level ms=6546 pitch=-2.46 roll=0.88 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":7067,"rx":"FN level ms=6553 pitch=-2.43 roll=0.85 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":7073,"rx":"FN level ms=6560 pitch=-2.51 roll=0.93 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":7081,"rx":"FN level ms=6567 pitch=-2.48 roll=0.94 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":7088,"rx":"FN level ms=6574 pitch=-2.55 roll=0.95 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":7095,"rx":"FN level ms=6581 pitch=-2.54 roll=0.97 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":7101,"rx":"FN level ms=6588 pitch=-2.56 roll=0.99 ax=-0.44 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":7109,"rx":"FN level ms=6595 pitch=-2.55 roll=1.02 ax=-0.43 ay=0.12 az=10.02 imu=0"}
+{"elapsed_ms":7115,"rx":"FN level ms=6602 pitch=-2.62 roll=0.93 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":7123,"rx":"FN level ms=6609 pitch=-2.62 roll=0.93 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":7129,"rx":"FN level ms=6616 pitch=-2.71 roll=0.89 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":7137,"rx":"FN level ms=6623 pitch=-2.72 roll=0.90 ax=-0.44 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":7144,"rx":"FN level ms=6630 pitch=-2.68 roll=0.82 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":7150,"rx":"FN level ms=6637 pitch=-2.67 roll=0.82 ax=-0.44 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":7158,"rx":"FN level ms=6644 pitch=-2.63 roll=0.65 ax=-0.44 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":7165,"rx":"FN level ms=6651 pitch=-2.63 roll=0.65 ax=-0.44 ay=0.16 az=10.04 imu=0"}
+{"elapsed_ms":7172,"rx":"FN level ms=6658 pitch=-2.54 roll=0.64 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":7179,"rx":"FN level ms=6665 pitch=-2.59 roll=0.66 ax=-0.45 ay=0.12 az=10.09 imu=0"}
+{"elapsed_ms":7186,"rx":"FN level ms=6672 pitch=-2.48 roll=0.69 ax=-0.43 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":7193,"rx":"FN level ms=6679 pitch=-2.50 roll=0.72 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":7200,"rx":"FN level ms=6686 pitch=-2.47 roll=0.77 ax=-0.44 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":7206,"rx":"FN level ms=6693 pitch=-2.49 roll=0.77 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":7212,"rx":"FN level ms=6700 pitch=-2.49 roll=0.80 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":7219,"rx":"FN level ms=6707 pitch=-2.54 roll=0.76 ax=-0.43 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":7226,"rx":"FN level ms=6714 pitch=-2.55 roll=0.82 ax=-0.43 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":7233,"rx":"FN level ms=6721 pitch=-2.57 roll=0.81 ax=-0.45 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":7242,"rx":"FN level ms=6728 pitch=-2.58 roll=0.85 ax=-0.43 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":7248,"rx":"FN level ms=6735 pitch=-2.52 roll=0.76 ax=-0.43 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":7256,"rx":"FN level ms=6742 pitch=-2.56 roll=0.77 ax=-0.44 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":7263,"rx":"FN level ms=6749 pitch=-2.45 roll=0.69 ax=-0.43 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":7270,"rx":"FN level ms=6756 pitch=-2.49 roll=0.71 ax=-0.43 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":7277,"rx":"FN level ms=6763 pitch=-2.38 roll=0.82 ax=-0.45 ay=0.17 az=10.09 imu=0"}
+{"elapsed_ms":7284,"rx":"FN level ms=6770 pitch=-2.41 roll=0.78 ax=-0.45 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":7291,"rx":"FN level ms=6777 pitch=-2.37 roll=0.80 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":7297,"rx":"FN level ms=6784 pitch=-2.37 roll=0.78 ax=-0.44 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":7305,"rx":"FN level ms=6791 pitch=-2.47 roll=0.68 ax=-0.45 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":7312,"rx":"FN level ms=6798 pitch=-2.46 roll=0.71 ax=-0.45 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":7319,"rx":"FN level ms=6805 pitch=-2.54 roll=0.70 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":7326,"rx":"FN level ms=6812 pitch=-2.48 roll=0.70 ax=-0.43 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":7333,"rx":"FN level ms=6819 pitch=-2.52 roll=0.73 ax=-0.44 ay=0.13 az=10.11 imu=0"}
+{"elapsed_ms":7340,"rx":"FN level ms=6826 pitch=-2.48 roll=0.75 ax=-0.45 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":7347,"rx":"FN level ms=6833 pitch=-2.44 roll=0.77 ax=-0.42 ay=0.16 az=10.03 imu=0"}
+{"elapsed_ms":7354,"rx":"FN level ms=6840 pitch=-2.51 roll=0.78 ax=-0.45 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":7361,"rx":"FN level ms=6847 pitch=-2.45 roll=0.79 ax=-0.43 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":7368,"rx":"FN level ms=6854 pitch=-2.50 roll=0.79 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":7374,"rx":"FN level ms=6861 pitch=-2.57 roll=0.79 ax=-0.46 ay=0.12 az=10.08 imu=0"}
+{"elapsed_ms":7382,"rx":"FN level ms=6868 pitch=-2.54 roll=0.80 ax=-0.44 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":7389,"rx":"FN level ms=6875 pitch=-2.56 roll=0.79 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":7396,"rx":"FN level ms=6882 pitch=-2.49 roll=0.80 ax=-0.42 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":7403,"rx":"FN level ms=6889 pitch=-2.44 roll=0.81 ax=-0.43 ay=0.11 az=10.04 imu=0"}
+{"elapsed_ms":7409,"rx":"FN level ms=6896 pitch=-2.53 roll=0.78 ax=-0.45 ay=0.12 az=10.07 imu=0"}
+{"elapsed_ms":7416,"rx":"FN level ms=6903 pitch=-2.51 roll=0.84 ax=-0.44 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":7424,"rx":"FN level ms=6910 pitch=-2.47 roll=0.89 ax=-0.42 ay=0.14 az=10.02 imu=0"}
+{"elapsed_ms":7431,"rx":"FN level ms=6917 pitch=-2.48 roll=0.97 ax=-0.44 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":7438,"rx":"FN level ms=6924 pitch=-2.44 roll=0.84 ax=-0.45 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":7445,"rx":"FN level ms=6931 pitch=-2.45 roll=0.86 ax=-0.44 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":7452,"rx":"FN level ms=6938 pitch=-2.61 roll=0.71 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":7459,"rx":"FN level ms=6945 pitch=-2.59 roll=0.70 ax=-0.43 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":7466,"rx":"FN level ms=6952 pitch=-2.56 roll=0.94 ax=-0.43 ay=0.16 az=10.02 imu=0"}
+{"elapsed_ms":7473,"rx":"FN level ms=6959 pitch=-2.60 roll=0.95 ax=-0.45 ay=0.15 az=10.09 imu=0"}
+{"elapsed_ms":7480,"rx":"FN level ms=6966 pitch=-2.49 roll=0.91 ax=-0.44 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":7487,"rx":"FN level ms=6973 pitch=-2.56 roll=0.92 ax=-0.45 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":7494,"rx":"FN level ms=6980 pitch=-2.48 roll=0.79 ax=-0.44 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":7501,"rx":"FN level ms=6987 pitch=-2.52 roll=0.77 ax=-0.43 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":7508,"rx":"FN level ms=6994 pitch=-2.49 roll=0.86 ax=-0.45 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":7515,"rx":"FN level ms=7001 pitch=-2.50 roll=0.82 ax=-0.45 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":7522,"rx":"FN level ms=7008 pitch=-2.51 roll=0.76 ax=-0.44 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":7529,"rx":"FN level ms=7015 pitch=-2.50 roll=0.78 ax=-0.45 ay=0.15 az=10.10 imu=0"}
+{"elapsed_ms":7536,"rx":"FN level ms=7022 pitch=-2.50 roll=0.75 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":7543,"rx":"FN level ms=7029 pitch=-2.49 roll=0.82 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":7550,"rx":"FN level ms=7036 pitch=-2.55 roll=0.81 ax=-0.46 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":7557,"rx":"FN level ms=7043 pitch=-2.48 roll=0.84 ax=-0.44 ay=0.11 az=10.00 imu=0"}
+{"elapsed_ms":7563,"rx":"FN level ms=7050 pitch=-2.56 roll=0.83 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":7570,"rx":"FN level ms=7057 pitch=-2.51 roll=0.86 ax=-0.45 ay=0.16 az=10.07 imu=0"}
+{"elapsed_ms":7578,"rx":"FN level ms=7064 pitch=-2.51 roll=0.87 ax=-0.44 ay=0.16 az=10.00 imu=0"}
+{"elapsed_ms":7585,"rx":"FN level ms=7071 pitch=-2.59 roll=0.88 ax=-0.45 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":7591,"rx":"FN level ms=7078 pitch=-2.57 roll=0.90 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":7599,"rx":"FN level ms=7085 pitch=-2.50 roll=0.70 ax=-0.44 ay=0.12 az=10.01 imu=0"}
+{"elapsed_ms":7606,"rx":"FN level ms=7092 pitch=-2.50 roll=0.74 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":7612,"rx":"FN level ms=7099 pitch=-2.37 roll=0.76 ax=-0.43 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":7620,"rx":"FN level ms=7106 pitch=-2.36 roll=0.78 ax=-0.43 ay=0.12 az=9.99 imu=0"}
+{"elapsed_ms":7627,"rx":"FN level ms=7113 pitch=-2.53 roll=0.85 ax=-0.46 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":7634,"rx":"FN level ms=7120 pitch=-2.52 roll=0.82 ax=-0.43 ay=0.11 az=10.03 imu=0"}
+{"elapsed_ms":7640,"rx":"FN level ms=7127 pitch=-2.65 roll=0.79 ax=-0.45 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":7647,"rx":"FN level ms=7134 pitch=-2.63 roll=0.80 ax=-0.43 ay=0.16 az=10.05 imu=0"}
+{"elapsed_ms":7655,"rx":"FN level ms=7141 pitch=-2.52 roll=0.75 ax=-0.41 ay=0.13 az=9.99 imu=0"}
+{"elapsed_ms":7662,"rx":"FN level ms=7148 pitch=-2.53 roll=0.81 ax=-0.44 ay=0.12 az=10.00 imu=0"}
+{"elapsed_ms":7669,"rx":"FN level ms=7155 pitch=-2.45 roll=0.65 ax=-0.43 ay=0.12 az=10.08 imu=0"}
+{"elapsed_ms":7676,"rx":"FN level ms=7162 pitch=-2.48 roll=0.68 ax=-0.43 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":7683,"rx":"FN level ms=7169 pitch=-2.60 roll=0.85 ax=-0.46 ay=0.17 az=10.08 imu=0"}
+{"elapsed_ms":7689,"rx":"FN level ms=7176 pitch=-2.61 roll=0.84 ax=-0.44 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":7697,"rx":"FN level ms=7183 pitch=-2.57 roll=0.85 ax=-0.42 ay=0.12 az=10.01 imu=0"}
+{"elapsed_ms":7703,"rx":"FN level ms=7190 pitch=-2.62 roll=0.82 ax=-0.45 ay=0.12 az=10.07 imu=0"}
+{"elapsed_ms":7711,"rx":"FN level ms=7197 pitch=-2.44 roll=0.70 ax=-0.44 ay=0.12 az=10.07 imu=0"}
+{"elapsed_ms":7717,"rx":"FN level ms=7204 pitch=-2.43 roll=0.75 ax=-0.42 ay=0.16 az=10.04 imu=0"}
+{"elapsed_ms":7724,"rx":"FN level ms=7211 pitch=-2.52 roll=0.78 ax=-0.45 ay=0.16 az=10.10 imu=0"}
+{"elapsed_ms":7731,"rx":"FN level ms=7218 pitch=-2.42 roll=0.81 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":7739,"rx":"FN level ms=7225 pitch=-2.52 roll=0.81 ax=-0.44 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":7746,"rx":"FN level ms=7232 pitch=-2.51 roll=0.81 ax=-0.45 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":7753,"rx":"FN level ms=7239 pitch=-2.48 roll=0.81 ax=-0.43 ay=0.14 az=10.02 imu=0"}
+{"elapsed_ms":7759,"rx":"FN level ms=7246 pitch=-2.57 roll=0.85 ax=-0.45 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":7767,"rx":"FN level ms=7253 pitch=-2.54 roll=0.85 ax=-0.46 ay=0.15 az=10.10 imu=0"}
+{"elapsed_ms":7773,"rx":"FN level ms=7260 pitch=-2.44 roll=0.74 ax=-0.42 ay=0.11 az=10.01 imu=0"}
+{"elapsed_ms":7781,"rx":"FN level ms=7267 pitch=-2.44 roll=0.81 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":7787,"rx":"FN level ms=7274 pitch=-2.30 roll=0.70 ax=-0.42 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":7794,"rx":"FN level ms=7281 pitch=-2.32 roll=0.75 ax=-0.42 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":7800,"rx":"FN level ms=7288 pitch=-2.34 roll=0.85 ax=-0.45 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":7809,"rx":"FN level ms=7295 pitch=-2.33 roll=0.81 ax=-0.43 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":7815,"rx":"FN level ms=7302 pitch=-2.31 roll=0.86 ax=-0.41 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":7822,"rx":"FN level ms=7309 pitch=-2.30 roll=0.89 ax=-0.43 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":7829,"rx":"FN level ms=7316 pitch=-2.37 roll=0.74 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":7837,"rx":"FN level ms=7323 pitch=-2.39 roll=0.81 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":7844,"rx":"FN level ms=7330 pitch=-2.55 roll=0.73 ax=-0.46 ay=0.12 az=10.10 imu=0"}
+{"elapsed_ms":7851,"rx":"FN level ms=7337 pitch=-2.52 roll=0.73 ax=-0.44 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":7858,"rx":"FN level ms=7344 pitch=-2.63 roll=0.82 ax=-0.45 ay=0.16 az=10.06 imu=0"}
+{"elapsed_ms":7865,"rx":"FN level ms=7351 pitch=-2.60 roll=0.81 ax=-0.45 ay=0.16 az=10.08 imu=0"}
+{"elapsed_ms":7872,"rx":"FN level ms=7358 pitch=-2.56 roll=0.79 ax=-0.43 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":7879,"rx":"FN level ms=7365 pitch=-2.59 roll=0.79 ax=-0.44 ay=0.14 az=10.10 imu=0"}
+{"elapsed_ms":7886,"rx":"FN level ms=7372 pitch=-2.43 roll=0.71 ax=-0.42 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":7893,"rx":"FN level ms=7379 pitch=-2.50 roll=0.70 ax=-0.45 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":7900,"rx":"FN level ms=7386 pitch=-2.43 roll=0.84 ax=-0.45 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":7907,"rx":"FN level ms=7393 pitch=-2.44 roll=0.77 ax=-0.44 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":7914,"rx":"FN level ms=7400 pitch=-2.52 roll=0.92 ax=-0.45 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":7920,"rx":"FN level ms=7407 pitch=-2.51 roll=0.88 ax=-0.46 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":7928,"rx":"FN level ms=7414 pitch=-2.50 roll=0.81 ax=-0.44 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":7935,"rx":"FN level ms=7421 pitch=-2.52 roll=0.87 ax=-0.44 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":7942,"rx":"FN level ms=7428 pitch=-2.41 roll=0.79 ax=-0.44 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":7949,"rx":"FN level ms=7435 pitch=-2.41 roll=0.80 ax=-0.45 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":7956,"rx":"FN level ms=7442 pitch=-2.47 roll=0.70 ax=-0.46 ay=0.12 az=10.07 imu=0"}
+{"elapsed_ms":7962,"rx":"FN level ms=7449 pitch=-2.46 roll=0.68 ax=-0.45 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":7970,"rx":"FN level ms=7456 pitch=-2.44 roll=0.68 ax=-0.42 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":7977,"rx":"FN level ms=7463 pitch=-2.43 roll=0.72 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":7984,"rx":"FN level ms=7470 pitch=-2.38 roll=0.79 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":7991,"rx":"FN level ms=7477 pitch=-2.42 roll=0.76 ax=-0.44 ay=0.12 az=10.07 imu=0"}
+{"elapsed_ms":7998,"rx":"FN level ms=7484 pitch=-2.46 roll=0.78 ax=-0.45 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8005,"rx":"FN level ms=7491 pitch=-2.49 roll=0.74 ax=-0.43 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":8012,"rx":"FN level ms=7498 pitch=-2.53 roll=0.84 ax=-0.43 ay=0.16 az=10.03 imu=0"}
+{"elapsed_ms":8018,"rx":"FN level ms=7505 pitch=-2.50 roll=0.82 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":8026,"rx":"FN level ms=7512 pitch=-2.47 roll=0.81 ax=-0.43 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":8034,"rx":"FN level ms=7519 pitch=-2.46 roll=0.82 ax=-0.47 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":8040,"rx":"FN level ms=7526 pitch=-2.42 roll=0.78 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":8047,"rx":"FN level ms=7533 pitch=-2.45 roll=0.84 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":8054,"rx":"FN level ms=7540 pitch=-2.46 roll=0.82 ax=-0.44 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":8060,"rx":"FN level ms=7547 pitch=-2.47 roll=0.79 ax=-0.43 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8067,"rx":"FN level ms=7554 pitch=-2.48 roll=0.76 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":8075,"rx":"FN level ms=7561 pitch=-2.49 roll=0.73 ax=-0.44 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8082,"rx":"FN level ms=7568 pitch=-2.50 roll=0.76 ax=-0.43 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":8088,"rx":"FN level ms=7575 pitch=-2.52 roll=0.82 ax=-0.43 ay=0.16 az=10.07 imu=0"}
+{"elapsed_ms":8096,"rx":"FN level ms=7582 pitch=-2.57 roll=0.79 ax=-0.46 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8102,"rx":"FN level ms=7589 pitch=-2.57 roll=0.85 ax=-0.44 ay=0.11 az=10.04 imu=0"}
+{"elapsed_ms":8109,"rx":"FN level ms=7596 pitch=-2.59 roll=0.80 ax=-0.45 ay=0.14 az=10.09 imu=0"}
+{"elapsed_ms":8116,"rx":"FN level ms=7603 pitch=-2.55 roll=0.86 ax=-0.44 ay=0.16 az=10.06 imu=0"}
+{"elapsed_ms":8123,"rx":"FN level ms=7610 pitch=-2.53 roll=0.90 ax=-0.42 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":8131,"rx":"FN level ms=7617 pitch=-2.57 roll=0.83 ax=-0.43 ay=0.13 az=10.09 imu=0"}
+{"elapsed_ms":8137,"rx":"FN level ms=7624 pitch=-2.57 roll=0.82 ax=-0.44 ay=0.12 az=10.09 imu=0"}
+{"elapsed_ms":8145,"rx":"FN level ms=7631 pitch=-2.61 roll=0.79 ax=-0.46 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":8152,"rx":"FN level ms=7638 pitch=-2.61 roll=0.79 ax=-0.45 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":8159,"rx":"FN level ms=7645 pitch=-2.57 roll=0.90 ax=-0.44 ay=0.16 az=10.07 imu=0"}
+{"elapsed_ms":8166,"rx":"FN level ms=7652 pitch=-2.61 roll=0.91 ax=-0.45 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8172,"rx":"FN level ms=7659 pitch=-2.57 roll=0.97 ax=-0.45 ay=0.14 az=10.09 imu=0"}
+{"elapsed_ms":8180,"rx":"FN level ms=7666 pitch=-2.59 roll=0.98 ax=-0.43 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":8186,"rx":"FN level ms=7673 pitch=-2.65 roll=0.94 ax=-0.44 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":8194,"rx":"FN level ms=7680 pitch=-2.63 roll=0.98 ax=-0.46 ay=0.16 az=10.10 imu=0"}
+{"elapsed_ms":8200,"rx":"FN level ms=7687 pitch=-2.56 roll=0.79 ax=-0.43 ay=0.14 az=10.02 imu=0"}
+{"elapsed_ms":8208,"rx":"FN level ms=7694 pitch=-2.60 roll=0.81 ax=-0.46 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":8214,"rx":"FN level ms=7701 pitch=-2.44 roll=0.70 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8222,"rx":"FN level ms=7708 pitch=-2.48 roll=0.71 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":8228,"rx":"FN level ms=7715 pitch=-2.46 roll=0.76 ax=-0.44 ay=0.14 az=10.09 imu=0"}
+{"elapsed_ms":8236,"rx":"FN level ms=7722 pitch=-2.47 roll=0.78 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":8242,"rx":"FN level ms=7729 pitch=-2.48 roll=0.81 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":8250,"rx":"FN level ms=7736 pitch=-2.50 roll=0.81 ax=-0.46 ay=0.15 az=10.11 imu=0"}
+{"elapsed_ms":8257,"rx":"FN level ms=7743 pitch=-2.53 roll=0.81 ax=-0.44 ay=0.12 az=10.08 imu=0"}
+{"elapsed_ms":8264,"rx":"FN level ms=7750 pitch=-2.51 roll=0.84 ax=-0.43 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":8271,"rx":"FN level ms=7757 pitch=-2.58 roll=0.83 ax=-0.45 ay=0.16 az=10.08 imu=0"}
+{"elapsed_ms":8277,"rx":"FN level ms=7764 pitch=-2.47 roll=0.86 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":8285,"rx":"FN level ms=7771 pitch=-2.54 roll=0.88 ax=-0.45 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8291,"rx":"FN level ms=7778 pitch=-2.44 roll=0.82 ax=-0.42 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8299,"rx":"FN level ms=7785 pitch=-2.46 roll=0.82 ax=-0.42 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":8306,"rx":"FN level ms=7792 pitch=-2.54 roll=0.84 ax=-0.46 ay=0.15 az=10.10 imu=0"}
+{"elapsed_ms":8312,"rx":"FN level ms=7799 pitch=-2.51 roll=0.83 ax=-0.45 ay=0.12 az=10.09 imu=0"}
+{"elapsed_ms":8320,"rx":"FN level ms=7806 pitch=-2.51 roll=0.88 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8327,"rx":"FN level ms=7813 pitch=-2.50 roll=0.90 ax=-0.43 ay=0.15 az=10.11 imu=0"}
+{"elapsed_ms":8333,"rx":"FN level ms=7820 pitch=-2.37 roll=0.82 ax=-0.44 ay=0.13 az=10.09 imu=0"}
+{"elapsed_ms":8340,"rx":"FN level ms=7827 pitch=-2.40 roll=0.86 ax=-0.44 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8347,"rx":"FN level ms=7834 pitch=-2.44 roll=0.71 ax=-0.45 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8354,"rx":"FN level ms=7841 pitch=-2.44 roll=0.74 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8361,"rx":"FN level ms=7848 pitch=-2.54 roll=0.65 ax=-0.45 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":8368,"rx":"FN level ms=7855 pitch=-2.50 roll=0.67 ax=-0.44 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":8375,"rx":"FN level ms=7862 pitch=-2.50 roll=0.68 ax=-0.42 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":8383,"rx":"FN level ms=7869 pitch=-2.50 roll=0.69 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8390,"rx":"FN level ms=7876 pitch=-2.48 roll=0.71 ax=-0.45 ay=0.14 az=10.09 imu=0"}
+{"elapsed_ms":8397,"rx":"FN level ms=7883 pitch=-2.51 roll=0.72 ax=-0.44 ay=0.12 az=10.01 imu=0"}
+{"elapsed_ms":8403,"rx":"FN level ms=7890 pitch=-2.53 roll=0.73 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8410,"rx":"FN level ms=7897 pitch=-2.49 roll=0.76 ax=-0.43 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":8418,"rx":"FN level ms=7904 pitch=-2.47 roll=0.78 ax=-0.42 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":8425,"rx":"FN level ms=7911 pitch=-2.49 roll=0.78 ax=-0.45 ay=0.15 az=10.10 imu=0"}
+{"elapsed_ms":8432,"rx":"FN level ms=7918 pitch=-2.46 roll=0.81 ax=-0.42 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8439,"rx":"FN level ms=7925 pitch=-2.53 roll=0.80 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":8446,"rx":"FN level ms=7932 pitch=-2.53 roll=0.83 ax=-0.44 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8452,"rx":"FN level ms=7939 pitch=-2.55 roll=0.84 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8460,"rx":"FN level ms=7946 pitch=-2.57 roll=0.85 ax=-0.44 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":8466,"rx":"FN level ms=7953 pitch=-2.54 roll=0.89 ax=-0.44 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":8474,"rx":"FN level ms=7960 pitch=-2.56 roll=0.90 ax=-0.43 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":8481,"rx":"FN level ms=7967 pitch=-2.59 roll=0.89 ax=-0.45 ay=0.14 az=10.10 imu=0"}
+{"elapsed_ms":8487,"rx":"FN level ms=7974 pitch=-2.60 roll=0.92 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8495,"rx":"FN level ms=7981 pitch=-2.54 roll=0.72 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":8501,"rx":"FN level ms=7988 pitch=-2.56 roll=0.74 ax=-0.44 ay=0.15 az=10.09 imu=0"}
+{"elapsed_ms":8508,"rx":"FN level ms=7995 pitch=-2.59 roll=0.72 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":8516,"rx":"FN level ms=8002 pitch=-2.62 roll=0.73 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":8522,"rx":"FN level ms=8009 pitch=-2.66 roll=0.73 ax=-0.45 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8529,"rx":"FN level ms=8016 pitch=-2.66 roll=0.74 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":8537,"rx":"FN level ms=8023 pitch=-2.57 roll=0.64 ax=-0.45 ay=0.13 az=10.10 imu=0"}
+{"elapsed_ms":8544,"rx":"FN level ms=8030 pitch=-2.59 roll=0.66 ax=-0.46 ay=0.13 az=10.09 imu=0"}
+{"elapsed_ms":8551,"rx":"FN level ms=8037 pitch=-2.56 roll=0.68 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":8558,"rx":"FN level ms=8044 pitch=-2.57 roll=0.71 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8565,"rx":"FN level ms=8051 pitch=-2.51 roll=0.74 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8572,"rx":"FN level ms=8058 pitch=-2.45 roll=0.77 ax=-0.42 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":8579,"rx":"FN level ms=8065 pitch=-2.50 roll=0.81 ax=-0.44 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":8586,"rx":"FN level ms=8072 pitch=-2.45 roll=0.82 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":8593,"rx":"FN level ms=8079 pitch=-2.49 roll=0.84 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8600,"rx":"FN level ms=8086 pitch=-2.55 roll=0.86 ax=-0.45 ay=0.15 az=10.09 imu=0"}
+{"elapsed_ms":8607,"rx":"FN level ms=8093 pitch=-2.49 roll=0.86 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8614,"rx":"FN level ms=8100 pitch=-2.59 roll=0.87 ax=-0.44 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8621,"rx":"FN level ms=8107 pitch=-2.58 roll=0.88 ax=-0.46 ay=0.13 az=10.10 imu=0"}
+{"elapsed_ms":8628,"rx":"FN level ms=8114 pitch=-2.52 roll=0.88 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":8635,"rx":"FN level ms=8121 pitch=-2.54 roll=0.88 ax=-0.44 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":8642,"rx":"FN level ms=8128 pitch=-2.46 roll=0.90 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8649,"rx":"FN level ms=8135 pitch=-2.45 roll=0.92 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8656,"rx":"FN level ms=8142 pitch=-2.39 roll=0.82 ax=-0.44 ay=0.12 az=10.09 imu=0"}
+{"elapsed_ms":8663,"rx":"FN level ms=8149 pitch=-2.39 roll=0.84 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":8670,"rx":"FN level ms=8156 pitch=-2.32 roll=0.79 ax=-0.43 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":8677,"rx":"FN level ms=8163 pitch=-2.34 roll=0.83 ax=-0.45 ay=0.15 az=10.11 imu=0"}
+{"elapsed_ms":8684,"rx":"FN level ms=8170 pitch=-2.36 roll=0.83 ax=-0.43 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":8690,"rx":"FN level ms=8177 pitch=-2.38 roll=0.86 ax=-0.43 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":8697,"rx":"FN level ms=8184 pitch=-2.45 roll=0.75 ax=-0.45 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8705,"rx":"FN level ms=8191 pitch=-2.43 roll=0.78 ax=-0.43 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8712,"rx":"FN level ms=8198 pitch=-2.47 roll=0.73 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8717,"rx":"FN level ms=8205 pitch=-2.49 roll=0.74 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":8726,"rx":"FN level ms=8212 pitch=-2.48 roll=0.76 ax=-0.45 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8733,"rx":"FN level ms=8219 pitch=-2.53 roll=0.75 ax=-0.45 ay=0.14 az=10.10 imu=0"}
+{"elapsed_ms":8739,"rx":"FN level ms=8226 pitch=-2.56 roll=0.76 ax=-0.45 ay=0.12 az=10.10 imu=0"}
+{"elapsed_ms":8747,"rx":"FN level ms=8233 pitch=-2.49 roll=0.80 ax=-0.43 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":8754,"rx":"FN level ms=8240 pitch=-2.54 roll=0.82 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":8761,"rx":"FN level ms=8247 pitch=-2.46 roll=0.84 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8768,"rx":"FN level ms=8254 pitch=-2.48 roll=0.86 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8775,"rx":"FN level ms=8261 pitch=-2.55 roll=0.87 ax=-0.45 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8782,"rx":"FN level ms=8268 pitch=-2.51 roll=0.88 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":8789,"rx":"FN level ms=8275 pitch=-2.60 roll=0.90 ax=-0.45 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":8795,"rx":"FN level ms=8282 pitch=-2.59 roll=0.93 ax=-0.45 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":8803,"rx":"FN level ms=8289 pitch=-2.66 roll=0.80 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8809,"rx":"FN level ms=8296 pitch=-2.67 roll=0.81 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8817,"rx":"FN level ms=8303 pitch=-2.59 roll=0.60 ax=-0.44 ay=0.12 az=10.07 imu=0"}
+{"elapsed_ms":8823,"rx":"FN level ms=8310 pitch=-2.57 roll=0.61 ax=-0.42 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":8830,"rx":"FN level ms=8317 pitch=-2.56 roll=0.66 ax=-0.44 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8838,"rx":"FN level ms=8324 pitch=-2.54 roll=0.66 ax=-0.42 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8844,"rx":"FN level ms=8331 pitch=-2.54 roll=0.66 ax=-0.43 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8852,"rx":"FN level ms=8338 pitch=-2.57 roll=0.66 ax=-0.44 ay=0.12 az=10.07 imu=0"}
+{"elapsed_ms":8859,"rx":"FN level ms=8345 pitch=-2.40 roll=0.75 ax=-0.43 ay=0.16 az=10.03 imu=0"}
+{"elapsed_ms":8866,"rx":"FN level ms=8352 pitch=-2.42 roll=0.76 ax=-0.43 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":8873,"rx":"FN level ms=8359 pitch=-2.37 roll=0.80 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":8880,"rx":"FN level ms=8366 pitch=-2.36 roll=0.82 ax=-0.43 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8887,"rx":"FN level ms=8373 pitch=-2.40 roll=0.64 ax=-0.44 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8894,"rx":"FN level ms=8380 pitch=-2.40 roll=0.66 ax=-0.44 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8901,"rx":"FN level ms=8387 pitch=-2.44 roll=0.66 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":8908,"rx":"FN level ms=8394 pitch=-2.43 roll=0.68 ax=-0.43 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":8915,"rx":"FN level ms=8401 pitch=-2.46 roll=0.70 ax=-0.44 ay=0.14 az=10.09 imu=0"}
+{"elapsed_ms":8922,"rx":"FN level ms=8408 pitch=-2.43 roll=0.73 ax=-0.43 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8929,"rx":"FN level ms=8415 pitch=-2.55 roll=0.79 ax=-0.45 ay=0.15 az=10.09 imu=0"}
+{"elapsed_ms":8936,"rx":"FN level ms=8422 pitch=-2.53 roll=0.78 ax=-0.44 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":8943,"rx":"FN level ms=8429 pitch=-2.57 roll=0.79 ax=-0.44 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":8950,"rx":"FN level ms=8436 pitch=-2.58 roll=0.80 ax=-0.45 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8957,"rx":"FN level ms=8443 pitch=-2.51 roll=0.76 ax=-0.44 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":8964,"rx":"FN level ms=8450 pitch=-2.54 roll=0.78 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":8971,"rx":"FN level ms=8457 pitch=-2.56 roll=0.80 ax=-0.46 ay=0.15 az=10.11 imu=0"}
+{"elapsed_ms":8978,"rx":"FN level ms=8464 pitch=-2.52 roll=0.75 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":8984,"rx":"FN level ms=8471 pitch=-2.59 roll=0.82 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":8991,"rx":"FN level ms=8478 pitch=-2.54 roll=0.75 ax=-0.44 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":8999,"rx":"FN level ms=8485 pitch=-2.54 roll=0.72 ax=-0.43 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":9006,"rx":"FN level ms=8492 pitch=-2.56 roll=0.72 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":9012,"rx":"FN level ms=8499 pitch=-2.57 roll=0.68 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9020,"rx":"FN level ms=8506 pitch=-2.59 roll=0.68 ax=-0.44 ay=0.12 az=10.01 imu=0"}
+{"elapsed_ms":9026,"rx":"FN level ms=8513 pitch=-2.62 roll=0.75 ax=-0.45 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":9033,"rx":"FN level ms=8520 pitch=-2.63 roll=0.73 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":9041,"rx":"FN level ms=8527 pitch=-2.64 roll=0.78 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":9048,"rx":"FN level ms=8534 pitch=-2.66 roll=0.78 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9055,"rx":"FN level ms=8541 pitch=-2.43 roll=0.78 ax=-0.42 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9062,"rx":"FN level ms=8548 pitch=-2.44 roll=0.78 ax=-0.43 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":9068,"rx":"FN level ms=8555 pitch=-2.45 roll=0.78 ax=-0.45 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9076,"rx":"FN level ms=8562 pitch=-2.47 roll=0.78 ax=-0.43 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":9083,"rx":"FN level ms=8569 pitch=-2.49 roll=0.82 ax=-0.42 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9090,"rx":"FN level ms=8576 pitch=-2.51 roll=0.86 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":9097,"rx":"FN level ms=8583 pitch=-2.39 roll=0.76 ax=-0.44 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":9104,"rx":"FN level ms=8590 pitch=-2.41 roll=0.80 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9111,"rx":"FN level ms=8597 pitch=-2.45 roll=0.71 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9118,"rx":"FN level ms=8604 pitch=-2.46 roll=0.73 ax=-0.42 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9125,"rx":"FN level ms=8611 pitch=-2.50 roll=0.76 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":9131,"rx":"FN level ms=8618 pitch=-2.46 roll=0.77 ax=-0.44 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9139,"rx":"FN level ms=8625 pitch=-2.56 roll=0.76 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9146,"rx":"FN level ms=8632 pitch=-2.52 roll=0.76 ax=-0.44 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":9153,"rx":"FN level ms=8639 pitch=-2.49 roll=0.76 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9160,"rx":"FN level ms=8646 pitch=-2.48 roll=0.76 ax=-0.43 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":9167,"rx":"FN level ms=8653 pitch=-2.53 roll=0.83 ax=-0.46 ay=0.16 az=10.09 imu=0"}
+{"elapsed_ms":9174,"rx":"FN level ms=8660 pitch=-2.52 roll=0.81 ax=-0.43 ay=0.15 az=10.00 imu=0"}
+{"elapsed_ms":9182,"rx":"FN level ms=8667 pitch=-2.61 roll=0.91 ax=-0.46 ay=0.16 az=10.01 imu=0"}
+{"elapsed_ms":9188,"rx":"FN level ms=8674 pitch=-2.62 roll=0.85 ax=-0.45 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9195,"rx":"FN level ms=8681 pitch=-2.59 roll=0.74 ax=-0.43 ay=0.12 az=10.02 imu=0"}
+{"elapsed_ms":9201,"rx":"FN level ms=8688 pitch=-2.62 roll=0.71 ax=-0.44 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":9209,"rx":"FN level ms=8695 pitch=-2.64 roll=0.65 ax=-0.45 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":9216,"rx":"FN level ms=8702 pitch=-2.65 roll=0.66 ax=-0.43 ay=0.14 az=10.00 imu=0"}
+{"elapsed_ms":9223,"rx":"FN level ms=8709 pitch=-2.67 roll=0.87 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":9230,"rx":"FN level ms=8716 pitch=-2.69 roll=0.87 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":9237,"rx":"FN level ms=8723 pitch=-2.64 roll=0.81 ax=-0.45 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":9244,"rx":"FN level ms=8730 pitch=-2.64 roll=0.80 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9251,"rx":"FN level ms=8737 pitch=-2.58 roll=0.83 ax=-0.43 ay=0.14 az=10.02 imu=0"}
+{"elapsed_ms":9258,"rx":"FN level ms=8744 pitch=-2.57 roll=0.83 ax=-0.44 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":9265,"rx":"FN level ms=8751 pitch=-2.38 roll=0.93 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9271,"rx":"FN level ms=8758 pitch=-2.39 roll=0.91 ax=-0.44 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":9278,"rx":"FN level ms=8765 pitch=-2.45 roll=0.88 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9285,"rx":"FN level ms=8772 pitch=-2.44 roll=0.88 ax=-0.44 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":9292,"rx":"FN level ms=8779 pitch=-2.51 roll=0.98 ax=-0.43 ay=0.16 az=10.02 imu=0"}
+{"elapsed_ms":9300,"rx":"FN level ms=8786 pitch=-2.52 roll=1.01 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":9307,"rx":"FN level ms=8793 pitch=-2.45 roll=0.82 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":9313,"rx":"FN level ms=8800 pitch=-2.47 roll=0.84 ax=-0.44 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":9320,"rx":"FN level ms=8807 pitch=-2.53 roll=0.64 ax=-0.45 ay=0.15 az=10.08 imu=0"}
+{"elapsed_ms":9327,"rx":"FN level ms=8814 pitch=-2.49 roll=0.66 ax=-0.42 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":9335,"rx":"FN level ms=8821 pitch=-2.58 roll=0.72 ax=-0.44 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":9341,"rx":"FN level ms=8828 pitch=-2.54 roll=0.69 ax=-0.44 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":9348,"rx":"FN level ms=8835 pitch=-2.62 roll=0.79 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9355,"rx":"FN level ms=8842 pitch=-2.61 roll=0.76 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":9363,"rx":"FN level ms=8849 pitch=-2.63 roll=0.80 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9369,"rx":"FN level ms=8856 pitch=-2.65 roll=0.82 ax=-0.43 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":9376,"rx":"FN level ms=8863 pitch=-2.65 roll=0.80 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":9383,"rx":"FN level ms=8870 pitch=-2.66 roll=0.78 ax=-0.43 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":9391,"rx":"FN level ms=8877 pitch=-2.65 roll=0.82 ax=-0.46 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":9397,"rx":"FN level ms=8884 pitch=-2.66 roll=0.80 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9404,"rx":"FN level ms=8891 pitch=-2.58 roll=0.70 ax=-0.43 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":9412,"rx":"FN level ms=8898 pitch=-2.60 roll=0.72 ax=-0.43 ay=0.12 az=10.01 imu=0"}
+{"elapsed_ms":9419,"rx":"FN level ms=8905 pitch=-2.50 roll=0.81 ax=-0.43 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":9426,"rx":"FN level ms=8912 pitch=-2.50 roll=0.82 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9432,"rx":"FN level ms=8919 pitch=-2.52 roll=0.85 ax=-0.43 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9440,"rx":"FN level ms=8926 pitch=-2.55 roll=0.87 ax=-0.45 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9447,"rx":"FN level ms=8933 pitch=-2.55 roll=0.66 ax=-0.45 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9453,"rx":"FN level ms=8940 pitch=-2.55 roll=0.68 ax=-0.43 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":9460,"rx":"FN level ms=8947 pitch=-2.52 roll=0.70 ax=-0.43 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9467,"rx":"FN level ms=8954 pitch=-2.49 roll=0.71 ax=-0.43 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9475,"rx":"FN level ms=8961 pitch=-2.50 roll=0.73 ax=-0.44 ay=0.12 az=10.08 imu=0"}
+{"elapsed_ms":9482,"rx":"FN level ms=8968 pitch=-2.52 roll=0.75 ax=-0.45 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":9488,"rx":"FN level ms=8975 pitch=-2.49 roll=0.76 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9496,"rx":"FN level ms=8982 pitch=-2.56 roll=0.77 ax=-0.45 ay=0.14 az=10.07 imu=0"}
+{"elapsed_ms":9502,"rx":"FN level ms=8989 pitch=-2.50 roll=0.82 ax=-0.43 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9510,"rx":"FN level ms=8996 pitch=-2.55 roll=0.81 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9516,"rx":"FN level ms=9003 pitch=-2.56 roll=0.83 ax=-0.45 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":9523,"rx":"FN level ms=9010 pitch=-2.51 roll=0.87 ax=-0.43 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":9531,"rx":"FN level ms=9017 pitch=-2.60 roll=0.86 ax=-0.45 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":9537,"rx":"FN level ms=9024 pitch=-2.50 roll=0.88 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":9545,"rx":"FN level ms=9031 pitch=-2.53 roll=0.88 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":9550,"rx":"FN level ms=9038 pitch=-2.46 roll=0.84 ax=-0.43 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":9559,"rx":"FN level ms=9045 pitch=-2.47 roll=0.87 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9565,"rx":"FN level ms=9052 pitch=-2.43 roll=0.82 ax=-0.45 ay=0.14 az=10.00 imu=0"}
+{"elapsed_ms":9573,"rx":"FN level ms=9059 pitch=-2.46 roll=0.85 ax=-0.45 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9580,"rx":"FN level ms=9066 pitch=-2.46 roll=0.84 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":9587,"rx":"FN level ms=9073 pitch=-2.45 roll=0.78 ax=-0.44 ay=0.11 az=10.02 imu=0"}
+{"elapsed_ms":9594,"rx":"FN level ms=9080 pitch=-2.47 roll=0.80 ax=-0.44 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":9600,"rx":"FN level ms=9087 pitch=-2.44 roll=0.75 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":9607,"rx":"FN level ms=9094 pitch=-2.49 roll=0.79 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9615,"rx":"FN level ms=9101 pitch=-2.49 roll=0.80 ax=-0.44 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9622,"rx":"FN level ms=9108 pitch=-2.46 roll=0.78 ax=-0.44 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":9629,"rx":"FN level ms=9115 pitch=-2.48 roll=0.82 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9635,"rx":"FN level ms=9122 pitch=-2.42 roll=0.79 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9643,"rx":"FN level ms=9129 pitch=-2.44 roll=0.81 ax=-0.43 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9650,"rx":"FN level ms=9136 pitch=-2.43 roll=0.78 ax=-0.44 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":9657,"rx":"FN level ms=9143 pitch=-2.43 roll=0.78 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9663,"rx":"FN level ms=9150 pitch=-2.43 roll=0.71 ax=-0.43 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":9671,"rx":"FN level ms=9157 pitch=-2.43 roll=0.77 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9678,"rx":"FN level ms=9164 pitch=-2.46 roll=0.74 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9685,"rx":"FN level ms=9171 pitch=-2.46 roll=0.79 ax=-0.43 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":9692,"rx":"FN level ms=9178 pitch=-2.49 roll=0.77 ax=-0.44 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":9699,"rx":"FN level ms=9185 pitch=-2.47 roll=0.81 ax=-0.42 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9706,"rx":"FN level ms=9192 pitch=-2.55 roll=0.81 ax=-0.45 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":9713,"rx":"FN level ms=9199 pitch=-2.49 roll=0.85 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9720,"rx":"FN level ms=9206 pitch=-2.56 roll=0.85 ax=-0.44 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":9727,"rx":"FN level ms=9213 pitch=-2.52 roll=0.85 ax=-0.44 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":9734,"rx":"FN level ms=9220 pitch=-2.53 roll=0.87 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9741,"rx":"FN level ms=9227 pitch=-2.46 roll=0.82 ax=-0.43 ay=0.13 az=10.10 imu=0"}
+{"elapsed_ms":9748,"rx":"FN level ms=9234 pitch=-2.48 roll=0.85 ax=-0.44 ay=0.14 az=10.10 imu=0"}
+{"elapsed_ms":9755,"rx":"FN level ms=9241 pitch=-2.42 roll=0.75 ax=-0.44 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":9762,"rx":"FN level ms=9248 pitch=-2.44 roll=0.79 ax=-0.44 ay=0.13 az=10.00 imu=0"}
+{"elapsed_ms":9769,"rx":"FN level ms=9255 pitch=-2.45 roll=0.82 ax=-0.44 ay=0.15 az=10.01 imu=0"}
+{"elapsed_ms":9775,"rx":"FN level ms=9262 pitch=-2.46 roll=0.86 ax=-0.45 ay=0.16 az=10.03 imu=0"}
+{"elapsed_ms":9783,"rx":"FN level ms=9269 pitch=-2.52 roll=0.83 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":9789,"rx":"FN level ms=9276 pitch=-2.54 roll=0.86 ax=-0.45 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":9796,"rx":"FN level ms=9283 pitch=-2.57 roll=0.80 ax=-0.43 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":9804,"rx":"FN level ms=9290 pitch=-2.59 roll=0.81 ax=-0.45 ay=0.15 az=10.01 imu=0"}
+{"elapsed_ms":9810,"rx":"FN level ms=9297 pitch=-2.57 roll=0.87 ax=-0.43 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":9818,"rx":"FN level ms=9304 pitch=-2.59 roll=0.87 ax=-0.45 ay=0.15 az=9.99 imu=0"}
+{"elapsed_ms":9825,"rx":"FN level ms=9311 pitch=-2.62 roll=0.87 ax=-0.44 ay=0.13 az=10.00 imu=0"}
+{"elapsed_ms":9832,"rx":"FN level ms=9318 pitch=-2.62 roll=0.89 ax=-0.44 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":9838,"rx":"FN level ms=9325 pitch=-2.63 roll=0.89 ax=-0.43 ay=0.15 az=9.96 imu=0"}
+{"elapsed_ms":9846,"rx":"FN level ms=9332 pitch=-2.65 roll=0.86 ax=-0.44 ay=0.15 az=10.01 imu=0"}
+{"elapsed_ms":9853,"rx":"FN level ms=9339 pitch=-2.64 roll=0.87 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":9860,"rx":"FN level ms=9346 pitch=-2.66 roll=0.73 ax=-0.45 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":9867,"rx":"FN level ms=9353 pitch=-2.67 roll=0.71 ax=-0.44 ay=0.13 az=10.07 imu=0"}
+{"elapsed_ms":9874,"rx":"FN level ms=9360 pitch=-2.45 roll=0.69 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9881,"rx":"FN level ms=9367 pitch=-2.46 roll=0.73 ax=-0.43 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":9888,"rx":"FN level ms=9374 pitch=-2.33 roll=0.72 ax=-0.43 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":9895,"rx":"FN level ms=9381 pitch=-2.35 roll=0.76 ax=-0.43 ay=0.12 az=10.05 imu=0"}
+{"elapsed_ms":9901,"rx":"FN level ms=9388 pitch=-2.44 roll=0.70 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":9908,"rx":"FN level ms=9395 pitch=-2.47 roll=0.71 ax=-0.45 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":9915,"rx":"FN level ms=9402 pitch=-2.45 roll=0.74 ax=-0.43 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":9923,"rx":"FN level ms=9409 pitch=-2.46 roll=0.76 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":9930,"rx":"FN level ms=9416 pitch=-2.54 roll=0.76 ax=-0.46 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":9937,"rx":"FN level ms=9423 pitch=-2.51 roll=0.77 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":9944,"rx":"FN level ms=9430 pitch=-2.51 roll=0.76 ax=-0.43 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":9950,"rx":"FN level ms=9437 pitch=-2.51 roll=0.76 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":9957,"rx":"FN level ms=9444 pitch=-2.42 roll=0.79 ax=-0.44 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":9965,"rx":"FN level ms=9451 pitch=-2.47 roll=0.78 ax=-0.45 ay=0.15 az=10.06 imu=0"}
+{"elapsed_ms":9971,"rx":"FN level ms=9458 pitch=-2.50 roll=0.78 ax=-0.44 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":9978,"rx":"FN level ms=9465 pitch=-2.49 roll=0.79 ax=-0.44 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":9985,"rx":"FN level ms=9472 pitch=-2.57 roll=0.78 ax=-0.45 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":9993,"rx":"FN level ms=9479 pitch=-2.50 roll=0.79 ax=-0.43 ay=0.15 az=9.99 imu=0"}
+{"elapsed_ms":10000,"rx":"FN level ms=9486 pitch=-2.57 roll=0.82 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":10006,"rx":"FN level ms=9493 pitch=-2.50 roll=0.78 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10013,"rx":"FN level ms=9500 pitch=-2.53 roll=0.81 ax=-0.44 ay=0.14 az=10.00 imu=0"}
+{"elapsed_ms":10021,"rx":"FN level ms=9507 pitch=-2.51 roll=0.78 ax=-0.45 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10027,"rx":"FN level ms=9514 pitch=-2.53 roll=0.81 ax=-0.43 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":10034,"rx":"FN level ms=9521 pitch=-2.53 roll=0.78 ax=-0.44 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":10042,"rx":"FN level ms=9528 pitch=-2.54 roll=0.80 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10049,"rx":"FN level ms=9535 pitch=-2.56 roll=0.74 ax=-0.43 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":10055,"rx":"FN level ms=9542 pitch=-2.57 roll=0.76 ax=-0.42 ay=0.12 az=10.01 imu=0"}
+{"elapsed_ms":10063,"rx":"FN level ms=9549 pitch=-2.58 roll=0.77 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":10070,"rx":"FN level ms=9556 pitch=-2.58 roll=0.81 ax=-0.44 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":10076,"rx":"FN level ms=9563 pitch=-2.58 roll=0.88 ax=-0.44 ay=0.16 az=10.02 imu=0"}
+{"elapsed_ms":10083,"rx":"FN level ms=9570 pitch=-2.56 roll=0.82 ax=-0.45 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":10090,"rx":"FN level ms=9577 pitch=-2.54 roll=0.83 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":10098,"rx":"FN level ms=9584 pitch=-2.53 roll=0.78 ax=-0.45 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10104,"rx":"FN level ms=9591 pitch=-2.52 roll=0.74 ax=-0.42 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10112,"rx":"FN level ms=9598 pitch=-2.53 roll=0.76 ax=-0.42 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":10120,"rx":"FN level ms=9605 pitch=-2.56 roll=0.78 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":10126,"rx":"FN level ms=9612 pitch=-2.47 roll=0.72 ax=-0.42 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10133,"rx":"FN level ms=9619 pitch=-2.54 roll=0.76 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10140,"rx":"FN level ms=9626 pitch=-2.44 roll=0.73 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":10147,"rx":"FN level ms=9633 pitch=-2.49 roll=0.74 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":10154,"rx":"FN level ms=9640 pitch=-2.50 roll=0.76 ax=-0.44 ay=0.13 az=10.00 imu=0"}
+{"elapsed_ms":10161,"rx":"FN level ms=9647 pitch=-2.48 roll=0.78 ax=-0.43 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":10168,"rx":"FN level ms=9654 pitch=-2.52 roll=0.79 ax=-0.44 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":10175,"rx":"FN level ms=9661 pitch=-2.51 roll=0.81 ax=-0.45 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":10182,"rx":"FN level ms=9668 pitch=-2.51 roll=0.82 ax=-0.44 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":10189,"rx":"FN level ms=9675 pitch=-2.47 roll=0.84 ax=-0.42 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10195,"rx":"FN level ms=9682 pitch=-2.49 roll=0.87 ax=-0.45 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10202,"rx":"FN level ms=9689 pitch=-2.39 roll=0.82 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10208,"rx":"FN level ms=9696 pitch=-2.43 roll=0.86 ax=-0.43 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":10215,"rx":"FN level ms=9703 pitch=-2.41 roll=0.83 ax=-0.45 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":10222,"rx":"FN level ms=9710 pitch=-2.42 roll=0.84 ax=-0.44 ay=0.14 az=10.00 imu=0"}
+{"elapsed_ms":10230,"rx":"FN level ms=9717 pitch=-2.42 roll=0.81 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10239,"rx":"FN level ms=9724 pitch=-2.42 roll=0.80 ax=-0.45 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10243,"rx":"FN level ms=9731 pitch=-2.42 roll=0.75 ax=-0.42 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":10251,"rx":"FN level ms=9738 pitch=-2.43 roll=0.76 ax=-0.45 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":10258,"rx":"FN level ms=9745 pitch=-2.45 roll=0.72 ax=-0.45 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":10265,"rx":"FN level ms=9752 pitch=-2.47 roll=0.73 ax=-0.44 ay=0.12 az=10.04 imu=0"}
+{"elapsed_ms":10272,"rx":"FN level ms=9759 pitch=-2.48 roll=0.72 ax=-0.44 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":10278,"rx":"FN level ms=9766 pitch=-2.50 roll=0.73 ax=-0.45 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10285,"rx":"FN level ms=9773 pitch=-2.51 roll=0.77 ax=-0.43 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":10293,"rx":"FN level ms=9780 pitch=-2.52 roll=0.78 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":10300,"rx":"FN level ms=9787 pitch=-2.53 roll=0.79 ax=-0.45 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":10307,"rx":"FN level ms=9794 pitch=-2.54 roll=0.81 ax=-0.44 ay=0.14 az=10.00 imu=0"}
+{"elapsed_ms":10315,"rx":"FN level ms=9801 pitch=-2.57 roll=0.79 ax=-0.44 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":10322,"rx":"FN level ms=9808 pitch=-2.54 roll=0.86 ax=-0.42 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":10329,"rx":"FN level ms=9815 pitch=-2.56 roll=0.85 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":10335,"rx":"FN level ms=9822 pitch=-2.57 roll=0.88 ax=-0.45 ay=0.14 az=10.06 imu=0"}
+{"elapsed_ms":10343,"rx":"FN level ms=9829 pitch=-2.59 roll=0.89 ax=-0.44 ay=0.14 az=10.01 imu=0"}
+{"elapsed_ms":10350,"rx":"FN level ms=9836 pitch=-2.64 roll=0.74 ax=-0.44 ay=0.12 az=10.06 imu=0"}
+{"elapsed_ms":10357,"rx":"FN level ms=9843 pitch=-2.65 roll=0.75 ax=-0.43 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":10364,"rx":"FN level ms=9850 pitch=-2.69 roll=0.67 ax=-0.44 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10371,"rx":"FN level ms=9857 pitch=-2.70 roll=0.69 ax=-0.46 ay=0.14 az=10.08 imu=0"}
+{"elapsed_ms":10378,"rx":"FN level ms=9864 pitch=-2.53 roll=0.87 ax=-0.44 ay=0.15 az=10.07 imu=0"}
+{"elapsed_ms":10385,"rx":"FN level ms=9871 pitch=-2.53 roll=0.87 ax=-0.43 ay=0.12 az=10.00 imu=0"}
+{"elapsed_ms":10392,"rx":"FN level ms=9878 pitch=-2.52 roll=0.87 ax=-0.46 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10399,"rx":"FN level ms=9885 pitch=-2.51 roll=0.86 ax=-0.43 ay=0.13 az=10.02 imu=0"}
+{"elapsed_ms":10406,"rx":"FN level ms=9892 pitch=-2.62 roll=0.88 ax=-0.44 ay=0.15 az=10.04 imu=0"}
+{"elapsed_ms":10412,"rx":"FN level ms=9899 pitch=-2.66 roll=0.88 ax=-0.46 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":10419,"rx":"FN level ms=9906 pitch=-2.50 roll=0.81 ax=-0.44 ay=0.11 az=10.00 imu=0"}
+{"elapsed_ms":10426,"rx":"FN level ms=9913 pitch=-2.54 roll=0.83 ax=-0.44 ay=0.13 az=10.01 imu=0"}
+{"elapsed_ms":10434,"rx":"FN level ms=9920 pitch=-2.48 roll=0.63 ax=-0.45 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10441,"rx":"FN level ms=9927 pitch=-2.44 roll=0.67 ax=-0.43 ay=0.16 az=10.02 imu=0"}
+{"elapsed_ms":10448,"rx":"FN level ms=9934 pitch=-2.48 roll=0.68 ax=-0.43 ay=0.14 az=10.04 imu=0"}
+{"elapsed_ms":10455,"rx":"FN level ms=9941 pitch=-2.44 roll=0.71 ax=-0.43 ay=0.12 az=10.02 imu=0"}
+{"elapsed_ms":10462,"rx":"FN level ms=9948 pitch=-2.46 roll=0.72 ax=-0.43 ay=0.12 az=10.01 imu=0"}
+{"elapsed_ms":10469,"rx":"FN level ms=9955 pitch=-2.46 roll=0.74 ax=-0.43 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10476,"rx":"FN level ms=9962 pitch=-2.47 roll=0.75 ax=-0.43 ay=0.16 az=10.05 imu=0"}
+{"elapsed_ms":10483,"rx":"FN level ms=9969 pitch=-2.47 roll=0.77 ax=-0.43 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":10490,"rx":"FN level ms=9976 pitch=-2.53 roll=0.80 ax=-0.45 ay=0.14 az=10.05 imu=0"}
+{"elapsed_ms":10496,"rx":"FN level ms=9983 pitch=-2.49 roll=0.76 ax=-0.43 ay=0.13 az=10.05 imu=0"}
+{"elapsed_ms":10503,"rx":"FN level ms=9990 pitch=-2.54 roll=0.78 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10510,"rx":"FN level ms=9997 pitch=-2.55 roll=0.79 ax=-0.45 ay=0.16 az=10.05 imu=0"}
+{"elapsed_ms":10518,"rx":"FN level ms=10004 pitch=-2.48 roll=0.78 ax=-0.43 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10525,"rx":"FN level ms=10011 pitch=-2.62 roll=0.80 ax=-0.46 ay=0.13 az=10.08 imu=0"}
+{"elapsed_ms":10531,"rx":"FN level ms=10018 pitch=-2.54 roll=0.83 ax=-0.43 ay=0.13 az=10.06 imu=0"}
+{"elapsed_ms":10539,"rx":"FN level ms=10025 pitch=-2.62 roll=0.82 ax=-0.44 ay=0.14 az=10.03 imu=0"}
+{"elapsed_ms":10544,"rx":"FN level ms=10032 pitch=-2.61 roll=0.87 ax=-0.44 ay=0.15 az=10.05 imu=0"}
+{"elapsed_ms":10552,"rx":"FN level ms=10039 pitch=-2.59 roll=0.93 ax=-0.43 ay=0.15 az=10.03 imu=0"}
+{"elapsed_ms":10559,"rx":"FN level ms=10046 pitch=-2.62 roll=0.94 ax=-0.44 ay=0.13 az=10.03 imu=0"}
+{"elapsed_ms":10566,"rx":"FN level ms=10053 pitch=-2.65 roll=0.82 ax=-0.46 ay=0.13 az=10.04 imu=0"}
+{"elapsed_ms":10573,"rx":"FN level ms=10060 pitch=-2.67 roll=0.80 ax=-0.43 ay=0.12 az=10.00 imu=0"}
+{"elapsed_ms":10580,"rx":"FN level ms=10067 pitch=-2.58 roll=0.79 ax=-0.43 ay=0.15 az=10.02 imu=0"}
+{"elapsed_ms":10587,"rx":"FN level ms=10074 pitch=-2.63 roll=0.80 ax=-0.46 ay=0.16 az=10.04 imu=0"}
+{"elapsed_ms":10598,"rx":"FN level ms=10081 pitch=-2.46 roll=0.82 ax=-0.43 ay=0.12 az=10.03 imu=0"}
+{"elapsed_ms":10599,"rx":"FN level end samples=571 drops=0 pass=1"}
+{"elapsed_ms":10601,"tx":"kup"}
+{"elapsed_ms":10610,"rx":"up"}
+{"elapsed_ms":11297,"rx":"k"}
+{"elapsed_ms":11298,"tx":"?follow"}
+{"elapsed_ms":11311,"rx":"FN follow accepted lowBattery=0 imu=0 prior=107 last=107 rest=0 up=1 queueClear=1"}
+{"elapsed_ms":13241,"rx":"FN interval_ms=1000"}
+{"elapsed_ms":13244,"rx":"FN ready target=707832c4-b2f2-4f2b-86c6-2a4950960bc3 control=99967528-0625-472c-8271-6963cb45c351"}
+{"elapsed_ms":14729,"rx":"FN packet=23,1,-64"}
+{"elapsed_ms":14730,"rx":"FN packet=56,1,-63"}
+{"elapsed_ms":14730,"rx":"FN packet=72,0,-52"}
+{"elapsed_ms":14730,"rx":"FN packet=106,0,-42"}
+{"elapsed_ms":14731,"rx":"FN packet=152,1,-63"}
+{"elapsed_ms":14731,"rx":"FN packet=181,0,-44"}
+{"elapsed_ms":14740,"rx":"FN packet=181,1,-62"}
+{"elapsed_ms":14740,"rx":"FN packet=285,1,-64"}
+{"elapsed_ms":14741,"rx":"FN packet=316,1,-64"}
+{"elapsed_ms":14741,"rx":"FN packet=322,0,-49"}
+{"elapsed_ms":14741,"rx":"FN packet=352,1,-64"}
+{"elapsed_ms":14741,"rx":"FN packet=408,0,-43"}
+{"elapsed_ms":14751,"rx":"FN packet=426,0,-43"}
+{"elapsed_ms":14751,"rx":"FN packet=465,0,-44"}
+{"elapsed_ms":14751,"rx":"FN packet=541,0,-43"}
+{"elapsed_ms":14752,"rx":"FN packet=561,1,-62"}
+{"elapsed_ms":14752,"rx":"FN packet=591,1,-62"}
+{"elapsed_ms":14752,"rx":"FN packet=609,0,-51"}
+{"elapsed_ms":14752,"rx":"FN packet=639,0,-48"}
+{"elapsed_ms":14762,"rx":"FN packet=669,1,-62"}
+{"elapsed_ms":14762,"rx":"FN packet=674,0,-51"}
+{"elapsed_ms":14763,"rx":"FN packet=697,1,-63"}
+{"elapsed_ms":14763,"rx":"FN packet=748,0,-43"}
+{"elapsed_ms":14763,"rx":"FN packet=751,1,-64"}
+{"elapsed_ms":14763,"rx":"FN packet=786,0,-45"}
+{"elapsed_ms":14774,"rx":"FN packet=871,1,-63"}
+{"elapsed_ms":14775,"rx":"FN packet=930,1,-64"}
+{"elapsed_ms":14776,"rx":"FN packet=962,1,-63"}
+{"elapsed_ms":14776,"rx":"FN packet=994,0,-48"}
+{"elapsed_ms":14777,"rx":"FN window=1000 counts=14,15 scores=0.0000,0.0000 selected=teaching us=478388"}
+{"elapsed_ms":16243,"rx":"FN packet=1049,1,-64"}
+{"elapsed_ms":16244,"rx":"FN packet=1064,0,-43"}
+{"elapsed_ms":16244,"rx":"FN packet=1088,1,-62"}
+{"elapsed_ms":16244,"rx":"FN packet=1121,1,-62"}
+{"elapsed_ms":16245,"rx":"FN packet=1136,0,-42"}
+{"elapsed_ms":16245,"rx":"FN packet=1224,1,-64"}
+{"elapsed_ms":16254,"rx":"FN packet=1243,0,-50"}
+{"elapsed_ms":16255,"rx":"FN packet=1263,1,-62"}
+{"elapsed_ms":16255,"rx":"FN packet=1308,0,-41"}
+{"elapsed_ms":16256,"rx":"FN packet=1359,1,-62"}
+{"elapsed_ms":16256,"rx":"FN packet=1385,0,-42"}
+{"elapsed_ms":16257,"rx":"FN packet=1393,1,-60"}
+{"elapsed_ms":16265,"rx":"FN packet=1429,1,-63"}
+{"elapsed_ms":16266,"rx":"FN packet=1461,0,-42"}
+{"elapsed_ms":16266,"rx":"FN packet=1463,1,-64"}
+{"elapsed_ms":16267,"rx":"FN packet=1532,0,-51"}
+{"elapsed_ms":16267,"rx":"FN packet=1536,1,-65"}
+{"elapsed_ms":16267,"rx":"FN packet=1567,0,-51"}
+{"elapsed_ms":16276,"rx":"FN packet=1643,0,-46"}
+{"elapsed_ms":16277,"rx":"FN packet=1646,1,-64"}
+{"elapsed_ms":16277,"rx":"FN packet=1687,1,-64"}
+{"elapsed_ms":16277,"rx":"FN packet=1718,1,-63"}
+{"elapsed_ms":16278,"rx":"FN packet=1744,0,-41"}
+{"elapsed_ms":16278,"rx":"FN packet=1759,1,-63"}
+{"elapsed_ms":16287,"rx":"FN packet=1798,1,-63"}
+{"elapsed_ms":16288,"rx":"FN packet=1816,0,-50"}
+{"elapsed_ms":16288,"rx":"FN packet=1832,1,-63"}
+{"elapsed_ms":16289,"rx":"FN packet=1851,0,-47"}
+{"elapsed_ms":16290,"rx":"FN packet=1893,0,-50"}
+{"elapsed_ms":16290,"rx":"FN packet=1922,0,-45"}
+{"elapsed_ms":16296,"rx":"FN packet=1956,0,-46"}
+{"elapsed_ms":16297,"rx":"FN packet=1983,1,-63"}
+{"elapsed_ms":16298,"rx":"FN window=2000 counts=15,17 scores=1.0000,0.0041 selected=target us=990897"}
+{"elapsed_ms":17275,"rx":"FN rejected end=3000 compute_us=966829 lag_ms=1023"}
+{"elapsed_ms":17276,"rx":"FN follow ended=expired frames=0 elapsed_ms=0"}
+{"elapsed_ms":17276,"tx":"d"}
+{"elapsed_ms":17277,"rx":"FN ended=expired"}
+{"elapsed_ms":17941,"rx":"d"}

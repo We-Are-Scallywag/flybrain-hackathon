@@ -1,0 +1,71 @@
+{
+  "stationary_imu_checks": [
+    {
+      "elapsed_ms": 10599,
+      "rx": "FN level end samples=571 drops=0 pass=1"
+    }
+  ],
+  "source_sha256": "b1749cefd81f7a8872a3fbf1aa11770240947b7bac4177e2abc23f8923cba9db",
+  "enrolled_reports": [
+    29,
+    32
+  ],
+  "median_packet_rssi_dbm": [
+    -45,
+    -63.0
+  ],
+  "closed_windows": 2,
+  "simultaneous_windows": 2,
+  "device_choices": {
+    "teaching": 1,
+    "target": 1
+  },
+  "both_present_post_teach_comparison_with_stronger_median_rssi": {
+    "circuit_target_stronger_target": 1
+  },
+  "post_teach_comparison_with_known_exact_target_selector": {
+    "circuit_target_exact_target": 1
+  },
+  "compute_median_us_by_choice": {
+    "teaching": 478388,
+    "target": 990897
+  },
+  "motion_events": [
+    {
+      "elapsed_ms": 11311,
+      "rx": "FN follow accepted lowBattery=0 imu=0 prior=107 last=107 rest=0 up=1 queueClear=1"
+    },
+    {
+      "elapsed_ms": 17275,
+      "rx": "FN rejected end=3000 compute_us=966829 lag_ms=1023"
+    },
+    {
+      "elapsed_ms": 17276,
+      "rx": "FN follow ended=expired frames=0 elapsed_ms=0"
+    }
+  ],
+  "last_host_command": {
+    "elapsed_ms": 17276,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 17941,
+    "rx": "d"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "window_ms": 1000,
+    "checked_windows": 2,
+    "counts_by_choice": {
+      "teaching": 1,
+      "target": 1
+    },
+    "reports": [
+      29,
+      32
+    ],
+    "max_absolute_score_error": 1.6330761462449682e-05,
+    "reported_joint0_requests": [],
+    "scope": "Logged software joint requests; physical movement requires observation."
+  }
+}

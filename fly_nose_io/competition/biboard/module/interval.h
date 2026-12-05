@@ -4,5 +4,5 @@
 #endif
 namespace flynose {
 constexpr unsigned intervalMs = FLYNOSE_DOG_WINDOW_MS;
-static_assert(intervalMs == 500 || intervalMs == 1000, "supported dog interval is 500 or 1000 ms");
+static_assert(intervalMs == 500 || intervalMs == 1000 || intervalMs == 1500, "unsupported dog interval");
 }

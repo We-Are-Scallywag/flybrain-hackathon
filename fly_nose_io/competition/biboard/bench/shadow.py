@@ -25,7 +25,7 @@ def from_trace(lines, target, decoy):
             text = record.get("rx", "")
         if text.startswith("FN interval_ms="):
             interval = int(text.split("=")[1])
-            if ready or interval not in (500, 1000):
+            if ready or interval not in (500, 1000, 1500):
                 raise ValueError("inconsistent window clock")
         elif text.startswith("FN ready "):
             if ready or text != f"FN ready target={target} control={decoy}":
@@ -85,7 +85,7 @@ def shadow(windows, first_a, first_b, *, clear, advanced):
             recent = [list(g) for g in groups]
             if us >= interval * 1000:
                 return result("stale_pair")
-            if interval == 1000:
+            if interval >= 1000:
                 if end + interval not in windows:
                     return result("incomplete_radio_interval")
                 following = windows[end + interval][0]
