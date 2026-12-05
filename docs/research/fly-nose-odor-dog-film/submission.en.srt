@@ -1,0 +1,180 @@
+1
+00:00:00,260 --> 00:00:04,002
+Can a fly’s sense of smell tell a robot where
+to stop?
+
+2
+00:00:04,002 --> 00:00:07,120
+This virtual dog is walking through a room we
+scanned.
+
+3
+00:00:07,120 --> 00:00:08,991
+The gold ring marks its target.
+
+4
+00:00:09,700 --> 00:00:12,207
+These published fruit-fly profiles describe
+
+5
+00:00:12,207 --> 00:00:15,215
+two chemicals across twenty-three receptor
+classes.
+
+6
+00:00:15,375 --> 00:00:18,934
+Our simulator changes which neurons contribute
+to each sniff.
+
+7
+00:00:18,934 --> 00:00:22,097
+The fly circuit gets one example per odor.
+
+8
+00:00:22,780 --> 00:00:24,282
+Now swap the stations.
+
+9
+00:00:24,282 --> 00:00:26,534
+Both dogs use the same gait.
+
+10
+00:00:26,534 --> 00:00:31,789
+The fly circuit passes the near decoy and calls
+stop at the farther target.
+
+11
+00:00:31,789 --> 00:00:34,042
+Shuffled wiring keeps walking until timeout.
+
+12
+00:00:34,740 --> 00:00:39,454
+Across forty independent held-out episodes, the
+fly circuit stopped correctly
+
+13
+00:00:39,454 --> 00:00:44,167
+in thirty-nine, under both station orders and
+all six calibrations.
+
+14
+00:00:44,327 --> 00:00:46,262
+One episode failed every time.
+
+15
+00:00:46,262 --> 00:00:49,358
+Averaging neurons by receptor class got all
+forty.
+
+16
+00:00:49,358 --> 00:00:52,454
+The shuffled and random networks rarely stopped
+correctly.
+
+17
+00:00:53,140 --> 00:00:57,367
+We also tested recognition alone on fifty-five
+unseen chemicals.
+
+18
+00:00:57,367 --> 00:01:02,065
+Native wiring identified the odor ninety-five
+percent of the time.
+
+19
+00:01:02,065 --> 00:01:04,413
+Receptor-class averages reached ninety-nine
+percent.
+
+20
+00:01:05,100 --> 00:01:08,492
+On fresh samples, the fly scored ninety-four
+percent,
+
+21
+00:01:08,492 --> 00:01:13,580
+against eighty-six for one neural network
+trained for two hundred fifty-six episodes.
+
+22
+00:01:13,580 --> 00:01:15,700
+Receptor averages scored highest again.
+
+23
+00:01:16,380 --> 00:01:17,767
+What detail mattered?
+
+24
+00:01:17,767 --> 00:01:21,467
+In a separate one-layer experiment, shuffling
+individual connections
+
+25
+00:01:21,467 --> 00:01:25,167
+inside the same anatomical channels barely
+moved accuracy.
+
+26
+00:01:25,167 --> 00:01:30,254
+Preserving those channels appears more
+important here than preserving each connection.
+
+27
+00:01:30,940 --> 00:01:34,505
+Then we ran the circuit on a physical
+microcontroller,
+
+28
+00:01:34,505 --> 00:01:36,882
+using Bluetooth as a substitute input.
+
+29
+00:01:36,882 --> 00:01:41,239
+It heard four hundred ninety reports from an
+enrolled iPhone sixteen.
+
+30
+00:01:41,239 --> 00:01:44,408
+Python replay agreed with all sixty on-chip
+decisions.
+
+31
+00:01:45,100 --> 00:01:50,838
+With the seventeen enrolled instead, the board
+heard only the sixteen acting as decoy.
+
+32
+00:01:50,838 --> 00:01:52,477
+Every window reported stop.
+
+33
+00:01:52,477 --> 00:01:54,526
+Those were diagnostic LED commands.
+
+34
+00:01:54,526 --> 00:01:57,395
+Two-phone discrimination on the chip remains
+unproven.
+
+35
+00:01:58,100 --> 00:01:59,545
+We tested motion separately.
+
+36
+00:01:59,545 --> 00:02:03,881
+An operator sent a three-second wireless walk
+command to the real dog,
+
+37
+00:02:03,881 --> 00:02:07,133
+then saw it enter the circle and stop upright.
+
+38
+00:02:07,293 --> 00:02:10,677
+Our evidence connects odor recognition to
+simulated stopping.
+
+39
+00:02:10,677 --> 00:02:14,061
+The physical dog still needs a phone-guided
+trial.

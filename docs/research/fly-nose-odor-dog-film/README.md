@@ -1,6 +1,6 @@
 # A dog with a fly’s nose
 
-[Play the 60.4-second evidence film](odor-dog-evidence.mp4) · [English captions](odor-dog.en.srt) · [Chapter times](chapters.json)
+[Full judging alternate and evidence](SUBMISSION.md) · [Play the 60.4-second evidence film](odor-dog-evidence.mp4) · [English captions](odor-dog.en.srt) · [Chapter times](chapters.json)
 
 A virtual Bittle walks past two odor stations in the team's scanned room. The fly circuit can request a stop when a station's measured chemical profile matches the enrolled example. On 480 held-out simulated runs per method, native wiring stopped correctly 468 times, shuffled wiring 25, random wiring 37 and receptor-class averaging 480. A separate physical bench chapter shows a real iPhone radio capture and on-chip diagnostic decisions. The soundtrack uses synthetic English narration. This standalone cut has not been submitted.
 

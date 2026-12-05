@@ -3,14 +3,14 @@
 import argparse
 import csv
 import gzip
-from collections import Counter
 import json
 import math
-from pathlib import Path
 import subprocess
 import tempfile
 import textwrap
 import wave
+from collections import Counter
+from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -174,14 +174,32 @@ def stamp(x):
     return f"00:{mins:02}:{s:02},{ms:03}"
 
 
-def main():
+def arguments():
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument("--waves", type=Path, required=True)
     a.add_argument("--shots", type=Path, required=True)
     a.add_argument("--out", type=Path, required=True)
-    args = a.parse_args()
+    return a.parse_args()
+
+
+def default_captions(line):
+    parts = textwrap.wrap(line, 48, break_long_words=False, break_on_hyphens=False)
+    return ["\n".join(parts[i : i + 2]) for i in range(0, len(parts), 2)]
+
+
+def assemble(
+    args,
+    *,
+    script,
+    cards,
+    captions_name,
+    chapters_name,
+    video_name,
+    limits,
+    split_captions=default_captions,
+):
     args.out.mkdir(parents=True, exist_ok=True)
-    records = json.loads((HERE / "narration.json").read_text())
+    records = json.loads(script.read_text())
     cues = []
     chapters = []
     nframes = 0
@@ -203,11 +221,9 @@ def main():
                         block = piece.readframes(piece.getnframes())
                         length = len(block) / 2 / rate
                     begun = start + len(audio) / 2 / rate
-                    parts = textwrap.wrap(line, 48, break_long_words=False, break_on_hyphens=False)
                     words = line.split()
                     used = 0
-                    for offset in range(0, len(parts), 2):
-                        fragment = "\n".join(parts[offset : offset + 2])
+                    for fragment in split_captions(line):
                         end = used + len(fragment.split())
                         cues.append(
                             f"{len(cues) + 1}\n{stamp(begun + length * used / len(words))} --> {stamp(begun + length * end / len(words))}\n{fragment}\n"
@@ -226,7 +242,7 @@ def main():
                     filt = f"tpad=stop_mode=clone:stop_duration={frames / FPS:.5f}"
                 else:
                     picture = tmp / (scene + ".png")
-                    {"holdout": holdout, "gpu": gpu, "chip": chip}[scene]().save(picture)
+                    cards[scene]().save(picture)
                     src = ["-loop", 1, "-framerate", FPS, "-i", picture]
                     filt = "null"
                 ff(
@@ -249,13 +265,13 @@ def main():
                     chapter,
                 )
                 nframes += frames
-                chapters.append(dict(scene=scene, start_s=start, end_s=nframes / FPS))
-        srt = args.out / "odor-dog.en.srt"
+                chapters.append({"scene": scene, "start_s": start, "end_s": nframes / FPS})
+        srt = args.out / captions_name
         srt.write_text("\n".join(cues), encoding="utf8")
-        (args.out / "chapters.json").write_text(json.dumps(chapters, indent=2) + "\n")
+        (args.out / chapters_name).write_text(json.dumps(chapters, indent=2) + "\n")
         manifest = tmp / "chapters.txt"
         manifest.write_text("".join(f"file '{p}'\n" for p in clips))
-        track = args.out / "odor-dog-evidence.mp4"
+        track = args.out / video_name
         style = "FontName=Liberation Sans,FontSize=16,Outline=0,Shadow=0,MarginV=8,PrimaryColour=&H00EBF4F9,Alignment=2"
         ff(
             "-f",
@@ -296,10 +312,18 @@ def main():
                 text=True,
             )
         )
-        if not 40 <= seconds <= 65:
+        if not limits[0] <= seconds <= limits[1]:
             raise ValueError(f"cut outside segment limit {seconds}")
         print(f"{seconds:.3f} s; {nframes} frames; {len(cues)} captions")
 
 
 if __name__ == "__main__":
-    main()
+    assemble(
+        arguments(),
+        script=HERE / "narration.json",
+        cards={"holdout": holdout, "gpu": gpu, "chip": chip},
+        captions_name="odor-dog.en.srt",
+        chapters_name="chapters.json",
+        video_name="odor-dog-evidence.mp4",
+        limits=(40, 65),
+    )

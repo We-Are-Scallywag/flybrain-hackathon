@@ -3,11 +3,12 @@
 import argparse
 import gzip
 import hashlib
+import itertools
 import json
 import math
-from pathlib import Path
 import re
 import subprocess
+from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DOG = HERE.parents[2] / "fly_nose_io/competition/odor_dog/results"
@@ -21,8 +22,25 @@ def stamp(text):
 def main():
     a = argparse.ArgumentParser(description=__doc__)
     a.add_argument("directory", type=Path)
+    a.add_argument("--submission", action="store_true", help="verify the full alternate cut")
     args = a.parse_args()
-    p = args.directory / "odor-dog-evidence.mp4"
+    if args.submission:
+        video_file, captions_file, chapters_file, script_file = (
+            "fly-nose-odor-dog-submission.mp4",
+            "submission.en.srt",
+            "submission.chapters.json",
+            "submission-narration.json",
+        )
+        lo, hi = 100, 140
+    else:
+        video_file, captions_file, chapters_file, script_file = (
+            "odor-dog-evidence.mp4",
+            "odor-dog.en.srt",
+            "chapters.json",
+            "narration.json",
+        )
+        lo, hi = 40, 65
+    p = args.directory / video_file
     result = subprocess.run(
         ["ffmpeg", "-hide_banner", "-nostats", "-i", str(p), "-af", "ebur128=peak=true", "-f", "null", "-"],
         capture_output=True,
@@ -44,16 +62,31 @@ def main():
         and video["codec_name"] == "h264"
         and video["r_frame_rate"] == "25/1"
     )
-    assert sound["codec_name"] == "aac" and sound["sample_rate"] == "48000" and 40 <= duration <= 65
-    srt = (args.directory / "odor-dog.en.srt").read_text()
+    assert sound["codec_name"] == "aac" and sound["sample_rate"] == "48000" and lo <= duration <= hi
+    srt = (args.directory / captions_file).read_text()
     times = [(stamp(x), stamp(y)) for x, y in re.findall(r"(\d+:\d+:\d+,\d+) --> (\d+:\d+:\d+,\d+)", srt)]
     assert all(0 <= x < y <= duration for x, y in times) and all(
-        b <= c for (_, b), (c, _) in zip(times, times[1:])
+        b <= c for (_, b), (c, _) in itertools.pairwise(times)
     )
-    chapters = json.loads((args.directory / "chapters.json").read_text())
+    chapters = json.loads((args.directory / chapters_file).read_text())
     assert math.isclose(chapters[-1]["end_s"], frames / 25) and all(
-        left["end_s"] == right["start_s"] for left, right in zip(chapters, chapters[1:])
+        left["end_s"] == right["start_s"] for left, right in itertools.pairwise(chapters)
     )
+    script = json.loads((HERE / script_file).read_text())
+    assert [section["id"] for section in script] == [chapter["scene"] for chapter in chapters]
+    narrative = " ".join(line for section in script for line in section["lines"]).split()
+    cues = [block.strip().splitlines()[2:] for block in srt.strip().split("\n\n")]
+    assert narrative == " ".join(" ".join(lines) for lines in cues).split()
+    if args.submission:
+        from collections import Counter
+
+        from submission import heldout_rows
+
+        episodes, _ = heldout_rows()
+        print(
+            "Independent episodes by count of correct paired trials:", dict(Counter(n for _, n in episodes))
+        )
+        print("Failed independent episode:", [episode for episode, n in episodes if not n])
     world = json.loads((DOG / "worlds.json").read_text())["618200"]
     largest = 0.0
     total = 0
@@ -99,22 +132,23 @@ def main():
         if n != 480:
             raise ValueError("held-out count mismatch")
         tallies[method] = correct
-    assert tallies == dict(connectome=468, rewired=25, random=37, class_mean=480)
+    assert tallies == {"connectome": 468, "rewired": 25, "random": 37, "class_mean": 480}
     print(
         json.dumps(
-            dict(
-                duration=duration,
-                decoded_frames=frames,
-                captions=len(times),
-                last_caption_s=times[-1][1],
-                registered_poses=total,
-                max_map_xy_error_m=largest,
-                heldout_stops_per_480=tallies,
-                integrated_lufs=float(re.search(r"I:\s*([-\d.]+) LUFS", audio).group(1)),
-                true_peak_dbtp=float(re.search(r"Peak:\s*([-\d.]+) dBFS", audio).group(1)),
-                bytes=p.stat().st_size,
-                sha256=hashlib.file_digest(p.open("rb"), "sha256").hexdigest(),
-            ),
+            {
+                "duration": duration,
+                "decoded_frames": frames,
+                "captions": len(times),
+                "last_caption_s": times[-1][1],
+                "registered_poses": total,
+                "max_map_xy_error_m": largest,
+                "heldout_stops_per_480": tallies,
+                "integrated_lufs": float(re.search(r"I:\s*([-\d.]+) LUFS", audio).group(1)),
+                "true_peak_dbtp": float(re.search(r"Peak:\s*([-\d.]+) dBFS", audio).group(1)),
+                "caption_sha256": hashlib.sha256(srt.encode("utf-8")).hexdigest(),
+                "bytes": p.stat().st_size,
+                "sha256": hashlib.file_digest(p.open("rb"), "sha256").hexdigest(),
+            },
             indent=2,
         )
     )
