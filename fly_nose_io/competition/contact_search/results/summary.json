@@ -1,0 +1,264 @@
+{
+  "primary_panel_pass": true,
+  "fields": 75,
+  "totals": {
+    "rssi_filtered": {
+      "success": 20,
+      "collisions": 703,
+      "wrong_target": 30,
+      "decoy_touched": 7,
+      "time_s": 12130.0,
+      "distance_m": 1372.9361473363822,
+      "stop_ticks": 209
+    },
+    "spatial": {
+      "success": 25,
+      "collisions": 1724,
+      "wrong_target": 26,
+      "decoy_touched": 11,
+      "time_s": 12031.0,
+      "distance_m": 1102.2089325431946,
+      "stop_ticks": 151
+    },
+    "contact_search": {
+      "success": 23,
+      "collisions": 373,
+      "wrong_target": 28,
+      "decoy_touched": 14,
+      "time_s": 11958.0,
+      "distance_m": 1202.8561630736851,
+      "stop_ticks": 247
+    }
+  },
+  "paired_differences": {
+    "rssi_filtered": {
+      "success": {
+        "greater": 9,
+        "tied": 60,
+        "less": 6,
+        "delta_per_field": 0.04,
+        "ci95_per_field": [
+          -0.05333333333333334,
+          0.13333333333333333
+        ],
+        "exact_p": 0.6072387695312499
+      },
+      "collisions": {
+        "greater": 16,
+        "tied": 8,
+        "less": 51,
+        "delta_per_field": -4.4,
+        "ci95_per_field": [
+          -5.653333333333333,
+          -3.2133333333333334
+        ]
+      },
+      "wrong_target": {
+        "greater": 11,
+        "tied": 51,
+        "less": 13,
+        "delta_per_field": -0.02666666666666667,
+        "ci95_per_field": [
+          -0.14666666666666667,
+          0.09333333333333334
+        ]
+      },
+      "decoy_touched": {
+        "greater": 10,
+        "tied": 62,
+        "less": 3,
+        "delta_per_field": 0.09333333333333334,
+        "ci95_per_field": [
+          0.013333333333333334,
+          0.18666666666666668
+        ]
+      }
+    },
+    "spatial": {
+      "success": {
+        "greater": 6,
+        "tied": 61,
+        "less": 8,
+        "delta_per_field": -0.02666666666666667,
+        "ci95_per_field": [
+          -0.12,
+          0.06666666666666667
+        ],
+        "exact_p": 0.79052734375
+      },
+      "collisions": {
+        "greater": 4,
+        "tied": 9,
+        "less": 62,
+        "delta_per_field": -18.013333333333332,
+        "ci95_per_field": [
+          -21.28,
+          -14.933000000000005
+        ]
+      },
+      "wrong_target": {
+        "greater": 7,
+        "tied": 63,
+        "less": 5,
+        "delta_per_field": 0.02666666666666667,
+        "ci95_per_field": [
+          -0.06666666666666667,
+          0.12
+        ]
+      },
+      "decoy_touched": {
+        "greater": 5,
+        "tied": 68,
+        "less": 2,
+        "delta_per_field": 0.04,
+        "ci95_per_field": [
+          -0.02666666666666667,
+          0.10666666666666667
+        ]
+      }
+    }
+  },
+  "by_layout": {
+    "rssi_filtered": {
+      "open": {
+        "success": 9,
+        "collisions": 73,
+        "wrong_target": 4,
+        "decoy_touched": 3,
+        "time_s": 2000.0,
+        "distance_m": 240.32741366723423,
+        "stop_ticks": 0
+      },
+      "partial": {
+        "success": 7,
+        "collisions": 142,
+        "wrong_target": 6,
+        "decoy_touched": 0,
+        "time_s": 2216.5,
+        "distance_m": 251.04611106829998,
+        "stop_ticks": 0
+      },
+      "office": {
+        "success": 3,
+        "collisions": 90,
+        "wrong_target": 8,
+        "decoy_touched": 2,
+        "time_s": 2522.0,
+        "distance_m": 302.7392014319761,
+        "stop_ticks": 0
+      },
+      "two_walls": {
+        "success": 0,
+        "collisions": 250,
+        "wrong_target": 9,
+        "decoy_touched": 1,
+        "time_s": 2700.0,
+        "distance_m": 286.74793959396595,
+        "stop_ticks": 0
+      },
+      "venue": {
+        "success": 1,
+        "collisions": 148,
+        "wrong_target": 3,
+        "decoy_touched": 1,
+        "time_s": 2691.5,
+        "distance_m": 292.07548157490606,
+        "stop_ticks": 209
+      }
+    },
+    "spatial": {
+      "open": {
+        "success": 12,
+        "collisions": 139,
+        "wrong_target": 2,
+        "decoy_touched": 7,
+        "time_s": 1758.5,
+        "distance_m": 179.6867362605169,
+        "stop_ticks": 0
+      },
+      "partial": {
+        "success": 6,
+        "collisions": 368,
+        "wrong_target": 3,
+        "decoy_touched": 0,
+        "time_s": 2427.5,
+        "distance_m": 221.11715214858089,
+        "stop_ticks": 0
+      },
+      "office": {
+        "success": 2,
+        "collisions": 339,
+        "wrong_target": 7,
+        "decoy_touched": 2,
+        "time_s": 2611.5,
+        "distance_m": 249.0879688142136,
+        "stop_ticks": 0
+      },
+      "two_walls": {
+        "success": 0,
+        "collisions": 508,
+        "wrong_target": 10,
+        "decoy_touched": 1,
+        "time_s": 2700.0,
+        "distance_m": 228.75761057290174,
+        "stop_ticks": 13
+      },
+      "venue": {
+        "success": 5,
+        "collisions": 370,
+        "wrong_target": 4,
+        "decoy_touched": 1,
+        "time_s": 2533.5,
+        "distance_m": 223.55946474698138,
+        "stop_ticks": 138
+      }
+    },
+    "contact_search": {
+      "open": {
+        "success": 12,
+        "collisions": 31,
+        "wrong_target": 2,
+        "decoy_touched": 8,
+        "time_s": 1773.5,
+        "distance_m": 191.5742650649338,
+        "stop_ticks": 0
+      },
+      "partial": {
+        "success": 7,
+        "collisions": 84,
+        "wrong_target": 3,
+        "decoy_touched": 2,
+        "time_s": 2377.0,
+        "distance_m": 239.8449514265408,
+        "stop_ticks": 0
+      },
+      "office": {
+        "success": 2,
+        "collisions": 73,
+        "wrong_target": 9,
+        "decoy_touched": 1,
+        "time_s": 2557.0,
+        "distance_m": 264.40233593692227,
+        "stop_ticks": 0
+      },
+      "two_walls": {
+        "success": 0,
+        "collisions": 102,
+        "wrong_target": 10,
+        "decoy_touched": 2,
+        "time_s": 2700.0,
+        "distance_m": 259.7554691366313,
+        "stop_ticks": 25
+      },
+      "venue": {
+        "success": 2,
+        "collisions": 83,
+        "wrong_target": 4,
+        "decoy_touched": 1,
+        "time_s": 2550.5,
+        "distance_m": 247.27914150865706,
+        "stop_ticks": 222
+      }
+    }
+  }
+}
