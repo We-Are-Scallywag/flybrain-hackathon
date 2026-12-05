@@ -72,7 +72,7 @@ struct ScannerView: View {
                 Text(String(format: "Decoy at %.0f dBm: %.3f · shared glomeruli: %d", PairPreview.testRSSI, d, p.sharedGlomeruli))
             }
             if p.weak {
-                Text("This pair separates poorly in the preview. For a clearer demonstration, Stop and Start the advertiser to get a new UUID, then re-enroll.")
+                Text("This pair separates poorly in the preview. Keep this enrollment for the trial and record the observed response.")
                     .foregroundStyle(.orange)
             }
         } header: {
