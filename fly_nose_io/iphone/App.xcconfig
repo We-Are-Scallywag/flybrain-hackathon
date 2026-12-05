@@ -8,6 +8,6 @@ SUPPORTS_MACCATALYST = NO
 CODE_SIGN_STYLE = Automatic
 GENERATE_INFOPLIST_FILE = YES
 INFOPLIST_KEY_CFBundleDisplayName = Fly Nose
-INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = Fly Nose uses Bluetooth to broadcast a temporary service UUID for your enrolled scanner trial.
+INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = Fly Nose uses Bluetooth to broadcast a temporary service UUID for your enrolled scanner trial and, if you start the circuit scanner, to listen only for the session UUIDs you enroll.
 INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES
 INFOPLIST_KEY_UILaunchScreen_Generation = YES
