@@ -2,6 +2,27 @@
 
 On December 5 the operator attached the 2.4 GHz antenna and camera expansion. The XIAO reported an ESP32-S3 rev 0.2, 8 MiB flash and 8 MiB embedded PSRAM. The Spark captured the full 8,388,608-byte original flash and verified its digest against the board before installation. A separate local backup holds the binary, integrity record and restore instructions. The scanner controls the XIAO diagnostic LED. The camera and robot were separate from the experiment.
 
+## Stable iPhone 17 Pro Max session
+
+Brett matched the 17 Pro Max’s foreground Advertising screen to `707832c4-b2f2-4f2b-86c6-2a4950960bc3`. After reconnecting the XIAO, we provisioned this phone as the target. The firmware requires two selectors, so the other slot held a locally generated UUID that we did not advertise. The 16 Pro’s replacement UUID was still pending. The Spark recorded USB output while the XIAO received BLE and ran inference.
+
+In a 35 s host capture the XIAO retained **652 target reports** in 67 complete 500 ms windows. The first window taught the pattern, and all 66 subsequent windows selected the target. Packet RSSI ranged from −81 to −34 dBm with a median of −50 dBm. The median time to compute a target selection was 196.35 ms. The device reported zero scan faults and zero dropped USB output lines. Independent Python replay matched all 67 decisions and all 134 printed scores within the serial rounding tolerance. A single transmitting phone tests the physical sensor-to-indicator path. Discrimination requires both handsets. [USB enrollment](stable-17-positive/enrollment.json) · [Raw on-device reports](stable-17-positive/readout.jsonl) · [Timing and packet audit](stable-17-positive/audit.json) · [Independent replay](stable-17-positive/python-replay.json)
+
+### Operator-observed pause and restart
+
+In a fresh 80 s capture the XIAO learned the 17 Pro Max once. Brett paused and restarted foreground advertising without refreshing the UUID. He saw the indicator go off and come back on. The USB log shows four consecutive phases on the XIAO clock.
+
+| Phase | End times of 500 ms windows | Windows | Target reports | XIAO output |
+|---|---|---:|---:|---|
+| Teach | 0.5 s | 1 | 9 | Learn the reference, indicator off |
+| Before pause | 1.0–34.5 s | 68 | 645 | Target selected |
+| Signal absent | 35.0–41.5 s | 14 | 0 | Stop in every window |
+| Signal returned | 42.0–78.5 s | 74 | 703 | Target selected without reteaching |
+
+The first window with returning packets contained two reports and had a target similarity of 0.9572. Independent Python replay reproduced the 157 decisions and 314 scores within the printed precision. The 1,357 reports all matched the target. The XIAO reported zero USB drops and zero scan faults. The 14 empty windows cover seven seconds of receiver time. The operator's taps have no synchronized timestamps for measuring switch latency. This run demonstrates a physical phone controlling a visible XIAO indicator through the circuit. It provides no two-phone comparison or robot gait measurement. [Operator observation](stable-17-pause-resume/operator-observation.json) · [Raw on-device reports](stable-17-pause-resume/readout.jsonl) · [Timing and packet audit](stable-17-pause-resume/audit.json) · [Independent replay](stable-17-pause-resume/python-replay.json)
+
+## Earlier phone sessions
+
 | Receiver and enrolled target | Target reports | Decoy reports | Observed outcome |
 |---|---:|---:|---|
 | Spark, iPhone 17 Pro Max | 0 | 34 | The 30 s two-session trial could not teach the target. |
