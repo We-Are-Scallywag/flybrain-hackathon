@@ -1,0 +1,8 @@
+{
+  "capture": "floor-contact01",
+  "source": "Brett's physical observation relayed by the lead agent; paraphrase",
+  "observation": "The dog stopped facing the iPhone 17 Pro Max, approximately four inches short.",
+  "contact_observed": false,
+  "remaining_distance": {"approximate": true, "value": 4, "unit": "inches"},
+  "distance_travelled_m": null
+}
