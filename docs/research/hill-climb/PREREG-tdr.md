@@ -1,5 +1,7 @@
 # Pre-registration: target/decoy approach ratio, real vs shuffled vs random wiring
 
+> SUPERSEDED (2:38 PM PT): the binding pre-registration is d8's `flybrain/demos/fly-nose/results/hill-climb/PREREG-selftest-tdr.md` (2d00af9), committed at the same time with its runner `confirm_tdr.py`. Its bootstrap settings (5000 resamples, rng 0) govern. This draft is kept only as a record and must not be used to judge the run.
+
 Written and committed BEFORE any CONFIRM run (Dec 5 2026, ~2:35 PM PT). Seeds: docs/research/hill-climb/SEEDS.md.
 Status: DRAFT, not yet authorised to run. It runs only after Brian's go (relayed by comms) AND lane 1's
 30-seed DEV result agrees with lane 2 (branch hill-climb-lane2, 8f1f632).
