@@ -9,6 +9,7 @@ import tarfile
 
 HERE = Path(__file__).resolve().parent
 EDGE = HERE.parent / "edge"
+IMU_FIX = "397dfa733734b0988d57dd7fadfabc30f0dad0d8"
 PIN = "00266bdcf3d65ca61afdf34acfb690bb1e671749"
 sys.path.insert(0, str(EDGE))
 from model_export import generate
@@ -32,6 +33,25 @@ def stage(checkout, destination, target, second):
     (src / "src").rename(stock)
     shutil.copy2(HERE / "platformio.ini", destination)
     shutil.copy2(HERE / "robot_hooks.h", src)
+    shutil.copy2(HERE / "level.h", src)
+    for filename in ("petoi_icm42670p.cpp", "petoi_icm42670p.h"):
+        vendor_path = f"src/icm42670/{filename}"
+        content = subprocess.check_output(["git", "-C", checkout, "show", f"{IMU_FIX}:{vendor_path}"])
+        (stock / "icm42670" / filename).write_bytes(content)
+    imu = stock / "imu.h"
+    modified = replace(imu.read_text(), "if (updateGyroQ && !(frame % imuSkip))",
+                       "if (updateGyroQ && (!(frame % imuSkip) || levelcheck::active()))")
+    modified = replace(modified, "      icm.getImuGyro();", """      const auto priorIndex = icm.index;
+      icm.getImuGyro();
+      levelcheck::fresh = priorIndex != icm.index;""")
+    modified = replace(modified, "        icm.a_real[i] *= GRAVITY;\n        xyzReal[i] = icm.a_real[i];",
+                       "        xyzReal[i] = icm.a_real[i] * GRAVITY;")
+    modified = replace(modified, "icm.a_real[0], icm.a_real[1], icm.a_real[2], icm.ypr",
+                       "xyzReal[0], xyzReal[1], xyzReal[2], icm.ypr")
+    modified = replace(modified, "      getImuException();", """      getImuException();
+      if (icmQ && imuUpdated && levelcheck::fresh)
+        levelcheck::record(millis(), ypr[1], ypr[2], xyzReal, imuException);""")
+    imu.write_text(modified)
     shutil.copytree(HERE / "module", src / "module", ignore=shutil.ignore_patterns("tests"))
     shutil.copytree(EDGE / "src", src / "competition/edge/src")
     shutil.copytree(EDGE.parents[1] / "scanner/src", src / "scanner/src")
@@ -54,10 +74,11 @@ def stage(checkout, destination, target, second):
 static bool flyUsbCommand(bool usb, char previousToken);
 static bool sniffOnly();
 static bool flyBench = false;
+#include "level.h"
 #include "stock/OpenCat.h"
 #include "robot_hooks.h"''')
-    ino = replace(ino, "void loop() {", "void loop() {\n  if (sniffOnly()) { sniffTick(); return; }")
-    ino = replace(ino, "  reaction();", "  if (sniffOnly()) { sniffTick(); return; }\n  flyBeforeReaction();\n  reaction();")
+    ino = replace(ino, "void loop() {", "void loop() {\n  if (levelcheck::active()) { levelcheck::tick(); return; }\n  if (sniffOnly()) { sniffTick(); return; }")
+    ino = replace(ino, "  reaction();", "  if (levelcheck::active()) { levelcheck::tick(); return; }\n  if (sniffOnly()) { sniffTick(); return; }\n  flyBeforeReaction();\n  reaction();")
     (src / "main.cpp").write_text(ino)
     header = stock / "OpenCat.h"
     defs = header.read_text()
@@ -95,7 +116,7 @@ static bool flyBench = false;
     text = replace(text, "cmdLen = (newCmd[cmdLen - 1] == terminator) ? cmdLen - 1 : cmdLen;",
                    "if (cmdLen && newCmd[cmdLen - 1] == terminator) cmdLen--;")
     text = replace(text, "  read_serial();  //  newCmdIdx = 2",
-                   "  read_serial();  //  newCmdIdx = 2\n  if (sniffOnly()) return;")
+                   "  read_serial();  //  newCmdIdx = 2\n  if (sniffOnly() || levelcheck::active()) return;")
     manager.write_text(text)
 
 

@@ -15,6 +15,13 @@ static bool flyUsbCommand(bool usb, char previousToken) {
   flyUsbRest = usb && token == T_REST && cmdLen == 0;
   flyUsbStand = usb && token == T_SKILL && cmdLen == 2 && !memcmp(newCmd, "up", 2);
   if (!usb || token != '?' || cmdLen < 4) return false;
+  if (cmdLen == 5 && !memcmp(newCmd, "level", 5)) {
+    const bool safe = flyBench && flyMode == NoseMode::off && !newBoard && tQueue->cleared()
+                      && (lowBatteryQ || (wasRest && !previousToken && lastToken == T_REST));
+    if (safe) levelcheck::begin();
+    else Serial.println("FN level denied; use bench then full rest");
+    return true;
+  }
   if (cmdLen == 5 && !memcmp(newCmd, "bench", 5)) {
     const bool safe = flyMode == NoseMode::off && !newBoard && tQueue->cleared();
     if (safe) flyBench = true;

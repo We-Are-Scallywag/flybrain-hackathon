@@ -25,6 +25,8 @@ The opt-in bench-isolation build's application image occupies 1,577,600 bytes, w
 
 The first unified BiBoard image used the XIAO's 500 ms observation windows. On the real replacement Bittle its teaching window contained four target reports and ten decoy reports. Teaching took 431,254 µs. The session then expired before a second decision was accepted. That firmware had SHA-256 `33afff0c43640d7012c6edf79fbd0e257631086003e188eeade11cd546fe200b`. The 1 s experiment uses the same weights and scoring implementation with a different observation and decision deadline. The XIAO still uses 500 ms windows.
 
+An IMU-corrected stationary qualification build has SHA-256 `03e99d82b6d96a671485dac3fbb781b29af3d4e557b207efbab49e8b385ad30c`. Its ICM42670 fusion source and header are byte-identical to Petoi commit `397dfa733734b0988d57dd7fadfabc30f0dad0d8`. In the July OpenCat wrapper, acceleration is converted into the output array without modifying the raw retained sample. The stock exception thresholds stay in place. [Vendor IMU patch](https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot/commit/397dfa733734b0988d57dd7fadfabc30f0dad0d8)
+
 ## Bench commands
 
 Commands below use USB at 115200 and end with a newline. After arming, read passively. An incoming command can cancel the trial.
@@ -32,6 +34,7 @@ Commands below use USB at 115200 and end with a newline. After arming, read pass
 | Command | Required state | Onboard behavior |
 |---|---|---|
 | `?bench` | Idle module, empty queue, no configuration error | Suspends optional voice, touch, Grove and random action inputs in RAM for the current boot. USB input, battery and IMU monitoring remain active. This command sends no motion command. In a restrained trial an unsolicited stock touch action interrupted the dog immediately after its stand acknowledgment. Require the `optional_inputs=off` acknowledgment before positioning for the next trial. |
+| `?level` | Bench isolation active, at full USB rest or under voltage | Reports 4 s of fresh ICM samples from a stationary test. Each row combines one fusion update, scaled accelerometry and the corresponding stock exception flag. The diagnostic does not command movement. |
 | `?sniff` | Stock reports low battery or a USB full rest immediately preceded this command | Runs recognition and reports changes in walking eligibility. The sensor-only branch skips the stock motion loop and writes no servo commands. Any incoming byte cancels inference. The board stays in that isolated mode until reboot. |
 | `?nose` | Prior USB `d` fully acknowledged, feet clear, charged pack, clear queue and no IMU exception | Sends a bounded joint-0 head cue relative to its starting angle. Loss of its target lease returns the head. Stock commands and exceptions override the cue. |
 | `?trail` | Prior USB `kup` fully acknowledged, charged pack, clear queue, no IMU exception, supervised and aligned lane | Waits for the measured paired target condition. Plays at most a 250 ms prefix of Petoi's `wkF` keyframes, then selects stock rest. Each leg write rechecks the local deadline and signal gate. The firmware never queues an indefinite walking skill. |

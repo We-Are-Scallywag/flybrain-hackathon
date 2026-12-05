@@ -7,6 +7,7 @@
 long long us = 0;
 long long esp_timer_get_time() { return us; }
 bool flyBench = false;
+namespace levelcheck { void begin() {} }
 bool elig = false;
 bool armed = false;
 bool stopped = false;
