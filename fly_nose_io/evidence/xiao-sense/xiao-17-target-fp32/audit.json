@@ -1,0 +1,924 @@
+{
+  "capture_end": "finished",
+  "window_ms": 500,
+  "roles": [
+    "enrolled_target",
+    "enrolled_decoy"
+  ],
+  "intent_scope": "on-device diagnostic LED only",
+  "retained_diagnostics": 44,
+  "first_retained_end_ms": 500,
+  "last_retained_end_ms": 22000,
+  "boundaries": "Opening may split the first window. Closing may hide an incomplete final window, even with no trailing rows.",
+  "verified_raw_windows": 44,
+  "missing_internal_diagnostics": 0,
+  "gaps": [],
+  "raw_counts_complete_windows": 44,
+  "retained_packets_by_role": [
+    0,
+    368
+  ],
+  "firmware_packets_in_retained_diagnostics": [
+    0,
+    368
+  ],
+  "usb_drops_at_first": 0,
+  "usb_drops_at_last": 0,
+  "usb_drops_between_retained_diagnostics": 0,
+  "usb_drop_units": "Cumulative firmware output lines omitted, packet or diagnostic; distinct from missed radio reports.",
+  "compute_us_by_selection": {
+    "none": {
+      "n": 44,
+      "min": 36,
+      "median": 38.0,
+      "max": 56
+    }
+  },
+  "minimum_reported_internal_free_heap_bytes": 228548,
+  "faults": {},
+  "host_notices": {},
+  "consistency_errors": [],
+  "raw_without_diagnostic": [],
+  "windows": [
+    {
+      "end_ms": 500,
+      "first_retained_diagnostic": true,
+      "reported_counts": [
+        0,
+        8
+      ],
+      "retained_counts": [
+        0,
+        8
+      ],
+      "retained_medians_dbm": [
+        null,
+        -59.5
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": null
+    },
+    {
+      "end_ms": 1000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -54.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 1500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        11
+      ],
+      "retained_counts": [
+        0,
+        11
+      ],
+      "retained_medians_dbm": [
+        null,
+        -51
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 2000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        5
+      ],
+      "retained_counts": [
+        0,
+        5
+      ],
+      "retained_medians_dbm": [
+        null,
+        -51
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 2500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -54.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 3000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        12
+      ],
+      "retained_counts": [
+        0,
+        12
+      ],
+      "retained_medians_dbm": [
+        null,
+        -57.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 3500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 4000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        8
+      ],
+      "retained_counts": [
+        0,
+        8
+      ],
+      "retained_medians_dbm": [
+        null,
+        -54.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 4500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -57.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 5000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        7
+      ],
+      "retained_counts": [
+        0,
+        7
+      ],
+      "retained_medians_dbm": [
+        null,
+        -57
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 5500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 6000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 6500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 7000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 7500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -63
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 8000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        4
+      ],
+      "retained_counts": [
+        0,
+        4
+      ],
+      "retained_medians_dbm": [
+        null,
+        -54.5
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 8500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 9000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        11
+      ],
+      "retained_counts": [
+        0,
+        11
+      ],
+      "retained_medians_dbm": [
+        null,
+        -57
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 9500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        6
+      ],
+      "retained_counts": [
+        0,
+        6
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 10000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        6
+      ],
+      "retained_counts": [
+        0,
+        6
+      ],
+      "retained_medians_dbm": [
+        null,
+        -63.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 10500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        6
+      ],
+      "retained_counts": [
+        0,
+        6
+      ],
+      "retained_medians_dbm": [
+        null,
+        -54.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 11000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        5
+      ],
+      "retained_counts": [
+        0,
+        5
+      ],
+      "retained_medians_dbm": [
+        null,
+        -48
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 11500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        11
+      ],
+      "retained_counts": [
+        0,
+        11
+      ],
+      "retained_medians_dbm": [
+        null,
+        -39
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 12000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -39
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 12500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -39
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 13000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        6
+      ],
+      "retained_counts": [
+        0,
+        6
+      ],
+      "retained_medians_dbm": [
+        null,
+        -45.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 13500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -56.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 14000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        7
+      ],
+      "retained_counts": [
+        0,
+        7
+      ],
+      "retained_medians_dbm": [
+        null,
+        -51
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 14500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        7
+      ],
+      "retained_counts": [
+        0,
+        7
+      ],
+      "retained_medians_dbm": [
+        null,
+        -55
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 15000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        8
+      ],
+      "retained_counts": [
+        0,
+        8
+      ],
+      "retained_medians_dbm": [
+        null,
+        -41.5
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 15500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        7
+      ],
+      "retained_counts": [
+        0,
+        7
+      ],
+      "retained_medians_dbm": [
+        null,
+        -55
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 16000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -40.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 16500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        3
+      ],
+      "retained_counts": [
+        0,
+        3
+      ],
+      "retained_medians_dbm": [
+        null,
+        -39
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 17000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        7
+      ],
+      "retained_counts": [
+        0,
+        7
+      ],
+      "retained_medians_dbm": [
+        null,
+        -42
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 17500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        6
+      ],
+      "retained_counts": [
+        0,
+        6
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 18000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 18500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -50
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 19000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        10
+      ],
+      "retained_counts": [
+        0,
+        10
+      ],
+      "retained_medians_dbm": [
+        null,
+        -49.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 19500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        12
+      ],
+      "retained_counts": [
+        0,
+        12
+      ],
+      "retained_medians_dbm": [
+        null,
+        -54.5
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 20000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        8
+      ],
+      "retained_counts": [
+        0,
+        8
+      ],
+      "retained_medians_dbm": [
+        null,
+        -48.5
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 20500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        7
+      ],
+      "retained_counts": [
+        0,
+        7
+      ],
+      "retained_medians_dbm": [
+        null,
+        -50
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 21000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        8
+      ],
+      "retained_counts": [
+        0,
+        8
+      ],
+      "retained_medians_dbm": [
+        null,
+        -58.0
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 21500,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        11
+      ],
+      "retained_counts": [
+        0,
+        11
+      ],
+      "retained_medians_dbm": [
+        null,
+        -57
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    },
+    {
+      "end_ms": 22000,
+      "first_retained_diagnostic": false,
+      "reported_counts": [
+        0,
+        9
+      ],
+      "retained_counts": [
+        0,
+        9
+      ],
+      "retained_medians_dbm": [
+        null,
+        -39
+      ],
+      "raw_counts_complete": true,
+      "raw_medians_verified": true,
+      "incomplete_raw_context": null,
+      "usb_drops_since_previous_retained": 0
+    }
+  ]
+}

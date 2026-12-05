@@ -1,0 +1,21 @@
+{
+  "pack_sha256": "9596f0404a6b78f2d0e4b749bf3c67ecfaa30af256e995c9d850637cc53fdf23",
+  "host": "aarch64",
+  "compiler": "g++ (GCC) 16.1.1 20260430",
+  "fixture_sha256": "19f26a2e4f57d5111be2e776dc0cb1a171d3c8746a6c0aaa74fcd860d1818951",
+  "windows": 42,
+  "kenyon_bits": 109074,
+  "bit_mismatches": 0,
+  "max_abs_score_error": 5.359361254786421e-08,
+  "host_ms": {
+    "n": 42,
+    "median": 0.352839,
+    "min": 0.002528,
+    "max": 0.377344
+  },
+  "raw_window_case": "weak start, target teach, target vs stronger decoy, decoy-only, empty, weak after teach, deadline and overflow",
+  "selection_scores": [
+    0.961643063647391,
+    0.07692563520942809
+  ]
+}

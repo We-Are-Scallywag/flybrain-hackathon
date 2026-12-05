@@ -1,0 +1,26 @@
+# Real iPhone radio and Fly Nose inference on the XIAO ESP32-S3
+
+On December 5 the operator attached the 2.4 GHz antenna and camera expansion. The XIAO reported an ESP32-S3 rev 0.2, 8 MiB flash and 8 MiB embedded PSRAM. The Spark captured the full 8,388,608-byte original flash and verified its digest against the board before installation. A separate local backup holds the binary, integrity record and restore instructions. The scanner controls the XIAO diagnostic LED. The camera and robot were separate from the experiment.
+
+| Receiver and enrolled target | Target reports | Decoy reports | Observed outcome |
+|---|---:|---:|---|
+| Spark, iPhone 17 Pro Max | 0 | 34 | The 30 s two-session trial could not teach the target. |
+| XIAO, iPhone 17 Pro Max, initial image | 0 | 8 retained | The first window missed its processing deadline. The scanner latched stop and repeated the fault. |
+| XIAO, iPhone 17 Pro Max, revised image | 0 | 368 | All 44 complete half-second windows indicated stop. |
+| XIAO, iPhone 16 Pro as the positive control, revised image | 490 | 0 | The first complete window taught the circuit. Each of the remaining 59 selected the 16 and reported forward intent. |
+
+The 17's service UUID had previously been heard by the Spark and confirmed on its screen. The XIAO evidence captures the 16 alone, tested in both enrollment roles in separate sessions. The two-phone discrimination result remains open. The readouts record commanded LED state; they do not witness physical light changes.
+
+The corrected application retained all 16 recurrent updates of the 4,337-neuron packed model. It uses float32 accumulation for incoming synapses and returns the empty mask directly for zero input. The native verification found zero mismatches over 109,074 Kenyon-cell bits, with maximum fixture score error below 0.00000006. The initial application SHA-256 was `693ad7d9825ac361a73ede72eb1952a2d10f1244667424f42e544ae3a4a2ac82`; the revised application was `7d862fad63795b0cdecebe1117c0c7a99445ab96896a2dfecee44c7691b41e8a`. Esptool independently verified the written images.
+
+With the 16 enrolled as target, the board reported a median **305.721 ms** for the 59 selections, range 304.852–306.655 ms. The teaching window took 304.344 ms. Reported minimum internal free heap was 228,548 bytes and the cumulative count of omitted USB lines stayed at zero. Independent replay of the raw on-board packet windows matched all 60 scored decisions and 120 printed scores. Computation for two simultaneously active inputs remains unmeasured in these captures. [Real device readout](xiao-16-positive-fp32/readout.jsonl) · [Python replay](xiao-16-positive-fp32/python-replay.json) · [Raw-window audit](xiao-16-positive-fp32/audit.json)
+
+The revised-image decoy-only run had a median 38 µs per window while waiting for a target. [Decoy-only XIAO capture](xiao-17-target-fp32/readout.jsonl) · [First image deadline fault](xiao-17-target-01/readout.jsonl) · [Spark dual-enrollment attempt](spark-17-target/capture.json) · [Native fixtures](fixture-native.json)
+
+The run artifacts contain only the enrolled roles and their observations. The phone pair can be reprovisioned over USB after reset without reflashing; a powered scan ends after 120 seconds. To reproduce on this image use the combined provisioning and capture entry point from the repo root.
+
+```bash
+uv run --no-project --with pyserial==3.5 python -m fly_nose_io.competition.edge_enrollment.capture \
+  --port "$XIAO_PORT" --target "$TARGET_UUID" --decoy "$DECOY_UUID" \
+  --seconds 40 --output "$NEW_TRIAL_DIRECTORY"
+```

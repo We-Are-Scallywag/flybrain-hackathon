@@ -30,6 +30,11 @@ class Circuit {
   public:
     void infer(bool present, double median, const uint8_t channels[3], Mask &out) {
         const float level = present ? std::min(1., std::max(0., (median + 100.) / 50.)) : 0.;
+        // Zero input is a fixed point of the zero-initialized, rectified circuit.
+        if (level == 0) {
+            out = Mask{};
+            return;
+        }
         std::memset(rates, 0, sizeof(rates));
         clampOrns(level, channels);
         for (unsigned tick = 0; tick < weights::steps; ++tick) {
@@ -38,10 +43,10 @@ class Circuit {
                 pn += rates[j];
             double norm = std::min(weights::maxNorm, weights::pnRef / std::max(pn, 1e-6));
             for (unsigned j = 0; j < weights::n; ++j) {
-                double sum = 0.;
+                float sum = 0.0f;
                 for (unsigned e = weights::offset[j]; e < weights::offset[j + 1]; ++e)
-                    sum += double(weights::weight[e]) * rates[weights::pre[e]];
-                inputs[j] = float(sum);
+                    sum += weights::weight[e] * rates[weights::pre[e]];
+                inputs[j] = sum;
             }
             for (auto j : weights::KC)
                 inputs[j] = float(double(inputs[j]) * norm);
