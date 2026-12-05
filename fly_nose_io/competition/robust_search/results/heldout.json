@@ -1,0 +1,10603 @@
+{
+ "cases": [
+  {
+   "seed": 6100,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 30550,
+      "path_m": 3.921677,
+      "closest_m": 0.055773,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        30550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.19971,
+      "closest_m": 0.23377,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.227476,
+      "closest_m": 0.138829,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 25700,
+      "path_m": 3.143109,
+      "closest_m": 0.067175,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        25700,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 25600,
+      "path_m": 3.229617,
+      "closest_m": 0.069186,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        25600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.268284,
+      "closest_m": 1.390431,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        16000,
+        "signal_loss"
+       ],
+       [
+        35000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 39050,
+      "path_m": 4.210036,
+      "closest_m": 1.012161,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        16000,
+        "signal_loss"
+       ],
+       [
+        35000,
+        "signal_loss"
+       ],
+       [
+        39050,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.3624,
+      "closest_m": 0.903731,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        16000,
+        "signal_loss"
+       ],
+       [
+        35000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.380717,
+      "closest_m": 1.438278,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        16000,
+        "signal_loss"
+       ],
+       [
+        35000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.656964,
+      "closest_m": 1.438278,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        16000,
+        "signal_loss"
+       ],
+       [
+        35000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     }
+    }
+   },
+   "start": [
+    1.3471902859151392,
+    4.11722907364009
+   ],
+   "target": [
+    2.5723422700539613,
+    5.295316175216164
+   ],
+   "heading": 1.1643956853983184,
+   "decoy": [
+    -0.19727011239100656,
+    9.146977707302995
+   ]
+  },
+  {
+   "seed": 6101,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "obstacle",
+      "end_ms": 13100,
+      "path_m": 0.965213,
+      "closest_m": 1.684513,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        13100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.454147,
+      "closest_m": 1.684513,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 4100,
+      "path_m": 0.514699,
+      "closest_m": 1.684513,
+      "interventions": [
+       [
+        4100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 24600,
+      "path_m": 2.785432,
+      "closest_m": 1.504991,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        24600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 32100,
+      "path_m": 3.693725,
+      "closest_m": 0.046775,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.263528,
+      "closest_m": 1.191634,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 17
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.390083,
+      "closest_m": 0.420182,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 17
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 4100,
+      "path_m": 0.666082,
+      "closest_m": 1.684513,
+      "interventions": [
+       [
+        4100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.175998,
+      "closest_m": 1.684513,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 17
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.41276,
+      "closest_m": 1.637551,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 17
+     }
+    }
+   },
+   "start": [
+    4.576111634696092,
+    7.295387733078382
+   ],
+   "target": [
+    3.219045216108575,
+    8.293363315882273
+   ],
+   "heading": -1.7820933837081436,
+   "decoy": [
+    1.6673836234088684,
+    7.379948765444875
+   ]
+  },
+  {
+   "seed": 6102,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 28550,
+      "path_m": 3.433829,
+      "closest_m": 0.069491,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        28550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 42650,
+      "path_m": 5.861191,
+      "closest_m": 0.291237,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        42650,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.472632,
+      "closest_m": 0.278053,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 33550,
+      "path_m": 4.025868,
+      "closest_m": 0.049327,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        33550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 28150,
+      "path_m": 3.641043,
+      "closest_m": 0.100624,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        28150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 3
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.726251,
+      "closest_m": 0.835569,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.440296,
+      "closest_m": 0.139112,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.140543,
+      "closest_m": 0.174299,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.584207,
+      "closest_m": 0.932042,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.996267,
+      "closest_m": 1.009654,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     }
+    }
+   },
+   "start": [
+    1.89107952026022,
+    5.700683471560705
+   ],
+   "target": [
+    3.155371175426029,
+    5.464876191826001
+   ],
+   "heading": 2.2582620976035237,
+   "decoy": [
+    0.3198252470076417,
+    6.374637601178313
+   ]
+  },
+  {
+   "seed": 6103,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 15100,
+      "path_m": 1.660952,
+      "closest_m": 0.069563,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        15100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.471794,
+      "closest_m": 0.180904,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 20550,
+      "path_m": 4.184322,
+      "closest_m": 0.05961,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        20550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 20550,
+      "path_m": 2.267839,
+      "closest_m": 0.051558,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        20550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 11750,
+      "path_m": 1.756776,
+      "closest_m": 0.043192,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        11750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.364237,
+      "closest_m": 0.851154,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.589743,
+      "closest_m": 0.851154,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 21550,
+      "path_m": 4.184322,
+      "closest_m": 0.049774,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        21550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.875129,
+      "closest_m": 0.660016,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.194139,
+      "closest_m": 0.492068,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     }
+    }
+   },
+   "start": [
+    1.5244380059539917,
+    8.01499490346778
+   ],
+   "target": [
+    0.5131756552013849,
+    7.947496660217087
+   ],
+   "heading": 3.135050113985778,
+   "decoy": [
+    2.4098087924876213,
+    5.2831443692328435
+   ]
+  },
+  {
+   "seed": 6104,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 22750,
+      "path_m": 2.570025,
+      "closest_m": 0.060975,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        22750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.442406,
+      "closest_m": 0.243981,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 21050,
+      "path_m": 4.263218,
+      "closest_m": 0.058547,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        21050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 25600,
+      "path_m": 2.781674,
+      "closest_m": 0.058413,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        25600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 27100,
+      "path_m": 3.08403,
+      "closest_m": 0.069758,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        11000,
+        "signal_loss"
+       ],
+       [
+        27100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 6
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.799597,
+      "closest_m": 1.081067,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.988872,
+      "closest_m": 0.094414,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.314787,
+      "closest_m": 0.520045,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.559334,
+      "closest_m": 1.329055,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.685718,
+      "closest_m": 1.329055,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     }
+    }
+   },
+   "start": [
+    0.8537392241404202,
+    7.224173767999114
+   ],
+   "target": [
+    2.1564838879602064,
+    6.961033642354795
+   ],
+   "heading": 2.9198172488144483,
+   "decoy": [
+    3.8999672706283874,
+    7.713174293628743
+   ]
+  },
+  {
+   "seed": 6105,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.351092,
+      "closest_m": 0.0982,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.813183,
+      "closest_m": 0.117547,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.918074,
+      "closest_m": 0.33724,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 38600,
+      "path_m": 5.163232,
+      "closest_m": 0.044116,
+      "interventions": [
+       [
+        38600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 36100,
+      "path_m": 4.433962,
+      "closest_m": 0.068252,
+      "interventions": [
+       [
+        36100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.876192,
+      "closest_m": 0.688194,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.396599,
+      "closest_m": 0.355939,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 10150,
+      "path_m": 1.691907,
+      "closest_m": 1.054902,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        10150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 32050,
+      "path_m": 2.888493,
+      "closest_m": 0.053607,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ],
+       [
+        32050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.896053,
+      "closest_m": 0.934358,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     }
+    }
+   },
+   "start": [
+    0.35305548184105207,
+    5.095924125209873
+   ],
+   "target": [
+    1.3000798107457243,
+    5.565806255862462
+   ],
+   "heading": 1.9646136770855929,
+   "decoy": [
+    0.9020236694564809,
+    5.87614009879726
+   ]
+  },
+  {
+   "seed": 6106,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 20750,
+      "path_m": 2.752313,
+      "closest_m": 0.055188,
+      "interventions": [
+       [
+        20750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 25750,
+      "path_m": 4.128469,
+      "closest_m": 0.270466,
+      "interventions": [
+       [
+        25750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.633095,
+      "closest_m": 0.149658,
+      "interventions": [
+       [
+        29500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 24550,
+      "path_m": 2.9358,
+      "closest_m": 0.063764,
+      "interventions": [
+       [
+        24550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 20650,
+      "path_m": 2.69115,
+      "closest_m": 0.04535,
+      "interventions": [
+       [
+        20650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.503395,
+      "closest_m": 1.278495,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.198813,
+      "closest_m": 1.04139,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.562751,
+      "closest_m": 0.353259,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.806754,
+      "closest_m": 1.126366,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.796968,
+      "closest_m": 1.036521,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    }
+   },
+   "start": [
+    4.082802176937556,
+    7.187183255108057
+   ],
+   "target": [
+    4.1371293989972715,
+    8.816126904920239
+   ],
+   "heading": 1.751520901842956,
+   "decoy": [
+    1.7196667857058767,
+    6.9898264011795295
+   ]
+  },
+  {
+   "seed": 6107,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 22050,
+      "path_m": 2.556178,
+      "closest_m": 0.050447,
+      "interventions": [
+       [
+        22050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.056177,
+      "closest_m": 0.116915,
+      "interventions": [
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.70786,
+      "closest_m": 0.19958,
+      "interventions": [
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 29100,
+      "path_m": 3.042695,
+      "closest_m": 0.069424,
+      "interventions": [
+       [
+        29100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 23050,
+      "path_m": 2.696628,
+      "closest_m": 0.066422,
+      "interventions": [
+       [
+        23050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "obstacle",
+      "end_ms": 6650,
+      "path_m": 0.505618,
+      "closest_m": 1.443824,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        6650,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 4150,
+      "path_m": 0.505618,
+      "closest_m": 1.443824,
+      "interventions": [
+       [
+        4150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 7250,
+      "path_m": 1.123595,
+      "closest_m": 1.218466,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        7250,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.214605,
+      "closest_m": 1.161442,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        23500,
+        "signal_loss"
+       ],
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.682582,
+      "closest_m": 0.249997,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        23500,
+        "signal_loss"
+       ],
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    }
+   },
+   "start": [
+    3.4782374730852013,
+    4.095555895058057
+   ],
+   "target": [
+    2.6008418111315894,
+    5.357972662948055
+   ],
+   "heading": 2.9854096109667543,
+   "decoy": [
+    2.12523995859753,
+    7.4155821114651
+   ]
+  },
+  {
+   "seed": 6108,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 19250,
+      "path_m": 2.208925,
+      "closest_m": 0.069848,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        19250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 11600,
+      "path_m": 1.973306,
+      "closest_m": 0.144968,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        11600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 20550,
+      "path_m": 4.741825,
+      "closest_m": 0.893107,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        20550,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 22250,
+      "path_m": 2.443954,
+      "closest_m": 0.046531,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        22250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 19250,
+      "path_m": 2.356186,
+      "closest_m": 0.056375,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        19250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.335972,
+      "closest_m": 1.047047,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        40500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.154158,
+      "closest_m": 1.047047,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        40500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 34100,
+      "path_m": 6.243894,
+      "closest_m": 0.066458,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        34100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.352264,
+      "closest_m": 1.017735,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        40500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 30150,
+      "path_m": 2.981165,
+      "closest_m": 0.060708,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        30150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 9
+     }
+    }
+   },
+   "start": [
+    3.7938609096228166,
+    7.870480848714365
+   ],
+   "target": [
+    3.6730243953856254,
+    8.959334177787385
+   ],
+   "heading": 2.8523500818779075,
+   "decoy": [
+    0.5279189621236193,
+    8.094508657201265
+   ]
+  },
+  {
+   "seed": 6109,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 21250,
+      "path_m": 2.751405,
+      "closest_m": 0.060676,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        21250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.778756,
+      "closest_m": 0.083781,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.412702,
+      "closest_m": 0.216467,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 30100,
+      "path_m": 3.243762,
+      "closest_m": 1.441011,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        30100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 21100,
+      "path_m": 3.243762,
+      "closest_m": 0.057436,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        21100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.344324,
+      "closest_m": 1.399522,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        39000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.909892,
+      "closest_m": 0.695422,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        39000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 7.530162,
+      "closest_m": 0.814833,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        39000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.454027,
+      "closest_m": 1.299045,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        39000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.760447,
+      "closest_m": 1.162268,
+      "interventions": [
+       [
+        1000,
+        "signal_loss"
+       ],
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        12000,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        39000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     }
+    }
+   },
+   "start": [
+    4.237757748155413,
+    7.249646502361559
+   ],
+   "target": [
+    3.0504751968538084,
+    8.066269476783038
+   ],
+   "heading": 0.014744740192183414,
+   "decoy": [
+    2.133781174705896,
+    5.987522577278504
+   ]
+  },
+  {
+   "seed": 6110,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 42050,
+      "path_m": 5.491437,
+      "closest_m": 0.061138,
+      "interventions": [
+       [
+        39000,
+        "signal_loss"
+       ],
+       [
+        42050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 2.990979,
+      "closest_m": 1.510934,
+      "interventions": [
+       [
+        39000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 12700,
+      "path_m": 2.392783,
+      "closest_m": 1.628888,
+      "interventions": [
+       [
+        12700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 41050,
+      "path_m": 4.871023,
+      "closest_m": 0.064612,
+      "interventions": [
+       [
+        39000,
+        "signal_loss"
+       ],
+       [
+        41050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 13100,
+      "path_m": 1.481247,
+      "closest_m": 1.628888,
+      "interventions": [
+       [
+        13100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "obstacle",
+      "end_ms": 13700,
+      "path_m": 1.345086,
+      "closest_m": 1.628888,
+      "interventions": [
+       [
+        13700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 23650,
+      "path_m": 2.364298,
+      "closest_m": 1.628888,
+      "interventions": [
+       [
+        18500,
+        "signal_loss"
+       ],
+       [
+        23650,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 2550,
+      "path_m": 0.313341,
+      "closest_m": 1.628888,
+      "interventions": [
+       [
+        2550,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 9700,
+      "path_m": 0.831207,
+      "closest_m": 1.628888,
+      "interventions": [
+       [
+        9700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 23200,
+      "path_m": 1.823073,
+      "closest_m": 1.628888,
+      "interventions": [
+       [
+        18500,
+        "signal_loss"
+       ],
+       [
+        23200,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     }
+    }
+   },
+   "start": [
+    3.0234671353385654,
+    4.107425744454425
+   ],
+   "target": [
+    1.4596477995625714,
+    4.563215129243275
+   ],
+   "heading": -1.34153296734745,
+   "decoy": [
+    3.5045661125225243,
+    8.531713191116996
+   ]
+  },
+  {
+   "seed": 6111,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 26600,
+      "path_m": 3.137005,
+      "closest_m": 0.066174,
+      "interventions": [
+       [
+        26600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.806122,
+      "closest_m": 0.387497,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.779989,
+      "closest_m": 0.280573,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 20100,
+      "path_m": 2.605674,
+      "closest_m": 0.065157,
+      "interventions": [
+       [
+        20100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 15250,
+      "path_m": 2.265804,
+      "closest_m": 0.054825,
+      "interventions": [
+       [
+        15250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.496487,
+      "closest_m": 0.716378,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 39600,
+      "path_m": 4.44664,
+      "closest_m": 0.060538,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ],
+       [
+        39600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.213538,
+      "closest_m": 0.212963,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.531821,
+      "closest_m": 0.938293,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.854132,
+      "closest_m": 1.084281,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     }
+    }
+   },
+   "start": [
+    0.8044448711953269,
+    7.2010113013813815
+   ],
+   "target": [
+    0.6010455813521896,
+    5.991353957065863
+   ],
+   "heading": -0.3141927663851285,
+   "decoy": [
+    0.35369155617988546,
+    6.711598351892398
+   ]
+  },
+  {
+   "seed": 6112,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 11150,
+      "path_m": 1.350108,
+      "closest_m": 0.040267,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 7700,
+      "path_m": 1.224516,
+      "closest_m": 0.051964,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        7700,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.576345,
+      "closest_m": 0.204202,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 19750,
+      "path_m": 2.19785,
+      "closest_m": 0.058319,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        19750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 10100,
+      "path_m": 1.475699,
+      "closest_m": 0.069524,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        10100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.143596,
+      "closest_m": 0.923108,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        15000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        34000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.081721,
+      "closest_m": 0.459839,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        15000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        34000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 22150,
+      "path_m": 4.175914,
+      "closest_m": 0.064821,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        15000,
+        "signal_loss"
+       ],
+       [
+        22150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.700551,
+      "closest_m": 0.727338,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        15000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        34000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.858796,
+      "closest_m": 0.727338,
+      "interventions": [
+       [
+        2000,
+        "signal_loss"
+       ],
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        15000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        34000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     }
+    }
+   },
+   "start": [
+    -0.08128692347226263,
+    7.394316818753235
+   ],
+   "target": [
+    0.9580594008922085,
+    6.855255351415238
+   ],
+   "heading": -1.2247429698173455,
+   "decoy": [
+    -0.06160770361186407,
+    4.521025187579598
+   ]
+  },
+  {
+   "seed": 6113,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 33600,
+      "path_m": 4.160086,
+      "closest_m": 0.066366,
+      "interventions": [
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        33600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 19600,
+      "path_m": 2.945463,
+      "closest_m": 0.055811,
+      "interventions": [
+       [
+        19600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 20750,
+      "path_m": 4.858495,
+      "closest_m": 0.053962,
+      "interventions": [
+       [
+        20750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 21550,
+      "path_m": 2.709218,
+      "closest_m": 0.04106,
+      "interventions": [
+       [
+        21550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 30250,
+      "path_m": 3.947527,
+      "closest_m": 0.055938,
+      "interventions": [
+       [
+        30250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.81902,
+      "closest_m": 0.897894,
+      "interventions": [
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.921291,
+      "closest_m": 0.287737,
+      "interventions": [
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.654194,
+      "closest_m": 1.055653,
+      "interventions": [
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.596501,
+      "closest_m": 1.195849,
+      "interventions": [
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.550953,
+      "closest_m": 1.048423,
+      "interventions": [
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     }
+    }
+   },
+   "start": [
+    3.3647803077010643,
+    8.30121606142088
+   ],
+   "target": [
+    1.6814739478572742,
+    7.845010839283907
+   ],
+   "heading": -2.3026729587378636,
+   "decoy": [
+    0.31257213915393733,
+    6.8934685369033115
+   ]
+  },
+  {
+   "seed": 6114,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 26750,
+      "path_m": 3.100127,
+      "closest_m": 0.062083,
+      "interventions": [
+       [
+        26750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.228626,
+      "closest_m": 0.301511,
+      "interventions": [
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 5
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 4050,
+      "path_m": 0.627435,
+      "closest_m": 1.390098,
+      "interventions": [
+       [
+        4050,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 31150,
+      "path_m": 3.824366,
+      "closest_m": 0.059338,
+      "interventions": [
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        31150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 22700,
+      "path_m": 2.957908,
+      "closest_m": 0.047994,
+      "interventions": [
+       [
+        22700,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 34550,
+      "path_m": 3.615221,
+      "closest_m": 0.047376,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        34550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.033511,
+      "closest_m": 1.163744,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 23050,
+      "path_m": 4.212778,
+      "closest_m": 0.047607,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        23050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.448503,
+      "closest_m": 1.390098,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.570404,
+      "closest_m": 1.26624,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     }
+    }
+   },
+   "start": [
+    3.1028635126981037,
+    6.839771302063533
+   ],
+   "target": [
+    3.1411517194997005,
+    8.229341596639168
+   ],
+   "heading": -1.841249993465241,
+   "decoy": [
+    3.791085428828846,
+    6.9614783464429655
+   ]
+  },
+  {
+   "seed": 6115,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 30200,
+      "path_m": 3.959579,
+      "closest_m": 0.062722,
+      "interventions": [
+       [
+        30200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.916025,
+      "closest_m": 0.400183,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 10.233124,
+      "closest_m": 0.504713,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 27100,
+      "path_m": 3.741486,
+      "closest_m": 0.061975,
+      "interventions": [
+       [
+        27100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 29650,
+      "path_m": 4.413035,
+      "closest_m": 0.04972,
+      "interventions": [
+       [
+        29650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.833872,
+      "closest_m": 0.598292,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.636884,
+      "closest_m": 1.237036,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.953983,
+      "closest_m": 0.980821,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.402801,
+      "closest_m": 1.050502,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.19331,
+      "closest_m": 1.046191,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     }
+    }
+   },
+   "start": [
+    1.8380484512564956,
+    8.290712918349705
+   ],
+   "target": [
+    1.115657153327007,
+    7.055632146836878
+   ],
+   "heading": -0.8752319990223829,
+   "decoy": [
+    3.7042947459885465,
+    7.443659671239622
+   ]
+  },
+  {
+   "seed": 6116,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 17650,
+      "path_m": 2.45048,
+      "closest_m": 0.051633,
+      "interventions": [
+       [
+        17650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.183708,
+      "closest_m": 0.27214,
+      "interventions": [
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 3550,
+      "path_m": 0.659745,
+      "closest_m": 1.222169,
+      "interventions": [
+       [
+        3550,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 25600,
+      "path_m": 3.518638,
+      "closest_m": 0.057273,
+      "interventions": [
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        25600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 5600,
+      "path_m": 0.691161,
+      "closest_m": 1.297759,
+      "interventions": [
+       [
+        5600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.176498,
+      "closest_m": 0.665127,
+      "interventions": [
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.812037,
+      "closest_m": 0.182427,
+      "interventions": [
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 3600,
+      "path_m": 0.534079,
+      "closest_m": 1.361413,
+      "interventions": [
+       [
+        3600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.604719,
+      "closest_m": 1.165744,
+      "interventions": [
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.118692,
+      "closest_m": 1.050401,
+      "interventions": [
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    }
+   },
+   "start": [
+    3.0144599428870897,
+    6.731695449696767
+   ],
+   "target": [
+    1.884072422235355,
+    5.840468555031089
+   ],
+   "heading": -1.4711929261937362,
+   "decoy": [
+    2.8352591020020927,
+    6.380391604924233
+   ]
+  },
+  {
+   "seed": 6117,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 29100,
+      "path_m": 4.148986,
+      "closest_m": 0.045066,
+      "interventions": [
+       [
+        29100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.561954,
+      "closest_m": 0.355446,
+      "interventions": [
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 9600,
+      "path_m": 1.892284,
+      "closest_m": 1.576353,
+      "interventions": [
+       [
+        9600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 30050,
+      "path_m": 4.303421,
+      "closest_m": 0.059514,
+      "interventions": [
+       [
+        30050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.95154,
+      "closest_m": 0.326288,
+      "interventions": [
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.494481,
+      "closest_m": 1.113707,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 17250,
+      "path_m": 2.13645,
+      "closest_m": 0.947469,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        17250,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 11150,
+      "path_m": 1.770202,
+      "closest_m": 1.576353,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        11150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.913977,
+      "closest_m": 1.499092,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.189884,
+      "closest_m": 1.347192,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     }
+    }
+   },
+   "start": [
+    1.5826031239444134,
+    8.806393465710718
+   ],
+   "target": [
+    0.06021112963608033,
+    8.320738616365738
+   ],
+   "heading": -1.4516351062898318,
+   "decoy": [
+    1.0905821479644409,
+    5.156246368333813
+   ]
+  },
+  {
+   "seed": 6118,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 25700,
+      "path_m": 2.914209,
+      "closest_m": 0.064051,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        25700,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.483399,
+      "closest_m": 0.288749,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 21200,
+      "path_m": 4.455378,
+      "closest_m": 0.06343,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        21200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 39200,
+      "path_m": 4.035059,
+      "closest_m": 0.065352,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        39200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 30150,
+      "path_m": 3.586719,
+      "closest_m": 0.06651,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        30150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.443609,
+      "closest_m": 0.738329,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        43000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 36750,
+      "path_m": 4.06308,
+      "closest_m": 0.074653,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        36750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 7.565736,
+      "closest_m": 0.618847,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        43000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 2.844156,
+      "closest_m": 0.982177,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        43000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.79912,
+      "closest_m": 0.854093,
+      "interventions": [
+       [
+        5000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        43000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    }
+   },
+   "start": [
+    1.5763696752781258,
+    6.171338625450969
+   ],
+   "target": [
+    2.57567877417522,
+    5.662917026344562
+   ],
+   "heading": 1.4424554149965818,
+   "decoy": [
+    0.12869630485598127,
+    6.274689085253647
+   ]
+  },
+  {
+   "seed": 6119,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.61418,
+      "closest_m": 0.126531,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.696748,
+      "closest_m": 0.15944,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 10.176287,
+      "closest_m": 0.146576,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 41200,
+      "path_m": 4.288444,
+      "closest_m": 0.066745,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        41200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 28700,
+      "path_m": 3.569529,
+      "closest_m": 0.050287,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        28700,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.658016,
+      "closest_m": 0.151019,
+      "interventions": [
+       [
+        3500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.949214,
+      "closest_m": 0.128576,
+      "interventions": [
+       [
+        3500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 26050,
+      "path_m": 5.041176,
+      "closest_m": 1.531015,
+      "interventions": [
+       [
+        3500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        26050,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.823153,
+      "closest_m": 1.417251,
+      "interventions": [
+       [
+        3500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.718572,
+      "closest_m": 1.494271,
+      "interventions": [
+       [
+        3500,
+        "signal_loss"
+       ],
+       [
+        20000,
+        "signal_loss"
+       ],
+       [
+        22500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     }
+    }
+   },
+   "start": [
+    0.7723530417744222,
+    5.537295322495905
+   ],
+   "target": [
+    1.2408625628576788,
+    6.994864147096781
+   ],
+   "heading": -2.842553256996112,
+   "decoy": [
+    4.159300787798421,
+    8.217675804959494
+   ]
+  },
+  {
+   "seed": 6120,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 17100,
+      "path_m": 2.099556,
+      "closest_m": 0.062385,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        17100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.374075,
+      "closest_m": 0.1719,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 13200,
+      "path_m": 2.741087,
+      "closest_m": 1.281663,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        13200,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 19200,
+      "path_m": 2.595285,
+      "closest_m": 0.056426,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        19200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 28200,
+      "path_m": 3.907507,
+      "closest_m": 0.069304,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        28200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.982741,
+      "closest_m": 1.063001,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 18
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.228273,
+      "closest_m": 0.240564,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 18
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 7.58173,
+      "closest_m": 0.740269,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 18
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.386701,
+      "closest_m": 1.07864,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 18
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 41750,
+      "path_m": 3.645063,
+      "closest_m": 1.005837,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ],
+       [
+        41750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 18
+     }
+    }
+   },
+   "start": [
+    3.5053233286399683,
+    8.850998758988982
+   ],
+   "target": [
+    2.044627895156114,
+    8.365402745748545
+   ],
+   "heading": -1.886148511874739,
+   "decoy": [
+    0.3428639514583922,
+    6.438780681995504
+   ]
+  },
+  {
+   "seed": 6121,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 24550,
+      "path_m": 2.894226,
+      "closest_m": 0.04067,
+      "interventions": [
+       [
+        24550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.229787,
+      "closest_m": 0.194225,
+      "interventions": [
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.229036,
+      "closest_m": 0.08966,
+      "interventions": [
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 19750,
+      "path_m": 2.768711,
+      "closest_m": 0.052204,
+      "interventions": [
+       [
+        19750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 17250,
+      "path_m": 2.614893,
+      "closest_m": 0.054886,
+      "interventions": [
+       [
+        17250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "obstacle",
+      "end_ms": 34100,
+      "path_m": 3.25908,
+      "closest_m": 1.359709,
+      "interventions": [
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        34100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 5
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 8700,
+      "path_m": 1.199775,
+      "closest_m": 1.359709,
+      "interventions": [
+       [
+        8700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.921401,
+      "closest_m": 0.225152,
+      "interventions": [
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        38000,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.780213,
+      "closest_m": 1.257574,
+      "interventions": [
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        38000,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.082925,
+      "closest_m": 0.904115,
+      "interventions": [
+       [
+        19000,
+        "signal_loss"
+       ],
+       [
+        38000,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    }
+   },
+   "start": [
+    2.2334456634504436,
+    8.94090985781103
+   ],
+   "target": [
+    2.8576878026844144,
+    7.610117338024969
+   ],
+   "heading": -2.8919753685007663,
+   "decoy": [
+    2.3423222262412233,
+    5.730617519369169
+   ]
+  },
+  {
+   "seed": 6122,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 36650,
+      "path_m": 3.738872,
+      "closest_m": 0.063382,
+      "interventions": [
+       [
+        36650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.295851,
+      "closest_m": 0.991915,
+      "interventions": [
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.480498,
+      "closest_m": 0.096952,
+      "interventions": [
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 38050,
+      "path_m": 5.51054,
+      "closest_m": 0.062738,
+      "interventions": [
+       [
+        38050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.073444,
+      "closest_m": 0.089742,
+      "interventions": [
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.993853,
+      "closest_m": 0.887642,
+      "interventions": [
+       [
+        17500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.443984,
+      "closest_m": 1.34209,
+      "interventions": [
+       [
+        17500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 10050,
+      "path_m": 1.955353,
+      "closest_m": 1.440463,
+      "interventions": [
+       [
+        10050,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.577111,
+      "closest_m": 1.325324,
+      "interventions": [
+       [
+        17500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.088465,
+      "closest_m": 1.306698,
+      "interventions": [
+       [
+        17500,
+        "signal_loss"
+       ],
+       [
+        36500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     }
+    }
+   },
+   "start": [
+    -0.36325196379871905,
+    5.819435941379631
+   ],
+   "target": [
+    0.2430491559398349,
+    4.286730223381475
+   ],
+   "heading": -0.46695689971063636,
+   "decoy": [
+    0.9604193469687872,
+    9.27316715537653
+   ]
+  },
+  {
+   "seed": 6123,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 28100,
+      "path_m": 3.023815,
+      "closest_m": 0.055618,
+      "interventions": [
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        28100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.595013,
+      "closest_m": 0.073194,
+      "interventions": [
+       [
+        27500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.782931,
+      "closest_m": 0.307707,
+      "interventions": [
+       [
+        27500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 24650,
+      "path_m": 2.905234,
+      "closest_m": 0.061917,
+      "interventions": [
+       [
+        24650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 23650,
+      "path_m": 2.905234,
+      "closest_m": 0.044197,
+      "interventions": [
+       [
+        23650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.41477,
+      "closest_m": 1.183909,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        34500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 25600,
+      "path_m": 3.320268,
+      "closest_m": 0.923634,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        25600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.448895,
+      "closest_m": 0.964027,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        34500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.212359,
+      "closest_m": 1.164007,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        34500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.67186,
+      "closest_m": 1.237821,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        27500,
+        "signal_loss"
+       ],
+       [
+        34500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     }
+    }
+   },
+   "start": [
+    1.5085287651419883,
+    7.859565762446275
+   ],
+   "target": [
+    0.48315415442480814,
+    8.769704809353343
+   ],
+   "heading": -0.04903549797707729,
+   "decoy": [
+    3.616956978445846,
+    7.292980592440635
+   ]
+  },
+  {
+   "seed": 6124,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 13650,
+      "path_m": 1.923193,
+      "closest_m": 0.068697,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        13650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.036935,
+      "closest_m": 0.212116,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 4250,
+      "path_m": 0.610538,
+      "closest_m": 1.259738,
+      "interventions": [
+       [
+        4250,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.610538,
+      "closest_m": 1.259738,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.610538,
+      "closest_m": 1.259738,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.691981,
+      "closest_m": 0.583928,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 4100,
+      "path_m": 0.518957,
+      "closest_m": 1.259738,
+      "interventions": [
+       [
+        4100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 5200,
+      "path_m": 1.037914,
+      "closest_m": 1.259738,
+      "interventions": [
+       [
+        5200,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.610538,
+      "closest_m": 1.259738,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.610538,
+      "closest_m": 1.259738,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    }
+   },
+   "start": [
+    3.08725537425104,
+    6.693588041416957
+   ],
+   "target": [
+    2.4261749857988013,
+    7.765927845540052
+   ],
+   "heading": -1.7738702726287476,
+   "decoy": [
+    -0.11241947830083321,
+    5.24640393034288
+   ]
+  },
+  {
+   "seed": 6125,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 14650,
+      "path_m": 2.047592,
+      "closest_m": 0.058642,
+      "interventions": [
+       [
+        14650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.667305,
+      "closest_m": 0.122397,
+      "interventions": [
+       [
+        45000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 28150,
+      "path_m": 5.962105,
+      "closest_m": 0.079537,
+      "interventions": [
+       [
+        28150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 15100,
+      "path_m": 2.168038,
+      "closest_m": 0.069644,
+      "interventions": [
+       [
+        15100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 27550,
+      "path_m": 3.492951,
+      "closest_m": 0.063959,
+      "interventions": [
+       [
+        27550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.335474,
+      "closest_m": 0.563307,
+      "interventions": [
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ],
+       [
+        45000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.968421,
+      "closest_m": 0.121468,
+      "interventions": [
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ],
+       [
+        45000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.882935,
+      "closest_m": 0.35504,
+      "interventions": [
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ],
+       [
+        45000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.090968,
+      "closest_m": 0.846527,
+      "interventions": [
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ],
+       [
+        45000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.667305,
+      "closest_m": 0.318183,
+      "interventions": [
+       [
+        12500,
+        "signal_loss"
+       ],
+       [
+        31500,
+        "signal_loss"
+       ],
+       [
+        45000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 7
+     }
+    }
+   },
+   "start": [
+    3.5673787567383552,
+    7.846380832294811
+   ],
+   "target": [
+    3.923349295562338,
+    8.8639869596721
+   ],
+   "heading": -2.943750176311578,
+   "decoy": [
+    2.1608046015238145,
+    4.968679684149201
+   ]
+  },
+  {
+   "seed": 6126,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 27600,
+      "path_m": 3.113578,
+      "closest_m": 0.049359,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        27600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.98765,
+      "closest_m": 0.30198,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.346575,
+      "closest_m": 0.308972,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 25550,
+      "path_m": 2.950013,
+      "closest_m": 0.065285,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        25550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 18650,
+      "path_m": 2.424268,
+      "closest_m": 0.067109,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        18650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.953685,
+      "closest_m": 1.196348,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        10500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.965368,
+      "closest_m": 0.718062,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        10500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.324293,
+      "closest_m": 0.791493,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        10500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.3525,
+      "closest_m": 1.292997,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        10500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.79471,
+      "closest_m": 0.708693,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        10500,
+        "signal_loss"
+       ],
+       [
+        29500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     }
+    }
+   },
+   "start": [
+    1.9837609587870257,
+    6.2568251282131975
+   ],
+   "target": [
+    0.7662221715245974,
+    5.2858752601330234
+   ],
+   "heading": 1.8559941046139237,
+   "decoy": [
+    3.3927600085750935,
+    8.420462669824063
+   ]
+  },
+  {
+   "seed": 6127,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.215631,
+      "closest_m": 0.075591,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 11600,
+      "path_m": 1.995473,
+      "closest_m": 0.046817,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        11600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 3200,
+      "path_m": 0.56588,
+      "closest_m": 1.527931,
+      "interventions": [
+       [
+        3200,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.595664,
+      "closest_m": 1.527931,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.595664,
+      "closest_m": 1.527931,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.349655,
+      "closest_m": 1.342254,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        28000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 7600,
+      "path_m": 0.804146,
+      "closest_m": 1.527931,
+      "interventions": [
+       [
+        7600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 3150,
+      "path_m": 0.536097,
+      "closest_m": 1.527931,
+      "interventions": [
+       [
+        3150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.595664,
+      "closest_m": 1.527931,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 3750,
+      "path_m": 0.595664,
+      "closest_m": 1.527931,
+      "interventions": [
+       [
+        3750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    }
+   },
+   "start": [
+    -0.35925513414626176,
+    8.919949971697534
+   ],
+   "target": [
+    1.168663486891642,
+    8.913835361783809
+   ],
+   "heading": 2.286144449438103,
+   "decoy": [
+    1.5159173457042596,
+    8.951116389231686
+   ]
+  },
+  {
+   "seed": 6128,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 14550,
+      "path_m": 1.748347,
+      "closest_m": 0.056304,
+      "interventions": [
+       [
+        14550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.729135,
+      "closest_m": 0.140035,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.885042,
+      "closest_m": 0.144731,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 18100,
+      "path_m": 2.063623,
+      "closest_m": 0.048706,
+      "interventions": [
+       [
+        18100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 19650,
+      "path_m": 2.235591,
+      "closest_m": 0.047098,
+      "interventions": [
+       [
+        19650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.836329,
+      "closest_m": 0.79986,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.302363,
+      "closest_m": 0.144803,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.311813,
+      "closest_m": 0.247334,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.55287,
+      "closest_m": 0.717985,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.70191,
+      "closest_m": 0.702286,
+      "interventions": [
+       [
+        7500,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     }
+    }
+   },
+   "start": [
+    2.1711062987290655,
+    8.472921628819025
+   ],
+   "target": [
+    1.4547691044128996,
+    7.809627218725991
+   ],
+   "heading": -2.0148197765473745,
+   "decoy": [
+    0.3391181916672088,
+    9.164977463004524
+   ]
+  },
+  {
+   "seed": 6129,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 30750,
+      "path_m": 3.810776,
+      "closest_m": 0.066736,
+      "interventions": [
+       [
+        30750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.986422,
+      "closest_m": 0.340397,
+      "interventions": [
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.526939,
+      "closest_m": 0.220472,
+      "interventions": [
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 22200,
+      "path_m": 2.974946,
+      "closest_m": 0.060885,
+      "interventions": [
+       [
+        22200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 26650,
+      "path_m": 3.747263,
+      "closest_m": 0.051728,
+      "interventions": [
+       [
+        26650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.588809,
+      "closest_m": 0.439254,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.810776,
+      "closest_m": 1.566377,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.415463,
+      "closest_m": 0.67241,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.541481,
+      "closest_m": 1.695202,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.591021,
+      "closest_m": 1.603557,
+      "interventions": [
+       [
+        5500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     }
+    }
+   },
+   "start": [
+    2.540099821449041,
+    8.147784692724189
+   ],
+   "target": [
+    4.115294554918615,
+    7.521310114588356
+   ],
+   "heading": -3.0536825945821935,
+   "decoy": [
+    0.6551378302073696,
+    5.415550723513507
+   ]
+  },
+  {
+   "seed": 6130,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 38200,
+      "path_m": 4.634927,
+      "closest_m": 0.068073,
+      "interventions": [
+       [
+        38200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.664077,
+      "closest_m": 0.16048,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.328155,
+      "closest_m": 0.207932,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 9250,
+      "path_m": 1.603277,
+      "closest_m": 0.068119,
+      "interventions": [
+       [
+        9250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 29600,
+      "path_m": 3.264854,
+      "closest_m": 0.054461,
+      "interventions": [
+       [
+        29600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.871046,
+      "closest_m": 0.764844,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        23000,
+        "signal_loss"
+       ],
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 16250,
+      "path_m": 1.894781,
+      "closest_m": 0.069712,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        16250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.45364,
+      "closest_m": 0.777564,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        23000,
+        "signal_loss"
+       ],
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.5721,
+      "closest_m": 0.78442,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        23000,
+        "signal_loss"
+       ],
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.206553,
+      "closest_m": 0.826441,
+      "interventions": [
+       [
+        4000,
+        "signal_loss"
+       ],
+       [
+        23000,
+        "signal_loss"
+       ],
+       [
+        42000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     }
+    }
+   },
+   "start": [
+    1.1159542722930615,
+    7.434834261552119
+   ],
+   "target": [
+    0.10163925551988573,
+    6.6190567179431685
+   ],
+   "heading": -2.416717705069052,
+   "decoy": [
+    1.817245007106633,
+    4.990672794116793
+   ]
+  },
+  {
+   "seed": 6131,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 22050,
+      "path_m": 2.986933,
+      "closest_m": 0.065166,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        22050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 13100,
+      "path_m": 1.857471,
+      "closest_m": 0.041506,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        13100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 14200,
+      "path_m": 2.965961,
+      "closest_m": 0.604097,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        14200,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 38200,
+      "path_m": 5.512493,
+      "closest_m": 0.053739,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        38200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 35750,
+      "path_m": 4.643676,
+      "closest_m": 0.06181,
+      "interventions": [
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        35750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.067261,
+      "closest_m": 0.912788,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        40500,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 19750,
+      "path_m": 2.546532,
+      "closest_m": 0.06284,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        19750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.238781,
+      "closest_m": 0.503288,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        40500,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.680788,
+      "closest_m": 1.263439,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        40500,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.943269,
+      "closest_m": 0.942751,
+      "interventions": [
+       [
+        2500,
+        "signal_loss"
+       ],
+       [
+        7000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        40500,
+        "signal_loss"
+       ],
+       [
+        43500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     }
+    }
+   },
+   "start": [
+    1.4290304590826024,
+    5.180208293734439
+   ],
+   "target": [
+    2.5015743207832877,
+    5.917894713327163
+   ],
+   "heading": -2.9944569833179413,
+   "decoy": [
+    2.0953750803104434,
+    6.649257619784989
+   ]
+  },
+  {
+   "seed": 6132,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.914149,
+      "closest_m": 0.124864,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.055368,
+      "closest_m": 0.355995,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 10.426697,
+      "closest_m": 0.179583,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 10250,
+      "path_m": 1.579803,
+      "closest_m": 0.065887,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        10250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 18050,
+      "path_m": 2.218675,
+      "closest_m": 0.055703,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        18050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.693277,
+      "closest_m": 1.020835,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        19500,
+        "signal_loss"
+       ],
+       [
+        38500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.529309,
+      "closest_m": 0.090059,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        19500,
+        "signal_loss"
+       ],
+       [
+        38500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.372953,
+      "closest_m": 0.155734,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        19500,
+        "signal_loss"
+       ],
+       [
+        38500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.778256,
+      "closest_m": 0.910103,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        19500,
+        "signal_loss"
+       ],
+       [
+        38500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.447129,
+      "closest_m": 0.910103,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        19500,
+        "signal_loss"
+       ],
+       [
+        38500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     }
+    }
+   },
+   "start": [
+    2.6890363317319244,
+    7.800961824065746
+   ],
+   "target": [
+    1.4725134586402209,
+    7.6865914028874975
+   ],
+   "heading": 1.7925340150625217,
+   "decoy": [
+    3.4086131896011373,
+    8.247036982073286
+   ]
+  },
+  {
+   "seed": 6133,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 13050,
+      "path_m": 1.78272,
+      "closest_m": 0.061541,
+      "interventions": [
+       [
+        13050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.252656,
+      "closest_m": 0.370642,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.550284,
+      "closest_m": 0.210963,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.292534,
+      "closest_m": 0.092907,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 10650,
+      "path_m": 1.528045,
+      "closest_m": 0.066927,
+      "interventions": [
+       [
+        10650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.003712,
+      "closest_m": 0.726943,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.093485,
+      "closest_m": 0.735157,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.231941,
+      "closest_m": 0.091493,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.840487,
+      "closest_m": 0.827878,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.917526,
+      "closest_m": 0.749938,
+      "interventions": [
+       [
+        18000,
+        "signal_loss"
+       ],
+       [
+        24000,
+        "signal_loss"
+       ],
+       [
+        33000,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     }
+    }
+   },
+   "start": [
+    1.9760768849555974,
+    8.383088129029057
+   ],
+   "target": [
+    1.7897925517727262,
+    7.045976554142536
+   ],
+   "heading": -2.415350163344995,
+   "decoy": [
+    1.7321178077005464,
+    6.4460492235447955
+   ]
+  },
+  {
+   "seed": 6134,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "obstacle",
+      "end_ms": 12550,
+      "path_m": 1.599353,
+      "closest_m": 1.467288,
+      "interventions": [
+       [
+        12550,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.568773,
+      "closest_m": 0.938845,
+      "interventions": [
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        36000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.853564,
+      "closest_m": 0.27404,
+      "interventions": [
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        36000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.23486,
+      "closest_m": 0.090597,
+      "interventions": [
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        36000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 29200,
+      "path_m": 3.541426,
+      "closest_m": 0.06672,
+      "interventions": [
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        29200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.093203,
+      "closest_m": 1.403381,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.569985,
+      "closest_m": 1.664069,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.282366,
+      "closest_m": 1.066489,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.076638,
+      "closest_m": 0.336234,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 31700,
+      "path_m": 3.541426,
+      "closest_m": 0.54086,
+      "interventions": [
+       [
+        16500,
+        "signal_loss"
+       ],
+       [
+        24500,
+        "signal_loss"
+       ],
+       [
+        31700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 5
+     }
+    }
+   },
+   "start": [
+    2.809403770782615,
+    8.596439108731033
+   ],
+   "target": [
+    1.0595085185956192,
+    8.915673624624313
+   ],
+   "heading": -2.708319280010075,
+   "decoy": [
+    2.455319543325839,
+    5.3317856014019895
+   ]
+  },
+  {
+   "seed": 6135,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.091752,
+      "closest_m": 0.17488,
+      "interventions": [
+       [
+        35000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.161972,
+      "closest_m": 1.274428,
+      "interventions": [
+       [
+        35000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.22898,
+      "closest_m": 0.170999,
+      "interventions": [
+       [
+        35000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 26650,
+      "path_m": 3.714742,
+      "closest_m": 0.069257,
+      "interventions": [
+       [
+        26650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 23600,
+      "path_m": 3.34746,
+      "closest_m": 0.051172,
+      "interventions": [
+       [
+        23600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.214046,
+      "closest_m": 1.515632,
+      "interventions": [
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.256935,
+      "closest_m": 0.105109,
+      "interventions": [
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.759709,
+      "closest_m": 0.125089,
+      "interventions": [
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.107678,
+      "closest_m": 1.345187,
+      "interventions": [
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.161972,
+      "closest_m": 0.425225,
+      "interventions": [
+       [
+        14500,
+        "signal_loss"
+       ],
+       [
+        33500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 11
+     }
+    }
+   },
+   "start": [
+    0.6547655837817155,
+    6.053814333192614
+   ],
+   "target": [
+    1.7440093875503806,
+    7.29077835587835
+   ],
+   "heading": -2.5330319306219353,
+   "decoy": [
+    0.03703614022343649,
+    5.392522057167693
+   ]
+  },
+  {
+   "seed": 6136,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 25100,
+      "path_m": 2.887638,
+      "closest_m": 0.045975,
+      "interventions": [
+       [
+        25100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.021979,
+      "closest_m": 0.363287,
+      "interventions": [
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.416211,
+      "closest_m": 0.250354,
+      "interventions": [
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 9250,
+      "path_m": 1.412432,
+      "closest_m": 0.058949,
+      "interventions": [
+       [
+        9250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 21150,
+      "path_m": 2.412433,
+      "closest_m": 0.061586,
+      "interventions": [
+       [
+        21150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.156945,
+      "closest_m": 0.486211,
+      "interventions": [
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.021979,
+      "closest_m": 0.369423,
+      "interventions": [
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.631527,
+      "closest_m": 0.08288,
+      "interventions": [
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.819215,
+      "closest_m": 0.410151,
+      "interventions": [
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        32000,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 20100,
+      "path_m": 2.259891,
+      "closest_m": 0.069607,
+      "interventions": [
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        20100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 3
+     }
+    }
+   },
+   "start": [
+    0.1401576765736936,
+    7.675080518064933
+   ],
+   "target": [
+    1.050047810311754,
+    7.233267988772434
+   ],
+   "heading": -0.8141296749094096,
+   "decoy": [
+    1.5130739941828633,
+    4.691913096033683
+   ]
+  },
+  {
+   "seed": 6137,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 35100,
+      "path_m": 4.127807,
+      "closest_m": 0.048815,
+      "interventions": [
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        35100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.279683,
+      "closest_m": 0.091596,
+      "interventions": [
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 9750,
+      "path_m": 2.262721,
+      "closest_m": 0.068526,
+      "interventions": [
+       [
+        9750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 22550,
+      "path_m": 2.896283,
+      "closest_m": 0.062576,
+      "interventions": [
+       [
+        22550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 26550,
+      "path_m": 3.348828,
+      "closest_m": 0.066763,
+      "interventions": [
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        26550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.792746,
+      "closest_m": 1.511023,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.430531,
+      "closest_m": 1.276388,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.447493,
+      "closest_m": 0.789543,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.671643,
+      "closest_m": 1.437351,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.813261,
+      "closest_m": 0.574611,
+      "interventions": [
+       [
+        11500,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        40000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     }
+    }
+   },
+   "start": [
+    1.0979005175543335,
+    4.345925106257077
+   ],
+   "target": [
+    2.4858794151148995,
+    5.16136333246415
+   ],
+   "heading": -1.2839706056942333,
+   "decoy": [
+    0.03542627754487193,
+    4.499335498796353
+   ]
+  },
+  {
+   "seed": 6138,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 24150,
+      "path_m": 2.900526,
+      "closest_m": 0.051974,
+      "interventions": [
+       [
+        24150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.735553,
+      "closest_m": 0.420106,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.767078,
+      "closest_m": 0.311398,
+      "interventions": [],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 16100,
+      "path_m": 2.278985,
+      "closest_m": 0.06221,
+      "interventions": [
+       [
+        16100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 14600,
+      "path_m": 1.835027,
+      "closest_m": 0.062989,
+      "interventions": [
+       [
+        14600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.529556,
+      "closest_m": 0.845512,
+      "interventions": [
+       [
+        9500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.143609,
+      "closest_m": 0.845512,
+      "interventions": [
+       [
+        9500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.58319,
+      "closest_m": 0.199155,
+      "interventions": [
+       [
+        9500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.696099,
+      "closest_m": 0.72587,
+      "interventions": [
+       [
+        9500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.735553,
+      "closest_m": 0.383375,
+      "interventions": [
+       [
+        9500,
+        "signal_loss"
+       ],
+       [
+        28500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     }
+    }
+   },
+   "start": [
+    3.5859885226074857,
+    7.104465711813143
+   ],
+   "target": [
+    3.423662631136101,
+    8.063810740286394
+   ],
+   "heading": 2.231266536237621,
+   "decoy": [
+    3.650857807280528,
+    7.709969013869658
+   ]
+  },
+  {
+   "seed": 6139,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 25200,
+      "path_m": 2.549782,
+      "closest_m": 0.065533,
+      "interventions": [
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        25200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.013617,
+      "closest_m": 0.193879,
+      "interventions": [
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 2600,
+      "path_m": 0.343791,
+      "closest_m": 1.28983,
+      "interventions": [
+       [
+        2600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 3150,
+      "path_m": 0.37244,
+      "closest_m": 1.28983,
+      "interventions": [
+       [
+        3150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 3150,
+      "path_m": 0.37244,
+      "closest_m": 1.28983,
+      "interventions": [
+       [
+        3150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "obstacle",
+      "end_ms": 35700,
+      "path_m": 3.481456,
+      "closest_m": 1.020659,
+      "interventions": [
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ],
+       [
+        35700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.867648,
+      "closest_m": 0.436085,
+      "interventions": [
+       [
+        8000,
+        "signal_loss"
+       ],
+       [
+        21000,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        30500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 9
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 2600,
+      "path_m": 0.343791,
+      "closest_m": 1.28983,
+      "interventions": [
+       [
+        2600,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 3150,
+      "path_m": 0.37244,
+      "closest_m": 1.28983,
+      "interventions": [
+       [
+        3150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 3150,
+      "path_m": 0.37244,
+      "closest_m": 1.28983,
+      "interventions": [
+       [
+        3150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    }
+   },
+   "start": [
+    4.009099591662627,
+    6.398967760513199
+   ],
+   "target": [
+    4.145068907599086,
+    7.68161054982415
+   ],
+   "heading": -3.1146729082931324,
+   "decoy": [
+    2.6333934707371585,
+    4.956413385019779
+   ]
+  },
+  {
+   "seed": 6140,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 13250,
+      "path_m": 1.833054,
+      "closest_m": 0.059275,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        13250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.217153,
+      "closest_m": 0.366273,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 14050,
+      "path_m": 2.707279,
+      "closest_m": 0.064742,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        14050,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 21100,
+      "path_m": 2.73548,
+      "closest_m": 0.056247,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        21100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 39200,
+      "path_m": 4.128037,
+      "closest_m": 0.051107,
+      "interventions": [
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        39200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.987034,
+      "closest_m": 0.84461,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.08912,
+      "closest_m": 0.515788,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 7.896232,
+      "closest_m": 0.627778,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.419068,
+      "closest_m": 1.08185,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.076149,
+      "closest_m": 0.305095,
+      "interventions": [
+       [
+        6500,
+        "signal_loss"
+       ],
+       [
+        9000,
+        "signal_loss"
+       ],
+       [
+        25500,
+        "signal_loss"
+       ],
+       [
+        41500,
+        "signal_loss"
+       ],
+       [
+        44500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    }
+   },
+   "start": [
+    2.111106763718662,
+    6.8996842270967065
+   ],
+   "target": [
+    0.8819262016170601,
+    7.5248305837727285
+   ],
+   "heading": -2.0061079644282085,
+   "decoy": [
+    4.32710156478408,
+    7.847874524956422
+   ]
+  },
+  {
+   "seed": 6141,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 28250,
+      "path_m": 3.098658,
+      "closest_m": 0.063706,
+      "interventions": [
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        28250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.915621,
+      "closest_m": 0.336086,
+      "interventions": [
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.732583,
+      "closest_m": 0.145779,
+      "interventions": [
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 18100,
+      "path_m": 2.063143,
+      "closest_m": 0.067144,
+      "interventions": [
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        18100,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 33550,
+      "path_m": 3.408524,
+      "closest_m": 0.06428,
+      "interventions": [
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        33550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 4
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.352207,
+      "closest_m": 1.294602,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        23500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        42500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 16
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 39700,
+      "path_m": 4.619818,
+      "closest_m": 0.540082,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        23500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        39700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 12
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 7.605798,
+      "closest_m": 0.110314,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        23500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        42500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 16
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.005135,
+      "closest_m": 1.113045,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        23500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        42500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 16
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.347678,
+      "closest_m": 1.010636,
+      "interventions": [
+       [
+        4500,
+        "signal_loss"
+       ],
+       [
+        14000,
+        "signal_loss"
+       ],
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        23500,
+        "signal_loss"
+       ],
+       [
+        27000,
+        "signal_loss"
+       ],
+       [
+        42500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 16
+     }
+    }
+   },
+   "start": [
+    2.0622755644909354,
+    7.407630830883353
+   ],
+   "target": [
+    1.881699048025385,
+    8.874293555487021
+   ],
+   "heading": 1.284750761118909,
+   "decoy": [
+    4.0649873702660635,
+    7.174921191734053
+   ]
+  },
+  {
+   "seed": 6142,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 10650,
+      "path_m": 1.297571,
+      "closest_m": 0.04055,
+      "interventions": [
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        10650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 6150,
+      "path_m": 1.146691,
+      "closest_m": 0.06223,
+      "interventions": [
+       [
+        6150,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 6100,
+      "path_m": 1.418275,
+      "closest_m": 0.840478,
+      "interventions": [
+       [
+        6100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 17250,
+      "path_m": 2.112325,
+      "closest_m": 0.056389,
+      "interventions": [
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        17250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 14600,
+      "path_m": 1.720036,
+      "closest_m": 0.069039,
+      "interventions": [
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        14600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.46968,
+      "closest_m": 0.871907,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        22000,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.07377,
+      "closest_m": 0.871907,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        22000,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 19250,
+      "path_m": 3.470248,
+      "closest_m": 0.050181,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        19250,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 5
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.76537,
+      "closest_m": 0.259419,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        22000,
+        "signal_loss"
+       ],
+       [
+        26500,
+        "signal_loss"
+       ],
+       [
+        41000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 23600,
+      "path_m": 2.16121,
+      "closest_m": 0.054871,
+      "interventions": [
+       [
+        3000,
+        "signal_loss"
+       ],
+       [
+        8500,
+        "signal_loss"
+       ],
+       [
+        13000,
+        "signal_loss"
+       ],
+       [
+        22000,
+        "signal_loss"
+       ],
+       [
+        23600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 8
+     }
+    }
+   },
+   "start": [
+    2.7408486965937913,
+    7.556431554121822
+   ],
+   "target": [
+    3.735138093031999,
+    7.133023030306761
+   ],
+   "heading": -1.3744471884246758,
+   "decoy": [
+    -0.23175599260016577,
+    8.903166154404802
+   ]
+  },
+  {
+   "seed": 6143,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 22750,
+      "path_m": 2.683599,
+      "closest_m": 0.067914,
+      "interventions": [
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        22750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "gradient": {
+      "outcome": "obstacle",
+      "end_ms": 30200,
+      "path_m": 4.587348,
+      "closest_m": 0.280712,
+      "interventions": [
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        30200,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 43650,
+      "path_m": 9.652545,
+      "closest_m": 0.052472,
+      "interventions": [
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        43650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 19550,
+      "path_m": 2.739666,
+      "closest_m": 0.412332,
+      "interventions": [
+       [
+        19550,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "scout_2": {
+      "outcome": "obstacle",
+      "end_ms": 29750,
+      "path_m": 3.504224,
+      "closest_m": 0.928137,
+      "interventions": [
+       [
+        21500,
+        "signal_loss"
+       ],
+       [
+        29750,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 2
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.777213,
+      "closest_m": 0.395451,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.415619,
+      "closest_m": 1.138754,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 6100,
+      "path_m": 0.860128,
+      "closest_m": 1.664122,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        6100,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.972516,
+      "closest_m": 1.400576,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.838081,
+      "closest_m": 1.314884,
+      "interventions": [
+       [
+        1500,
+        "signal_loss"
+       ],
+       [
+        20500,
+        "signal_loss"
+       ],
+       [
+        39500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 10
+     }
+    }
+   },
+   "start": [
+    4.185327715051765,
+    7.956585625740786
+   ],
+   "target": [
+    3.1778493254574194,
+    6.615686039911674
+   ],
+   "heading": -0.7696167530242852,
+   "decoy": [
+    1.602475943498112,
+    8.889467072855428
+   ]
+  },
+  {
+   "seed": 6144,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.752328,
+      "closest_m": 0.076775,
+      "interventions": [
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 6.231688,
+      "closest_m": 0.150154,
+      "interventions": [
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.747,
+      "closest_m": 0.295738,
+      "interventions": [
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.592541,
+      "closest_m": 0.372274,
+      "interventions": [
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 3
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 27550,
+      "path_m": 3.707056,
+      "closest_m": 0.048312,
+      "interventions": [
+       [
+        27550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.272967,
+      "closest_m": 0.219169,
+      "interventions": [
+       [
+        18500,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        37500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.592541,
+      "closest_m": 0.101444,
+      "interventions": [
+       [
+        18500,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        37500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 8.788278,
+      "closest_m": 0.247133,
+      "interventions": [
+       [
+        18500,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        37500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.629719,
+      "closest_m": 1.230351,
+      "interventions": [
+       [
+        18500,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        37500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.445644,
+      "closest_m": 1.230351,
+      "interventions": [
+       [
+        18500,
+        "signal_loss"
+       ],
+       [
+        30000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        37500,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 13
+     }
+    }
+   },
+   "start": [
+    0.8856561832327408,
+    5.935452299103733
+   ],
+   "target": [
+    1.4056248677211796,
+    4.616818087113901
+   ],
+   "heading": -0.34461789243504626,
+   "decoy": [
+    0.23484979850862442,
+    5.006488524754182
+   ]
+  },
+  {
+   "seed": 6145,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "arrival",
+      "end_ms": 15550,
+      "path_m": 1.801083,
+      "closest_m": 0.049229,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        15550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "gradient": {
+      "outcome": "arrival",
+      "end_ms": 9750,
+      "path_m": 1.483105,
+      "closest_m": 0.064215,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        9750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 15650,
+      "path_m": 3.203507,
+      "closest_m": 0.330257,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        15650,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 15750,
+      "path_m": 2.224657,
+      "closest_m": 0.059322,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        15750,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 17600,
+      "path_m": 2.432292,
+      "closest_m": 0.061935,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        17600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.560844,
+      "closest_m": 0.815403,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        36000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.449315,
+      "closest_m": 0.867544,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        36000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 8050,
+      "path_m": 1.364456,
+      "closest_m": 0.993584,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        8050,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "correlated_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.511605,
+      "closest_m": 0.943641,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        36000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.236341,
+      "closest_m": 0.673524,
+      "interventions": [
+       [
+        6000,
+        "signal_loss"
+       ],
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        25000,
+        "signal_loss"
+       ],
+       [
+        36000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     }
+    }
+   },
+   "start": [
+    -0.17064507864069234,
+    8.885644563169553
+   ],
+   "target": [
+    -0.44820701104406413,
+    7.783660382516633
+   ],
+   "heading": -0.8676047650060794,
+   "decoy": [
+    1.2111416905209416,
+    4.962324303915836
+   ]
+  },
+  {
+   "seed": 6146,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.640717,
+      "closest_m": 0.119221,
+      "interventions": [
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.183362,
+      "closest_m": 0.071165,
+      "interventions": [
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 2
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 9150,
+      "path_m": 1.768441,
+      "closest_m": 1.182937,
+      "interventions": [
+       [
+        9150,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 20650,
+      "path_m": 2.5307,
+      "closest_m": 0.065846,
+      "interventions": [
+       [
+        17000,
+        "signal_loss"
+       ],
+       [
+        20650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 16550,
+      "path_m": 2.317268,
+      "closest_m": 0.063976,
+      "interventions": [
+       [
+        16550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.894313,
+      "closest_m": 0.910218,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        34500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.726006,
+      "closest_m": 0.341252,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        34500,
+        "signal_loss"
+       ],
+       [
+        44000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 8
+     },
+     "probe": {
+      "outcome": "obstacle",
+      "end_ms": 6700,
+      "path_m": 1.189124,
+      "closest_m": 1.182937,
+      "interventions": [
+       [
+        6700,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 0
+     },
+     "correlated_2": {
+      "outcome": "obstacle",
+      "end_ms": 20050,
+      "path_m": 2.317268,
+      "closest_m": 0.816758,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        20050,
+        "obstacle"
+       ]
+      ],
+      "missing_windows": 4
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 40600,
+      "path_m": 4.279627,
+      "closest_m": 0.066747,
+      "interventions": [
+       [
+        15500,
+        "signal_loss"
+       ],
+       [
+        34500,
+        "signal_loss"
+       ],
+       [
+        40600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 7
+     }
+    }
+   },
+   "start": [
+    -0.2672633286239985,
+    7.959858761383634
+   ],
+   "target": [
+    0.3996366878805757,
+    6.982830570262431
+   ],
+   "heading": 0.5977597967201884,
+   "decoy": [
+    -0.4538236113050095,
+    7.069862716890697
+   ]
+  },
+  {
+   "seed": 6147,
+   "conditions": {
+    "mild": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 5.503003,
+      "closest_m": 0.080797,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.780125,
+      "closest_m": 0.366279,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "probe": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 9.56025,
+      "closest_m": 0.274049,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 6
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 24550,
+      "path_m": 2.440639,
+      "closest_m": 0.056028,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        24550,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 1
+     },
+     "scout_2": {
+      "outcome": "arrival",
+      "end_ms": 8600,
+      "path_m": 1.29526,
+      "closest_m": 0.052906,
+      "interventions": [
+       [
+        8600,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 0
+     }
+    },
+    "stress": {
+     "fit": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.285459,
+      "closest_m": 0.883546,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "gradient": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 4.47173,
+      "closest_m": 0.835286,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     },
+     "probe": {
+      "outcome": "arrival",
+      "end_ms": 22200,
+      "path_m": 4.595088,
+      "closest_m": 0.066317,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        22200,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 5
+     },
+     "correlated_2": {
+      "outcome": "arrival",
+      "end_ms": 26650,
+      "path_m": 2.261153,
+      "closest_m": 0.065701,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        26650,
+        "stop_override"
+       ]
+      ],
+      "missing_windows": 5
+     },
+     "scout_2": {
+      "outcome": "timeout",
+      "end_ms": 45000,
+      "path_m": 3.009937,
+      "closest_m": 0.409635,
+      "interventions": [
+       [
+        10000,
+        "signal_loss"
+       ],
+       [
+        13500,
+        "signal_loss"
+       ],
+       [
+        29000,
+        "signal_loss"
+       ],
+       [
+        32500,
+        "signal_loss"
+       ],
+       [
+        35500,
+        "signal_loss"
+       ],
+       [
+        37000,
+        "signal_loss"
+       ]
+      ],
+      "missing_windows": 14
+     }
+    }
+   },
+   "start": [
+    3.2791302745870636,
+    7.957236453762263
+   ],
+   "target": [
+    2.1971214301988296,
+    7.752415703513291
+   ],
+   "heading": 2.596850000889222,
+   "decoy": [
+    1.3729443948284918,
+    4.469380694495744
+   ]
+  }
+ ],
+ "metrics": {
+  "mild": {
+   "fit": {
+    "arrivals": 38,
+    "n": 48,
+    "outcomes": {
+     "arrival": 38,
+     "obstacle": 2,
+     "timeout": 8
+    },
+    "mean_closest_m": 0.13020135416666667,
+    "median_path_m": 2.950571,
+    "mean_capped_seconds": 28.207291666666666
+   },
+   "gradient": {
+    "arrivals": 6,
+    "n": 48,
+    "outcomes": {
+     "timeout": 37,
+     "obstacle": 5,
+     "arrival": 6
+    },
+    "mean_closest_m": 0.32613772916666667,
+    "median_path_m": 4.9134,
+    "mean_capped_seconds": 40.78958333333333
+   },
+   "probe": {
+    "arrivals": 7,
+    "n": 48,
+    "outcomes": {
+     "timeout": 26,
+     "obstacle": 15,
+     "arrival": 7
+    },
+    "mean_closest_m": 0.48246052083333335,
+    "median_path_m": 8.8167765,
+    "mean_capped_seconds": 41.583333333333336
+   },
+   "correlated_2": {
+    "arrivals": 39,
+    "n": 48,
+    "outcomes": {
+     "arrival": 39,
+     "obstacle": 6,
+     "timeout": 3
+    },
+    "mean_closest_m": 0.21501629166666666,
+    "median_path_m": 2.7835530000000004,
+    "mean_capped_seconds": 28.20625
+   },
+   "scout_2": {
+    "arrivals": 39,
+    "n": 48,
+    "outcomes": {
+     "arrival": 39,
+     "obstacle": 7,
+     "timeout": 2
+    },
+    "mean_closest_m": 0.223426,
+    "median_path_m": 3.020969,
+    "mean_capped_seconds": 27.435416666666665
+   }
+  },
+  "stress": {
+   "fit": {
+    "arrivals": 1,
+    "n": 48,
+    "outcomes": {
+     "timeout": 43,
+     "obstacle": 4,
+     "arrival": 1
+    },
+    "mean_closest_m": 0.9281041875,
+    "median_path_m": 4.5452,
+    "mean_capped_seconds": 44.782291666666666
+   },
+   "gradient": {
+    "arrivals": 3,
+    "n": 48,
+    "outcomes": {
+     "obstacle": 10,
+     "timeout": 35,
+     "arrival": 3
+    },
+    "mean_closest_m": 0.6946320625,
+    "median_path_m": 4.445312,
+    "mean_capped_seconds": 43.7625
+   },
+   "probe": {
+    "arrivals": 6,
+    "n": 48,
+    "outcomes": {
+     "timeout": 28,
+     "obstacle": 14,
+     "arrival": 6
+    },
+    "mean_closest_m": 0.7117906041666666,
+    "median_path_m": 7.751015000000001,
+    "mean_capped_seconds": 42.33958333333333
+   },
+   "correlated_2": {
+    "arrivals": 2,
+    "n": 48,
+    "outcomes": {
+     "timeout": 41,
+     "arrival": 2,
+     "obstacle": 5
+    },
+    "mean_closest_m": 1.06468875,
+    "median_path_m": 3.5746054999999997,
+    "mean_capped_seconds": 44.34791666666667
+   },
+   "scout_2": {
+    "arrivals": 4,
+    "n": 48,
+    "outcomes": {
+     "timeout": 38,
+     "arrival": 4,
+     "obstacle": 6
+    },
+    "mean_closest_m": 0.9010649791666667,
+    "median_path_m": 3.710241,
+    "mean_capped_seconds": 43.634375
+   }
+  }
+ },
+ "contrasts": {
+  "mild": [
+   {
+    "contrast": [
+     "correlated_2",
+     "fit"
+    ],
+    "wins": 6,
+    "losses": 5,
+    "ties": 37,
+    "arrival_rate_difference": 0.020833333333333332,
+    "paired_bootstrap_95pct": [
+     -0.10416666666666667,
+     0.16666666666666666
+    ],
+    "exact_sign_p_two_sided": 1.0
+   },
+   {
+    "contrast": [
+     "correlated_2",
+     "gradient"
+    ],
+    "wins": 34,
+    "losses": 1,
+    "ties": 13,
+    "arrival_rate_difference": 0.6875,
+    "paired_bootstrap_95pct": [
+     0.5416666666666666,
+     0.8333333333333334
+    ],
+    "exact_sign_p_two_sided": 2.0954757928848267e-09
+   },
+   {
+    "contrast": [
+     "correlated_2",
+     "probe"
+    ],
+    "wins": 33,
+    "losses": 1,
+    "ties": 14,
+    "arrival_rate_difference": 0.6666666666666666,
+    "paired_bootstrap_95pct": [
+     0.5208333333333334,
+     0.8125
+    ],
+    "exact_sign_p_two_sided": 4.0745362639427185e-09
+   },
+   {
+    "contrast": [
+     "scout_2",
+     "fit"
+    ],
+    "wins": 9,
+    "losses": 8,
+    "ties": 31,
+    "arrival_rate_difference": 0.020833333333333332,
+    "paired_bootstrap_95pct": [
+     -0.14583333333333334,
+     0.1875
+    ],
+    "exact_sign_p_two_sided": 1.0
+   },
+   {
+    "contrast": [
+     "scout_2",
+     "gradient"
+    ],
+    "wins": 34,
+    "losses": 1,
+    "ties": 13,
+    "arrival_rate_difference": 0.6875,
+    "paired_bootstrap_95pct": [
+     0.5416666666666666,
+     0.8333333333333334
+    ],
+    "exact_sign_p_two_sided": 2.0954757928848267e-09
+   },
+   {
+    "contrast": [
+     "scout_2",
+     "probe"
+    ],
+    "wins": 33,
+    "losses": 1,
+    "ties": 14,
+    "arrival_rate_difference": 0.6666666666666666,
+    "paired_bootstrap_95pct": [
+     0.5208333333333334,
+     0.8125
+    ],
+    "exact_sign_p_two_sided": 4.0745362639427185e-09
+   }
+  ],
+  "stress": [
+   {
+    "contrast": [
+     "correlated_2",
+     "fit"
+    ],
+    "wins": 2,
+    "losses": 1,
+    "ties": 45,
+    "arrival_rate_difference": 0.020833333333333332,
+    "paired_bootstrap_95pct": [
+     -0.041666666666666664,
+     0.08333333333333333
+    ],
+    "exact_sign_p_two_sided": 1.0
+   },
+   {
+    "contrast": [
+     "correlated_2",
+     "gradient"
+    ],
+    "wins": 2,
+    "losses": 3,
+    "ties": 43,
+    "arrival_rate_difference": -0.020833333333333332,
+    "paired_bootstrap_95pct": [
+     -0.10416666666666667,
+     0.0625
+    ],
+    "exact_sign_p_two_sided": 1.0
+   },
+   {
+    "contrast": [
+     "correlated_2",
+     "probe"
+    ],
+    "wins": 1,
+    "losses": 5,
+    "ties": 42,
+    "arrival_rate_difference": -0.08333333333333333,
+    "paired_bootstrap_95pct": [
+     -0.1875,
+     0.0
+    ],
+    "exact_sign_p_two_sided": 0.21875
+   },
+   {
+    "contrast": [
+     "scout_2",
+     "fit"
+    ],
+    "wins": 4,
+    "losses": 1,
+    "ties": 43,
+    "arrival_rate_difference": 0.0625,
+    "paired_bootstrap_95pct": [
+     -0.020833333333333332,
+     0.14583333333333334
+    ],
+    "exact_sign_p_two_sided": 0.375
+   },
+   {
+    "contrast": [
+     "scout_2",
+     "gradient"
+    ],
+    "wins": 4,
+    "losses": 3,
+    "ties": 41,
+    "arrival_rate_difference": 0.020833333333333332,
+    "paired_bootstrap_95pct": [
+     -0.08333333333333333,
+     0.125
+    ],
+    "exact_sign_p_two_sided": 1.0
+   },
+   {
+    "contrast": [
+     "scout_2",
+     "probe"
+    ],
+    "wins": 2,
+    "losses": 4,
+    "ties": 42,
+    "arrival_rate_difference": -0.041666666666666664,
+    "paired_bootstrap_95pct": [
+     -0.14583333333333334,
+     0.0625
+    ],
+    "exact_sign_p_two_sided": 0.6875
+   }
+  ]
+ },
+ "selected": {
+  "correlated": 2,
+  "scout": 2
+ }
+}
