@@ -1,0 +1,76 @@
+# Plan: Fly Nose
+
+The robot dog finds a person's phone by "smelling" its Bluetooth signal, using the fruit fly's real smell circuit.
+
+Draft for discussion. Edit freely, or leave comments in a PR.
+
+Tracking: SPM epic [wu_GbW73aHoF0](https://pm.wearescallywag.com/workunits/wu_GbW73aHoF0), sprint [wu_iene7KLwCa](https://pm.wearescallywag.com/workunits/wu_iene7KLwCa), under project [wu_r6PYZvydsD](https://pm.wearescallywag.com/workunits/wu_r6PYZvydsD).
+
+## The idea
+
+- Each Bluetooth device (or Wi-Fi network) the robot hears is one **odor**. Its signal strength is the **concentration**.
+- Signal strength indoors is noisy and patchy, much like an odor plume. Flies solve exactly this problem.
+- Signals go through the fly's real wiring from FlyWire:
+  smell sensors (ORNs) → first relay station (antennal lobe: PNs, LNs) → learning center (mushroom body: KCs, MBONs) and innate center (lateral horn) → turn and walk commands.
+- The mushroom body learns the target in **one shot**: show it Brett's phone once, and every other device is a different smell.
+- The dog moves the way a fly tracks a scent: **surge** forward when the smell gets stronger, **cast** side to side when it loses it.
+- Demo: two phones in the room. The dog walks to the target phone and ignores the decoy.
+
+## How it meets the rules
+
+| Rule | How |
+|---|---|
+| 1. The brain has to matter | Same model on real fly wiring vs shuffled wiring vs random wiring. Real wiring must beat both. |
+| 2. Beat a baseline | Baseline: "turn toward the strongest signal". Scored the same way. |
+| 3. Run it on a device | Final setup: circuit runs on the XIAO, wired to the dog. The laptop is only for development and logs. |
+
+Judges score: creative thinking, hardware + software integration, how well the brain drives the device.
+
+**Scoring:** success rate, time to reach the target, path length, how often it locks onto the wrong device.
+
+## Steps (times PT)
+
+| # | When | What | Done when | SPM |
+|---|---|---|---|---|
+| 1 | 11:10 AM–12:30 PM | Cut the smell circuit out of FlyWire (local `data/`). Build shuffled and random copies. Runs on the laptop. | Circuit + 2 controls load and step in a notebook | [wu_54FcgvTbWF](https://pm.wearescallywag.com/workunits/wu_54FcgvTbWF) |
+| 2 | 11:10 AM–12:30 PM | XIAO scans Bluetooth (and Wi-Fi) signal strength, streams to the laptop. Spare XIAO as a fixed beacon. Log noise at 1, 2, 4 m. Second XIAO for left/right antennae if we get one. | Live signal log + noise numbers | [wu_NaMyfmGgby](https://pm.wearescallywag.com/workunits/wu_NaMyfmGgby) |
+| 3 | 12:00–1:30 PM | Simulator: a room with a noisy signal, target + decoy. About 50 runs each: fly, shuffled, random, baseline. | Results table | [wu_-uG4l6qc_f](https://pm.wearescallywag.com/workunits/wu_-uG4l6qc_f) |
+| 4 | 1:30–3:00 PM | Real robot. Laptop in the loop first, then circuit on the XIAO wired to the dog. Teach the target once. 5+ real trials each for fly and baseline. | Logged real trials | [wu_0ZofLCfFBd](https://pm.wearescallywag.com/workunits/wu_0ZofLCfFBd) |
+| 5 | 3:00–4:00 PM | Final table. Backup video by 3:30. Submit by 4:00. | Form submitted | [wu_R0lGQqcnO6](https://pm.wearescallywag.com/workunits/wu_R0lGQqcnO6) |
+| 6 | Stretch | Circuit fully on the XIAO in C, latency and memory measured. Or as an OpenCat module on the dog (needs organizer OK to flash). | Numbers measured on device | [wu_Fd1V5CkaoI](https://pm.wearescallywag.com/workunits/wu_Fd1V5CkaoI) |
+
+Two lanes: **A** = steps 1 and 3 (circuit, simulator). **B** = steps 2 and 4 (sensing, robot). Owners: TBD.
+
+## Gear
+
+| Device | Role |
+|---|---|
+| Petoi Bittle X | The dog. BiBoard V1 (classic ESP32, BLE, Wi-Fi, IMU). Takes text commands (`kwkF`, `kwkL`, `d` …) over USB, BLE or UART. Battery about 1 hour. The kit already runs a 348-neuron fly circuit on it as a firmware module (fly-escape). |
+| Seeed XIAO ESP32-S3 | The nose. BLE 5 + Wi-Fi signal strength, fast enough for a few thousand neurons. Wired to the dog over UART. |
+| iPhone 16 Pro + iPhone 17 Pro Max | Target and decoy. Also video for the submission. |
+| MacBook Pro M1 Max, 64 GB | Simulator, controls, Flydeck, flashing the XIAO. |
+| RTX Spark laptop / RTX 4090 AI PC | Probably not needed; the circuit is small. |
+
+## Gotchas
+
+- **iPhones rotate their Bluetooth address** every few minutes and advertise irregularly. Run nRF Connect or LightBlue as a fixed advertiser, screen on. Use a spare XIAO beacon for repeatable trials.
+- **iPhone hotspot** (the Wi-Fi smell) only stays visible while its settings screen is open.
+- **Signal noise** indoors is about 5–10 dB at one spot. Measure it in the first hour; it decides how hard the task is.
+- **Don't flash the dog's firmware** without an organizer's OK. Wiring the XIAO to the dog avoids flashing it.
+- **Close the Petoi phone app**: the robot takes one connection at a time.
+- **Only track our own devices.** Not other attendees' phones.
+- **Test in the simulator first**, and give the dog room before it walks.
+
+## Deadlines (PT)
+
+- 11:10 AM hacking starts
+- 3:30 PM backup video recorded
+- **4:00 PM submit**: one Google Form per team, YouTube video up to 3 min (unlisted OK, check it plays in a private window)
+- 5:00 PM finalist pitches · 6:30 PM winners
+
+## Open questions
+
+- Who owns lane A and lane B?
+- Can we get a second XIAO for left/right antennae?
+- Bluetooth only, or Bluetooth + Wi-Fi as a two-smell blend?
+- Final device setup: XIAO wired to the dog, or the circuit as a module on the dog's own board?
