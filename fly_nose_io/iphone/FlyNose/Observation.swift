@@ -71,7 +71,7 @@ enum SlotReading: Equatable {
     /// The window completed with zero accepted reports. The circuit still ran on an empty
     /// input, which yields no KC activity and similarity 0, as in the "Missing packets" fixture.
     case empty(window: Int)
-    /// The first window with target reports. Its similarity is 1 by construction (in-sample).
+    /// The first target window with active Kenyon cells. Its similarity is 1 in-sample.
     case teaching(window: Int, packets: Int, medianRSSI: Double, activeKCs: Int)
     /// A computed circuit response compared with the taught pattern.
     case response(window: Int, packets: Int, medianRSSI: Double, activeKCs: Int, similarity: Double)
@@ -98,7 +98,7 @@ struct Responder {
     }
 
     /// Presents each enrolled session to the circuit separately, target first. The first
-    /// window holding target reports teaches the pattern.
+    /// target window with active Kenyon cells teaches the pattern.
     mutating func respond(window: Int, samples: [Slot: [Int]]) -> [Slot: SlotReading] {
         var out: [Slot: SlotReading] = [:]
         for slot in Slot.allCases {
@@ -108,6 +108,10 @@ struct Responder {
             let active = circuit.infer(median: median, glomeruli: glomeruli)
             let count = active.reduce(0) { $0 + Int($1) }
             if slot == .target, taught == nil, let median {
+                guard count > 0 else {
+                    out[slot] = .unknown("Target heard. Waiting for active Kenyon cells to teach.")
+                    continue
+                }
                 taught = active
                 out[slot] = .teaching(window: window, packets: rssi.count, medianRSSI: median, activeKCs: count)
             } else if let taught {

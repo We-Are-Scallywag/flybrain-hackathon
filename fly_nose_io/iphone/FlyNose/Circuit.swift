@@ -1,4 +1,8 @@
+#if os(Linux)
+import Crypto
+#else
 import CryptoKit
+#endif
 import Foundation
 
 /// Swift port of docs/research/fly-nose-phone/engine.js. The weights, calibration and

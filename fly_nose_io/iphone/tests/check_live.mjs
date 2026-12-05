@@ -1,5 +1,5 @@
 // Cross-platform check of the assumptions the Swift scanner relies on, using the unmodified
-// shared engine.js and payload. Swift itself is checked by tests/CircuitCheck.swift on a Mac.
+// shared engine.js and payload. Swift itself is checked by tests/CircuitCheck.swift on macOS or Linux.
 //   node fly_nose_io/iphone/tests/check_live.mjs
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -61,7 +61,7 @@ function responder(engine, channels) {
       if (!channels[slot]) continue;
       const rssi = samples[slot] ?? [];
       const active = engine.infer({ session: "live-" + slot, rssi });
-      if (slot === "target" && !taught && rssi.length) { taught = active; out[slot] = { kind: "teaching", active }; }
+      if (slot === "target" && !taught && rssi.length && active.some(bit => bit)) { taught = active; out[slot] = { kind: "teaching", active }; }
       else if (taught) out[slot] = rssi.length ? { kind: "response", active, score: engine.score(active, taught) } : { kind: "empty", score: engine.score(active, taught) };
       else out[slot] = { kind: "unknown" };
     }
@@ -78,6 +78,8 @@ for (const [p, pair] of vectors.pairs.entries()) {
   // Before any target report, a decoy-only window yields unknown for both slots.
   const pre = responder(engine, channels)({ decoy: [-60] });
   check(pre.target.kind === "unknown" && pre.decoy.kind === "unknown", `pair ${p} unknown before teaching`);
+  const weak = step({ target: [-112, -106], decoy: [-60] });
+  check(weak.target.kind === "unknown" && weak.decoy.kind === "unknown", `pair ${p} silent KC pattern cannot teach`);
   for (const [i, w] of pair.windows.entries()) {
     const result = step(w.slot ? { [w.slot]: w.rssi } : {});
     const expected = Uint8Array.from(Buffer.from(w.kcBits, "base64"));
