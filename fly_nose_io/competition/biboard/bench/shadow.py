@@ -14,6 +14,7 @@ SAMPLES = 4
 def from_trace(lines, target, decoy):
     """Read stdout lines or the bench observer's JSONL rx/tx records."""
     ready = False
+    interval = WINDOW_MS
     last = 0
     pending = []
     windows = {}
@@ -22,7 +23,11 @@ def from_trace(lines, target, decoy):
         if text.startswith("{"):
             record = json.loads(text)
             text = record.get("rx", "")
-        if text.startswith("FN ready "):
+        if text.startswith("FN interval_ms="):
+            interval = int(text.split("=")[1])
+            if ready or interval not in (500, 1000):
+                raise ValueError("inconsistent window clock")
+        elif text.startswith("FN ready "):
             if ready or text != f"FN ready target={target} control={decoy}":
                 raise ValueError("different enrollment or repeated session")
             ready = True
@@ -31,7 +36,7 @@ def from_trace(lines, target, decoy):
             if not ready or not match:
                 raise ValueError("invalid packet")
             ms, role, dbm = map(int, match.groups())
-            if not last <= ms < last + WINDOW_MS or not -127 <= dbm <= 20:
+            if not last <= ms < last + interval or not -127 <= dbm <= 20:
                 raise ValueError("invalid packet clock or RSSI")
             pending.append((ms, role, dbm))
         elif text.startswith("FN window="):
@@ -42,7 +47,7 @@ def from_trace(lines, target, decoy):
             end = int(end)
             role_samples = [[(ms, rssi) for ms, slot, rssi in pending if slot == role]
                             for role in (0, 1)]
-            if end != last + WINDOW_MS or list(map(len, role_samples)) != [int(n0), int(n1)]:
+            if end != last + interval or list(map(len, role_samples)) != [int(n0), int(n1)]:
                 raise ValueError("missing window or incomplete raw packets")
             windows[end] = (role_samples, winner, float(s0), float(s1), int(us))
             last, pending = end, []
@@ -61,20 +66,36 @@ def shadow(windows, first_a, first_b, *, clear, advanced):
 
     if not clear or not advanced:
         return result("missing_clear_lane_or_forward_position_marker")
-    if first_a <= 0 or first_a % WINDOW_MS or first_b % WINDOW_MS or first_b < first_a + SAMPLES * WINDOW_MS:
+    interval = min(windows, default=WINDOW_MS)
+    if first_a <= 0 or first_a % interval or first_b % interval or first_b < first_a + SAMPLES * interval:
         return result("invalid_station_markers")
     levels = []
     for first in [first_a, first_b]:
         station = []
         for i in range(SAMPLES):
-            end = first + i * WINDOW_MS
+            end = first + i * interval
             if end not in windows:
                 return result("missing_settled_station_window")
             groups, winner, st, sd, us = windows[end]
             if winner != "target" or st < .5 or st <= sd or any(len(g) < 2 for g in groups):
                 return result("missing_or_ambiguous_pair")
-            if us >= WINDOW_MS * 1000 or end + us / 1000 - min(max(t for t, _ in g) for g in groups) >= 750:
+            # Reconstruct the latest raw samples already received at earliest
+            # decision time, including packets arriving during model execution.
+            at = end + us / 1000
+            recent = [list(g) for g in groups]
+            if us >= interval * 1000:
                 return result("stale_pair")
+            if interval == 1000:
+                if end + interval not in windows:
+                    return result("incomplete_radio_interval")
+                following = windows[end + interval][0]
+                for role in [0, 1]:
+                    recent[role].extend(p for p in following[role] if p[0] <= at)
+            if any(at - sorted(g)[-2][0] >= 750 for g in recent):
+                return result("stale_pair")
+            fresh_levels = [median(v for _, v in sorted(g)[-2:]) for g in recent]
+            if fresh_levels[0] >= -55 or fresh_levels[0] - fresh_levels[1] < 4:
+                return result("near_or_low_radio_margin")
             t, d = [median(v for _, v in g) for g in groups]
             if t >= -55 or t - d < 4:
                 return result("near_or_low_radio_margin")
