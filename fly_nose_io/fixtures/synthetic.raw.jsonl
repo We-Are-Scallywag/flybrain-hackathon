@@ -1,0 +1,8 @@
+{"type":"tick","timestamp_ms":0}
+{"type":"packet","timestamp_ms":110,"session_id":"00000000-0000-4000-8000-000000000002","rssi_dbm":-32}
+{"type":"tick","timestamp_ms":500}
+{"type":"packet","timestamp_ms":500,"session_id":"00000000-0000-4000-8000-000000000001","rssi_dbm":-70}
+{"type":"packet","timestamp_ms":640,"session_id":"00000000-0000-4000-8000-000000000001","rssi_dbm":-60}
+{"type":"tick","timestamp_ms":1000}
+{"type":"packet","timestamp_ms":1200,"session_id":"00000000-0000-4000-8000-000000000002","rssi_dbm":-30}
+{"type":"tick","timestamp_ms":1500}

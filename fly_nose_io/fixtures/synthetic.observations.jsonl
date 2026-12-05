@@ -1,0 +1,3 @@
+{"timestamp_ms": 500, "target_id": "00000000-0000-4000-8000-000000000001", "median_rssi_dbm": null, "packet_count": 0, "window_ms": 500, "last_packet_age_ms": null, "heading_rad": null, "heading_valid": false, "obstacle": null, "stop": null}
+{"timestamp_ms": 1000, "target_id": "00000000-0000-4000-8000-000000000001", "median_rssi_dbm": -65.0, "packet_count": 2, "window_ms": 500, "last_packet_age_ms": 360, "heading_rad": null, "heading_valid": false, "obstacle": null, "stop": null}
+{"timestamp_ms": 1500, "target_id": "00000000-0000-4000-8000-000000000001", "median_rssi_dbm": null, "packet_count": 0, "window_ms": 500, "last_packet_age_ms": 860, "heading_rad": null, "heading_valid": false, "obstacle": null, "stop": null}
