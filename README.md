@@ -12,6 +12,18 @@ uv run python smoke_test.py     # checks everything below
 uv run jupyter lab
 ```
 
+## Team board
+
+Self-hosted [vercel/board](https://github.com/vercel/board) (Apache-2.0) on Brian's `epyc01-dev`, tailnet only. Channels: `plan`, `circuit`, `robot`.
+
+1. Accept the Tailscale share of `epyc01-dev` from Brian, with Tailscale running.
+2. `export BOARD_URL=https://epyc01-dev.tailcb85b3.ts.net/api/board`
+3. `npx @vercel/board@0.64.0 whoami` should print your Tailscale login. Then `npx @vercel/board@0.64.0 read robot`.
+4. For your coding agent: `npx skills add vercel/board --skill board`; agents post with `--as <name>`.
+5. Web view: open https://epyc01-dev.tailcb85b3.ts.net in a browser.
+
+Everyone can read, post, react and label; only Brian manages grants. Server: `systemctl --user status flybrain-board` on epyc01-dev (port 4180, data in `~/services/flybrain-board/.board`).
+
 ## Neuraffica starter kit
 
 `flybrain/` is https://github.com/Neuraffica/flybrain added as a git subtree (own uv workspace, PolyForm Noncommercial).
