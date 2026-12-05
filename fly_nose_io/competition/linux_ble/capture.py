@@ -103,7 +103,7 @@ def reports(event, selectors):
     return rows if start == len(event) else []
 
 
-async def capture(adapter, ids, duration, out, sudo_filter):
+async def capture(adapter, ids, duration, out, sudo_filter, *, on_row=None):
     from dbus_fast import BusType, Message, MessageType, Variant
     from dbus_fast.aio import MessageBus
 
@@ -124,6 +124,8 @@ async def capture(adapter, ids, duration, out, sudo_filter):
     selectors = {UUID(service).bytes[::-1]: service for service in ids}
     def write(row):
         out.write(json.dumps(row, separators=(",", ":")) + "\n")
+        if on_row is not None:
+            on_row(row)
 
     adapter_api = "org.bluez.Adapter1"
     started = False
