@@ -6,7 +6,7 @@ The Spark used its own Bluetooth adapter to query the USB-enrolled Bittle X. Bot
 |---|---|---|
 | Supported with feet clear | One 250 ms native forward command. The board replied with two `wkF` notifications. Its first `up` arrived 245.2 ms after the second `wkF`. The strict 250 ms timing check rejected the receipt and requested a fallback stand. The final `k` could refer to that stand. | Operator reported “Feet cycled briefly, then stayed still.” |
 | On floor facing a marked three-foot circle | One 1,000 ms forward command. Host requested stand 1,002.0 ms after the forward write started. Received `wkF` twice, then `up`, `k`, `k`. | Independent circle-entry outcome was not supplied for this first floor command. |
-| Reset on floor facing the circle | One 3,000 ms forward command. Host requested stand 3,003.3 ms after the forward write started. Received `wkF` twice, then `up`, `k`, `k`. | See the observation record below. |
+| Reset on floor facing the circle | One 3,000 ms forward command. Host requested stand 3,003.3 ms after the forward write started. Received `wkF` twice, then `up`, `k`, `k`. | Operator reported “Center entered the circle and dog stopped upright.” |
 
 All times are host monotonic times. The floor trials used an independent host stop deadline while the command link remained connected. Neither the telemetry nor a report of stopping establishes the physical time to stand, the effect of disconnecting mid-gait, or a measured trajectory. The circle was an operator-placed floor marker. These runs had no BLE-phone trigger, robot-side circle detector, or autonomous arrival decision. The original journals end before the subsequent operator reports and are preserved verbatim.
 
