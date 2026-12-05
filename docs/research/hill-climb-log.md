@@ -15,19 +15,41 @@ The connectome did not help steering or recognition.
 
 | | count |
 |---|---|
-| hypotheses logged | 27 |
-| DEV losses or ties (real does not beat both) | 17 |
+| hypotheses logged | 31 |
+| DEV losses or ties (real does not beat both) | 19 |
 | untestable with the control used | 2 |
-| DEV wins, not confirmed | 5 (lane 3 x2, replication, g1, g2; one mechanism family) |
+| DEV wins | 6 (lane 3 x2, replication, dose-response, g1: one mechanism, confirmed as C2; g2: not confirmed) |
 | DEV wins on a metric that does not mean better picking | 2 (lane 1 H1, lane 2 H1) |
-| CONFIRM runs | 1 (narrow ratio: PASS, see below) |
-| still running | dose-response, five-config comparison, g2 replication, lane 3 audit |
+| CONFIRM runs | 2 (C1 narrow ratio: PASS; C2 recognition under per-ORN noise: PASS; both narrow, see below) |
+| still running | g2 replication with ablations; which real block costs points against glom_shuffle |
 
 ## CONFIRM runs
 
 | # | prereg | claim tested | seeds | result | checks |
 |---|---|---|---|---|---|
 | C1 | `flybrain/demos/fly-nose/results/hill-climb/PREREG-selftest-tdr.md` (2d00af9); result 429c259 | real wiring gives a higher selftest target/decoy ratio than shuffled and random | 63000-63029 | PASS. tdr real 4.81 / shuffled 2.47 / random 4.23; real-shuffled +2.34 (+2.10, +2.59), real-random +0.58 (+0.30, +0.86). tdr_hi +1.69 (+1.52, +1.86), +0.96 (+0.76, +1.16) | second agent recomputed from raw rows: match. completion-refuter: HOLDS, narrowly |
+
+| C2 | `flybrain/demos/fly-nose/results/hill-climb/PREREG-lane3.md` (b1927a1, branch `hill-climb-confirm-lane3`); result 834e39c | with `split_apl` + per-ORN noise (6 dB, detect 0.7), real beats shuffled and random on pooled top-1 recognition | 63030-63069 (40; 63070+ excluded, partly used by the sim-competition lane) | PRIMARY PASS. Real 47.7 / shuffled 40.2 / random 25.5; real-shuffled +7.6 (+6.0, +9.1), real-random +22.2 (+20.0, +24.5). Per regime: +2.5 (+0.6, +4.4) test noise, +12.6 (+9.9, +15.3) low noise. Trend detect 0.4 vs 1.0: +23.1 (+21.4, +24.8). Predicted loss: real - glom_shuffle -4.4 (-5.6, -3.1) | second agent recomputed from raw rows: match. completion-refuter: the PASS holds; the orchestrator's summary sentence was too generous and is replaced by the wording below |
+
+C2, the only wording that holds (refuter's): "In one simulated fly connectome, with two model
+changes and each sensor cell missing 30% of advert tokens independently, real wiring beat
+role-shuffled wiring (+7.6 points) and random wiring (+22.2). Shuffled wiring got worse; real did
+not improve. With no missed detections real loses (-5.2). The effect is glomerular pooling, which
+the noise model was built to exercise; a shuffle that keeps only that feature beats real by 4.4
+points; shuffled wiring on the original model (59%) and plain matchers (72-76%) beat it."
+
+What C2 does not show, kept with the result:
+- Real did not get better: 45.0% (original model) to 47.7%. Shuffled fell from 59.1% to 40.2%.
+- "Per-sensor noise" alone is not enough: with 6 dB loudness jitter and no missed detections real
+  loses to shuffled by 5.2 (-6.7, -3.6). The loudness axis of the dose-response is DEV only.
+- Largely true by construction: every ORN of a glomerulus gets the same signal plus independent
+  noise, and real ORN->PN purity is 0.97 vs 0.31 after the role shuffle.
+- The rest of the real wiring did worse than its own shuffle (glom_shuffle 52.1% vs real 47.7%).
+- One real network; the 40 seeds vary calibration, trials, noise and the control draws.
+- Forking paths the PREREG did not list: `orn_norm` also lost; the pooled metric replaced "both
+  regimes" after DEV showed a thin test-noise margin (each regime passed anyway).
+- Random wiring is a weak null (degenerate calibration). Simulation only.
+- Brian's decision on use: pending. (C1: left out of the video and form, repo notes only.)
 
 What C1 does and does not show (refuter's weaknesses, kept with the result):
 - The target score is exactly 1.0 in all 90 rows, so the ratio is just 1 / decoy score. The only
@@ -73,6 +95,16 @@ Model changes, flag-gated, same for every variant. Recognition top-1, real - shu
 | 3.b2 | each ORN hears its own noisy copy (`orn_noise`, 6 dB, detect 0.7) | +0.5 / +17.0 | +8.6 / +32.8 | WIN at low noise, tie with shuffled at test noise |
 | 3.ab | both (`split_apl` + `orn_noise`) | +4.2 (+0.2, +8.3) / +17.3 | +14.7 / +35.2 | WIN vs both in both regimes |
 | 3.rep | 3.ab holds on 30 fresh DEV seeds (61020-61049; orchestrator, epyc01-dev) | +4.2 (+1.3, +6.9) / +11.5 (+8.3, +14.7) | +12.4 (+9.2, +15.6) / +29.4 (+24.9, +33.4) | WIN, replicated. Absolute: 30.9 / 26.8 / 19.4 and 64.2 / 51.7 / 34.8 |
+
+More lane 3 DEV work (branch `hill-climb-lane3` 9aa006d, `hill-climb/lane3-dose.md`; branch
+`lane1-audit`, `hill-climb/lane1-audit.md`):
+
+| # | hypothesis | DEV verdict |
+|---|---|---|
+| 3.dose | the lead over shuffled grows with per-ORN noise (30 seeds per point, 61050-61079) | WIN. Low noise, real - shuffled: detect 1.0 -5.8, 0.85 +5.0, 0.7 +13.1, 0.55 +21.2, 0.4 +28.2; loudness sd 0 / 3 / 6 / 9 / 12 dB +5.2 / +9.3 / +13.1 / +19.3 / +23.8. Real flat, shuffled falls |
+| 3.audit | the win is a leak or a noise-draw artefact (lane 1 audit, 61080-61099) | NOT supported: no variant-specific path, common random numbers hold, default model bit-identical; replicates (+5.0 / +14.9) |
+| 3.match | the circuit beats a plain matcher on the same noisy input | LOSS. Glomerulus-average cosine 53.9 / 91.6, Jaccard 58.7 / 94.9, circuit 30.9 / 64.2 |
+| 3.glom | real beats a glomerulus-preserving shuffle (role shuffle except ORN->PN swapped within glomerulus; 20 seeds) | LOSS. Real 31.2 / 63.9 vs 35.2 / 69.0: -4.0 (-6.4, -1.6) and -5.1 (-7.5, -2.3) |
 
 Caveats on lane 3: the per-ORN noise is a modelling choice made after seeing losses; the win
 over the role shuffle is the textbook mechanism (sister ORNs of one glomerulus pool onto the same
