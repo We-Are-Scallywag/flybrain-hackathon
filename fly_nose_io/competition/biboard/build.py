@@ -60,7 +60,7 @@ def stage(checkout, destination, target, second):
     # Change only the staged BiBoard copy; leave the shared XIAO implementation intact.
     window = src / "competition/edge/src/window.h"
     window.write_text(replace(window.read_text(), "constexpr unsigned windowMs = 500, capacity = 128;",
-                              "constexpr unsigned windowMs = FLYNOSE_DOG_WINDOW_MS, capacity = 128;"))
+                              "constexpr unsigned windowMs = FLYNOSE_DOG_WINDOW_MS, capacity = 256;"))
     for extra in (src / "scanner/src").glob("*.cpp"):
         extra.unlink()
     generate(src, (target, second))
@@ -69,6 +69,9 @@ def stage(checkout, destination, target, second):
     (src / "OpenCatEsp32.ino").unlink()
     for option in ["CAMERA", "QUICK_DEMO"]:
         ino = replace(ino, f"\n#define {option} ", f"\n// #define {option} ")
+    # USB output is the measured source of carry-over between full paired
+    # windows. Configure the hardware UART TX queue before Serial.begin().
+    ino = replace(ino, "  Serial.begin(115200);", "  Serial.setTxBufferSize(4096);\n  Serial.begin(115200);")
     ino = replace(ino, '#include "src/OpenCat.h"', '''#include <Arduino.h>
 #include "module/fly_nose.h"
 static bool flyUsbCommand(bool usb, char previousToken);

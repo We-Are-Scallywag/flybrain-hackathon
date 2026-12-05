@@ -31,6 +31,10 @@ An IMU-corrected stationary qualification build has SHA-256 `03e99d82b6d96a67148
 
 The continuous-walk candidate includes the corrected ICM filter and uses 1,581,856 bytes in the application slot with 52,216 bytes of static RAM. Its SHA-256 is `f4a55fc3d217ae3e847b6e8a419968f8176876ef1e4f75e4581707d3b1ea910a`. The partition table matches the stock backup. The preceding stationary-only qualification on this unit yielded 572 fresh ICM samples in four seconds, zero exception flags and zero drops. Pitch ranged from −4.91° to +0.96°, roll from +1.61° to +6.03°. A fresh level test is required on the actual run.
 
+The powered 1 s floor test accepted the follow command and took 990,897 µs to score its second window. The next paired result needed 966,829 µs of compute and arrived 1,023 ms after its window closed. The firmware stopped before issuing any gait frame.
+
+The default BiBoard build now uses 1.5 s observations and strict floating-point `-O2` for the circuit. The compiled hard movement ceiling remains 15 s and live radio freshness remains 750 ms. The 1,584,192-byte application has SHA-256 `f6fd0aab86af4b7910bd268d2578d4e9e27a71f9301045aa9b5524efcb0f3ba1`. Static RAM is 54,264 bytes. The raw capture queue has 256 slots and USB serial output uses a 4 KiB hardware UART transmit buffer initialized before serial startup. In the previous 1,972-report capture, sliding-window maxima were 68 reports in 1.5 s and 125 in 3 s. The larger queue absorbs data received while the previous window is computing. If the queue overflows, the scanner still refuses motion.
+
 Commands below use USB at 115200 and end with a newline. After arming, read passively. An incoming command can cancel the trial.
 
 | Command | Required state | Onboard behavior |
@@ -44,7 +48,7 @@ Commands below use USB at 115200 and end with a newline. After arming, read pass
 
 The level check tests every captured sample for finite readings, pitch and roll within 15°, accelerometer norm between 7.5 and 12.5 m/s², and zero stock exception flags. At least 40 samples, zero queue drops and no 250 ms gap are required. During walking the controller checks that a valid attitude update has occurred within the preceding 250 ms.
 
-The paired gate requires two consecutive 1 s windows. Each needs at least two reports from each handset, target similarity at least 0.5 and above the decoy, target median RSSI at least 4 dB stronger than the decoy, and target median below −55 dBm. The older of the latest two handset reports expires after 750 ms. These are experimental proximity thresholds. The gate has no estimate of bearing, target coordinates, obstacle clearance or actual arrival. Servo stopping, displacement and physical link-loss response require independent observation.
+The current paired gate requires two consecutive 1.5 s windows. Each needs at least two reports from each handset, target similarity at least 0.5 and above the decoy, target median RSSI at least 4 dB stronger than the decoy, and target median below −55 dBm. The older of the latest two handset reports expires after 750 ms. These are experimental proximity thresholds. The gate has no estimate of bearing, target coordinates, obstacle clearance or actual arrival. Servo stopping, displacement and physical link-loss response require independent observation.
 
 The sensor-only diagnostic `FN shadow eligible=1` means the paired signal would allow a gait request in the powered, expressly armed mode. It never requests one. The `motor_writes=0` field identifies the code path. It is not a measurement of physical motor current. The 250 ms and 15 s deadlines bound the issuing of gait frames. Mechanical settling time requires an independent observation.
 
@@ -53,4 +57,12 @@ To run the stock-loop integration checks from this directory:
 ```bash
 c++ -std=c++17 -Wall -Wextra -Werror -I. -Itests/shim tests/robot_hooks_test.cpp -o "$work/robot-hooks-test"
 "$work/robot-hooks-test"
+```
+
+To check the staged 1.5 s queue, from this directory after the compile above:
+
+```bash
+c++ -std=c++17 -DFLYNOSE_DOG_WINDOW_MS=1500 -I"$work/firmware/src" \
+  -I"$work/firmware/src/competition/edge/src" tests/staged_fifo.cpp -o "$work/queue-test"
+"$work/queue-test"
 ```
