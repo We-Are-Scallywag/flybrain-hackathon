@@ -180,21 +180,26 @@ def frame(scene):
         if (floor_report['verbatim']!='Center entered the circle and dog stopped upright'
                 or floor_report['circle_entry'] is not True or floor_report['upright_stop'] is not True):
             raise ValueError('Review changed floor observation.')
-        radio=ROOT/'fly_nose_io/competition/linux_ble/evidence/physical-signed-iphone16-initial.jsonl'
+        radio=ROOT/'fly_nose_io/competition/linux_ble/evidence/physical-signed-iphone16-b277.jsonl'
         with radio.open() as f:
             reports=list(map(json.loads,f))
-        heard=sum(r['type']=='packet' for r in reports)
+        heard=sum(r['type']=='packet' and r['session_id']=='69f6aee6-9264-4773-b277-e8c8d79f6db5' for r in reports)
         duration=reports[-1]['timestamp_ms']/1000
-        if heard or duration!=12:
-            raise ValueError('Review changed first signed-iPhone listen.')
+        if heard!=28 or duration!=25:
+            raise ValueError('Review changed correct-session iPhone listen.')
+        scored=json.loads(radio.with_name(radio.stem+'-scores.json').read_text())['summary']
+        selections=scored['fly']
+        if (any(x!=selections for x in scored.values()) or selections['target_selections']!=26
+                or selections['abstentions']!=23 or sum(r['type']=='packet' for r in reports)!=heard):
+            raise ValueError('Review changed signed-iPhone replay selections or decoy reports.')
         put(d,62,225,'3 s manual wireless floor command',30,TEAL,'bold')
         put(d,62,276,'“'+floor_report['verbatim']+'”',39,WHITE,'serif')
         put(d,62,337,f'Host requested stand at +{stand_delay:.4f} s. Physical stop latency unknown.',23,QUIET)
         d.line((62,391,1218,391),fill=RULE)
         put(d,62,414,'Supported 250 ms trial: feet cycled briefly, then remained still.',26,WHITE)
         put(d,62,463,'Early reply triggered a backup stand. The 1 s floor outcome was unobserved.',22,QUIET)
-        put(d,62,523,'Signed iPhone 16 Pro app',25,GOLD,'bold')
-        put(d,62,562,f'First {duration:g} s listen: {heard} enrolled reports. Floor motion was operator-commanded.',23,WHITE)
+        put(d,62,515,f'Signed iPhone 16 Pro  ·  {heard} target reports in {duration:g} s  ·  0 decoy',25,GOLD,'bold')
+        put(d,62,558,f'Replay: fly, strongest signal and exact UUID each chose target {selections["target_selections"]} times, abstained {selections["abstentions"]}.',22,WHITE)
     elif scene=='close':
         put(d,62,247,'Field overlap won recognition.',45,WHITE,'serif')
         put(d,62,314,'Fly wiring showed no steering advantage.',45,TEAL,'serif')

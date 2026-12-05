@@ -159,38 +159,39 @@ reaches the target in nine seconds. The
 signal-strength control tied that time.
 
 35
-00:02:24,805 --> 00:02:30,440
+00:02:24,805 --> 00:02:30,539
 On battery power, a manual quarter-second gait
 cycled the supported feet. An early reply
 
 36
-00:02:30,440 --> 00:02:32,050
+00:02:30,539 --> 00:02:32,177
 triggered a backup stand.
 
 37
-00:02:32,170 --> 00:02:37,028
+00:02:32,297 --> 00:02:36,934
 For a separate three-second wireless floor
 command, the operator reported, “Center
 
 38
-00:02:37,028 --> 00:02:42,328
+00:02:36,934 --> 00:02:41,992
 entered the circle and dog stopped upright.”
 Physical stop latency remains unmeasured.
 
 39
-00:02:42,448 --> 00:02:47,758
-Brian installed the signed app on his iPhone
-sixteen Pro. The first twelve-second listen
+00:02:42,112 --> 00:02:47,217
+In a separate test, our receiver heard Brian’s
+iPhone twenty-eight times in twenty-five
 
 40
-00:02:47,758 --> 00:02:49,275
-heard zero enrolled packets.
+00:02:47,217 --> 00:02:51,144
+seconds. Replaying those signals, the fly and
+both controls tied.
 
 41
-00:02:49,805 --> 00:02:54,692
+00:02:51,680 --> 00:02:56,567
 The original wiring underperformed on
 recognition. Its steering advantage remains
 
 42
-00:02:54,692 --> 00:02:55,180
+00:02:56,567 --> 00:02:57,055
 unproven.
