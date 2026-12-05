@@ -259,7 +259,7 @@ def run(out):
         transforms=np.array(TRANSFORMS),
     )
     with (out / "all_cells.csv").open("w", newline="") as f:
-        writer = csv.writer(f)
+        writer = csv.writer(f, lineterminator="\n")
         writer.writerow(
             [
                 "retained_fraction",
