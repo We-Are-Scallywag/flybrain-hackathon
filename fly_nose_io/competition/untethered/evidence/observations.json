@@ -1,0 +1,17 @@
+{
+  "battery-supported-pulse": {
+    "source": "operator report after the supported command",
+    "verbatim": "Feet cycled briefly, then stayed still",
+    "physical_stopping_latency_ms": null
+  },
+  "battery-floor-circle": {
+    "source": "GATT notifications only",
+    "circle_entry": null,
+    "upright_stop": null
+  },
+  "battery-floor-circle-3s": {
+    "source": "GATT notifications only; operator outcome pending",
+    "circle_entry": null,
+    "upright_stop": null
+  }
+}
