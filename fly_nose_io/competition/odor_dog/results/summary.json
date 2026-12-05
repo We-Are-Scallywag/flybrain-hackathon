@@ -1,0 +1,78 @@
+{
+  "worlds": 48,
+  "episodes": 24,
+  "capture_sha256": "39470a19fb278872989d1e1610e43b60c34d971011261e48b7e6f074c78b2db7",
+  "model_pin": "e00a6ab1495c421c0ed522cdf4eb1d3fc436c249",
+  "network_seed": 61086,
+  "physics": "3.3.7",
+  "sensor_radius_m": 0.025,
+  "arrival_radius_m": 0.05,
+  "results": {
+    "connectome": {
+      "counts": {
+        "correct_target_stop": 46,
+        "timeout": 2
+      },
+      "negative_cases": {
+        "no_emission": "timeout",
+        "offline": "sensor_offline"
+      },
+      "worker_seconds": 6.533924694000234,
+      "real_minus_pp": 0.0,
+      "paired_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "rewired": {
+      "counts": {
+        "timeout": 42,
+        "correct_target_stop": 3,
+        "wrong_decoy_stop": 3
+      },
+      "negative_cases": {
+        "no_emission": "timeout",
+        "offline": "sensor_offline"
+      },
+      "worker_seconds": 10.962082082000052,
+      "real_minus_pp": 89.58333333333333,
+      "paired_ci95_pp": [
+        77.08333333333333,
+        100.0
+      ]
+    },
+    "random": {
+      "counts": {
+        "timeout": 44,
+        "correct_target_stop": 3,
+        "wrong_decoy_stop": 1
+      },
+      "negative_cases": {
+        "no_emission": "timeout",
+        "offline": "sensor_offline"
+      },
+      "worker_seconds": 11.23255065900048,
+      "real_minus_pp": 89.58333333333333,
+      "paired_ci95_pp": [
+        77.08333333333333,
+        100.0
+      ]
+    },
+    "class_mean": {
+      "counts": {
+        "correct_target_stop": 48
+      },
+      "negative_cases": {
+        "no_emission": "timeout",
+        "offline": "sensor_offline"
+      },
+      "worker_seconds": 6.202382718998706,
+      "real_minus_pp": -4.166666666666667,
+      "paired_ci95_pp": [
+        -12.5,
+        0.0
+      ]
+    }
+  },
+  "wall_seconds": 14.438046723000298
+}
