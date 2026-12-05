@@ -92,3 +92,12 @@ not a result). Checks on the smoke: 3360 trial rows and 32 selftest rows as expe
 and unfixed rows equal `replicate.py`'s rows for the same seeds, trial by trial (640 + 640);
 glom_cos equals `lane3/run_glommatch.py 6.0 0.7` per seed (0.500/0.825, 0.500/0.875);
 `--workers 3` and `--workers 5` give byte-identical CSVs. No 63xxx seed has been touched.
+
+Pool cut (8e, after the sim-competition lane used parts of the CONFIRM pool): the runner now uses
+control seeds 63030-63069 only (40; trial seeds 633000-636999; calibration 73030-73069). DEV smoke
+rerun: CSVs and printed lines byte-identical to the first smoke. Whole-word grep of every branch on
+origin (*.py, *.md, *.sh, *.toml, *.yaml) for any 63xxx / 73xxx / 63xxxx number: nothing uses a
+control seed in 63030-63069, a trial seed in 633000-636999, or 73030-73069, other than this runner.
+One near-hit: PREREG-tdr.md uses numpy default_rng(63063) as a bootstrap resampling seed (not a
+control or trial seed). Used elsewhere in the pool: 63000-63029 (tdr), 63070-63076, 63080-63089,
+63093-63098, 638000-638099, 639300-639339, 639500-639599 (sim-competition lane).

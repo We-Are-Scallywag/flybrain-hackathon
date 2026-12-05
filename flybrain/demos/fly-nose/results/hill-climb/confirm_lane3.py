@@ -5,8 +5,10 @@ Fixed: lane3 = {split_apl: True, encoding: "orn_noise", rssi_sd_db: 6.0, p_detec
 noise_seed: trial_base + 99}. Variants connectome / rewired / random / glom_shuffle (the role
 shuffle except ORN->PN, which keeps which glomerulus feeds which PN; model._glom_shuffle; reported
 with its own paired diffs connectome-glom_shuffle and glom_shuffle-rewired). CONFIRM control seeds
-63030-63089 (60; tdr used 63000-63029). trial_base = 630000 + (seed - 63000) * 100, so trial seeds
-633000-638999. Per seed, the same protocol as lane3/run_lane3.py: the selftest block (5 targets
+63030-63069 (40; tdr used 63000-63029, and 63070+ is partly used by the sim-competition lane's
+own confirm runs: network seeds 63070-63076, 63080-63089, 63093-63098 and episode seeds in
+638000-639599). trial_base = 630000 + (seed - 63000) * 100, so trial seeds 633000-636999;
+calibration seeds 10000 + seed = 73030-73069. Per seed, the same protocol as lane3/run_lane3.py: the selftest block (5 targets
 x 20 decoys from default_rng(trial_base)), then rec_hi = 40 trials at offsets 0-39 with P_DROP 0.3
 / P_CHANGE 0.2, then rec_lo = 40 trials at offsets 50-89 with 0.1 / 0.05. Same order of calls
 for every variant, so the ORN-noise draws are common random numbers (checked: rng_state column).
@@ -45,7 +47,7 @@ from fly_nose.encoder import Advert, orn_drive_lane3
 from fly_nose.model import FlyNose, load_variant
 from fly_nose.selftest import _device
 
-SEEDS = tuple(range(63030, 63090))
+SEEDS = tuple(range(63030, 63070))
 VARIANTS = ("connectome", "rewired", "random", "glom_shuffle")
 PAIRS = (("connectome", "rewired"), ("connectome", "random"), ("connectome", "glom_shuffle"),
          ("glom_shuffle", "rewired"))
@@ -64,7 +66,7 @@ SMOKE_SEEDS = (61090, 61091)  # DEV; --dev-smoke only
 def trial_base(seed: int) -> int:
     if seed in SMOKE_SEEDS:
         return 610000 + (seed - 61000) * 100
-    assert 63030 <= seed <= 63089
+    assert 63030 <= seed <= 63069
     return 630000 + (seed - 63000) * 100
 
 
