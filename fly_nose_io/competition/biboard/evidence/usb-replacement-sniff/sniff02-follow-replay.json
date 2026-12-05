@@ -1,0 +1,18 @@
+{
+  "source_sha256": "a7a4f659a63c3c5e3eb301cdbf9b17bb0748d3a805aa36b12ed35e1452a63245",
+  "transitions": [
+    {
+      "device_relative_ms": 12141,
+      "state": "advance"
+    },
+    {
+      "device_relative_ms": 12172,
+      "state": "pause_near"
+    },
+    {
+      "device_relative_ms": 27141,
+      "state": "expired"
+    }
+  ],
+  "scope": "Retrospective motion-free replay. The receiver stayed where the operator placed it. Publication time approximated by window end plus measured inference, rounded up to ms. Raw events at equal timestamps precede a decision."
+}

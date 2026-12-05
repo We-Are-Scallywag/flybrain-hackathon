@@ -9,4 +9,7 @@ void stop();
 Cue poll();
 // Read-only eligibility. The caller owns a separately armed single gait lease.
 bool trailEligible();
+enum class Follow { wait, advance, pauseNear, near, loss, decoy, stale, expired };
+Follow followState();
+const char *followName(Follow state);
 }

@@ -1,7 +1,7 @@
 #include "fly_nose.h"
 #include "gate.h"
 #include "session.h"
-#include "trail.h"
+#include "follow.h"
 
 #include <Arduino.h>
 #include <esp_bt.h>
@@ -16,6 +16,7 @@ namespace {
 portMUX_TYPE mux = portMUX_INITIALIZER_UNLOCKED;
 Gate gate;
 FreshPair recent;
+FollowGate followGate;
 Selector ids[2];
 fly::Queue fifo;
 fly::Window window;
@@ -118,7 +119,8 @@ void scan(fly::Responder &model) {
         portENTER_CRITICAL(&mux);
         bool accepted = gate.publish(nowMs(), epoch + window.end,
                                      d.selected == fly::Selection::target, paired);
-        if (!accepted && !fault) failLocked("expired");
+        if (accepted) followGate.observe(epoch + window.end, d);
+        else if (!fault) failLocked("expired");
         portEXIT_CRITICAL(&mux);
         if (!accepted) {
             Serial.printf("FN rejected end=%u compute_us=%lu lag_ms=%lld\n",
@@ -185,6 +187,21 @@ void stop() {
     portENTER_CRITICAL(&mux);
     gate.stop();
     portEXIT_CRITICAL(&mux);
+}
+
+const char *followName(Follow s) {
+    const char *const names[] = {"wait","advance","pause_near","near","loss","decoy","stale","expired"};
+    return names[static_cast<unsigned>(s)];
+}
+
+Follow followState() {
+    portENTER_CRITICAL(&mux);
+    const auto now = nowMs();
+    Follow result = followGate.poll(now, gate.running(now),
+                                    gate.trailEligible(now) && recent.eligible(now),
+                                    recent.followRadio(now));
+    portEXIT_CRITICAL(&mux);
+    return result;
 }
 
 bool trailEligible() {

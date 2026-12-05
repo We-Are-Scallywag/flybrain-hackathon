@@ -13,21 +13,46 @@ static_assert(nearRssiDbm > -127 && nearRssiDbm < 0, "unusable near RSSI cutoff"
 
 static_assert(fly::windowMs == intervalMs, "window reducer and gate configuration differ");
 
+enum class Radio { valid, loss, near, decoy };
+
 class FreshPair {
     struct Sample { int64_t ms = -1; int rssi = 0; };
-    Sample samples[2][2];
+    Sample samples[2][5];
+
+    bool fresh(int64_t now) const {
+        return samples[0][3].ms >= 0 && samples[1][3].ms >= 0 &&
+               now - samples[0][3].ms < 750 && now - samples[1][3].ms < 750;
+    }
+    double level(unsigned role, int64_t now) const {
+        int values[5], n = 0;
+        for (const auto &p : samples[role])
+            if (p.ms >= 0 && now - p.ms < 750) values[n++] = p.rssi;
+        for (int j=1; j<n; ++j) {
+            int k=j;
+            while (k>0 && values[k] < values[k-1]) {
+                std::swap(values[k], values[k-1]);
+                --k;
+            }
+        }
+        return .5 * (values[n / 2] + values[(n - 1) / 2]);
+    }
   public:
     void push(unsigned role, int64_t ms, int rssi) {
-        samples[role][0] = samples[role][1];
-        samples[role][1].ms = ms;
-        samples[role][1].rssi = rssi;
+        for (unsigned j = 1; j < 5; ++j) samples[role][j-1] = samples[role][j];
+        samples[role][4].ms = ms;
+        samples[role][4].rssi = rssi;
     }
     bool eligible(int64_t now) const {
-        if (samples[0][0].ms < 0 || samples[1][0].ms < 0 ||
-            now - samples[0][0].ms >= 750 || now - samples[1][0].ms >= 750) return false;
-        const double target = .5 * (samples[0][0].rssi + samples[0][1].rssi);
-        const double decoy = .5 * (samples[1][0].rssi + samples[1][1].rssi);
+        if (!fresh(now)) return false;
+        const double target = .5 * (samples[0][3].rssi + samples[0][4].rssi);
+        const double decoy = .5 * (samples[1][3].rssi + samples[1][4].rssi);
         return target < nearRssiDbm && target - decoy >= 4.;
+    }
+    Radio followRadio(int64_t now) const {
+        if (!fresh(now)) return Radio::loss;
+        const double target = level(0,now), decoy = level(1,now);
+        if (target >= nearRssiDbm) return Radio::near;
+        return decoy - target >= 4. ? Radio::decoy : Radio::valid;
     }
 };
 
