@@ -112,6 +112,18 @@ all 2,104 LN->ORN synapses; serotonin, dopamine and ACh local neurons are signed
 glomerulus-preserving shuffle ties real. Same mechanism as lane 3: keeping receptor channels
 together matters, specific neuron pairings do not, and informed pooling still wins.
 
+Brett’s private branch carries the following additional trials. The shared mechanism is the grouping of receptor channels. The odor assay uses one labeled example per candidate at inference, with synthetic repeat presentations of published receptor profiles. These entries extend the separate Brett-lane section above.
+
+| Experiment | Development and follow-up | Evidence |
+|---|---|---|
+| Cross-presentation odor identification | DEV real 91.72%, role-shuffled 8.42%, random 8.67%, receptor means 99.08%. On 55 held-out molecular identities, real 95.03%, shuffled 8.48%, random 8.36%, means 99.25%. Independent raw recount and refuter cleared the registered comparison. | [Reference data and all seven arms](../../fly_nose_io/competition/olfactory_reliability/README.md) · [Refuter](../../fly_nose_io/competition/olfactory_audit/REFUTER.md) |
+| One-layer GPU sensitivity to channel structure | 518,400 DEV decisions over 144 grid cells. At the prespecified saturating readout native exceeded the channel-preserving shuffle by 0.27 pp, paired interval −0.52 to +1.07. Positive-observation pooling led at 75.59%. | [Grid and GPU checks](../../fly_nose_io/competition/olfactory_gpu/README.md) |
+| Within-glomerulus swaps in the full recurrent circuit | Native 92.81%, channel-preserving partner swaps 92.67%, count-preserving swaps 92.73%, receptor means 98.50% on fresh DEV draws. Native minus partner swap +0.14 pp, interval −0.52 to +0.85; the swap altered 9–11% of assayed ORN-to-PN edges. | [Degree constraints, changed-edge coverage and predictions](../../fly_nose_io/competition/glomerular_control/README.md) |
+| Trained conventional neural network | Across 20 novel DEV chemicals, fixed-budget 256-episode MLP 78.78%, native fly 87.83%, receptor means 95.75%. The MLP used 35 different training chemicals. | [Training curves, seeds and controls](../../fly_nose_io/competition/learned_nose/README.md) |
+| Embodied odor-stop choice | DEV correct stops per 48 walks were 46 real, 3 shuffled, 3 random and 48 class mean. New held-out episodes gave 468, 25, 37 and 480 correct stops per 480. Native succeeded in both placements for 39 of 40 independent episodes. The gait followed a fixed lane; the readout decided when to stop. Every walking outcome matched the sensory decision. | [Frozen physical-simulation protocol](../../fly_nose_io/competition/odor_dog/CONFIRM_PREREG.md) · [Independent pose audit](../../fly_nose_io/competition/odor_dog/audit/AUDIT.md) |
+
+The design sources include mammalian olfaction, visual cortex and trained artificial networks. [Primary literature and what was reused](hill-climb/odor-topology-sources.md)
+
 ## Literature check (comms' two literature agents; mostly from abstracts or recall)
 
 - Supports the lane 3 mechanism: ORN->PN convergence averages independent receptor noise
