@@ -137,7 +137,7 @@ def _label(r):
 
 def table(rows, key=_label) -> list[str]:
     lines = [
-        "| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |",
+        "| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |",
         "|---|---|---|---|---|---|---|---|",
     ]
     for k, rs in _group(rows, key).items():

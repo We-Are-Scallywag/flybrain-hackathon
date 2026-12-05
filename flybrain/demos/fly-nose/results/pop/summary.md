@@ -1,5 +1,7 @@
 # fly-nose results
 
+**Corrections (2026-12-05, after an outside review; numbers unchanged).** The column "failed, ended nearer decoy" (was "wrong-target") counts failed runs that ended at the decoy or spent their last 30 s closer to the decoy than to the target; it does not mean the dog locked onto the decoy, and policies given the target id get it too. nose_nolearn is a no-signal control (its learned odor is unrelated, so its signal is nearly flat and it hits walls 54 times a run), not a fair measure of one-shot learning. Only 2 of 225 connectome runs share the filtered baseline's exact path; 147 more just both time out.
+
 **Nose signal: pop code** (see policies.py). Baselines are rerun unchanged.
 
 Held-out: 1050 trials on 75 fields (new seeds, plus the unseen two_walls layout); tuning: 1512 trials on 18 train fields. Run took 465s. Every trial is in trials.csv (split column). 180 s limit; success = within 0.5 m.
@@ -9,7 +11,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Held-out, per policy (nose rows pool 3 net seeds)
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome | 225 | 18.2% (13.7-23.8) | 180.0 | 109.5 | 17.64 | 41.8% | 15.0 |
 | nose_rewired | 225 | 18.7% (14.1-24.3) | 180.0 | 110.2 | 18.63 | 42.7% | 13.7 |
@@ -20,7 +22,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Held-out, per policy and seed
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome s0 | 75 | 17.3% (10.4-27.4) | 180.0 | 109.5 | 15.25 | 40.0% | 18.4 |
 | nose_connectome s1 | 75 | 20.0% (12.5-30.4) | 180.0 | 100.0 | 18.44 | 40.0% | 12.8 |
@@ -39,7 +41,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Venue (RoomPlan scan of the hackathon room), held-out only, own rows
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome | 45 | 13.3% (6.3-26.2) | 180.0 | 128.5 | 18.83 | 33.3% | 13.8 |
 | nose_rewired | 45 | 15.6% (7.7-28.8) | 180.0 | 147.5 | 18.47 | 35.6% | 15.8 |
@@ -50,7 +52,7 @@ Failures count as 180 s in 'median time (all)'. Wilson CIs treat trials as indep
 
 ## Held-out, per layout
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | open / nose_connectome | 45 | 40.0% (27.0-54.5) | 180.0 | 100.2 | 16.31 | 26.7% | 13.6 |
 | partial / nose_connectome | 45 | 31.1% (19.5-45.7) | 180.0 | 97.8 | 15.06 | 31.1% | 14.8 |
@@ -109,7 +111,7 @@ Same comparisons on the venue fields only:
 
 ## Train split (tuning grid, selected settings only)
 
-| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | wrong-target | collisions/trial |
+| group | trials | success (95% CI) | median time s (all) | median time s (successes) | median distance m | failed, ended nearer decoy | collisions/trial |
 |---|---|---|---|---|---|---|---|
 | nose_connectome | 54 | 27.8% (17.6-40.9) | 180.0 | 137.5 | 17.41 | 35.2% | 18.5 |
 | nose_rewired | 54 | 33.3% (22.2-46.6) | 180.0 | 125.2 | 17.97 | 37.0% | 14.3 |
