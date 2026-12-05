@@ -1,0 +1,10 @@
+{
+  "name": "example-room-with-table",
+  "geometry_source": "illustrative",
+  "size_xy_m": [4.0, 3.0],
+  "start_xy_m": [0.5, 1.0],
+  "start_heading_rad": 0.0,
+  "target_xy_m": [1.6, 1.0],
+  "decoy_xy_m": [0.65, 2.0],
+  "obstacles_xyxy_m": [[1.15, 0.7, 1.4, 1.3]]
+}

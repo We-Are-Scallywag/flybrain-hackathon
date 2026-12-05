@@ -15,7 +15,7 @@ STEP_MS = 50
 
 @dataclass(frozen=True)
 class Room:
-    """Every field is an invented fixture parameter, expressed in SI units or ms."""
+    """Room geometry in meters, with synthetic motion and radio parameters."""
     name: str = "arrival"
     size_xy_m: tuple = (3.0, 2.0)
     start_xy_m: tuple = (0.5, 1.0)
@@ -28,6 +28,9 @@ class Room:
     wall_x_m: float | None = None  # Optional wall spanning the room's height.
     target_off_ms: int | None = None
     horizon_ms: int = 3500
+    start_heading_rad: float = 0.0
+    obstacles_xyxy_m: tuple = ()
+    geometry_source: str = "illustrative"
 
 
 ROOMS = (Room(), Room(name="obstacle", wall_x_m=0.83),
@@ -58,15 +61,19 @@ def obstacle_at(room, xy):
     clearance = min(x, y, room.size_xy_m[0] - x, room.size_xy_m[1] - y)
     if room.wall_x_m is not None:
         clearance = min(clearance, abs(room.wall_x_m - x))
+    for left, bottom, right, top in room.obstacles_xyxy_m:
+        dx = max(left - x, 0.0, x - right)
+        dy = max(bottom - y, 0.0, y - top)
+        clearance = min(clearance, math.hypot(dx, dy))
     return clearance <= room.obstacle_margin_m
 
 
-def run_trial(room, controller, *, controller_name, controller_version):
+def run_trial(room, controller, *, controller_name, controller_version, obstacle_sensor=obstacle_at):
     """Call controller(observation) each window for an action/duration dict or None."""
     actuator = MockActuator()
     state = actuator.tick(0)
     x, y = room.start_xy_m
-    heading = 0.0
+    heading = room.start_heading_rad % math.tau
     rows = [{"type": "tick", "timestamp_ms": 0}]
     observations, actions, trace, interventions = [], [], [], []
     arrival = None
@@ -88,7 +95,7 @@ def run_trial(room, controller, *, controller_name, controller_version):
                 sign = 1 if state["motion"] == "left" else -1
                 heading = (heading + sign * dt * room.turn_rad_s) % math.tau
         state = actuator.tick(t)
-        obstacle = obstacle_at(room, (x, y))
+        obstacle = obstacle_sensor(room, (x, y))
         reached = math.dist((x, y), room.target_xy_m) <= room.success_radius_m
         if reached:
             arrival = t
