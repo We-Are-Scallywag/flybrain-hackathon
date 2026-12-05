@@ -1,8 +1,8 @@
 # Supervised live search
 
-The first run on the actual Linux Bluetooth receiver heard **zero enrolled target and zero decoy reports in 30 seconds**. The operator had reported both advertisers active and a clear lane, with the Spark able to travel beside the dog. The radio preflight ended the trial before a serial port opened. There was no gait request or arrival measurement. [Raw capture](evidence/preflight.raw.jsonl) · [Trial decisions](evidence/trial.jsonl)
+The first run on the actual Linux Bluetooth receiver heard **zero enrolled target and zero decoy reports in 30 seconds**. The operator had reported both advertisers active and a clear lane, with the Spark able to travel beside the dog. The radio preflight ended the trial before a serial port opened. There was no gait request or arrival measurement. [Per-run tally](evidence/hardware-trials.csv) · [Raw capture](evidence/preflight.raw.jsonl) · [Trial decisions](evidence/trial.jsonl)
 
-Other listens also had no matching service UUID. A separate 18-second diagnostic counted 1,686 anonymous controller advertising-report events and found neither exact UUID in either byte order anywhere in those event payloads. Another BlueZ scan received five reports matching the physical Bittle's USB-reported local name. These observations establish functioning receive paths. The actual iPhone transmit power, packet rate and origin of unrelated traffic remain unknown. [Receiver check outcomes](evidence/receiver-checks.json)
+Other listens also had no matching service UUID. A separate 18-second diagnostic counted 1,686 anonymous controller advertising-report events and found neither exact UUID in either byte order anywhere in those event payloads. Another BlueZ scan received five reports matching the physical Bittle's USB-reported local name. A separate exact-enrollment discovery also saw the robot without connecting. [Discovery receipt](evidence/robot-ble-discovery.json) These observations establish functioning receive paths. The actual iPhone transmit power, packet rate and origin of unrelated traffic remain unknown. [Receiver check outcomes](evidence/receiver-checks.json)
 
 ## Run a trial
 
