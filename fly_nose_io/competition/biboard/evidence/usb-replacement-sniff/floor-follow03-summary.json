@@ -1,0 +1,79 @@
+{
+  "gait": {
+    "mode": "follow",
+    "termination": "pause_near",
+    "requested_gait_frames": 533,
+    "device_reported_gait_ms": 5322,
+    "physical_endpoint": "Requires operator observation or independent tracking.",
+    "stop_evidence": "The controller reported pause_near while the next observation window was open. The last completed-window target and decoy medians were -64 and -78 dBm. The triggering short-term packet median was not retained, so the sensor cause is firmware-reported."
+  },
+  "stationary_imu_checks": [
+    {
+      "elapsed_ms": 10630,
+      "rx": "FN level end samples=571 drops=0 pass=1"
+    }
+  ],
+  "source_sha256": "d367863fc76a311da1d8ea8237c997f732a61fdb6cccceed408e732cb8300690",
+  "enrolled_reports": [
+    202,
+    124
+  ],
+  "median_packet_rssi_dbm": [
+    -74.0,
+    -80.0
+  ],
+  "closed_windows": 8,
+  "simultaneous_windows": 8,
+  "device_choices": {
+    "teaching": 1,
+    "target": 7
+  },
+  "both_present_post_teach_comparison_with_stronger_median_rssi": {
+    "circuit_target_stronger_target": 7
+  },
+  "post_teach_comparison_with_known_exact_target_selector": {
+    "circuit_target_exact_target": 7
+  },
+  "compute_median_us_by_choice": {
+    "teaching": 406022,
+    "target": 820318
+  },
+  "motion_events": [
+    {
+      "elapsed_ms": 11341,
+      "rx": "FN follow accepted lowBattery=0 imu=0 prior=107 last=107 rest=0 up=1 queueClear=1"
+    },
+    {
+      "elapsed_ms": 21451,
+      "rx": "FN follow start max_ms=15000"
+    },
+    {
+      "elapsed_ms": 26768,
+      "rx": "FN follow ended=pause_near frames=533 elapsed_ms=5322"
+    }
+  ],
+  "last_host_command": {
+    "elapsed_ms": 26768,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 27328,
+    "rx": "d"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "window_ms": 1500,
+    "checked_windows": 8,
+    "counts_by_choice": {
+      "teaching": 1,
+      "target": 7
+    },
+    "reports": [
+      202,
+      124
+    ],
+    "max_absolute_score_error": 3.118753433228871e-05,
+    "reported_joint0_requests": [],
+    "scope": "Logged software joint requests; physical movement requires observation."
+  }
+}
