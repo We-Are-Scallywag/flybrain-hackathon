@@ -112,6 +112,7 @@ More lane 3 DEV work (branch `hill-climb-lane3` 9aa006d, `hill-climb/lane3-dose.
 | 3.audit | the win is a leak or a noise-draw artefact (lane 1 audit, 61080-61099) | NOT supported: no variant-specific path, common random numbers hold, default model bit-identical; replicates (+5.0 / +14.9) |
 | 3.match | the circuit beats a plain matcher on the same noisy input | LOSS. Glomerulus-average cosine 53.9 / 91.6, Jaccard 58.7 / 94.9, circuit 30.9 / 64.2 |
 | 3.glom | real beats a glomerulus-preserving shuffle (role shuffle except ORN->PN swapped within glomerulus; 20 seeds) | LOSS. Real 31.2 / 63.9 vs 35.2 / 69.0: -4.0 (-6.4, -1.6) and -5.1 (-7.5, -2.3) |
+| 3.cost | some real block other than ORN->PN helps under the candidate config (hybrids, 20 seeds, 61080-61099; lane1-audit 00ae598) | LOSS. Real's 4.6-point deficit to glom_shuffle sits in the LN blocks (shuffle them in real: +3.4 (+1.7, +4.9); restore them in glom_shuffle: -3.3) and PN->KC (+2.9 / -1.4). KC->KC and KC->MBON: nothing. The within-glomerulus ORN->PN swap changes nothing (+0.1). Points at the model's LN handling (signs, LN->ORN dropped), not necessarily at the fly |
 
 Caveats on lane 3: the per-ORN noise is a modelling choice made after seeing losses; the win
 over the role shuffle is the textbook mechanism (sister ORNs of one glomerulus pool onto the same
