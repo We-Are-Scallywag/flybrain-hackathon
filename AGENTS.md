@@ -65,7 +65,19 @@ python3 fly_nose_io/competition/learned_nose/confirm_audit.py
 python3 fly_nose_io/competition/biboard/judge_beacon/tests/verify.py
 ```
 
-The first command recounts the archived simulated odor predictions. On 8,400 paired 12-way queries, the untrained fly circuit scored **94.19%**, the small trained neural network **86.40%**, degree-rewired wiring **8.63%**, random wiring **8.79%**, and receptor-type averaging **98.58%**. The fly's advantage over the trained network was **7.79 percentage points**, paired 95% interval **4.02 to 12.17**. Its wiring already pools receptor neurons of the same type, which this simulated dropout task rewards. [Benchmark and independent audit](fly_nose_io/competition/learned_nose/independent/AUDIT.md)
+To replay the real dog’s USB decisions, keep the two environment variables from step 1 and run the following from the checkout root. This takes the archived packets through the reference circuit on your computer.
+
+```sh
+export PYTHONPATH="$PWD/flybrain/demos/fly-nose/src:$PWD/flybrain/packages/flybrain-data/src"
+audit_out=$(mktemp -d)
+uv run --no-project --with numpy --with scipy python -m fly_nose_io.competition.biboard.bench.audit_capture \
+  fly_nose_io/competition/biboard/evidence/usb-replacement-sniff/floor-contact02-events.jsonl \
+  "$audit_out/contact" --target "$TARGET" --control "$DECOY"
+```
+
+Expected output includes seven checked windows, one teaching decision, six target decisions and packet counts of 172 and 128. To check your own run, substitute its JSONL capture and enrolled UUIDs.
+
+The odor benchmark audit above recounts the archived simulated odor predictions. On 8,400 paired 12-way queries, the untrained fly circuit scored **94.19%**, the small trained neural network **86.40%**, degree-rewired wiring **8.63%**, random wiring **8.79%**, and receptor-type averaging **98.58%**. The fly's advantage over the trained network was **7.79 percentage points**, paired 95% interval **4.02 to 12.17**. Its wiring already pools receptor neurons of the same type, which this simulated dropout task rewards. [Benchmark and independent audit](fly_nose_io/competition/learned_nose/independent/AUDIT.md)
 
 For the hardware trial, compare the [serial decisions](fly_nose_io/competition/biboard/evidence/usb-replacement-sniff/floor-contact02-events.jsonl), [independent replay](fly_nose_io/competition/biboard/evidence/usb-replacement-sniff/floor-contact02-summary.json) and [operator's contact record](fly_nose_io/competition/biboard/evidence/usb-replacement-sniff/floor-contact02-operator.json). The final approach recorded 172 target reports, 128 decoy reports and 167 forward gait frames in 6.223 seconds. [Team film with physical result card](docs/research/fly-nose-odor-dog-film/fly-nose-physical-contact-final.mp4)
 
