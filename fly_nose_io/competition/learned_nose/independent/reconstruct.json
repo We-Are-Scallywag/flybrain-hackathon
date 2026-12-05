@@ -1,0 +1,269 @@
+{
+ "top1": {
+  "class_mean": {
+   "correct": 8281,
+   "pc": 98.58333333333333,
+   "matches_summary": true
+  },
+  "flynose_connectome": {
+   "correct": 7912,
+   "pc": 94.19047619047619,
+   "matches_summary": true
+  },
+  "flynose_random": {
+   "correct": 738,
+   "pc": 8.785714285714285,
+   "matches_summary": true
+  },
+  "flynose_rewired": {
+   "correct": 725,
+   "pc": 8.630952380952381,
+   "matches_summary": true
+  },
+  "mlp_paired@0": {
+   "correct": 731,
+   "pc": 8.702380952380953,
+   "matches_summary": true
+  },
+  "mlp_paired@256": {
+   "correct": 7258,
+   "pc": 86.40476190476191,
+   "matches_summary": true
+  },
+  "mlp_permuted@256": {
+   "correct": 1106,
+   "pc": 13.166666666666666,
+   "matches_summary": true
+  }
+ },
+ "prereg_bootstrap_reconstructed": {
+  "flynose_connectome - mlp_paired@256": {
+   "diff_pp": 7.7857142857142865,
+   "ci": [
+    4.018052256532054,
+    12.165146469615195
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  },
+  "flynose_connectome - flynose_rewired": {
+   "diff_pp": 85.55952380952381,
+   "ci": [
+    81.32517342589848,
+    89.28590746889314
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  },
+  "flynose_connectome - flynose_random": {
+   "diff_pp": 85.40476190476191,
+   "ci": [
+    82.10601022965551,
+    88.49122133642385
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  },
+  "mlp_paired@256 - mlp_paired@0": {
+   "diff_pp": 77.70238095238096,
+   "ci": [
+    73.13144434973537,
+    81.76425064728019
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  },
+  "mlp_paired@256 - mlp_permuted@256": {
+   "diff_pp": 73.23809523809524,
+   "ci": [
+    67.23444806183504,
+    78.78470184850437
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  },
+  "class_mean - flynose_connectome": {
+   "diff_pp": 4.392857142857142,
+   "ci": [
+    2.1301856589655017,
+    7.0177485803362645
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  },
+  "class_mean - mlp_paired@256": {
+   "diff_pp": 12.178571428571429,
+   "ci": [
+    8.489095105477581,
+    16.656658918553994
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  },
+  "mlp_permuted@256 - mlp_paired@0": {
+   "diff_pp": 4.464285714285714,
+   "ci": [
+    1.2029255479203207,
+    8.108223126915208
+   ],
+   "max_abs_dev_vs_summary": 0.0
+  }
+ },
+ "robustness_ci_other_seed": {
+  "flynose_connectome - mlp_paired@256": [
+   3.896444054500418,
+   11.866537226977576
+  ],
+  "flynose_connectome - flynose_rewired": [
+   81.41741040091455,
+   89.40078661419307
+  ],
+  "flynose_connectome - flynose_random": [
+   82.09200861195542,
+   88.31008175652659
+  ],
+  "mlp_paired@256 - mlp_paired@0": [
+   73.51402247357646,
+   81.92780298385449
+  ],
+  "mlp_paired@256 - mlp_permuted@256": [
+   67.512084023544,
+   78.8049334922123
+  ],
+  "class_mean - flynose_connectome": [
+   2.174063721294985,
+   7.13057956391512
+  ],
+  "class_mean - mlp_paired@256": [
+   8.347418202443976,
+   16.220231067633673
+  ],
+  "mlp_permuted@256 - mlp_paired@0": [
+   1.1936373098183977,
+   8.064750749085407
+  ]
+ },
+ "robustness_ci_episode_x_chem_only": {
+  "flynose_connectome - mlp_paired@256": [
+   4.222517473153751,
+   11.622843932113824
+  ],
+  "flynose_connectome - flynose_rewired": [
+   81.63996045377132,
+   89.17769723813922
+  ],
+  "flynose_connectome - flynose_random": [
+   82.14160632413945,
+   88.16704563591657
+  ],
+  "mlp_paired@256 - mlp_paired@0": [
+   73.55208933266557,
+   81.46254000080172
+  ],
+  "mlp_paired@256 - mlp_permuted@256": [
+   68.1909927722202,
+   77.9612623109307
+  ],
+  "class_mean - flynose_connectome": [
+   2.126630168829862,
+   7.2791494583060565
+  ],
+  "class_mean - mlp_paired@256": [
+   8.73406419529838,
+   16.03951199729583
+  ],
+  "mlp_permuted@256 - mlp_paired@0": [
+   1.9414557587740988,
+   7.043116158002728
+  ]
+ },
+ "robustness_ci_chem_only": {
+  "flynose_connectome - mlp_paired@256": [
+   4.909768517633364,
+   10.978637258260619
+  ],
+  "flynose_connectome - flynose_rewired": [
+   82.31876969843997,
+   88.56535465091167
+  ],
+  "flynose_connectome - flynose_random": [
+   83.225176664858,
+   87.42715460116445
+  ],
+  "mlp_paired@256 - mlp_paired@0": [
+   74.09595214871598,
+   80.94247043730189
+  ],
+  "mlp_paired@256 - mlp_permuted@256": [
+   68.54879451928703,
+   77.50051378475578
+  ],
+  "class_mean - flynose_connectome": [
+   2.8183379893364875,
+   6.199907887960077
+  ],
+  "class_mean - mlp_paired@256": [
+   9.149778701250314,
+   15.556858433338881
+  ],
+  "mlp_permuted@256 - mlp_paired@0": [
+   2.185038844036834,
+   6.739931998451153
+  ]
+ },
+ "per_chemical_primary": {
+  "chems": 55,
+  "flynose_better": 42,
+  "ann_better": 9,
+  "equal": 4,
+  "median_diff_pp": 5.35714285714286,
+  "sign_test_two_sided_p": 3.3888279489246997e-06,
+  "top5_flynose_gain": [
+   [
+    54.5,
+    "NBBJYMSMWIIQGU-UHFFFAOYSA-N"
+   ],
+   [
+    32.0,
+    "IPBFYZQJXZJBFQ-UHFFFAOYSA-N"
+   ],
+   [
+    31.1,
+    "OBETXYAYXDNJHR-UHFFFAOYSA-N"
+   ],
+   [
+    28.6,
+    "WUOACPNHFRMFPN-SECBINFHSA-N"
+   ],
+   [
+    22.7,
+    "HGINCPLSRVDWNT-UHFFFAOYSA-N"
+   ]
+  ],
+  "top5_ann_gain": [
+   [
+    -12.0,
+    "CATSNJVOTSVZJV-UHFFFAOYSA-N"
+   ],
+   [
+    -11.7,
+    "ZCHHRLHTBGRGOT-PLNGDYQASA-N"
+   ],
+   [
+    -10.3,
+    "FAMPSKZZVDUYOS-HRGUGZIWSA-N"
+   ],
+   [
+    -9.8,
+    "ZFDIRQKJPRINOQ-HWKANZROSA-N"
+   ],
+   [
+    -7.7,
+    "UFLHIIWVXFIJGU-ARJAWSKDSA-N"
+   ]
+  ],
+  "diff_drop_top3_chems_pp": 5.752380952380952
+ },
+ "per_seed_primary_pp": {
+  "63070": 8.166666666666666,
+  "63071": 6.916666666666667,
+  "63072": 8.25,
+  "63073": 6.666666666666667,
+  "63074": 7.249999999999999,
+  "63075": 6.666666666666667,
+  "63076": 10.583333333333334
+ }
+}

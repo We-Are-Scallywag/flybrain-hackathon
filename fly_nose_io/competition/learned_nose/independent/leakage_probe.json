@@ -1,0 +1,87 @@
+{
+ "test_input_hashes_regenerated_match": true,
+ "n_glomerular_channels": 23,
+ "orn_per_channel": [
+  5,
+  14,
+  14,
+  16,
+  17,
+  17,
+  18,
+  18,
+  18,
+  19,
+  20,
+  21,
+  24,
+  25,
+  25,
+  25,
+  28,
+  29,
+  31,
+  34,
+  38,
+  42,
+  45
+ ],
+ "orns_total": 1134,
+ "orns_in_channels": 543,
+ "max_ref_query_pairs_sharing_any_active_orn": 0,
+ "orn_to_pn_glomerular_purity": {
+  "connectome/63070": {
+   "orn_to_pn_synapses": 41157.0,
+   "frac_same_glomerulus": 0.8663653813446073
+  },
+  "connectome/63071": {
+   "orn_to_pn_synapses": 41157.0,
+   "frac_same_glomerulus": 0.8663653813446073
+  },
+  "rewired/63070": {
+   "orn_to_pn_synapses": 41157.0,
+   "frac_same_glomerulus": 0.021187161357727725
+  },
+  "rewired/63071": {
+   "orn_to_pn_synapses": 41157.0,
+   "frac_same_glomerulus": 0.017615472459119954
+  },
+  "random/63070": {
+   "orn_to_pn_synapses": 13190.0,
+   "frac_same_glomerulus": 0.006823351023502654
+  },
+  "random/63071": {
+   "orn_to_pn_synapses": 12295.0,
+   "frac_same_glomerulus": 0.015453436356242375
+  }
+ },
+ "generator_groups_from_connectome_metadata": true,
+ "max_cos_test_vs_train": 0.9855148892849085,
+ "test_chems_with_train_cos_ge_0.99": 0,
+ "max_cos_within_reserved": 0.9885133988593949,
+ "identical_rows_within_reserved": 0,
+ "test_train_same_inchikey_skeleton": {
+  "ZCHHRLHTBGRGOT-PLNGDYQASA-N": {
+   "train_twin": "ZCHHRLHTBGRGOT-SNAWJCMRSA-N",
+   "cosine": 0.9440986552592487
+  },
+  "GLZPCOQZEFWAFX-YFHOEESVSA-N": {
+   "train_twin": "GLZPCOQZEFWAFX-JXMROGBWSA-N",
+   "cosine": 0.9630740011733867
+  }
+ },
+ "skeleton_twin_test_chem_scores": {
+  "ZCHHRLHTBGRGOT-PLNGDYQASA-N": {
+   "n": 77,
+   "flynose": 0.8181818181818182,
+   "ann": 0.935064935064935,
+   "class_mean": 1.0
+  },
+  "GLZPCOQZEFWAFX-YFHOEESVSA-N": {
+   "n": 161,
+   "flynose": 0.9130434782608695,
+   "ann": 0.8198757763975155,
+   "class_mean": 1.0
+  }
+ }
+}
