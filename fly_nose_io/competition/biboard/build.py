@@ -36,6 +36,11 @@ def stage(checkout, destination, target, second):
     shutil.copytree(EDGE / "src", src / "competition/edge/src")
     shutil.copytree(EDGE.parents[1] / "scanner/src", src / "scanner/src")
     (src / "competition/edge/src/main.cpp").unlink()
+    # A paired physical input exceeded the XIAO's 500 ms deadline on this ESP32.
+    # Change only the staged BiBoard copy; leave the shared XIAO implementation intact.
+    window = src / "competition/edge/src/window.h"
+    window.write_text(replace(window.read_text(), "constexpr unsigned windowMs = 500, capacity = 128;",
+                              "constexpr unsigned windowMs = FLYNOSE_DOG_WINDOW_MS, capacity = 128;"))
     for extra in (src / "scanner/src").glob("*.cpp"):
         extra.unlink()
     generate(src, (target, second))

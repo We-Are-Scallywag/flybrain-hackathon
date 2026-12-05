@@ -21,7 +21,9 @@ python fly_nose_io/competition/biboard/build.py "$work/opencat" "$work/firmware"
 uv run --no-project --with platformio==6.1.18 pio run -d "$work/firmware"
 ```
 
-The reference build's application image occupies 1,576,640 bytes, with 389,440 bytes left in the measured application slot. Static RAM was 51,528 bytes. The staged partition table matched the saved original table byte for byte. The linker retained the strong Arduino `btInUse` definition that preserves Bluetooth controller memory on startup. Reference application SHA-256 is `33afff0c43640d7012c6edf79fbd0e257631086003e188eeade11cd546fe200b`. Build timestamps can change the image digest. Radio initialization, heap use under load, accuracy and movement require observed device trials.
+The 1 s BiBoard build's application image occupies 1,577,088 bytes, with 388,992 bytes left in the measured application slot. Static RAM was 51,592 bytes. The staged partition table matched the saved original table byte for byte. The linker retained the strong Arduino `btInUse` definition that preserves Bluetooth controller memory on startup. Reference application SHA-256 is `a68a84dd9ff908bdeadfa8ba75c6a1ca9ba274eac69b6fe5c41427946db0ceb7`. Build timestamps can change the image digest.
+
+The first unified BiBoard image used the XIAO's 500 ms observation windows. On the real replacement Bittle its teaching window contained four target reports and ten decoy reports. Teaching took 431,254 µs. The session then expired before a second decision was accepted. That firmware had SHA-256 `33afff0c43640d7012c6edf79fbd0e257631086003e188eeade11cd546fe200b`. The 1 s experiment uses the same weights and scoring implementation with a different observation and decision deadline. The XIAO still uses 500 ms windows.
 
 ## Bench commands
 
@@ -33,7 +35,7 @@ Commands below use USB at 115200 and end with a newline. After arming, read pass
 | `?nose` | Prior USB `d` fully acknowledged, feet clear, charged pack, clear queue and no IMU exception | Sends a bounded joint-0 head cue relative to its starting angle. Loss of its target lease returns the head. Stock commands and exceptions override the cue. |
 | `?trail` | Prior USB `kup` fully acknowledged, charged pack, clear queue, no IMU exception, supervised and aligned lane | Waits for the measured paired target condition. Plays at most a 250 ms prefix of Petoi's `wkF` keyframes, then selects stock rest. Each leg write rechecks the local deadline and signal gate. The firmware never queues an indefinite walking skill. |
 
-The paired gate requires two consecutive 500 ms windows. Each needs at least two reports from each handset, target similarity at least 0.5 and above the decoy, target median RSSI at least 4 dB stronger than the decoy, and target median below −55 dBm. The older of the latest two handset reports expires after 750 ms. These are experimental proximity thresholds. The gate has no estimate of bearing, target coordinates, obstacle clearance or actual arrival. Servo stopping, displacement and physical link-loss response require independent observation.
+The paired gate requires two consecutive 1 s windows. Each needs at least two reports from each handset, target similarity at least 0.5 and above the decoy, target median RSSI at least 4 dB stronger than the decoy, and target median below −55 dBm. The older of the latest two handset reports expires after 750 ms. These are experimental proximity thresholds. The gate has no estimate of bearing, target coordinates, obstacle clearance or actual arrival. Servo stopping, displacement and physical link-loss response require independent observation.
 
 The sensor-only diagnostic `FN shadow eligible=1` means the paired signal would allow a gait request in the powered, expressly armed mode. It never requests one. The `motor_writes=0` field identifies the code path. It is not a measurement of physical motor current. A 250 ms deadline bounds emission of gait frames, not mechanical settling time.
 
