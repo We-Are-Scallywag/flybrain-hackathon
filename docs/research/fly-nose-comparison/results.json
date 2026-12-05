@@ -1,0 +1,838 @@
+{
+  "version": "ed6d4f4",
+  "arena": [
+    -1.39,
+    3.61,
+    5.02,
+    9.6
+  ],
+  "target": [
+    1,
+    7
+  ],
+  "decoy": [
+    0,
+    5
+  ],
+  "window_ms": 500,
+  "lease_ms": 250,
+  "trial_limit_ms": 15000,
+  "arrival_radius_m": 0.07,
+  "robot_speed_m_s": 0.6,
+  "turn_rad_s": 3.141592653589793,
+  "obstacle_margin_m": 0.12,
+  "package_sha256": "39470a19fb278872989d1e1610e43b60c34d971011261e48b7e6f074c78b2db7",
+  "summary": {
+    "circuit": 2,
+    "rssi_probe": 2,
+    "presence_only": 2
+  },
+  "paired_starts": 16,
+  "same_circuit_and_presence_action_traces": 2,
+  "trials": [
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 0,
+      "controllers": {
+        "circuit": {
+          "arrived": true,
+          "arrival_ms": 4050,
+          "path_m": 0.93,
+          "minimum_distance_m": 0.07,
+          "interventions": [
+            {
+              "timestamp_ms": 4050,
+              "reason": "stop_override"
+            }
+          ],
+          "actions": {
+            "forward": 7
+          },
+          "decision_trace_sha256": "360ece693bbfe9ea55a02d0b67647ee23e551a3b0a03bf4dae6d054a74468524"
+        },
+        "rssi_probe": {
+          "arrived": true,
+          "arrival_ms": 4050,
+          "path_m": 0.93,
+          "minimum_distance_m": 0.07,
+          "interventions": [
+            {
+              "timestamp_ms": 4050,
+              "reason": "stop_override"
+            }
+          ],
+          "actions": {
+            "forward": 7
+          },
+          "decision_trace_sha256": "360ece693bbfe9ea55a02d0b67647ee23e551a3b0a03bf4dae6d054a74468524"
+        },
+        "presence_only": {
+          "arrived": true,
+          "arrival_ms": 4050,
+          "path_m": 0.93,
+          "minimum_distance_m": 0.07,
+          "interventions": [
+            {
+              "timestamp_ms": 4050,
+              "reason": "stop_override"
+            }
+          ],
+          "actions": {
+            "forward": 7
+          },
+          "decision_trace_sha256": "360ece693bbfe9ea55a02d0b67647ee23e551a3b0a03bf4dae6d054a74468524"
+        }
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 45,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.25,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 15,
+            "left": 8,
+            "right": 6
+          },
+          "decision_trace_sha256": "6fe3fc0f69dd8b83169a95892eb0cc1db74d91e43ad16fc3539d5c5568728ffc"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "4c52b6f8113ac8fca292a5ee643922eab70629480ef206b3d0c044dc44b63065"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.51,
+          "minimum_distance_m": 0.707224,
+          "interventions": [
+            {
+              "timestamp_ms": 12600,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "922b2e81d0c53808b4c4fc837dc9acc05fe9a72aa087ed638f64285997759e2e"
+        }
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 90,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 1.35,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 9,
+            "left": 12,
+            "right": 8
+          },
+          "decision_trace_sha256": "8adfc9d57278f9fe0aaa747f965d133a9c2f791993fbde9613d74fe4422257b0"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "ee4d69985925881a6a4b5c95f28e7b66fd7613c5f35cee3e9c71a8abcdc4cfd6"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.46,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 9100,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "ecd9f077177346cb33374695c7a994f2553f4924ca61c73182cf6d1a9c1361eb"
+        }
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 135,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 0.75,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 5,
+            "left": 12,
+            "right": 12
+          },
+          "decision_trace_sha256": "9d88af438482f3bba1287c512f09221362182f3c45ccc6c735aeba7127cf6f66"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "92dffe776aff4a03bf53fb9c3d5a12c97d6e552fea64660bce053b5f73805ddf"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 1.08,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 4550,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "45096736105a039a355f110491be47f2de01bb4979c9150aff0622f8ba819cff"
+        }
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 180,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 0.6,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 4,
+            "left": 13,
+            "right": 12
+          },
+          "decision_trace_sha256": "e13bc2f69818c3a7fb4b13480e688d12927629d32e68a7e9c5dfd9bbc90bf88f"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 0.813038,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "e98e29bb04ec7678fa3607d4c9fdbdd325a07f5b5f1d6287469161df8412515f"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 0.78,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 3550,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "296470bb7cdbd352ac1a1657abbc756d476b41b946ef45d91e5cb9020027a588"
+        }
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 225,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 0.75,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 5,
+            "left": 12,
+            "right": 12
+          },
+          "decision_trace_sha256": "9d88af438482f3bba1287c512f09221362182f3c45ccc6c735aeba7127cf6f66"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 0.810663,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "d6d8024097a7df3dd15bbad1dfad2861cf5e0490c3661debecbd07887a448dc9"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 1.08,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 4550,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "45096736105a039a355f110491be47f2de01bb4979c9150aff0622f8ba819cff"
+        }
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 270,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 1.35,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 9,
+            "left": 12,
+            "right": 8
+          },
+          "decision_trace_sha256": "8adfc9d57278f9fe0aaa747f965d133a9c2f791993fbde9613d74fe4422257b0"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.45,
+          "minimum_distance_m": 0.635356,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "3b779f958592d653a068bf1a927d58efaf80ae10004cc687966b9ad666f90ede"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.21,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 11600,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "d1febb341485f8032f360427fb49d37dc031f5aa0cd33bba9b3f993b3f9ec065"
+        }
+      }
+    },
+    {
+      "start": [
+        0,
+        7
+      ],
+      "heading_deg": 315,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.25,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 15,
+            "left": 8,
+            "right": 6
+          },
+          "decision_trace_sha256": "6fe3fc0f69dd8b83169a95892eb0cc1db74d91e43ad16fc3539d5c5568728ffc"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.45,
+          "minimum_distance_m": 0.55472,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "a43bda69f4a18b40fc8aad5a4cacd5ea2cef2683515a3ba8ac6137a332c73714"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 4.2,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "63cc3704dafe1340fef87ef2a68a5c05e061ecc7eea7e24fde831659b7b28377"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 0,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 1.35,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 9,
+            "left": 12,
+            "right": 8
+          },
+          "decision_trace_sha256": "8adfc9d57278f9fe0aaa747f965d133a9c2f791993fbde9613d74fe4422257b0"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.45,
+          "minimum_distance_m": 0.635356,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "3b779f958592d653a068bf1a927d58efaf80ae10004cc687966b9ad666f90ede"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.04,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 7650,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "aa8b7fc0090065f0885e12f13ff3df99a013be46a7bf45c076605c0e045f8020"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 45,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.25,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 15,
+            "left": 8,
+            "right": 6
+          },
+          "decision_trace_sha256": "6fe3fc0f69dd8b83169a95892eb0cc1db74d91e43ad16fc3539d5c5568728ffc"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.45,
+          "minimum_distance_m": 0.55472,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "a43bda69f4a18b40fc8aad5a4cacd5ea2cef2683515a3ba8ac6137a332c73714"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 4.2,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "63cc3704dafe1340fef87ef2a68a5c05e061ecc7eea7e24fde831659b7b28377"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 90,
+      "controllers": {
+        "circuit": {
+          "arrived": true,
+          "arrival_ms": 4050,
+          "path_m": 0.93,
+          "minimum_distance_m": 0.07,
+          "interventions": [
+            {
+              "timestamp_ms": 4050,
+              "reason": "stop_override"
+            }
+          ],
+          "actions": {
+            "forward": 7
+          },
+          "decision_trace_sha256": "360ece693bbfe9ea55a02d0b67647ee23e551a3b0a03bf4dae6d054a74468524"
+        },
+        "rssi_probe": {
+          "arrived": true,
+          "arrival_ms": 4050,
+          "path_m": 0.93,
+          "minimum_distance_m": 0.07,
+          "interventions": [
+            {
+              "timestamp_ms": 4050,
+              "reason": "stop_override"
+            }
+          ],
+          "actions": {
+            "forward": 7
+          },
+          "decision_trace_sha256": "360ece693bbfe9ea55a02d0b67647ee23e551a3b0a03bf4dae6d054a74468524"
+        },
+        "presence_only": {
+          "arrived": true,
+          "arrival_ms": 4050,
+          "path_m": 0.93,
+          "minimum_distance_m": 0.07,
+          "interventions": [
+            {
+              "timestamp_ms": 4050,
+              "reason": "stop_override"
+            }
+          ],
+          "actions": {
+            "forward": 7
+          },
+          "decision_trace_sha256": "360ece693bbfe9ea55a02d0b67647ee23e551a3b0a03bf4dae6d054a74468524"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 135,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.25,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 15,
+            "left": 8,
+            "right": 6
+          },
+          "decision_trace_sha256": "6fe3fc0f69dd8b83169a95892eb0cc1db74d91e43ad16fc3539d5c5568728ffc"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 0.707224,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "4c52b6f8113ac8fca292a5ee643922eab70629480ef206b3d0c044dc44b63065"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.49,
+          "minimum_distance_m": 0.707224,
+          "interventions": [
+            {
+              "timestamp_ms": 9150,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "ecd9f077177346cb33374695c7a994f2553f4924ca61c73182cf6d1a9c1361eb"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 180,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 1.35,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 9,
+            "left": 12,
+            "right": 8
+          },
+          "decision_trace_sha256": "8adfc9d57278f9fe0aaa747f965d133a9c2f791993fbde9613d74fe4422257b0"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "ee4d69985925881a6a4b5c95f28e7b66fd7613c5f35cee3e9c71a8abcdc4cfd6"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 1.77,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 6700,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "1ff6b4197da87964f1644102d778baf9dc14fb6cbf4b3a109949ba58854e8efe"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 225,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 0.75,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 5,
+            "left": 12,
+            "right": 12
+          },
+          "decision_trace_sha256": "9d88af438482f3bba1287c512f09221362182f3c45ccc6c735aeba7127cf6f66"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "92dffe776aff4a03bf53fb9c3d5a12c97d6e552fea64660bce053b5f73805ddf"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.01,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 7600,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "aa8b7fc0090065f0885e12f13ff3df99a013be46a7bf45c076605c0e045f8020"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 270,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 0.6,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 4,
+            "left": 13,
+            "right": 12
+          },
+          "decision_trace_sha256": "e13bc2f69818c3a7fb4b13480e688d12927629d32e68a7e9c5dfd9bbc90bf88f"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 0.813038,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "e98e29bb04ec7678fa3607d4c9fdbdd325a07f5b5f1d6287469161df8412515f"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 2.22,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 8200,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "a666bb26a52738264bc503060186fe045d474bb5ed59273aae0bda0a00a5c2a8"
+        }
+      }
+    },
+    {
+      "start": [
+        1,
+        6
+      ],
+      "heading_deg": 315,
+      "controllers": {
+        "circuit": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 0.75,
+          "minimum_distance_m": 1.0,
+          "interventions": [],
+          "actions": {
+            "forward": 5,
+            "left": 12,
+            "right": 12
+          },
+          "decision_trace_sha256": "9d88af438482f3bba1287c512f09221362182f3c45ccc6c735aeba7127cf6f66"
+        },
+        "rssi_probe": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.3,
+          "minimum_distance_m": 0.810663,
+          "interventions": [],
+          "actions": {
+            "forward": 23,
+            "left": 6
+          },
+          "decision_trace_sha256": "d6d8024097a7df3dd15bbad1dfad2861cf5e0490c3661debecbd07887a448dc9"
+        },
+        "presence_only": {
+          "arrived": false,
+          "arrival_ms": null,
+          "path_m": 3.12,
+          "minimum_distance_m": 1.0,
+          "interventions": [
+            {
+              "timestamp_ms": 11200,
+              "reason": "obstacle"
+            }
+          ],
+          "actions": {
+            "forward": 29
+          },
+          "decision_trace_sha256": "4d171487ebc6d98d072e58718af81ebfce5fe46313d6c0f6387914641aadc120"
+        }
+      }
+    }
+  ]
+}

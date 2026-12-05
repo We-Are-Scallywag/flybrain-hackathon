@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fly Nose · Device replay</title>
+<style>
+:root{color-scheme:dark;background:#101c19;color:#e5efe9;font:16px/1.5 system-ui,sans-serif}
+body{max-width:660px;margin:0 auto;padding:clamp(18px,5vw,44px)}
+h1{font-size:2.65rem;letter-spacing:-.05em;line-height:1;margin:.4em 0} h2{font-size:1.1rem}
+small{color:#bfcac5}p{max-width:52ch}
+button{font:inherit;font-weight:700;border:0;background:#acedd5;color:#133127;border-radius:7px;padding:12px 20px;cursor:pointer}
+table{width:100%;border-collapse:collapse}td,th{padding:7px 0;border-bottom:1px solid #34473e;text-align:left}td + td,th + th{text-align:right;font-variant-numeric:tabular-nums}
+#status{min-height:2rem}a{color:#ace9d3}pre{white-space:pre-wrap}summary{cursor:pointer}
+</style><main>
+<h1>Fly Nose</h1>
+<p>Synthetic packet replay on this device. Teach the fly circuit a target, then test it with a weaker signal, a decoy and an empty window.</p>
+<p><strong>4,337 neurons · 46,665 connections</strong><br><small>Right-hemisphere olfactory circuit from FlyWire v783. Six fixed observation windows. Both target and decoy are explicitly enrolled, and each is presented separately to the circuit.</small></p>
+<button id="run">Run circuit on this device</button>
+<p id="status" role="status">Ready to calculate 16 rate updates per observation.</p>
+<section id="results" hidden><h2>Signal recognition</h2><table>
+<thead><tr><th>Window</th><th>Active KCs</th><th>Similarity</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="timing"></p><small>Median and p95 cover 30 single-window inferences after six warm-up windows. Timing includes input encoding and scoring. Calibration ran offline.</small></section>
+<details><summary>Model and attribution</summary>
+<p>This replays synthetic samples through a sparse JavaScript translation of Brian’s rate model. The target pattern is learned on each run. Every Kenyon-cell activation bit and similarity score is compared with the Python reference after inference. The page measures computation only. It does not scan Bluetooth or control a robot.</p>
+<p>FlyWire v783, Dorkenwald et al. (2024) and Schlegel et al. (2024). Signed, thresholded weights selected from the right olfactory subcircuit, then repacked for sparse multiplication. <a href="https://doi.org/10.5281/zenodo.10676866">Dataset</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<p>Team model revision <a href="https://github.com/We-Are-Scallywag/flybrain-hackathon/tree/ed6d4f4efc10c5132e850a9c0f7ecdfcfa6de340/flybrain/demos/fly-nose">ed6d4f4</a>. Required Notice: Copyright (c) 2026 Neuraffica, Inc. (https://neuraffica.com). <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">PolyForm Noncommercial 1.0.0</a>.</p>
+</details></main>
+<script type="application/json" id="pack">__PAYLOAD__</script>
+<script id="engine">__ENGINE__</script>
+<script>
+const engine = buildEngine(JSON.parse(document.getElementById("pack").textContent));
+const button = document.getElementById("run");
+const statusLine = document.getElementById("status");
+button.onclick = async () => {
+  button.disabled = true;
+  document.getElementById("results").hidden = true;
+  statusLine.textContent = "Running the circuit…";
+  try {
+    await new Promise(resolve => setTimeout(resolve, 30));
+    engine.evaluate();
+    let measured = [];
+    for (let i=0; i<5; i++) {
+      await new Promise(resolve => setTimeout(resolve, 0));
+      measured.push(...engine.evaluate());
+    }
+    const mismatch = measured.some(r => r.mismatches !== 0 || !(r.scoreError <= 1e-5));
+    statusLine.textContent = mismatch ? "Reference check failed on this device." : "Every KC activation and all six similarity scores matched the Python reference within tolerance.";
+    const rows = document.getElementById("rows");
+    rows.textContent = "";
+    for (const item of measured.slice(0,6)) {
+      const tr = rows.insertRow();
+      [item.name,item.count,item.score.toFixed(3)].forEach(v => tr.insertCell().textContent = v);
+    }
+    const times = measured.map(m => m.elapsed).sort((a,b) => a-b);
+    document.getElementById("timing").textContent = "Local inference latency · median " + ((times[14]+times[15])/2).toFixed(2) + " ms · p95 " + times[28].toFixed(2) + " ms";
+    document.getElementById("results").hidden = false;
+  } catch (e) { statusLine.textContent = "Replay failed. " + e.message; }
+  finally { button.disabled = false; }
+};
+</script></html>

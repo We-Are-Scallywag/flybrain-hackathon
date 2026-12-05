@@ -1,0 +1,23 @@
+[
+  {
+    "case": "Teaching window",
+    "token": "uuid:00000000-0000-4000-8000-000000000001",
+    "rssi": -60,
+    "approach": 1.0,
+    "active": 571
+  },
+  {
+    "case": "Weaker target",
+    "token": "uuid:00000000-0000-4000-8000-000000000001",
+    "rssi": -70,
+    "approach": 0.9680311679840088,
+    "active": 522
+  },
+  {
+    "case": "Louder decoy",
+    "token": "uuid:00000000-0000-4000-8000-000000000002",
+    "rssi": -50,
+    "approach": 0.0747794583439827,
+    "active": 96
+  }
+]

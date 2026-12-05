@@ -1,0 +1,10 @@
+{
+  "case": "lease",
+  "physics": "MuJoCo 3.3.7",
+  "cutoff_ms": 500,
+  "reason_at_cutoff": "lease_expired",
+  "post_cutoff_observation_ms": 1000,
+  "pre_cutoff_path_mm": 27.476,
+  "post_cutoff_path_mm": 19.235,
+  "post_cutoff_max_excursion_mm": 5.801
+}
