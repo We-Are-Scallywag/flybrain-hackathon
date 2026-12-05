@@ -15,13 +15,13 @@ The connectome did not help steering or recognition.
 
 | | count |
 |---|---|
-| hypotheses logged | 31 |
-| DEV losses or ties (real does not beat both) | 19 |
+| hypotheses logged | 38 |
+| DEV losses or ties (real does not beat both) | 23 |
 | untestable with the control used | 2 |
-| DEV wins | 6 (lane 3 x2, replication, dose-response, g1: one mechanism, confirmed as C2; g2: not confirmed) |
+| DEV wins | 9 (lane 3 x2, replication, dose-response, g1: one mechanism, confirmed as C2; g2 and its replication x3: not confirmed) |
 | DEV wins on a metric that does not mean better picking | 2 (lane 1 H1, lane 2 H1) |
 | CONFIRM runs | 2 (C1 narrow ratio: PASS; C2 recognition under per-ORN noise: PASS; both narrow, see below) |
-| still running | g2 replication with ablations; which real block costs points against glom_shuffle |
+| still running | nothing; g2 replication awaits a second-agent audit |
 
 ## CONFIRM runs
 
@@ -140,6 +140,37 @@ Token-overlap (Jaccard) beats every circuit variant on every lane 4 condition.
 | c2.3 | same | a plain KC cosine readout helps | LOSS |
 | g1 | Gemini, seeds 61000-61002 | per-ORN Gaussian noise on the unmodified model gives real a win | WIN at heavy noise (sigma 1.0: 43.0 / 12.7 / 19.7), LOSS to random at mild noise (sigma 0.5 test-only: 73.5 / 66.5 / 86.5). sigma 1.0 is noise as large as the whole signal range |
 | g2 | Gemini, seeds 61000-61002 | model fixes alone (fractional input scaling, split normalisation, calibration order, readout) flip the original recognition task | WIN on 3 seeds, 42.7 / 28.7 / 27.3. Forking-path risk (about 10 variants tuned on seed 61000). Replication on 30 fresh seeds with ablations is running (branch `hill-climb-g2rep`) |
+
+### g2 replication (helper; branch `hill-climb-g2rep` fa13f23, `hill-climb/g2rep.md` there; DEV 61030-61059, 30 seeds)
+
+g2's four changes, flag-gated (default bit-identical to main): (a) per-neuron fractional input
+scaling, (b) normalisation on PN->KC only + higher cap, (c) calibration order, (d) readout.
+Top-1 at test noise / low noise.
+
+| # | config | real | shuffled | random | real - shuffled | DEV verdict |
+|---|---|---|---|---|---|---|
+| g2.0 | none (original) | 27.6 / 59.2 | 37.2 / 76.8 | 16.1 / 27.9 | -9.6 / -17.6 | LOSS (reference) |
+| g2.a | (a) only | 33.2 / 72.0 | 27.0 / 63.7 | 15.8 / 29.4 | +6.2 (+4.1, +8.2) / +8.2 (+5.3, +11.1) | WIN vs both |
+| g2.bcd | all but (a) | 33.6 / 70.1 | 35.1 / 72.7 | 31.7 / 68.4 | -1.5 / -2.6 (CIs span 0) | TIE |
+| g2.all | all four (g2's final) | 40.0 / 79.0 | 31.7 / 36.7 | 24.8 / 46.9 | +8.3 (+4.2, +12.5) / +42.3 (+39.0, +45.5) | WIN vs both; g2's claim replicates |
+| g2.ln | original + LN fix | 32.3 / 67.3 | 36.9 / 76.4 | 15.4 / 27.1 | -4.6 / -9.2 | LOSS (gap halves) |
+| g2.all+ln | all four + LN fix | 36.2 / 66.5 | 28.7 / 32.2 | 24.0 / 44.3 | +7.5 / +34.3 | WIN, but real is lower than without the LN fix |
+
+Unlike lane 3, real improves in absolute terms here (27.6 -> 40.0, 59.2 -> 79.0). But most of
+the gap is still the shuffled control collapsing (76.8 -> 36.7 at low noise; its KC code stops
+separating devices, mean decoy approach 0.86). Best against best, post hoc: real with all four vs
+shuffled on the original model +2.8 (+0.6, +5.1) at test noise, a tie at low noise. Fairness of
+(a): the win survives dividing the controls by the real row sums and normalising before
+shuffling, so it is not a control-handling trick; but a constant per-role rescale does as much,
+and results track weight scale, so it is not a principled fix either. Token matchers on the same
+trials: 51.7 / 91.7 and 55.8 / 95.0, above every circuit config. Loudness invariance is a loss
+in all configs. Not audited by a second agent yet; not pre-registered; the clean CONFIRM pool is
+nearly used up (7 untouched control seeds left).
+
+LN claims checked in code: both true. 69 of 213 LNs are signed +1 and `pre[ORN] = drive`
+discards 19,687 LN->ORN synapses. The annotation file supports an inhibitory sign for only 2 of
+them, so the LN fix flips 2 and lets network input reach ORNs; the lLN1/lLN2 GABA claim is from
+the literature and not verified here.
 
 Model issues the outside audits raised, all variants, not yet settled: `pre[ORN] = drive` drops
 all 2,104 LN->ORN synapses; serotonin, dopamine and ACh local neurons are signed +1 in
