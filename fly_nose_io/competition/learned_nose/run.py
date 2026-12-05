@@ -173,7 +173,7 @@ def main():
     torch.backends.cuda.matmul.allow_tf32 = False
     torch.backends.cudnn.allow_tf32 = False
     torch.use_deterministic_algorithms(True)
-    dev = torch.device("cuda")
+    dev = torch.device("cuda", 0)
     total = torch.cuda.get_device_properties(dev).total_memory
     torch.cuda.set_per_process_memory_fraction(CAP / total, dev)
     torch.cuda.reset_peak_memory_stats(dev)
