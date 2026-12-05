@@ -17,6 +17,14 @@ This is an isolated recognition test on two enrolled IDs. Each window feeds synt
 
 On 2026-12-05, Node 26.13.1 and WebKitGTK JavaScriptCore 2.54.3 on AArch64 Linux ran the JavaScript extracted from the deliverable. All 2,597 KC bits agreed with Python on each of the six fixtures in both engines. Maximum absolute similarity error was 3.07 × 10⁻⁸ (limit 10⁻⁵). In-browser timing covers input encoding, one 16-step inference and scoring, omitting golden checks, page rendering, data download, radio collection and calibration. It measures 30 windows after six warm-up windows. It is an in-browser measurement, not a device-wide power, memory or sustained-load benchmark.
 
+## Open on a phone without a hosting account
+
+1. In the signed-in private repository, download the standalone HTML file using **Download raw file**, then save it to **On My iPhone** in Files.
+2. Open the free Scriptable app. Tap **+**, paste the contents of the [local launcher](open-in-scriptable.js), then run it and choose the saved HTML. It reads the one chosen file into a local WebView. [App Store](https://apps.apple.com/us/app/scriptable/id1405459188) · [File picker API](https://scriptable.app/docs/reference/documentpicker/) · [WebView API](https://scriptable.app/docs/reference/webview/)
+3. Use the other phone to film the screen and the tap on **Run circuit on this device**. Show the six computed rows and timings. Close the WebView with **Done**. The launcher then offers to save the JSON receipt to Files. Record the phone model and OS version alongside the take.
+
+The fixture inputs are synthetic. The screen, receipt and observed tap together document execution on that particular phone. The Linux browser and JavaScriptCore checks cover the page. The Scriptable file picker, WebView and export still require an iPhone run.
+
 ## Rebuild and verify
 
 From this directory, with a checkout of the team repository at ed6d4f4:
