@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data & model artifacts
+data/
+*.h5
+*.pt
+*.ckpt
+*.onnx
+*.feather
+*.parquet
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Session logs from demos
+runs/
+
+# Flydeck.app and .dmg (uv run flydeck build-app)
+dist/
+
+# Local artwork rendering and verification scratch files
+/work/
