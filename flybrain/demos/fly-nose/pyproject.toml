@@ -10,12 +10,14 @@ dependencies = [
     "numpy",
     "pandas",
     "pyarrow",
+    "scipy",
 ]
 
 [project.scripts]
 fly-nose = "fly_nose.cli:main"
 fly-nose-build = "fly_nose.build:main"
 fly-nose-selftest = "fly_nose.selftest:main"
+fly-nose-trials = "fly_nose.trials:main"
 
 # This line makes the demo appear in Flydeck (after `uv sync`).
 [project.entry-points."flybrain.demos"]
