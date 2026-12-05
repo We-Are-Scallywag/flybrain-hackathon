@@ -41,7 +41,9 @@ def audit(source, prefix, target, control):
         selector="target" if t is not None else "none"
         exact[f"circuit_{m[6]}_exact_{selector}"] += 1
 
+    level_decisions = [r for r in kept if r.get("rx","").startswith("FN level end ")]
     summary = {
+        "stationary_imu_checks": level_decisions,
         "source_sha256": hashlib.sha256(raw).hexdigest(),
         "enrolled_reports": [sum(int(m[2]) == i for m in pkt) for i in [0,1]],
         "median_packet_rssi_dbm": [
@@ -54,7 +56,7 @@ def audit(source, prefix, target, control):
         "compute_median_us_by_choice": {
             c:median(int(m[7]) for m in diags if m[6]==c) for c in choices},
         "motion_events": [r for r in kept if r.get("rx","").startswith(
-            ( "FN trail ", "FN head ", "FN shadow ", "FN rejected ", "FN override ", "EXCEPTION:"))],
+            ("FN follow ", "FN trail ", "FN head ", "FN shadow ", "FN rejected ", "FN override ", "EXCEPTION:"))],
         "last_host_command": next((r for r in reversed(kept) if "tx" in r), None),
         "last_rx_record": next((r for r in reversed(kept) if "rx" in r), None),
         "outcome_scope":"Onboard software records. A motor write alone cannot establish physical displacement or stopping."
