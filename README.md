@@ -12,6 +12,18 @@ uv run python smoke_test.py     # checks everything below
 uv run jupyter lab
 ```
 
+## Neuraffica starter kit
+
+`flybrain/` is https://github.com/Neuraffica/flybrain added as a git subtree (own uv workspace, PolyForm Noncommercial).
+
+```
+cd flybrain && uv sync
+uv run flydeck                     # demo launcher
+uv run fly-compass --mock --open   # one demo on the simulated dog
+```
+
+Pull their updates: `git subtree pull --prefix=flybrain https://github.com/Neuraffica/flybrain.git main --squash`
+
 ## What's here
 
 - `data/` FlyWire v783 (Zenodo 10676866): `proofread_connections_783.feather` (16.8M edges, per-neuropil, with neurotransmitter scores), `proofread_root_ids_783.npy` (139k neurons), `flywire_neuron_annotations.tsv` (cell type, super_class, side, etc.). Not in git.
