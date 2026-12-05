@@ -6,7 +6,7 @@ from uuid import UUID
 
 from .diagnose import ad_types, bluez_observation, decode
 
-SESSION = "69f6aee6-9264-4773-b227-e8c8d79f6db5"
+SESSION = "69f6aee6-9264-4773-b277-e8c8d79f6db5"
 WIRE = UUID(SESSION).bytes[::-1]
 
 
@@ -48,6 +48,12 @@ class Reports(unittest.TestCase):
             b"\x11\x07" + UUID(SESSION).bytes,
         ):
             self.assertEqual(ad_types(ad, WIRE), [])
+
+    def test_incorrectly_transcribed_selector_rejects_actual_uuid(self):
+        wrong = UUID("69f6aee6-9264-4773-b227-e8c8d79f6db5").bytes[::-1]
+        payload = b"\x11\x07" + WIRE
+        self.assertEqual(ad_types(payload, wrong), [])
+        self.assertEqual(ad_types(payload, WIRE), [7])
 
     def test_extended_fragments_flags_and_rssi_unavailable(self):
         for typ, channel, matches in (
