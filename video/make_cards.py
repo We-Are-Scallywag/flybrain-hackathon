@@ -71,29 +71,29 @@ d.text((120, 80), rec["title"], font=f(80, True), fill=ACC)
 if rec.get("pending"):
     center(d, rec["pending_text"], 460, f(80, True), FG)
 else:
-    table(d, rec["columns"], rec["rows"], 120, 260, [1000, 700], rowh=110, fs=56)
-    if rec.get("note_show"): para(d, rec["note_show"], 120, 800, f(40), DIM, 1680)
+    y = table(d, rec["columns"], rec["rows"], 120, 220, [1000, 700], rowh=92, fs=50,
+              hl=rec.get("highlight"))
+    if rec.get("note"): para(d, rec["note"], 120, y + 20, f(38), DIM, 1680)
 save(im, "recognition.png")
 
 # ---- 3. baseline table. Numbers: results/RESULTS-CARD.md and results/pop/summary.md (both under flybrain/demos/fly-nose/) ----
-cols = ["Method", "Found the phone", "Went to wrong phone"]
+cols = ["Method", "Found the phone", "Failed, ended nearer decoy"]
 rows = [
     # success: pop/summary.md "Held-out, per policy" table; wrong-target: same table
     ["Fly circuit (real wiring)",   "18.2%", "41.8%"],  # pop/summary.md nose_connectome; RESULTS-CARD.md item 1
     ["Fly circuit, scrambled wiring", "18.7%", "42.7%"],  # pop/summary.md nose_rewired; RESULTS-CARD.md item 2
     ["Fly circuit, random wiring",  "17.8%", "38.7%"],  # pop/summary.md nose_random; RESULTS-CARD.md item 2
-    ["Fly circuit, learning off",   "5.3%",  "56.9%"],  # pop/summary.md nose_nolearn
     ["Filtered-signal baseline",    "25.3%", "37.3%"],  # pop/summary.md rssi_filtered; RESULTS-CARD.md item 1
     ["Naive strongest-signal",      "10.7%", "69.3%"],  # pop/summary.md rssi_naive
 ]
-LINE = "One-shot learning is the real effect: +12.9 points (95% CI +6.7 to +20.0)"  # RESULTS-CARD.md item 3; pop/summary.md paired table nose_connectome - nose_nolearn
+LINE = "The fly circuit did not beat the simple baseline (-7.1 points, 95% CI -17.3 to +2.7), and real wiring did no better than scrambled."  # RESULTS-CARD.md (937f273)
 SUB = "75 unseen simulated rooms, 180 s limit, success = within 0.5 m"  # pop/summary.md header
 for name, widths, fs, tw in (("baseline_full.png", [720, 480, 480], 46, 1700), ("baseline_narrow.png", [540, 330, 330], 36, 1200)):
     im, d = new()
     d.text((80, 50), "Against a simple baseline, told straight", font=f(72 if tw > 1500 else 56, True), fill=ACC)
     d.text((80, 150), SUB, font=f(34), fill=DIM)
     y = table(d, cols, rows, 80, 230, widths, rowh=88 if tw > 1500 else 78, fs=fs, hl={0})
-    para(d, LINE, 80, y + 40, f(50 if tw > 1500 else 40, True), GOOD, tw)
+    para(d, LINE, 80, y + 40, f(44 if tw > 1500 else 36, True), FG, tw)
     save(im, name)
 
 # ---- 4. robot footage slot ----
