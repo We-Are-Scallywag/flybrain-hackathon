@@ -18,6 +18,11 @@ struct Mask {
 
 class Circuit {
     float rates[weights::n], inputs[weights::n];
+    // The pinned exporter orders ORNs first, all clamped throughout an inference.
+    static constexpr unsigned firstUnclamped = sizeof(weights::ORN) / sizeof(weights::ORN[0]);
+    static_assert(weights::ORN[0] == 0 && weights::ORN[firstUnclamped - 1] == firstUnclamped - 1,
+                  "check ORN ordering when changing the pack");
+    static_assert(weights::leak == 0.5, "half-step rate update requires leak=0.5");
 
     void clampOrns(float level, const uint8_t channels[3]) {
         for (unsigned i = 0; i < sizeof(weights::ORN) / sizeof(weights::ORN[0]); ++i) {
@@ -38,25 +43,24 @@ class Circuit {
         std::memset(rates, 0, sizeof(rates));
         clampOrns(level, channels);
         for (unsigned tick = 0; tick < weights::steps; ++tick) {
-            double pn = 0.;
+            float pn = 0.0f;
             for (auto j : weights::PN)
                 pn += rates[j];
-            double norm = std::min(weights::maxNorm, weights::pnRef / std::max(pn, 1e-6));
-            for (unsigned j = 0; j < weights::n; ++j) {
+            float norm = std::min(float(weights::maxNorm), float(weights::pnRef) / std::max(pn, 1e-6f));
+            for (unsigned j = firstUnclamped; j < weights::n; ++j) {
                 float sum = 0.0f;
                 for (unsigned e = weights::offset[j]; e < weights::offset[j + 1]; ++e)
                     sum += weights::weight[e] * rates[weights::pre[e]];
                 inputs[j] = sum;
             }
             for (auto j : weights::KC)
-                inputs[j] = float(double(inputs[j]) * norm);
-            for (unsigned j = 0; j < weights::n; ++j) {
+                inputs[j] *= norm;
+            for (unsigned j = firstUnclamped; j < weights::n; ++j) {
                 float scaled = inputs[j] * weights::gain[j];
                 float shifted = scaled - weights::theta[j];
-                double activation = std::min(weights::maxRate, std::max(0., double(shifted)));
-                rates[j] = float((1. - weights::leak) * rates[j] + weights::leak * activation);
+                float activation = std::min(float(weights::maxRate), std::max(0.0f, shifted));
+                rates[j] = 0.5f * (rates[j] + activation);
             }
-            clampOrns(level, channels);
         }
         out = Mask{};
         for (unsigned k = 0; k < cells; ++k) {

@@ -24,3 +24,11 @@ uv run --no-project --with pyserial==3.5 python -m fly_nose_io.competition.edge_
   --port "$XIAO_PORT" --target "$TARGET_UUID" --decoy "$DECOY_UUID" \
   --seconds 40 --output "$NEW_TRIAL_DIRECTORY"
 ```
+
+## Processing two roles within a window
+
+The final scanner image uses the ESP32-S3's single-precision arithmetic for rate updates and normalization. It holds the ORN inputs fixed through the 16 updates. The scanner image, SHA-256 `03182eb51b535c98464ae451daa514c691c856ef4e75580c97d4a5ad68f4368e`, was physically written and verified. The [validator](../../competition/edge/timing_validation.py) matched all 1,537,424 output bits against the pinned Python model over the complete representable RSSI domain for these two UUIDs, including missing input. The largest difference across 21,025 distinct pattern-pair scores was below 0.000000094. [Validation output](full-domain-validation.json)
+
+A separate bench image fed synthetic pairs of RSSIs into the **physical** processor. Four two-role decisions took **386.067–386.100 ms**. This measures the model with Bluetooth disabled. Each pair was typed into the test fixture with a known target and decoy. Live simultaneous two-phone reception and computation under full radio load still need a paired capture. [Input pairs and raw on-chip timings](paired-timing.json) · [Bench-only firmware](../../competition/edge_enrollment/src/timing.h)
+
+After reinstalling the normal scanner, a fresh physical iPhone 16 positive-control run returned 261 radio reports and 33 complete windows, including teaching and 32 target selections. The median populated selection took **196.635 ms** (range 196.132–197.224 ms). The raw replay matched all 33 decisions. We then restored the intended 17 target and 16 decoy roles. All 65 complete windows reported stop while hearing 542 matching 16 reports and zero matching 17 reports. Both radio sessions had zero USB drops and zero scan faults. The first full-flash backup is preserved. [16 target replay](xiao-16-optimized/python-replay.json) · [Restored enrollment and real readout](xiao-17-optimized/readout.jsonl)
