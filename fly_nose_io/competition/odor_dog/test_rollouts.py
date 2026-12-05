@@ -14,27 +14,42 @@ METHODS = ("connectome", "rewired", "random", "class_mean")
 
 
 class SavedRollouts(unittest.TestCase):
+    directory = RESULTS
+    networks = (61086,)
+    first_episode = 618200
+    episode_count = 24
+    pool = "dev"
+    file_by_network = False
+
     @classmethod
     def setUpClass(cls):
-        cls.worlds = json.loads((RESULTS / "worlds.json").read_text())
-        cls.summary = json.loads((RESULTS / "summary.json").read_text())
+        cls.worlds = json.loads((cls.directory / "worlds.json").read_text())
+        summary = json.loads((cls.directory / "summary.json").read_text())
+        cls.summaries = (
+            summary["methods"] if cls.file_by_network else summary["results"]
+        )
         cls.traces = {}
-        for method in METHODS:
-            with gzip.open(RESULTS / (method + ".jsonl.gz"), "rt") as source:
-                for row in map(json.loads, source):
-                    key = (
-                        method,
-                        row["episode"],
-                        row["target_station"],
-                        row["condition"],
-                    )
-                    if key in cls.traces:
-                        raise ValueError(key)
-                    cls.traces[key] = row
+        for network in cls.networks:
+            directory = (
+                cls.directory / str(network) if cls.file_by_network else cls.directory
+            )
+            for method in METHODS:
+                with gzip.open(directory / (method + ".jsonl.gz"), "rt") as source:
+                    for row in map(json.loads, source):
+                        key = (
+                            method,
+                            row["episode"],
+                            row["target_station"],
+                            row["condition"],
+                            network,
+                        )
+                        if key in cls.traces:
+                            raise ValueError(key)
+                        cls.traces[key] = row
 
     def test_geometry_scoring_from_actual_terminal_native_free_body(self):
         counts = {method: Counter() for method in METHODS}
-        for (method, ep, target, condition), r in self.traces.items():
+        for (method, ep, target, condition, network), r in self.traces.items():
             qpos = r["final_qpos"]
             self.assertEqual(len(qpos), 16)
             ox, oy, angle = r["map_registration"]["native_settled_xyyaw"]
@@ -65,26 +80,40 @@ class SavedRollouts(unittest.TestCase):
                 counts[method][expected] += 1
             self.assertEqual(r["solid_contact_samples"], 0)
         for method in METHODS:
-            self.assertEqual(
-                dict(counts[method]), self.summary["results"][method]["counts"]
-            )
-        self.assertEqual(len(self.traces), 200)
+            self.assertEqual(dict(counts[method]), self.summaries[method]["counts"])
+        self.assertEqual(
+            len(self.traces),
+            len(METHODS) * len(self.networks) * (2 * self.episode_count + 2),
+        )
+        for network in self.networks:
+            for method in METHODS:
+                for ep in range(
+                    self.first_episode, self.first_episode + self.episode_count
+                ):
+                    for target in (0, 1):
+                        self.assertIn(
+                            (method, ep, target, "nominal", network), self.traces
+                        )
+                for extra in ("offline", "no_emission"):
+                    self.assertIn(
+                        (method, self.first_episode, 1, extra, network), self.traces
+                    )
 
     def test_station_sensor_first_entry_and_hidden_odor_bindings_are_paired(self):
         with (
             ROOT.parent / "olfactory_reliability/data/hallem_responses.csv"
         ).open() as source:
-            dev_ids = {
+            eligible_ids = {
                 row["inchikey"]
                 for row in csv.DictReader(source)
-                if row["pool"] == "dev"
+                if row["pool"] == self.pool
             }
-        for (method, ep, target, condition), r in self.traces.items():
+        for (method, ep, target, condition, network), r in self.traces.items():
             scene = self.worlds[str(ep)]
             centers = scene["centers"]
             arrival = {}
             self.assertEqual(len(set(scene["gallery_odor_ids"])), 12)
-            self.assertTrue(set(scene["gallery_odor_ids"]) <= dev_ids)
+            self.assertTrue(set(scene["gallery_odor_ids"]) <= eligible_ids)
             self.assertNotEqual(scene["target_slot"], scene["decoy_slot"])
             for t, x, y, *_ in r["sensor_ticks_20ms"]:
                 for j, center in enumerate(centers):
@@ -122,7 +151,7 @@ class SavedRollouts(unittest.TestCase):
                     self.assertEqual(event["t"], r["cutoff_ms"])
 
     def test_bounded_motion_and_two_meanings_of_silence(self):
-        for (method, ep, target, condition), r in self.traces.items():
+        for (method, ep, target, condition, network), r in self.traces.items():
             commands = r["commands"]
             self.assertEqual(
                 [c["request"]["seq"] for c in commands], list(range(len(commands)))
@@ -146,7 +175,7 @@ class SavedRollouts(unittest.TestCase):
                     r["final_pose"][0],
                     max(c[0] for c in self.worlds[str(ep)]["centers"]) + 0.05,
                 )
-            if ep == 618200:
+            if ep == self.first_episode:
                 q = r["qpos_trace"]
                 self.assertEqual(
                     [p[0] for p in q], list(range(0, r["cutoff_ms"] + 1001, 20))
@@ -173,6 +202,15 @@ class SavedRollouts(unittest.TestCase):
         self.assertEqual(calls["sniff"], ["self", "drive", "tie_order"])
         self.assertEqual(calls["enroll"], ["self", "reference_drives", "target_slot"])
         self.assertEqual(calls["encode"], ["self", "drive_rows"])
+
+
+class SavedConfirmation(SavedRollouts):
+    directory = ROOT / "confirm"
+    networks = range(63093, 63099)
+    first_episode = 639300
+    episode_count = 40
+    pool = "reserved"
+    file_by_network = True
 
 
 if __name__ == "__main__":

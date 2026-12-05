@@ -2,6 +2,23 @@
 
 The model dog walks an aisle in the captured room. Its virtual nose delivers an anonymous receptor-neuron sample when its torso comes within 2.5 cm of a station. After one labeled example per odor, the projection-neuron population can recognize the enrolled target and cancel the forward lease. We independently scored the torso’s final resting position after one second of powered standing. The predeclared target radius was 5 cm.
 
+## Held-out two-station result
+
+The registered comparison ran **1,920 independent MuJoCo trajectories** from the same initial stance. Forty new masked odor galleries and station placements were each tested in both target orders and across six wiring/calibration seeds. Every method received the same data and had 480 trials. The 55 eligible chemical identities had been held out from development and used previously in the separate neural-recognition study. These embodied episodes, network seeds and decisions were fresh. The score is a target-recognition stop followed by a resting torso position within 5 cm of the actual enrolled station.
+
+| Method | Correct target stops / 480 | Wrong decoy stops | Timed out | Median active walking time |
+|---|---:|---:|---:|---:|
+| Receptor-class means | 480 (100%) | 0 | 0 | 4.37 s |
+| Reconstructed fly circuit | 468 (97.50%) | 0 | 12 | 6.40 s |
+| Random fly circuit | 37 (7.71%) | 39 | 404 | 9.50 s |
+| Role-block rewired fly circuit | 25 (5.21%) | 25 | 430 | 9.50 s |
+
+The real circuit’s paired advantage was **92.29 percentage points** over role-block rewiring (95% interval 83.54 to 98.75) and **89.79 points** over the random wiring (82.50 to 95.83). Receptor-class means led the fly by 2.50 points (0.00 to 7.50). The intervals resample six network seeds and 40 episode clusters, keeping the swapped placements paired. The receptor-class baseline repeats its deterministic predictions across network seeds. The real circuit also shares its anatomical wiring across calibration seeds. One lane and one family of artificial sampling failures bound this conclusion. [Committed confirmation protocol](CONFIRM_PREREG.md) · [Full outcome counts and timing](confirm/summary.json)
+
+All 24 healthy no-emission controls walked past both regions and stopped at the 9.50 s timeout. All 24 sensor-offline controls stayed at the origin with zero accepted forward commands. Nominal active walking time ranged from 2.18 to 9.50 s across the four arms. After cutoff, one extra simulated second of powered standing preceded position scoring. No contact with a scanned wall or furniture item occurred in any of the 1,968 trajectories. The 12 CPU workers finished in 48.79 host seconds. Every trajectory had its own initialized MuJoCo data and independently executed dynamics. The raw archive is split by network seed and method. Each row includes the simulated torso trajectory, anonymous neural input digests and output scores, bounded actuator requests, native terminal pose and standing endpoint. [World definitions](confirm/worlds.json) · [SHA-256 manifest](confirm/SHA256SUMS)
+
+The preregistered numerical criterion was positive paired lower limits against both wiring controls. The implementation’s audit recounted all results from native floating-base pose and source coordinates. An independent agent’s audit and team adjudication are coordinated by the project lead.
+
 ## Development result
 
 | Method | Correct target stops / 48 | Wrong decoy stops | Passed target and timed out |
@@ -35,4 +52,4 @@ deps=(uv run --no-project --python 3.12 --with mujoco==3.3.7 --with numpy==2.5.5
 python -m unittest -v fly_nose_io.competition.odor_dog.test_rollouts
 ```
 
-Four standard-library tests independently reconstruct map coordinates from native final poses, rescore every geometric stop, check sniff first-entry times and anonymous drive digests, verify every exposed command and both forms of silence, and check the classifier interface. The four compressed JSONL files in `results/` each hold 48 nominal and two negative traces. `worlds.json` stores hidden station assignments and gallery identities for the scorer. The simulator outputs all near-field sensor ticks, scores, actuator requests, cutoff and final native and map poses. Full selected shapes use the 16 MuJoCo generalized coordinates in native order. Each `qpos_trace` row is `[time_ms, map_x_m, map_y_m, torso_z_m, map_yaw_rad, ...native_qpos]`. Both first-episode orders and their negative trials include all poses every 20 ms through standing. A renderer can load the original V1 scene with the 59 static solids and set `data.qpos[:] = row[5:]` before `mj_forward`. The first record is target first and the second target second for every method.
+Eight standard-library checks across the DEV and confirmation panels independently reconstruct map coordinates from native final poses, rescore every geometric stop, check sniff first-entry times and anonymous drive digests, verify every exposed command and both forms of silence, and check the classifier interface. The four compressed JSONL files in `results/` each hold 48 nominal and two negative traces. `worlds.json` stores hidden station assignments and gallery identities for the scorer. The simulator outputs all near-field sensor ticks, scores, actuator requests, cutoff and final native and map poses. Full selected shapes use the 16 MuJoCo generalized coordinates in native order. Each `qpos_trace` row is `[time_ms, map_x_m, map_y_m, torso_z_m, map_yaw_rad, ...native_qpos]`. Both first-episode orders and their negative trials include all poses every 20 ms through standing. A renderer can load the original V1 scene with the 59 static solids and set `data.qpos[:] = row[5:]` before `mj_forward`. The first record is target first and the second target second for every method.
