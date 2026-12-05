@@ -1,0 +1,986 @@
+{
+ "medians": {
+  "original": {
+   "unique_cells": 18.5,
+   "fitted_source_error_m": 0.08149479260187706,
+   "max_nominal_odometry_error_m": 0.04610688832087234,
+   "residual_at_truth_using_actual_odometry_db": 1.0878161521609204,
+   "residual_at_truth_using_nominal_odometry_db": 1.137916866701978,
+   "residual_at_best_grid_using_nominal_odometry_db": 0.905828129342245
+  },
+  "stress": {
+   "unique_cells": 21.5,
+   "fitted_source_error_m": 1.0720264994595128,
+   "max_nominal_odometry_error_m": 0.016288407200609943,
+   "residual_at_truth_using_actual_odometry_db": 3.216961806683342,
+   "residual_at_truth_using_nominal_odometry_db": 3.2264432017003517,
+   "residual_at_best_grid_using_nominal_odometry_db": 2.595173612647634
+  }
+ },
+ "by_seed": {
+  "original": [
+   {
+    "seed": 2000,
+    "outcome": "arrival",
+    "unique_cells": 20,
+    "fitted_source_error_m": 0.10729565572232795,
+    "max_nominal_odometry_error_m": 0.07373988542682602,
+    "residual_at_truth_using_actual_odometry_db": 0.9304707182287731,
+    "residual_at_truth_using_nominal_odometry_db": 1.4898507820942342,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.984145603681215
+   },
+   {
+    "seed": 2001,
+    "outcome": "arrival",
+    "unique_cells": 15,
+    "fitted_source_error_m": 0.2405933252438232,
+    "max_nominal_odometry_error_m": 0.06456277049010102,
+    "residual_at_truth_using_actual_odometry_db": 1.5672764810787387,
+    "residual_at_truth_using_nominal_odometry_db": 1.4889289800797887,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.9777139055252995
+   },
+   {
+    "seed": 2002,
+    "outcome": "arrival",
+    "unique_cells": 26,
+    "fitted_source_error_m": 0.02609496095862447,
+    "max_nominal_odometry_error_m": 0.009978241920013902,
+    "residual_at_truth_using_actual_odometry_db": 1.3609924077716222,
+    "residual_at_truth_using_nominal_odometry_db": 1.3478775758369543,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.4229894585714205
+   },
+   {
+    "seed": 2003,
+    "outcome": "arrival",
+    "unique_cells": 12,
+    "fitted_source_error_m": 0.12091867504008028,
+    "max_nominal_odometry_error_m": 0.06347232402503657,
+    "residual_at_truth_using_actual_odometry_db": 0.6965916508465031,
+    "residual_at_truth_using_nominal_odometry_db": 1.0511815146315964,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.5990016513570213
+   },
+   {
+    "seed": 2004,
+    "outcome": "arrival",
+    "unique_cells": 24,
+    "fitted_source_error_m": 0.02106125622566266,
+    "max_nominal_odometry_error_m": 0.008163073889953274,
+    "residual_at_truth_using_actual_odometry_db": 1.112583312535688,
+    "residual_at_truth_using_nominal_odometry_db": 1.115789404609417,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.161657735649228
+   },
+   {
+    "seed": 2005,
+    "outcome": "arrival",
+    "unique_cells": 16,
+    "fitted_source_error_m": 0.011056311346321847,
+    "max_nominal_odometry_error_m": 0.031129338683115168,
+    "residual_at_truth_using_actual_odometry_db": 0.9471418546562623,
+    "residual_at_truth_using_nominal_odometry_db": 0.9418196013065882,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.9245335354652585
+   },
+   {
+    "seed": 2006,
+    "outcome": "arrival",
+    "unique_cells": 12,
+    "fitted_source_error_m": 0.06070742853885693,
+    "max_nominal_odometry_error_m": 0.06935220133972209,
+    "residual_at_truth_using_actual_odometry_db": 0.7413247870400204,
+    "residual_at_truth_using_nominal_odometry_db": 0.8589020736960622,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.47559259801096965
+   },
+   {
+    "seed": 2007,
+    "outcome": "arrival",
+    "unique_cells": 22,
+    "fitted_source_error_m": 0.048777712492186216,
+    "max_nominal_odometry_error_m": 0.0904025802402383,
+    "residual_at_truth_using_actual_odometry_db": 0.9489324063394066,
+    "residual_at_truth_using_nominal_odometry_db": 0.9038778592325495,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.8596739226966389
+   },
+   {
+    "seed": 2008,
+    "outcome": "arrival",
+    "unique_cells": 13,
+    "fitted_source_error_m": 0.019994288152063583,
+    "max_nominal_odometry_error_m": 0.008224429079119203,
+    "residual_at_truth_using_actual_odometry_db": 0.5945563600101759,
+    "residual_at_truth_using_nominal_odometry_db": 0.6122069544271485,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.5864940827003979
+   },
+   {
+    "seed": 2009,
+    "outcome": "arrival",
+    "unique_cells": 14,
+    "fitted_source_error_m": 0.19703859765275747,
+    "max_nominal_odometry_error_m": 0.05934899236205765,
+    "residual_at_truth_using_actual_odometry_db": 0.8137726424254563,
+    "residual_at_truth_using_nominal_odometry_db": 1.2359749298171325,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.42681103958556305
+   },
+   {
+    "seed": 2010,
+    "outcome": "arrival",
+    "unique_cells": 23,
+    "fitted_source_error_m": 0.06292342742825506,
+    "max_nominal_odometry_error_m": 0.05128555583498228,
+    "residual_at_truth_using_actual_odometry_db": 1.569546676791965,
+    "residual_at_truth_using_nominal_odometry_db": 1.6903333126876006,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.6098146107731237
+   },
+   {
+    "seed": 2011,
+    "outcome": "arrival",
+    "unique_cells": 10,
+    "fitted_source_error_m": 0.06982082327138418,
+    "max_nominal_odometry_error_m": 0.013107646473382544,
+    "residual_at_truth_using_actual_odometry_db": 1.178582738723167,
+    "residual_at_truth_using_nominal_odometry_db": 1.111937576574727,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.012566926536341
+   },
+   {
+    "seed": 2012,
+    "outcome": "timeout",
+    "unique_cells": 31,
+    "fitted_source_error_m": 0.21572895630547156,
+    "max_nominal_odometry_error_m": 0.017744009018786415,
+    "residual_at_truth_using_actual_odometry_db": 1.810153700878064,
+    "residual_at_truth_using_nominal_odometry_db": 1.8332648284678892,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.6158021012946617
+   },
+   {
+    "seed": 2013,
+    "outcome": "arrival",
+    "unique_cells": 19,
+    "fitted_source_error_m": 0.1100742559332183,
+    "max_nominal_odometry_error_m": 0.0851899184910013,
+    "residual_at_truth_using_actual_odometry_db": 1.654469287588313,
+    "residual_at_truth_using_nominal_odometry_db": 1.4306103224737878,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.95540897530861
+   },
+   {
+    "seed": 2014,
+    "outcome": "arrival",
+    "unique_cells": 20,
+    "fitted_source_error_m": 0.08274311872663302,
+    "max_nominal_odometry_error_m": 0.08812030840110613,
+    "residual_at_truth_using_actual_odometry_db": 1.7761193979271157,
+    "residual_at_truth_using_nominal_odometry_db": 1.529194754470524,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.416765593215114
+   },
+   {
+    "seed": 2015,
+    "outcome": "arrival",
+    "unique_cells": 10,
+    "fitted_source_error_m": 0.1377746917987285,
+    "max_nominal_odometry_error_m": 0.012848635308474578,
+    "residual_at_truth_using_actual_odometry_db": 1.026188846569808,
+    "residual_at_truth_using_nominal_odometry_db": 1.0064486839516085,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.7137589080629655
+   },
+   {
+    "seed": 2016,
+    "outcome": "obstacle",
+    "unique_cells": 12,
+    "fitted_source_error_m": 0.701670491823855,
+    "max_nominal_odometry_error_m": 0.04647412493134268,
+    "residual_at_truth_using_actual_odometry_db": 0.8199432913053125,
+    "residual_at_truth_using_nominal_odometry_db": 0.789577059318938,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.4627081172982291
+   },
+   {
+    "seed": 2017,
+    "outcome": "arrival",
+    "unique_cells": 17,
+    "fitted_source_error_m": 0.07158241794838348,
+    "max_nominal_odometry_error_m": 0.06801824846168103,
+    "residual_at_truth_using_actual_odometry_db": 1.1131492925016926,
+    "residual_at_truth_using_nominal_odometry_db": 0.9577833034817023,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.029602308906849
+   },
+   {
+    "seed": 2018,
+    "outcome": "arrival",
+    "unique_cells": 21,
+    "fitted_source_error_m": 0.10198973181393556,
+    "max_nominal_odometry_error_m": 0.02667811963361558,
+    "residual_at_truth_using_actual_odometry_db": 1.596505705805719,
+    "residual_at_truth_using_nominal_odometry_db": 1.6858263032560687,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.3118947910138956
+   },
+   {
+    "seed": 2019,
+    "outcome": "arrival",
+    "unique_cells": 12,
+    "fitted_source_error_m": 0.08095426616861938,
+    "max_nominal_odometry_error_m": 0.01647244180386469,
+    "residual_at_truth_using_actual_odometry_db": 0.8390639010451477,
+    "residual_at_truth_using_nominal_odometry_db": 0.9697985078865378,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.5898801649391788
+   },
+   {
+    "seed": 2020,
+    "outcome": "arrival",
+    "unique_cells": 19,
+    "fitted_source_error_m": 0.03850776187637951,
+    "max_nominal_odometry_error_m": 0.0364956985692286,
+    "residual_at_truth_using_actual_odometry_db": 1.1148371186733905,
+    "residual_at_truth_using_nominal_odometry_db": 1.2193455882906645,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.026181537504561
+   },
+   {
+    "seed": 2021,
+    "outcome": "arrival",
+    "unique_cells": 24,
+    "fitted_source_error_m": 0.06368547893751962,
+    "max_nominal_odometry_error_m": 0.013915820230692572,
+    "residual_at_truth_using_actual_odometry_db": 1.119843418699231,
+    "residual_at_truth_using_nominal_odometry_db": 1.084361812415507,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.1952990703639566
+   },
+   {
+    "seed": 2022,
+    "outcome": "arrival",
+    "unique_cells": 11,
+    "fitted_source_error_m": 0.05185370532540795,
+    "max_nominal_odometry_error_m": 0.03221508882236481,
+    "residual_at_truth_using_actual_odometry_db": 0.813989951116972,
+    "residual_at_truth_using_nominal_odometry_db": 0.5564055305356235,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.37652107682924746
+   },
+   {
+    "seed": 2023,
+    "outcome": "arrival",
+    "unique_cells": 18,
+    "fitted_source_error_m": 0.058388457009190806,
+    "max_nominal_odometry_error_m": 0.03503285686248792,
+    "residual_at_truth_using_actual_odometry_db": 0.5921037863171136,
+    "residual_at_truth_using_nominal_odometry_db": 0.6472020972169436,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.5597960514770252
+   },
+   {
+    "seed": 2024,
+    "outcome": "arrival",
+    "unique_cells": 19,
+    "fitted_source_error_m": 0.027255290428145507,
+    "max_nominal_odometry_error_m": 0.04573965171040201,
+    "residual_at_truth_using_actual_odometry_db": 0.9305284952597286,
+    "residual_at_truth_using_nominal_odometry_db": 0.8256556301938907,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.8118515675899166
+   },
+   {
+    "seed": 2025,
+    "outcome": "arrival",
+    "unique_cells": 8,
+    "fitted_source_error_m": 0.1240609976427856,
+    "max_nominal_odometry_error_m": 0.03843394984159993,
+    "residual_at_truth_using_actual_odometry_db": 1.1397127693301863,
+    "residual_at_truth_using_nominal_odometry_db": 0.7594935862901206,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.29397911064485943
+   },
+   {
+    "seed": 2026,
+    "outcome": "arrival",
+    "unique_cells": 13,
+    "fitted_source_error_m": 0.044486417414022164,
+    "max_nominal_odometry_error_m": 0.018209152256397867,
+    "residual_at_truth_using_actual_odometry_db": 0.6334220369456585,
+    "residual_at_truth_using_nominal_odometry_db": 0.5448869091824671,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.4998288852460139
+   },
+   {
+    "seed": 2027,
+    "outcome": "arrival",
+    "unique_cells": 20,
+    "fitted_source_error_m": 0.07172470767580467,
+    "max_nominal_odometry_error_m": 0.07075931422512137,
+    "residual_at_truth_using_actual_odometry_db": 1.3697209552866425,
+    "residual_at_truth_using_nominal_odometry_db": 1.5748518752195062,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.3074746538256599
+   },
+   {
+    "seed": 2028,
+    "outcome": "arrival",
+    "unique_cells": 13,
+    "fitted_source_error_m": 0.15273031599708248,
+    "max_nominal_odometry_error_m": 0.05695297984526331,
+    "residual_at_truth_using_actual_odometry_db": 1.7399346965041596,
+    "residual_at_truth_using_nominal_odometry_db": 1.4167518435134963,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.6486305209806188
+   },
+   {
+    "seed": 2029,
+    "outcome": "obstacle",
+    "unique_cells": 8,
+    "fitted_source_error_m": 1.1557846455325622,
+    "max_nominal_odometry_error_m": 0.0011986260740651667,
+    "residual_at_truth_using_actual_odometry_db": 0.7788989131631247,
+    "residual_at_truth_using_nominal_odometry_db": 0.7765730673899337,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.5213482562868403
+   },
+   {
+    "seed": 2030,
+    "outcome": "arrival",
+    "unique_cells": 35,
+    "fitted_source_error_m": 0.028683932124870613,
+    "max_nominal_odometry_error_m": 0.05789078527526011,
+    "residual_at_truth_using_actual_odometry_db": 1.525731908060997,
+    "residual_at_truth_using_nominal_odometry_db": 1.5214601916742776,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.5162878415266035
+   },
+   {
+    "seed": 2031,
+    "outcome": "arrival",
+    "unique_cells": 29,
+    "fitted_source_error_m": 0.12160539310002276,
+    "max_nominal_odometry_error_m": 0.09532674054910782,
+    "residual_at_truth_using_actual_odometry_db": 1.6761202084898643,
+    "residual_at_truth_using_nominal_odometry_db": 1.9584288218000496,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.414581702254609
+   },
+   {
+    "seed": 2032,
+    "outcome": "arrival",
+    "unique_cells": 12,
+    "fitted_source_error_m": 0.024962893806762587,
+    "max_nominal_odometry_error_m": 0.051919547746916754,
+    "residual_at_truth_using_actual_odometry_db": 0.8412609171875561,
+    "residual_at_truth_using_nominal_odometry_db": 0.7750555552882767,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.6494217857721275
+   },
+   {
+    "seed": 2033,
+    "outcome": "arrival",
+    "unique_cells": 20,
+    "fitted_source_error_m": 0.21033416880212547,
+    "max_nominal_odometry_error_m": 0.054004021043323774,
+    "residual_at_truth_using_actual_odometry_db": 1.2723850190345407,
+    "residual_at_truth_using_nominal_odometry_db": 1.4756618234618695,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.7636173757964264
+   },
+   {
+    "seed": 2034,
+    "outcome": "arrival",
+    "unique_cells": 27,
+    "fitted_source_error_m": 0.13507293404796805,
+    "max_nominal_odometry_error_m": 0.10292620412027174,
+    "residual_at_truth_using_actual_odometry_db": 1.032984537254522,
+    "residual_at_truth_using_nominal_odometry_db": 1.4255957063847442,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.033292022742584
+   },
+   {
+    "seed": 2035,
+    "outcome": "timeout",
+    "unique_cells": 26,
+    "fitted_source_error_m": 0.13379322901268967,
+    "max_nominal_odometry_error_m": 0.07967736869479099,
+    "residual_at_truth_using_actual_odometry_db": 1.9056395854938142,
+    "residual_at_truth_using_nominal_odometry_db": 2.7683401177581457,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.234875400500458
+   },
+   {
+    "seed": 2036,
+    "outcome": "arrival",
+    "unique_cells": 15,
+    "fitted_source_error_m": 0.03395531115257384,
+    "max_nominal_odometry_error_m": 0.028731921696532676,
+    "residual_at_truth_using_actual_odometry_db": 0.7999075533107801,
+    "residual_at_truth_using_nominal_odometry_db": 0.7529988454776195,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.8161041841784936
+   },
+   {
+    "seed": 2037,
+    "outcome": "arrival",
+    "unique_cells": 12,
+    "fitted_source_error_m": 0.0930419395155325,
+    "max_nominal_odometry_error_m": 0.025094243545281548,
+    "residual_at_truth_using_actual_odometry_db": 0.8632944485129885,
+    "residual_at_truth_using_nominal_odometry_db": 0.8066849982927321,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.7364922785053946
+   },
+   {
+    "seed": 2038,
+    "outcome": "arrival",
+    "unique_cells": 24,
+    "fitted_source_error_m": 0.05577243577332154,
+    "max_nominal_odometry_error_m": 0.04114131249142453,
+    "residual_at_truth_using_actual_odometry_db": 1.0177306005092832,
+    "residual_at_truth_using_nominal_odometry_db": 1.1254392575142238,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.0148971529313549
+   },
+   {
+    "seed": 2039,
+    "outcome": "arrival",
+    "unique_cells": 21,
+    "fitted_source_error_m": 0.22178137346474228,
+    "max_nominal_odometry_error_m": 0.030616199554591342,
+    "residual_at_truth_using_actual_odometry_db": 0.9231693944828253,
+    "residual_at_truth_using_nominal_odometry_db": 0.92838103107498,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.8869799469589474
+   },
+   {
+    "seed": 2040,
+    "outcome": "arrival",
+    "unique_cells": 18,
+    "fitted_source_error_m": 0.07730328887415151,
+    "max_nominal_odometry_error_m": 0.09637630781074415,
+    "residual_at_truth_using_actual_odometry_db": 2.0042209661769306,
+    "residual_at_truth_using_nominal_odometry_db": 2.3119947757993757,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.8858562073517544
+   },
+   {
+    "seed": 2041,
+    "outcome": "arrival",
+    "unique_cells": 16,
+    "fitted_source_error_m": 0.013221332399024606,
+    "max_nominal_odometry_error_m": 0.05111648493547031,
+    "residual_at_truth_using_actual_odometry_db": 0.9380952930188989,
+    "residual_at_truth_using_nominal_odometry_db": 0.7962508572482635,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.8056247895635208
+   },
+   {
+    "seed": 2042,
+    "outcome": "arrival",
+    "unique_cells": 25,
+    "fitted_source_error_m": 0.09416569721618923,
+    "max_nominal_odometry_error_m": 0.013426802628041136,
+    "residual_at_truth_using_actual_odometry_db": 1.1989911272036125,
+    "residual_at_truth_using_nominal_odometry_db": 1.2025512732698886,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.8682184202338304
+   },
+   {
+    "seed": 2043,
+    "outcome": "arrival",
+    "unique_cells": 12,
+    "fitted_source_error_m": 0.19577580314998805,
+    "max_nominal_odometry_error_m": 0.01241711962865926,
+    "residual_at_truth_using_actual_odometry_db": 1.520255382491373,
+    "residual_at_truth_using_nominal_odometry_db": 1.4204758851638726,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.6257479066726673
+   },
+   {
+    "seed": 2044,
+    "outcome": "arrival",
+    "unique_cells": 23,
+    "fitted_source_error_m": 0.13011040772921884,
+    "max_nominal_odometry_error_m": 0.05197965803103807,
+    "residual_at_truth_using_actual_odometry_db": 1.0630489917861525,
+    "residual_at_truth_using_nominal_odometry_db": 1.1931637897364773,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.8871227232192315
+   },
+   {
+    "seed": 2045,
+    "outcome": "arrival",
+    "unique_cells": 18,
+    "fitted_source_error_m": 0.03773969971202148,
+    "max_nominal_odometry_error_m": 0.06652064707492208,
+    "residual_at_truth_using_actual_odometry_db": 1.0217912885762388,
+    "residual_at_truth_using_nominal_odometry_db": 1.150394475889732,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.0140309380457566
+   },
+   {
+    "seed": 2046,
+    "outcome": "arrival",
+    "unique_cells": 23,
+    "fitted_source_error_m": 0.08203531903513472,
+    "max_nominal_odometry_error_m": 0.026341923801240865,
+    "residual_at_truth_using_actual_odometry_db": 1.259725644113121,
+    "residual_at_truth_using_nominal_odometry_db": 1.374980555773389,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.9908315343375411
+   },
+   {
+    "seed": 2047,
+    "outcome": "arrival",
+    "unique_cells": 20,
+    "fitted_source_error_m": 0.23824912892338884,
+    "max_nominal_odometry_error_m": 0.0723549938032262,
+    "residual_at_truth_using_actual_odometry_db": 2.2259593736629575,
+    "residual_at_truth_using_nominal_odometry_db": 2.20692922409252,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.1069797397275094
+   }
+  ],
+  "stress": [
+   {
+    "seed": 2000,
+    "outcome": "timeout",
+    "unique_cells": 31,
+    "fitted_source_error_m": 0.7776174978524601,
+    "max_nominal_odometry_error_m": 0.041015941085552066,
+    "residual_at_truth_using_actual_odometry_db": 3.008397321856948,
+    "residual_at_truth_using_nominal_odometry_db": 2.9840419859790654,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.6534853903162667
+   },
+   {
+    "seed": 2001,
+    "outcome": "obstacle",
+    "unique_cells": 9,
+    "fitted_source_error_m": 1.0723026663474335,
+    "max_nominal_odometry_error_m": 0.027323359196581926,
+    "residual_at_truth_using_actual_odometry_db": 4.707728900519724,
+    "residual_at_truth_using_nominal_odometry_db": 4.728616792964117,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.1988557848270993
+   },
+   {
+    "seed": 2002,
+    "outcome": "timeout",
+    "unique_cells": 11,
+    "fitted_source_error_m": 1.3758237191213945,
+    "max_nominal_odometry_error_m": 0.0018714632928159827,
+    "residual_at_truth_using_actual_odometry_db": 4.185999047653649,
+    "residual_at_truth_using_nominal_odometry_db": 4.184095047451023,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.9132019717843183
+   },
+   {
+    "seed": 2003,
+    "outcome": "timeout",
+    "unique_cells": 7,
+    "fitted_source_error_m": 1.354750960845663,
+    "max_nominal_odometry_error_m": 0.01872771448911198,
+    "residual_at_truth_using_actual_odometry_db": 4.345345414047698,
+    "residual_at_truth_using_nominal_odometry_db": 4.3381115663377505,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.831034459716039
+   },
+   {
+    "seed": 2004,
+    "outcome": "timeout",
+    "unique_cells": 29,
+    "fitted_source_error_m": 0.25445550987057625,
+    "max_nominal_odometry_error_m": 0.0057121912559013836,
+    "residual_at_truth_using_actual_odometry_db": 3.4009040816600518,
+    "residual_at_truth_using_nominal_odometry_db": 3.4006171514828423,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.376579082470367
+   },
+   {
+    "seed": 2005,
+    "outcome": "timeout",
+    "unique_cells": 18,
+    "fitted_source_error_m": 1.1441666111661857,
+    "max_nominal_odometry_error_m": 0.008400909047369853,
+    "residual_at_truth_using_actual_odometry_db": 3.585895401684726,
+    "residual_at_truth_using_nominal_odometry_db": 3.590520646966982,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.350952891660157
+   },
+   {
+    "seed": 2006,
+    "outcome": "timeout",
+    "unique_cells": 19,
+    "fitted_source_error_m": 0.9818524544580982,
+    "max_nominal_odometry_error_m": 0.022974497941714803,
+    "residual_at_truth_using_actual_odometry_db": 3.128050047165286,
+    "residual_at_truth_using_nominal_odometry_db": 3.11035563670039,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.9776989279569497
+   },
+   {
+    "seed": 2007,
+    "outcome": "timeout",
+    "unique_cells": 10,
+    "fitted_source_error_m": 1.251423498820793,
+    "max_nominal_odometry_error_m": 0.02580284620106367,
+    "residual_at_truth_using_actual_odometry_db": 4.089326255155586,
+    "residual_at_truth_using_nominal_odometry_db": 4.125005337417032,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.1344627509380665
+   },
+   {
+    "seed": 2008,
+    "outcome": "obstacle",
+    "unique_cells": 14,
+    "fitted_source_error_m": 1.062927260301497,
+    "max_nominal_odometry_error_m": 0.004684062139159083,
+    "residual_at_truth_using_actual_odometry_db": 2.411626398732252,
+    "residual_at_truth_using_nominal_odometry_db": 2.4122046582352104,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.2781045200553853
+   },
+   {
+    "seed": 2009,
+    "outcome": "obstacle",
+    "unique_cells": 10,
+    "fitted_source_error_m": 2.2240272207024088,
+    "max_nominal_odometry_error_m": 0.022353658433318102,
+    "residual_at_truth_using_actual_odometry_db": 3.1472562092124705,
+    "residual_at_truth_using_nominal_odometry_db": 3.1734452885168993,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.3206377804784184
+   },
+   {
+    "seed": 2010,
+    "outcome": "timeout",
+    "unique_cells": 24,
+    "fitted_source_error_m": 1.0411302371945763,
+    "max_nominal_odometry_error_m": 0.016885658533510588,
+    "residual_at_truth_using_actual_odometry_db": 4.017255262755782,
+    "residual_at_truth_using_nominal_odometry_db": 4.014012198702533,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.242745426891807
+   },
+   {
+    "seed": 2011,
+    "outcome": "timeout",
+    "unique_cells": 13,
+    "fitted_source_error_m": 1.021117932516814,
+    "max_nominal_odometry_error_m": 0.006566140215161894,
+    "residual_at_truth_using_actual_odometry_db": 2.9499767561649337,
+    "residual_at_truth_using_nominal_odometry_db": 2.949185768666773,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.0874472624313203
+   },
+   {
+    "seed": 2012,
+    "outcome": "timeout",
+    "unique_cells": 26,
+    "fitted_source_error_m": 1.1434618061489124,
+    "max_nominal_odometry_error_m": 0.008095178123231617,
+    "residual_at_truth_using_actual_odometry_db": 3.1577563940592475,
+    "residual_at_truth_using_nominal_odometry_db": 3.1623511397851822,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.0462195191787336
+   },
+   {
+    "seed": 2013,
+    "outcome": "timeout",
+    "unique_cells": 22,
+    "fitted_source_error_m": 1.517998015363094,
+    "max_nominal_odometry_error_m": 0.02941154957983179,
+    "residual_at_truth_using_actual_odometry_db": 3.264021391748449,
+    "residual_at_truth_using_nominal_odometry_db": 3.270890226850974,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.2708040610973192
+   },
+   {
+    "seed": 2014,
+    "outcome": "timeout",
+    "unique_cells": 20,
+    "fitted_source_error_m": 1.649265342169313,
+    "max_nominal_odometry_error_m": 0.023014443955039838,
+    "residual_at_truth_using_actual_odometry_db": 3.220404666790952,
+    "residual_at_truth_using_nominal_odometry_db": 3.2158005169972776,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.0430581817296005
+   },
+   {
+    "seed": 2015,
+    "outcome": "timeout",
+    "unique_cells": 26,
+    "fitted_source_error_m": 0.6012887202618082,
+    "max_nominal_odometry_error_m": 0.014168456475195998,
+    "residual_at_truth_using_actual_odometry_db": 2.771760061291543,
+    "residual_at_truth_using_nominal_odometry_db": 2.7924235161019175,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.502867127713677
+   },
+   {
+    "seed": 2016,
+    "outcome": "obstacle",
+    "unique_cells": 5,
+    "fitted_source_error_m": 1.1526156981569324,
+    "max_nominal_odometry_error_m": 0.010807784981514808,
+    "residual_at_truth_using_actual_odometry_db": 2.611781113694847,
+    "residual_at_truth_using_nominal_odometry_db": 2.598041781962375,
+    "residual_at_best_grid_using_nominal_odometry_db": 0.9543605758053335
+   },
+   {
+    "seed": 2017,
+    "outcome": "timeout",
+    "unique_cells": 28,
+    "fitted_source_error_m": 0.1311227788336663,
+    "max_nominal_odometry_error_m": 0.04586019529372631,
+    "residual_at_truth_using_actual_odometry_db": 2.9021525696227326,
+    "residual_at_truth_using_nominal_odometry_db": 2.892218785200389,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.846299705654552
+   },
+   {
+    "seed": 2018,
+    "outcome": "timeout",
+    "unique_cells": 29,
+    "fitted_source_error_m": 0.29005242318670144,
+    "max_nominal_odometry_error_m": 0.027004963150390807,
+    "residual_at_truth_using_actual_odometry_db": 3.9315458396185736,
+    "residual_at_truth_using_nominal_odometry_db": 3.943543421644123,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.862278747495473
+   },
+   {
+    "seed": 2019,
+    "outcome": "timeout",
+    "unique_cells": 24,
+    "fitted_source_error_m": 1.071750332571592,
+    "max_nominal_odometry_error_m": 0.00789349521287267,
+    "residual_at_truth_using_actual_odometry_db": 3.7823352509237615,
+    "residual_at_truth_using_nominal_odometry_db": 3.7853013935951125,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.10312867348196
+   },
+   {
+    "seed": 2020,
+    "outcome": "timeout",
+    "unique_cells": 24,
+    "fitted_source_error_m": 1.3388229781783922,
+    "max_nominal_odometry_error_m": 0.016206495269832595,
+    "residual_at_truth_using_actual_odometry_db": 3.4463463987288656,
+    "residual_at_truth_using_nominal_odometry_db": 3.4444226346827858,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.8195668353185814
+   },
+   {
+    "seed": 2021,
+    "outcome": "timeout",
+    "unique_cells": 27,
+    "fitted_source_error_m": 0.3537845318734583,
+    "max_nominal_odometry_error_m": 0.008695478405999059,
+    "residual_at_truth_using_actual_odometry_db": 3.714995589204629,
+    "residual_at_truth_using_nominal_odometry_db": 3.7156079553872634,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.624996039413327
+   },
+   {
+    "seed": 2022,
+    "outcome": "timeout",
+    "unique_cells": 12,
+    "fitted_source_error_m": 1.2609476039408583,
+    "max_nominal_odometry_error_m": 0.00937709613838949,
+    "residual_at_truth_using_actual_odometry_db": 3.542875974143311,
+    "residual_at_truth_using_nominal_odometry_db": 3.544289099295428,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.43957897282862
+   },
+   {
+    "seed": 2023,
+    "outcome": "timeout",
+    "unique_cells": 20,
+    "fitted_source_error_m": 1.1249129050795172,
+    "max_nominal_odometry_error_m": 0.016099368422200333,
+    "residual_at_truth_using_actual_odometry_db": 3.9520147860936965,
+    "residual_at_truth_using_nominal_odometry_db": 3.9280984531848495,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.445650528227649
+   },
+   {
+    "seed": 2024,
+    "outcome": "timeout",
+    "unique_cells": 26,
+    "fitted_source_error_m": 1.0614349362290827,
+    "max_nominal_odometry_error_m": 0.028491485306177233,
+    "residual_at_truth_using_actual_odometry_db": 3.651659425480657,
+    "residual_at_truth_using_nominal_odometry_db": 3.6597728545369077,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.467302659716466
+   },
+   {
+    "seed": 2025,
+    "outcome": "timeout",
+    "unique_cells": 17,
+    "fitted_source_error_m": 1.0121805498482768,
+    "max_nominal_odometry_error_m": 0.01416883182652059,
+    "residual_at_truth_using_actual_odometry_db": 2.7830606693550717,
+    "residual_at_truth_using_nominal_odometry_db": 2.7773652198028778,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.379669620489418
+   },
+   {
+    "seed": 2026,
+    "outcome": "timeout",
+    "unique_cells": 22,
+    "fitted_source_error_m": 0.979998760016218,
+    "max_nominal_odometry_error_m": 0.00891875787120349,
+    "residual_at_truth_using_actual_odometry_db": 3.72438546054048,
+    "residual_at_truth_using_nominal_odometry_db": 3.726719771983302,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.947248508988638
+   },
+   {
+    "seed": 2027,
+    "outcome": "timeout",
+    "unique_cells": 26,
+    "fitted_source_error_m": 0.4707865657184018,
+    "max_nominal_odometry_error_m": 0.056421942553737954,
+    "residual_at_truth_using_actual_odometry_db": 3.4941639527335986,
+    "residual_at_truth_using_nominal_odometry_db": 3.3617089653848953,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.192637177836472
+   },
+   {
+    "seed": 2028,
+    "outcome": "timeout",
+    "unique_cells": 16,
+    "fitted_source_error_m": 1.0258628390637607,
+    "max_nominal_odometry_error_m": 0.018384911055430577,
+    "residual_at_truth_using_actual_odometry_db": 2.679867869957946,
+    "residual_at_truth_using_nominal_odometry_db": 2.7119085734927606,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.3980563178141887
+   },
+   {
+    "seed": 2029,
+    "outcome": "obstacle",
+    "unique_cells": 13,
+    "fitted_source_error_m": 0.9768073411637848,
+    "max_nominal_odometry_error_m": 0.0005692568163579552,
+    "residual_at_truth_using_actual_odometry_db": 2.728394412631495,
+    "residual_at_truth_using_nominal_odometry_db": 2.7287324157336,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.5069627184488206
+   },
+   {
+    "seed": 2030,
+    "outcome": "timeout",
+    "unique_cells": 20,
+    "fitted_source_error_m": 1.5707150641894563,
+    "max_nominal_odometry_error_m": 0.011068724810352105,
+    "residual_at_truth_using_actual_odometry_db": 2.9878930687059393,
+    "residual_at_truth_using_nominal_odometry_db": 2.989207270288799,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.5665192058620345
+   },
+   {
+    "seed": 2031,
+    "outcome": "timeout",
+    "unique_cells": 13,
+    "fitted_source_error_m": 1.5033057634883122,
+    "max_nominal_odometry_error_m": 0.033857510575094285,
+    "residual_at_truth_using_actual_odometry_db": 2.9278180911524836,
+    "residual_at_truth_using_nominal_odometry_db": 2.911926646375727,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.0042001202103643
+   },
+   {
+    "seed": 2032,
+    "outcome": "timeout",
+    "unique_cells": 24,
+    "fitted_source_error_m": 0.3319096540495627,
+    "max_nominal_odometry_error_m": 0.05080919082153095,
+    "residual_at_truth_using_actual_odometry_db": 3.822396218498438,
+    "residual_at_truth_using_nominal_odometry_db": 3.7867779987817087,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.713680588933814
+   },
+   {
+    "seed": 2033,
+    "outcome": "timeout",
+    "unique_cells": 12,
+    "fitted_source_error_m": 1.3861074209176838,
+    "max_nominal_odometry_error_m": 0.012912084025764497,
+    "residual_at_truth_using_actual_odometry_db": 3.3955641307943125,
+    "residual_at_truth_using_nominal_odometry_db": 3.3946924931275446,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.6226144887970326
+   },
+   {
+    "seed": 2034,
+    "outcome": "timeout",
+    "unique_cells": 12,
+    "fitted_source_error_m": 1.7779910468569067,
+    "max_nominal_odometry_error_m": 0.018932574512049116,
+    "residual_at_truth_using_actual_odometry_db": 3.124075533907931,
+    "residual_at_truth_using_nominal_odometry_db": 3.102115270081867,
+    "residual_at_best_grid_using_nominal_odometry_db": 1.7613093413704017
+   },
+   {
+    "seed": 2035,
+    "outcome": "timeout",
+    "unique_cells": 25,
+    "fitted_source_error_m": 0.7428326797983245,
+    "max_nominal_odometry_error_m": 0.046903728395752464,
+    "residual_at_truth_using_actual_odometry_db": 3.869431262538632,
+    "residual_at_truth_using_nominal_odometry_db": 3.905524003471676,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.6150237322848304
+   },
+   {
+    "seed": 2036,
+    "outcome": "timeout",
+    "unique_cells": 27,
+    "fitted_source_error_m": 0.7283677533481876,
+    "max_nominal_odometry_error_m": 0.016370319131387288,
+    "residual_at_truth_using_actual_odometry_db": 3.0858107650757822,
+    "residual_at_truth_using_nominal_odometry_db": 3.0999782416562884,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.5552605327061437
+   },
+   {
+    "seed": 2037,
+    "outcome": "timeout",
+    "unique_cells": 24,
+    "fitted_source_error_m": 0.569599541967371,
+    "max_nominal_odometry_error_m": 0.013783133527294667,
+    "residual_at_truth_using_actual_odometry_db": 2.8110225381370544,
+    "residual_at_truth_using_nominal_odometry_db": 2.8232319509188617,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.605753853608842
+   },
+   {
+    "seed": 2038,
+    "outcome": "timeout",
+    "unique_cells": 25,
+    "fitted_source_error_m": 1.648921496774081,
+    "max_nominal_odometry_error_m": 0.014744948103830082,
+    "residual_at_truth_using_actual_odometry_db": 4.10427053140535,
+    "residual_at_truth_using_nominal_odometry_db": 4.111041410589683,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.868776424395101
+   },
+   {
+    "seed": 2039,
+    "outcome": "timeout",
+    "unique_cells": 27,
+    "fitted_source_error_m": 0.47455711716058685,
+    "max_nominal_odometry_error_m": 0.023365160340076754,
+    "residual_at_truth_using_actual_odometry_db": 2.866889199750235,
+    "residual_at_truth_using_nominal_odometry_db": 2.903153950727976,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.5845933716864256
+   },
+   {
+    "seed": 2040,
+    "outcome": "timeout",
+    "unique_cells": 17,
+    "fitted_source_error_m": 1.1291213912326679,
+    "max_nominal_odometry_error_m": 0.03693713863286471,
+    "residual_at_truth_using_actual_odometry_db": 3.213518946575732,
+    "residual_at_truth_using_nominal_odometry_db": 3.2370858864034258,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.6845628674497495
+   },
+   {
+    "seed": 2041,
+    "outcome": "timeout",
+    "unique_cells": 22,
+    "fitted_source_error_m": 1.7101679655653317,
+    "max_nominal_odometry_error_m": 0.015623438232607815,
+    "residual_at_truth_using_actual_odometry_db": 3.5196142266590926,
+    "residual_at_truth_using_nominal_odometry_db": 3.5185600509498283,
+    "residual_at_best_grid_using_nominal_odometry_db": 3.3705423670103154
+   },
+   {
+    "seed": 2042,
+    "outcome": "timeout",
+    "unique_cells": 21,
+    "fitted_source_error_m": 1.1458271408772547,
+    "max_nominal_odometry_error_m": 0.0048115859671172745,
+    "residual_at_truth_using_actual_odometry_db": 3.0451529753314657,
+    "residual_at_truth_using_nominal_odometry_db": 3.0459142482972226,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.520293885569724
+   },
+   {
+    "seed": 2043,
+    "outcome": "timeout",
+    "unique_cells": 16,
+    "fitted_source_error_m": 1.2686834092496255,
+    "max_nominal_odometry_error_m": 0.005361680644985543,
+    "residual_at_truth_using_actual_odometry_db": 3.0419296347081644,
+    "residual_at_truth_using_nominal_odometry_db": 3.0420672715569403,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.1123927495882957
+   },
+   {
+    "seed": 2044,
+    "outcome": "timeout",
+    "unique_cells": 28,
+    "fitted_source_error_m": 0.41548053415034486,
+    "max_nominal_odometry_error_m": 0.03653836642900082,
+    "residual_at_truth_using_actual_odometry_db": 2.765483016818187,
+    "residual_at_truth_using_nominal_odometry_db": 2.770979243330657,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.693537205776339
+   },
+   {
+    "seed": 2045,
+    "outcome": "timeout",
+    "unique_cells": 26,
+    "fitted_source_error_m": 0.13721444332849012,
+    "max_nominal_odometry_error_m": 0.057143034977269795,
+    "residual_at_truth_using_actual_odometry_db": 2.493552022799652,
+    "residual_at_truth_using_nominal_odometry_db": 2.4838006811876694,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.378460831509149
+   },
+   {
+    "seed": 2046,
+    "outcome": "timeout",
+    "unique_cells": 23,
+    "fitted_source_error_m": 1.1953147399721449,
+    "max_nominal_odometry_error_m": 0.011641568178494967,
+    "residual_at_truth_using_actual_odometry_db": 3.06250793676446,
+    "residual_at_truth_using_nominal_odometry_db": 3.069687896603796,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.3386546465514457
+   },
+   {
+    "seed": 2047,
+    "outcome": "timeout",
+    "unique_cells": 14,
+    "fitted_source_error_m": 1.399019887036893,
+    "max_nominal_odometry_error_m": 0.019781158720283434,
+    "residual_at_truth_using_actual_odometry_db": 4.063949429832249,
+    "residual_at_truth_using_nominal_odometry_db": 4.062670677308139,
+    "residual_at_best_grid_using_nominal_odometry_db": 2.8530572185924976
+   }
+  ]
+ }
+}
