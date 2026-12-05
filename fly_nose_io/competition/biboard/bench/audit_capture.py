@@ -4,6 +4,7 @@ from collections import Counter, defaultdict
 import hashlib
 import json
 from pathlib import Path
+import re
 from statistics import median
 from fly_nose_io.competition.biboard.module.tests.check_trace import PACKET, WINDOW, check
 
@@ -42,7 +43,17 @@ def audit(source, prefix, target, control):
         exact[f"circuit_{m[6]}_exact_{selector}"] += 1
 
     level_decisions = [r for r in kept if r.get("rx","").startswith("FN level end ")]
+    ending = [m for line in lines if (m := re.fullmatch(
+        r"FN (follow|trail|contact) ended=(\S+) frames=(\d+) elapsed_ms=(\d+)", line))]
+    if len(ending)>1: raise ValueError("multiple gait attempts in one capture")
+    result = None
+    if ending:
+        mode,reason,frames,duration = ending[0].groups()
+        result = {"mode":mode,"termination":reason,"requested_gait_frames":int(frames),
+                  "device_reported_gait_ms":int(duration),
+                  "physical_endpoint":"Requires operator observation or independent tracking."}
     summary = {
+        "gait": result,
         "stationary_imu_checks": level_decisions,
         "source_sha256": hashlib.sha256(raw).hexdigest(),
         "enrolled_reports": [sum(int(m[2]) == i for m in pkt) for i in [0,1]],
@@ -56,7 +67,7 @@ def audit(source, prefix, target, control):
         "compute_median_us_by_choice": {
             c:median(int(m[7]) for m in diags if m[6]==c) for c in choices},
         "motion_events": [r for r in kept if r.get("rx","").startswith(
-            ("FN follow ", "FN trail ", "FN head ", "FN shadow ", "FN rejected ", "FN override ", "EXCEPTION:"))],
+            ("FN contact ", "FN follow ", "FN trail ", "FN head ", "FN shadow ", "FN rejected ", "FN override ", "EXCEPTION:"))],
         "last_host_command": next((r for r in reversed(kept) if "tx" in r), None),
         "last_rx_record": next((r for r in reversed(kept) if "rx" in r), None),
         "outcome_scope":"Onboard software records. A motor write alone cannot establish physical displacement or stopping."

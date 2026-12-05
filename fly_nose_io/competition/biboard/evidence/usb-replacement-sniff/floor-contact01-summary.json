@@ -1,0 +1,82 @@
+{
+  "gait": {
+    "mode": "contact",
+    "termination": "deadline",
+    "requested_gait_frames": 229,
+    "device_reported_gait_ms": 8000,
+    "physical_endpoint": "Requires operator observation or independent tracking."
+  },
+  "stationary_imu_checks": [
+    {
+      "elapsed_ms": 10630,
+      "rx": "FN level end samples=572 drops=0 pass=1"
+    }
+  ],
+  "source_sha256": "b8daff3a53d10b6a8f5778d4602055a620cc655491955d103dcdc8c88c9c11eb",
+  "enrolled_reports": [
+    170,
+    108
+  ],
+  "median_packet_rssi_dbm": [
+    -45.0,
+    -81.0
+  ],
+  "closed_windows": 8,
+  "simultaneous_windows": 8,
+  "device_choices": {
+    "teaching": 1,
+    "target": 7
+  },
+  "both_present_post_teach_comparison_with_stronger_median_rssi": {
+    "circuit_target_stronger_target": 7
+  },
+  "post_teach_comparison_with_known_exact_target_selector": {
+    "circuit_target_exact_target": 7
+  },
+  "compute_median_us_by_choice": {
+    "teaching": 402840,
+    "target": 792204
+  },
+  "motion_events": [
+    {
+      "elapsed_ms": 11373,
+      "rx": "FN contact accepted lowBattery=0 imu=0 prior=107 last=107 rest=0 up=1 queueClear=1"
+    },
+    {
+      "elapsed_ms": 18474,
+      "rx": "FN contact start max_ms=8000"
+    },
+    {
+      "elapsed_ms": 18484,
+      "rx": "FN contact speed=slow"
+    },
+    {
+      "elapsed_ms": 26449,
+      "rx": "FN contact ended=deadline frames=229 elapsed_ms=8000"
+    }
+  ],
+  "last_host_command": {
+    "elapsed_ms": 26449,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 26942,
+    "rx": "d"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "window_ms": 1500,
+    "checked_windows": 8,
+    "counts_by_choice": {
+      "teaching": 1,
+      "target": 7
+    },
+    "reports": [
+      170,
+      108
+    ],
+    "max_absolute_score_error": 0.0,
+    "reported_joint0_requests": [],
+    "scope": "Logged software joint requests; physical movement requires observation."
+  }
+}
