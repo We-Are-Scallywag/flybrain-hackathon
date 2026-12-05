@@ -15,6 +15,13 @@ static bool flyUsbCommand(bool usb, char previousToken) {
   flyUsbRest = usb && token == T_REST && cmdLen == 0;
   flyUsbStand = usb && token == T_SKILL && cmdLen == 2 && !memcmp(newCmd, "up", 2);
   if (!usb || token != '?' || cmdLen < 4) return false;
+  if (cmdLen == 5 && !memcmp(newCmd, "bench", 5)) {
+    const bool safe = flyMode == NoseMode::off && !newBoard && tQueue->cleared();
+    if (safe) flyBench = true;
+    Serial.printf("FN bench %s optional_inputs=%s\n", safe ? "accepted" : "denied",
+                  flyBench ? "off" : "stock");
+    return true;
+  }
   const bool sniff = cmdLen == 5 && !memcmp(newCmd, "sniff", 5);
   const bool head = cmdLen == 4 && !memcmp(newCmd, "nose", 4);
   const bool trail = cmdLen == 5 && !memcmp(newCmd, "trail", 5);
@@ -36,6 +43,9 @@ static bool flyUsbCommand(bool usb, char previousToken) {
                 sniff ? "sniff" : head ? "nose" : "trail", safe ? "accepted" : "denied",
                 int(lowBatteryQ), int(imuException), int(previousToken), int(lastToken),
                 int(initiallyStill), int(upright), int(tQueue->cleared()));
+  if (!safe) Serial.printf("FN deny bench=%d wasStand=%d lastCmd=%s period=%d newBoard=%d mode=%d\n",
+                           int(flyBench), int(wasStand), lastCmd,
+                           skill ? skill->period : 0, int(newBoard), int(flyMode));
   return true;
 }
 
@@ -89,6 +99,9 @@ static void flyBeforeReaction() {
   if (flyMode != NoseMode::waiting && flyMode != NoseMode::pulse) return;
   const int64_t now = esp_timer_get_time()/1000;
   if (interrupt || now - flyArmMs >= 60000) {
+    if (interrupt) Serial.printf("FN override cmd=%d token=%d queued=%d lowBattery=%d imu=%d bench=%d\n",
+                                 int(newCmdIdx), int(token), int(!tQueue->cleared()),
+                                 int(lowBatteryQ), int(imuException), int(flyBench));
     queueFlyRest(interrupt ? "override" : "session_timeout");
     return;
   }

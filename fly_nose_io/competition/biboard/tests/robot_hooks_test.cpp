@@ -6,6 +6,7 @@
 #include <cstring>
 long long us = 0;
 long long esp_timer_get_time() { return us; }
+bool flyBench = false;
 bool elig = false;
 bool armed = false;
 bool stopped = false;
@@ -56,6 +57,8 @@ void cmd(char tok, const char *s) {
   strcpy(newCmd, s);
 }
 int main() {
+  cmd('?', "bench");
+  assert(flyUsbCommand(true, 0) && flyBench && !armed && writes == 0);
   lowBatteryQ = true;
   cmd('?', "sniff");
   assert(flyUsbCommand(true, 0));

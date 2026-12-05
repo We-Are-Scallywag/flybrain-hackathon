@@ -53,6 +53,7 @@ def stage(checkout, destination, target, second):
 #include "module/fly_nose.h"
 static bool flyUsbCommand(bool usb, char previousToken);
 static bool sniffOnly();
+static bool flyBench = false;
 #include "stock/OpenCat.h"
 #include "robot_hooks.h"''')
     ino = replace(ino, "void loop() {", "void loop() {\n  if (sniffOnly()) { sniffTick(); return; }")
@@ -76,6 +77,10 @@ static bool sniffOnly();
     manager = stock / "moduleManager.h"
     text = replace(manager.read_text(), "    token = serialPort->read();",
                    "    const char previousToken = token;\n    token = serialPort->read();")
+    text = replace(text, "if (moduleActivatedQ[0] && Serial2.available()) {",
+                   "if (!flyBench && moduleActivatedQ[0] && Serial2.available() && !Serial.available()) {")
+    text = replace(text, "void readSignal() {",
+                   "void readSignal() {\n  if (flyBench) { read_serial(); return; }")
     # Handle a complete typed query after the USB parser has consumed the line.
     text = replace(text, "    // PTH(\"read_serial, cmdLen = \", cmdLen);", '''    if (flyUsbCommand(serialPort == &Serial, previousToken)) {
       token = previousToken;
