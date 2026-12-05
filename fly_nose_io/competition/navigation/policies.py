@@ -1,11 +1,12 @@
 """Steering policies. Each callable sees only the observation and its own request history."""
+
 import math
 from functools import lru_cache
 
 import numpy as np
-
 from fly_nose.encoder import Advert
 from fly_nose.model import FlyNose, Smell, load_variant
+
 from fly_nose_io.simulation.room import TARGET
 
 
@@ -15,12 +16,15 @@ def request(action, duration=250):
 
 class CachedFly:
     """Cache input-dependent neural activity; use Brian's calibrated readout for each teach."""
-    def __init__(self):
-        self.model = FlyNose(load_variant("connectome"), seed=0)
 
-    @lru_cache(maxsize=512)
-    def activity(self, adverts):
-        return self.model._sniff_batch([list(adverts)])
+    def __init__(self):
+        self.model = model = FlyNose(load_variant("connectome"), seed=0)
+
+        @lru_cache(maxsize=512)
+        def activity(adverts):
+            return model._sniff_batch([list(adverts)])
+
+        self.activity = activity
 
     def learn(self, adverts):
         kc, _ = self.activity(tuple(adverts))
@@ -52,6 +56,7 @@ class Probe:
 
 class Fit:
     """Profile out unknown transmit power for each candidate emitter position."""
+
     def __init__(self):
         axis = np.arange(-30, 31) * 0.08
         self.x, self.y = np.meshgrid(axis, axis)
@@ -67,7 +72,7 @@ class Fit:
         self.visits.add(cell)
         # A common unknown reference power adds a constant to all samples.
         # RSSI = P0 - 20 log10(distance); use a 0.12 m regularization near the origin.
-        power = level + 10 * np.log10((self.x - x)**2 + (self.y - y)**2 + 0.12**2)
+        power = level + 10 * np.log10((self.x - x) ** 2 + (self.y - y) ** 2 + 0.12**2)
         self.total += power
         self.square += power**2
         self.count += 1

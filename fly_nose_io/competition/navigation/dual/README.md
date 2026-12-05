@@ -17,7 +17,7 @@ On 24 equal-reference-power fields, fly vs strongest RSSI target arrivals were 1
 
 ## Reproduce
 
-From the team root, with a JavaScript-free Python virtual environment. The dense Python calibration is followed by a CSR representation of the same weights, and no rate updates or edges are omitted. Backend numerical checks are in the adjacent [device probe](../../../../docs/research/fly-nose-device/README.md).
+From the team root, run the Python reproducer in a virtual environment. The dense Python calibration is followed by a CSR representation of the same weights, and no rate updates or edges are omitted. Backend numerical checks are in the adjacent [device probe](../../../../docs/research/fly-nose-device/README.md).
 
 ```sh
 export PYTHONPATH="$PWD:$PWD/flybrain/demos/fly-nose/src:$PWD/flybrain/packages/flybrain-data/src"
@@ -28,3 +28,14 @@ OPENBLAS_NUM_THREADS=4 uv run --no-project --python 3.12 --with numpy==2.5.5 --w
 The six-field smoke run took 19.54 wall seconds. The 48-field run took 27.21 s on the local ARM CPU with four BLAS threads. [Full held-out results](results/heldout.json) · [Original packet and action logs](results/heldout-traces.jsonl.gz) · [Six smoke fields](results/dev.json)
 
 One decision record is [time_ms, x_m, y_m, heading_rad, {visible UUID: median RSSI}, chosen UUID or null, requested action or null, accepted motion, receiver reason]. The true UUID labels, target and decoy coordinates live in the corresponding case summary. Each trace also includes every packet and the independent end pose. Labels and map coordinates may be displayed during replay only on a viewer/scorer overlay.
+
+
+## Independent audit
+
+A second complete 192-trial tournament reproduced the summary JSON and compressed packet/decision file byte for byte. A different routine then regenerated the medians from original packet rows, applied each selector, and integrated all accepted motions on the 50 ms clock, checking expiry, safety, terminal pose, traveled distance and adjudication. All 10,719 decision windows and 192 end poses agreed. The 9,859 accepted motion requests each had a currently visible selected source and at least one true-target packet in the current 500 ms window; their durations were 1–250 ms. An absent packet can only be detected once a window closes. These checks concern the simulated receiver, its assumed heading and 50 ms safety clock, not an onboard watchdog.
+
+Both candidates exceeded the neural gate in 203 of 2,515 simultaneous fly windows and 518 of 2,517 simultaneous rewired windows. The fly selected the decoy 72 times in simultaneous windows; the rewired selector always ranked the target first when both appeared. Neither neural policy encountered an equal score within 10⁻⁶ on these simultaneous windows. The strongest-RSSI baseline had 21 exact ties and 1,913 incorrect choices in simultaneous windows. Any tie breaks by lexical UUID. The precomputed rankings use the single taught exemplar and observed per-ID medians; the audit recomputed these decisions without using the robot position or which candidate was closer. Scores from the original dense model, sampled on target and decoy for every seed and both wirings, differed from the independently recomputed sparse readout by at most 1.87×10⁻⁹.
+
+The privileged target-presence bit is still available to the common safety receiver. When a selector asks for the decoy while target packets are absent, that bit prevents motion. The device replay therefore should not be described as fully blind end-to-end identity selection. Geometry only determines trial setup and termination, and each selector uses the same ports and movement limits. Each controller's source decisions can be reconstructed without the safety bit. Flying these policies on a real robot would require new evidence for packet freshness, heading, gait response, stop and re-arm.
+
+With the same environment as above, run `python -m fly_nose_io.competition.navigation.dual.audit`. [Audit counts](results/audit.json) · [Independent checker](audit.py)
