@@ -11,6 +11,7 @@ import dataclasses
 from dataclasses import dataclass
 
 import numpy as np
+import scipy.sparse as sp
 from flybrain_data.controls import make_control
 from flybrain_data.pack import CircuitPack
 
@@ -56,8 +57,10 @@ class FlyNose:
         self.glomeruli = sorted({g for g in glom[self.idx["ORN"]] if g})
         g_of = {g: i for i, g in enumerate(self.glomeruli)}
         self.orn_glom = np.array([g_of.get(g, -1) for g in glom[self.idx["ORN"]]])
-        self.W = pack.W
+        self.W = pack.W  # dense copy: used only for the weight slices below and the equality test
         n = pack.n_neurons
+        self.Wsp = sp.csr_matrix(self.W)  # 46k edges: the stepping loop uses this
+        self.use_sparse = True
         self.role_of = np.zeros(n, dtype=np.int8)
         for i, r in enumerate(ROLES):
             self.role_of[self.idx[r]] = i
@@ -70,6 +73,7 @@ class FlyNose:
         self.kc_weight = np.maximum(wk, floor)
         self.calibration: dict = {}
         self._calibrate()
+        self.W = None  # free the dense matrix (75 MB); the dense path is only for tests
 
     # ---- dynamics -----------------------------------------------------------------------
     def _run(self, drive: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
@@ -80,7 +84,7 @@ class FlyNose:
         r = ext.copy()
         pre = ext.copy()
         for _ in range(STEPS):
-            inp = self.W @ r
+            inp = self.Wsp @ r if self.use_sparse else self.W @ r
             if self.pn_ref > 0:  # divisive normalisation of Kenyon-cell input by total PN activity
                 total = r[self.idx["PN"]].sum(0)
                 inp[self.idx["KC"]] *= np.minimum(self.pn_ref / np.maximum(total, 1e-6), NORM_MAX)
