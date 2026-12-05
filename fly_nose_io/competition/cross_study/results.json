@@ -1,0 +1,38 @@
+{
+  "n_chemical_clusters": 17,
+  "n_cross_study_directions": 2,
+  "empty_profiles_after_rectification": {
+    "Hallem.2006.EN": [
+      "QWVGKYWNOKOFNN-UHFFFAOYSA-N"
+    ],
+    "Kreher.2008.EN": [
+      "QWVGKYWNOKOFNN-UHFFFAOYSA-N"
+    ]
+  },
+  "results": {
+    "connectome": {
+      "hallem_to_kreher": 7,
+      "kreher_to_hallem": 6,
+      "both": 13,
+      "total": 34
+    },
+    "rewired": {
+      "hallem_to_kreher": 6,
+      "kreher_to_hallem": 6,
+      "both": 12,
+      "total": 34
+    },
+    "random": {
+      "hallem_to_kreher": 4,
+      "kreher_to_hallem": 5,
+      "both": 9,
+      "total": 34
+    },
+    "class_mean": {
+      "hallem_to_kreher": 8,
+      "kreher_to_hallem": 8,
+      "both": 16,
+      "total": 34
+    }
+  }
+}
