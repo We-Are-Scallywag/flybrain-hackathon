@@ -38,6 +38,8 @@ def advance(source, solids, choose, phase, *, capture=False):
     ):
         raise ValueError("decision point is out of sensor range or obstructed")
     choice = choose()  # No position, scorer or molecular ID reaches the handler.
+    if callable(capture):
+        capture = capture(choice)
     actor = MockActuator()
     ids = {body.model.geom(s.identifier).id for s in solids}
     min_clear = math.inf
@@ -89,7 +91,8 @@ def advance(source, solids, choose, phase, *, capture=False):
 
 
 if __name__ == "__main__":
-    import json, sys
+    import json
+    import sys
 
     src, solids = setup(sys.argv[1])
     print(
