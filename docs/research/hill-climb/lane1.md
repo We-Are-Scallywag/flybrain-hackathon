@@ -70,3 +70,62 @@ first. If a confirm is wanted anyway, the honest claim is narrow: "the real wiri
 non-target adverts lower match scores than shuffled or random wiring (decoy approach 0.22 vs
 0.42 / 0.25)". A PREREG draft for that is in the report to the orchestrator; nothing runs on
 CONFIRM without their decision.
+
+## CONFIRM result for H1 (prereg 2d00af9, run once, 429c259)
+
+Seeds 63000-63029. tdr real 4.808 / shuffled 2.471 / random 4.227; real - shuffled +2.337
+(+2.104, +2.586), real - random +0.581 (+0.300, +0.864): PASS. tdr_hi 4.153 / 2.468 / 3.194:
+PASS. Independent recompute by orchestrator 8e matched. Contradiction stays attached: real wiring
+does not pick the target more often (a675fbe; H2 above).
+
+## Lane 1b (DEV seeds 61000-61029, stream 616000+s; `lane1b.py`, raw `lane1b_candidates.csv`)
+
+Recognition-style trials, noise mild/full x gap 0/10 dB, 25 per cell per seed: 3000 target
+views and 27000 decoy views per variant. (Seeds 61020-61029 overlap lane 3's replication pool; this
+lane tunes nothing for lane 3.)
+
+### H4. Why a higher ratio but no better ranking? Suspect: ORN count per glomerulus
+
+| | real | shuffled | random |
+|---|---|---|---|
+| target score mean (sd) | 0.566 (0.298) | 0.690 (0.198) | 0.478 (0.191) |
+| decoy score mean (sd) | 0.297 (0.217) | 0.495 (0.129) | 0.333 (0.169) |
+| d' (gap / pooled sd) | 1.03 | 1.17 | 0.80 |
+| target sd at a fixed number of shared fields (1-3) | 0.22-0.23 | 0.12 | 0.13-0.14 |
+| corr(residual target score, ORNs in shared glomeruli) | +0.02 | -0.03 | +0.11 |
+
+Per seed, d' real - shuffled -0.145 (-0.188, -0.104); real - random +0.221 (+0.169, +0.273).
+
+Verdict: the real wiring opens the biggest mean gap between target and decoys (hence the ratio),
+but its scores are about twice as spread out at the same amount of shared evidence, so the
+target-vs-decoy overlap is larger than shuffled's (d' 1.03 vs 1.17). The ORN-count suspect is
+NOT supported: once the number of shared fields is known, the number of ORNs in the shared
+glomeruli explains nothing more (correlation +0.02). Which glomeruli carry the shared fields
+matters more in the real wiring, but not through ORN count. Untested next suspect: sensitivity
+to loudness (target views are at -80..-70 dBm, the learning advert at -60).
+
+### H5. Present/absent detection with a threshold fixed on DEV
+
+Threshold per variant chosen on 61000-61014 (max balanced accuracy), applied unchanged to
+61015-61029; paired per seed over the 15 test seeds.
+
+| | real | shuffled | random | real - shuffled (CI) | real - random (CI) |
+|---|---|---|---|---|---|
+| threshold | 0.390 | 0.630 | 0.450 | | |
+| balanced accuracy | 0.706 | 0.739 | 0.657 | -0.033 (-0.042, -0.025) | +0.049 (+0.028, +0.069) |
+| AUC | 0.760 | 0.795 | 0.714 | -0.036 (-0.046, -0.025) | +0.046 (+0.025, +0.067) |
+
+Verdict: LOSS against shuffled. Detection does not favour the real wiring either; it beats
+random only. No candidate from lane 1b.
+
+### Refuter verdict on the tdr CONFIRM (via orchestrator 8e): HOLDS, narrowly
+
+No process break (prereg before run, pool untouched, code unchanged, rule applied as written).
+Weaknesses to carry: (1) real vs random is fragile: random fires more KCs (0.118 vs 0.109), and
+after dividing decoy score by active fraction the CI includes 0; real vs shuffled survives every
+normalisation. (2) tgt is exactly 1.0 in all 90 rows, so the ratio is just 1/decoy. (3) Beating
+the role shuffle is close to true by construction when stimuli are defined per glomerulus.
+(4) One real network; the CI covers stimuli and control draws only.
+Honest wording: "real wiring gives unrelated adverts lower match scores than role-shuffled wiring
+(robust) and slightly lower than random (not clearly beyond random's higher KC activity); it does
+not show better recognition."
