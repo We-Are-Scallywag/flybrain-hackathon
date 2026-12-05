@@ -2,22 +2,29 @@
 
 [Play the narrated film](fly-nose-judging-cut.mp4) · [Read the English captions](fly-nose.en.srt) · [Scene timings](chapters.json)
 
-The 2:19.80 film uses recorded simulation trials, computed fly-circuit activity and host benchmarks. The physical-phone chapter still needs a device recording. Nobody has observed a physical robot run in these trials. This local candidate has not been submitted. The matched navigation panel in this cut is the original 16-case diagnostic at team revision ed6d4f4.
+The 2:18.90 film follows a fly-circuit selector and a strongest-signal selector through the same simulated two-phone search. It uses recorded held-out decisions, a second 3D search replay, computed fly-circuit activity and host benchmarks. The physical-phone chapter still needs an observed device recording. The submission candidate has not been submitted.
 
 ## What appears on screen
 
 | Time | Evidence |
 |---|---|
-| 0:00–0:24 | The arm-free, photo-based V2 Bittle visual proxy and the right-hemisphere FlyWire extraction. |
-| 0:24–0:54 | A computed pattern in each of 2,597 Kenyon cells for three synthetic input windows. An independent three-seed rerun compares the same recognition metric with original, rewired and random connections. |
-| 0:54–1:20 | Recorded point-motion trials in the captured venue. The first two use the circuit. The chair test uses a separately identified scripted probe and independent stop. |
-| 1:20–1:36 | Sixteen matched navigation starts, two arrivals per controller. The filled squares show which starts succeeded, in recorded trial order. |
-| 1:36–1:46 | A separate Bittle V1 MuJoCo gait experiment showing body movement after command expiry. |
-| 1:46–1:55 | Warm single-window dense and sparse model timings on the RTX Spark N1X ARM CPU. |
-| 1:55–2:10 | Linux JavaScript reference checks for the standalone replay. The physical-phone shot can replace this card. |
-| 2:10–2:20 | Credits and a proposed motion probe. |
+| 0:00–0:18 | An arm-free, photo-based V2 Bittle visual and a description of the 4,337 selected FlyWire neurons. |
+| 0:18–0:45 | Two phones with concealed target labels. On seed 4001 the fly circuit reaches the target and the strongest-RSSI selector reaches the decoy. The chart reports all 48 paired fields, including exact UUID and rewired controls. |
+| 0:45–1:13 | Measured Kenyon-cell patterns for synthetic input, wiring-control scores and new held-out rank accuracy against direct token matching. |
+| 1:13–1:29 | 3D pose replay of the first conventional-probe miss recovered by the multi-position estimator in the milder field family. A viewer map shows ground truth. The policy receives radio windows and heading. |
+| 1:29–1:44 | 48 paired navigation fields with all four methods. Both spatial-fit methods reach 32 targets, the simple probe 5 and the stock fly 2. The original spatial fit reaches zero targets on a severe distortion transfer panel. |
+| 1:44–1:56 | Separate scripted obstacle and 3D gait clips show that an independent stop overrides motion and that a virtual body travels after command cutoff. |
+| 1:56–2:03 | Warm single-window inference on the RTX Spark N1X ARM CPU. |
+| 2:03–2:14 | Linux JavaScript reference checks for the offline phone-compatible replay. Replace this segment with a real recording when available. |
+| 2:14–2:19 | Credits. |
 
-[Original clips, logs and rebuild instructions](../fly-nose-video/README.md) · [Navigation methods](../fly-nose-comparison/README.md) · [On-site compute measurement](../fly-nose-device/README.md) · [Phone replay](../fly-nose-phone/README.md) · [Team plan and entry evidence](../fly-nose-event-rules.md)
+## Reading the evidence
+
+The [two-phone insert](two-phone-trials.mp4) shows the first held-out seed where the fly reached its taught target and strongest signal reached the decoy. It plots recorded decision poses and terminal positions. The simulated target pose, decoy pose and colors are viewer annotations. Each selector drives the same movement method. In 48 cases, target/decoy arrivals respectively were 27/0 for fly connectivity, 5/26 for strongest signal, 28/0 for exact UUID and 27/0 for rewired. The remaining cases timed out or hit an obstacle. Zero decoy arrivals can coexist with wrong selections during a path. The shared safety supervisor checked target presence independently for all methods. The fly wiring changed which candidate was used compared with strongest signal, while exact UUID and rewired controls matched or exceeded its arrival count. [Dual-source design](../../../fly_nose_io/competition/navigation/dual/PROTOCOL.md) · [Results](../../../fly_nose_io/competition/navigation/dual/results/heldout.json)
+
+The [24-second 3D shot](heldout-3d.mp4) reconstructs seed 1000 of the separate spatial-fit panel. [Trace schema, camera, selection rule, licenses and standalone reproduction](HELDOUT.md) · [Wiring and recognition tests](../../../fly_nose_io/competition/recognition/README.md) · [Radio transfer](../../../fly_nose_io/competition/navigation/results/transfer.json)
+
+[Earlier clips and circuit still](../fly-nose-video/README.md) · [On-site compute measurement](../fly-nose-device/README.md) · [Phone replay](../fly-nose-phone/README.md) · [Entry checklist](../fly-nose-event-rules.md)
 
 ## Replace the phone chapter
 
@@ -44,11 +51,13 @@ uv run --no-project --python 3.12 --with pillow python make_film.py \
 ffmpeg -v error -i /tmp/fly-nose-cut/fly-nose-judging-cut.mp4 -f null -
 ```
 
+To rebuild the two-source insert, run `uv run --no-project --python 3.12 --with mujoco==3.3.7 --with pillow python render_duel.py` from this directory. The warp-free map advances only at logged decision samples and the terminal pose. The encoded insert runs 23 seconds at 24 fps. The full film scales the two inserts to their narrated chapter lengths.
+
 ## Delivery verification
 
-The distributed MP4 decoded all 3,355 frames and the complete narration stream. It is 1280 × 720, 24 fps, H.264 with 48 kHz mono AAC and 26 English captions. Measured loudness is −16.7 LUFS integrated, with a −1.2 dB true peak. Twelve chapter-midpoint images were inspected for readability. The signed-in account, private repository details, room photos and Bluetooth device addresses do not appear in the cut.
+The distributed MP4 decoded all 3,332 frames and the complete narration stream. It is 1280 × 720, 24 fps, H.264 with 48 kHz mono AAC and 33 English captions. Measured loudness is −16.8 LUFS integrated, with a −1.2 dB true peak. Twelve chapter-midpoint images were inspected for readability. The signed-in account, private repository details, room photos and Bluetooth device addresses do not appear in the cut.
 
-SHA-256: `7351d1c7ebfcbf24653268989d9ddfc4b9fb793dcc1c20d13926dbc3f56f025d`.
+SHA-256: `2ba8690c441a1248ebd8a29a6026bbdfd4ae84605d729e218238a30bc338d4c2`.
 
 ## Credits
 
