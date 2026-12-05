@@ -1,0 +1,15 @@
+{
+ "controller": "connectome",
+ "target": [
+  -6.160111044967799,
+  5.9480193408092
+ ],
+ "decoy": [
+  -11.160111044967799,
+  0.6980193408091999
+ ],
+ "success": true,
+ "collisions": 6,
+ "time_s": 77.5,
+ "field_seed": 5045
+}

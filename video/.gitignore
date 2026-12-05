@@ -1,0 +1,4 @@
+# raw inputs and generated overlays (rebuilt by make_cards.py / caption5014.py)
+in/
+out5014/cap_*.png
+out/

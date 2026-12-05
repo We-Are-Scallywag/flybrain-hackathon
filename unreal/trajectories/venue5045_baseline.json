@@ -1,0 +1,15 @@
+{
+ "controller": "baseline",
+ "target": [
+  -6.160111044967799,
+  5.9480193408092
+ ],
+ "decoy": [
+  -11.160111044967799,
+  0.6980193408091999
+ ],
+ "success": false,
+ "collisions": 4,
+ "time_s": 180.0,
+ "field_seed": 5045
+}

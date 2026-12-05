@@ -20,7 +20,17 @@ Draft for discussion. Edit freely, or leave comments in a PR.
 
 Tracking: SPM epic [wu_GbW73aHoF0](https://pm.wearescallywag.com/workunits/wu_GbW73aHoF0), sprint [wu_iene7KLwCa](https://pm.wearescallywag.com/workunits/wu_iene7KLwCa), under project [wu_r6PYZvydsD](https://pm.wearescallywag.com/workunits/wu_r6PYZvydsD).
 
-## Status (12:10 PM PT)
+## Status (2:12 PM PT)
+
+- **Results (all simulated, 95% CIs, details in `flybrain/demos/fly-nose/results/RESULTS-CARD.md`):** the fly connectome did not help steering or recognition.
+  - Steering, 75 held-out rooms (`038af2c`): fly circuit 18.2%, shuffled 18.7%, random 17.8%, filtered-RSSI baseline 25.3% (fly − baseline −7.1 pts, CI −17.3 to +2.7). First version (`1708b30`) the same.
+  - Recognition, pre-registered (`e906698`), run once (`a675fbe`), 900 trials: real wiring 27.0%, shuffled 36.7%, random 16.3%, token-overlap matcher 59.2%. Real wiring is worse than shuffled (−9.7 pts, CI −12.9 to −6.4).
+- **Dropped after an outside review** (`docs/reviews/gemini-4-neon-review.md`, fixes `937f273`, `8ce289a`): the +12.9-pt one-shot learning gain (its "no learning" control was broken), the "same path as baseline" count (mostly shared timeouts), and the "wrong phone" label (now "failed, ended nearer decoy"). The selftest's 4.66 vs 2.38 ratio did not carry over to the fair recognition test.
+- **Video:** Brett's narrated cut is the master. Ours: table cards in `video/work/`, Unreal clips of the randomly drawn room venue-5014 in `video/out5014/` (`849136b`). Earlier clips built from placeholder paths were removed (`3982ca4`).
+- **Phones:** PR #2 Fly Nose app built and installed on the iPhone 16 Pro (advertising, seen on air) and Brett's 17 Pro Max. Signed locally with Brian's team; not pushed to the PR branch.
+- **Pending:** a real dog/phone run (the judges want it on a device), the form (Brett submits; draft in `submission/FORM-DRAFT.md`), the repo's visibility (Brian), YouTube upload.
+
+## Status (12:10 PM PT, superseded)
 
 - **Step 1 done** (`f48da07`). `flybrain/demos/fly-nose`: right-side olfactory pack from FlyWire v783, 4,337 neurons (ORN 1134, PN 344, LN 213, KC 2597, APL 1, MBON 48), synapse threshold 5. Build with `cd flybrain && uv run fly-nose-build`.
 - **Selftest** (`uv run fly-nose-selftest`, synthetic adverts, 3 seeds, mean): target/decoy discrimination connectome **4.66**, rewired 2.38, random 3.98. KC sparseness 10.7%. Weak spot: concentration invariance 0.26 (loses the target near -90 dBm). Same-manufacturer decoys are hard for every variant, which Brett's per-phone session UUIDs address.

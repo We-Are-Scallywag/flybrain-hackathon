@@ -1,0 +1,12 @@
+# UE project generated / binary content — don't commit
+FlyNoseSim/Binaries/
+FlyNoseSim/Build/
+FlyNoseSim/DerivedDataCache/
+FlyNoseSim/Intermediate/
+FlyNoseSim/Saved/
+FlyNoseSim/Content/
+FlyNoseSim/*.sln
+FlyNoseSim/.vs/
+renders/
+!renders/.gitkeep
+!renders/shots/.gitkeep
