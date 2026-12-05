@@ -7,6 +7,7 @@ static int64_t flyArmMs, flyStartMs, flyLastFrame;
 static bool flyUsbRest, flyUsbStand;
 static bool shadowSeen, lastShadow, sniffCancelled;
 static int gaitFrames;
+static bool continuousFollow;
 
 static bool sniffOnly() { return flyMode == NoseMode::sniff; }
 
@@ -32,27 +33,30 @@ static bool flyUsbCommand(bool usb, char previousToken) {
   const bool sniff = cmdLen == 5 && !memcmp(newCmd, "sniff", 5);
   const bool head = cmdLen == 4 && !memcmp(newCmd, "nose", 4);
   const bool trail = cmdLen == 5 && !memcmp(newCmd, "trail", 5);
-  if (!sniff && !head && !trail) return false;
+  const bool follow = cmdLen == 6 && !memcmp(newCmd, "follow", 6);
+  if (!sniff && !head && !trail && !follow) return false;
   const bool powerOK = !lowBatteryQ && !imuException;
   const bool initiallyStill = !previousToken && lastToken == T_REST && wasRest;
   const bool upright = previousToken == T_SKILL && lastToken == T_SKILL && wasStand
                        && !strcmp(lastCmd, "up") && skill && skill->period == 1;
   bool safe = flyMode == NoseMode::off && !newBoard && tQueue->cleared() &&
               ((sniff && (lowBatteryQ || initiallyStill)) || (head && powerOK && initiallyStill)
-               || (trail && powerOK && upright));
+               || (trail && powerOK && upright)
+               || (follow && flyBench && powerOK && upright && levelcheck::recentPass() && levelcheck::healthy()));
   if (safe) safe = flynose::arm();
   if (safe) {
+    continuousFollow = follow;
     flyHome = currentAng[0];
     flyArmMs = esp_timer_get_time() / 1000;
     flyMode = sniff ? NoseMode::sniff : head ? NoseMode::head : NoseMode::waiting;
   }
   Serial.printf("FN %s %s lowBattery=%d imu=%d prior=%d last=%d rest=%d up=%d queueClear=%d\n",
-                sniff ? "sniff" : head ? "nose" : "trail", safe ? "accepted" : "denied",
+                sniff ? "sniff" : head ? "nose" : follow ? "follow" : "trail", safe ? "accepted" : "denied",
                 int(lowBatteryQ), int(imuException), int(previousToken), int(lastToken),
                 int(initiallyStill), int(upright), int(tQueue->cleared()));
-  if (!safe) Serial.printf("FN deny bench=%d wasStand=%d lastCmd=%s period=%d newBoard=%d mode=%d\n",
+  if (!safe) Serial.printf("FN deny bench=%d wasStand=%d lastCmd=%s period=%d newBoard=%d mode=%d levelPass=%d healthyIMU=%d\n",
                            int(flyBench), int(wasStand), lastCmd,
-                           skill ? skill->period : 0, int(newBoard), int(flyMode));
+                           skill ? skill->period : 0, int(newBoard), int(flyMode), int(levelcheck::recentPass()), int(levelcheck::healthy()));
   return true;
 }
 
@@ -78,7 +82,7 @@ static void sniffTick() {
 static void queueFlyRest(const char *reason) {
   flynose::stop();
   flyMode = NoseMode::done;
-  Serial.printf("FN trail ended=%s frames=%d elapsed_ms=%lld\n", reason, gaitFrames,
+  Serial.printf("FN %s ended=%s frames=%d elapsed_ms=%lld\n", continuousFollow ? "follow" : "trail", reason, gaitFrames,
                 gaitFrames ? esp_timer_get_time()/1000 - flyStartMs : 0);
   token = T_REST;
   lowerToken = T_REST;
@@ -105,6 +109,10 @@ static void flyBeforeReaction() {
   }
   if (flyMode != NoseMode::waiting && flyMode != NoseMode::pulse) return;
   const int64_t now = esp_timer_get_time()/1000;
+  if (continuousFollow && !levelcheck::healthy()) {
+    queueFlyRest("imu_stale_or_exception");
+    return;
+  }
   if (interrupt || now - flyArmMs >= 60000) {
     if (interrupt) Serial.printf("FN override cmd=%d token=%d queued=%d lowBattery=%d imu=%d bench=%d\n",
                                  int(newCmdIdx), int(token), int(!tQueue->cleared()),
@@ -113,32 +121,48 @@ static void flyBeforeReaction() {
     return;
   }
   if (flyMode == NoseMode::waiting) {
-    if (!flynose::trailEligible()) return;
+    if (continuousFollow) {
+      const auto status = flynose::followState();
+      if (status != flynose::Follow::advance) {
+        if (status == flynose::Follow::expired) queueFlyRest("expired");
+        return;
+      }
+    } else if (!flynose::trailEligible()) return;
     flyMode = NoseMode::pulse;
     flyStartMs = now;
     flyLastFrame = -1;
     token = lowerToken = 0; // a leased keyframe is the sole gait motion source
-    Serial.println("FN trail start max_ms=250");
+    Serial.println(continuousFollow ? "FN follow start max_ms=15000" : "FN trail start max_ms=250");
   }
-  // No persistent gait is installed. Read the same wkF keyframes stock OpenCat uses,
-  // capped to one 250 ms prefix. A paused main task cannot generate later gait writes.
+  // No indefinite gait is loaded. Every keyframe write checks the sensor and
+  // local clock, and can run only from this task. A stalled loop cannot step.
+  const int64_t limit = continuousFollow ? 15000 : 250;
   const int64_t t = now - flyStartMs;
-  if (t >= 250 || !flynose::trailEligible()) {
-    queueFlyRest(t >= 250 ? "deadline" : "signal_lost");
+  if (t >= limit) {
+    queueFlyRest("deadline");
     return;
   }
-  const int frame = t / 10;
-  if (frame == flyLastFrame) return;
-  flyLastFrame = frame;
-  for (int j = 0; j < 8; ++j) {
-    if (esp_timer_get_time()/1000 - flyStartMs >= 250 || !flynose::trailEligible()) {
-      queueFlyRest("lease_closed");
-      return;
+  const auto reason = []() -> const char* {
+    if (continuousFollow) {
+      const auto status = flynose::followState();
+      return status == flynose::Follow::advance ? nullptr : flynose::followName(status);
     }
+    return flynose::trailEligible() ? nullptr : "signal_lost";
+  };
+  if (const char* guard = reason()) { queueFlyRest(guard); return; }
+  const int step = t / 10;
+  if (step == flyLastFrame) return;
+  flyLastFrame = step;
+  const int frameIndex = step % pgm_read_byte(wkF);
+  for (int j = 0; j < 8; ++j) {
+    if (esp_timer_get_time()/1000 - flyStartMs >= limit) { queueFlyRest("deadline"); return; }
+    if (const char* guard = reason()) { queueFlyRest(guard); return; }
+    if (continuousFollow && !levelcheck::healthy()) { queueFlyRest("imu_stale_or_exception"); return; }
     const int joint = 8 + j;
-    const int goal = static_cast<int8_t>(pgm_read_byte(wkF + 4 + frame * 8 + j));
-    // Avoid snapping from the user's standing pose to the first gait keyframe.
+    const int goal = static_cast<int8_t>(pgm_read_byte(wkF + 4 + frameIndex * 8 + j));
     calibratedPWM(joint, currentAng[joint] + constrain(goal - currentAng[joint], -4, 4));
   }
+  if (continuousFollow && gaitFrames % 25 == 0)
+    Serial.printf("FN gait ms=%lld index=%d frames=%d\n", now, frameIndex, gaitFrames+1);
   ++gaitFrames;
 }

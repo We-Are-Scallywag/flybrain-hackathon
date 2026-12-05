@@ -7,11 +7,19 @@
 long long us = 0;
 long long esp_timer_get_time() { return us; }
 bool flyBench = false;
-namespace levelcheck { void begin() {} }
+namespace levelcheck {
+bool passed = false, live = false;
+void begin() {}
+bool recentPass() { return passed; }
+bool healthy() { return live; }
+}
 bool elig = false;
 bool armed = false;
 bool stopped = false;
 namespace flynose {
+Follow status = Follow::wait;
+Follow followState() { return status; }
+const char *followName(Follow) { return "sensor_guard"; }
 bool arm() {
   armed = true;
   return true;
@@ -98,4 +106,56 @@ int main() {
   flyBeforeReaction();
   assert(writes == 16 && flyMode == NoseMode::done && token == T_REST &&
          stopped);
+
+  // The separate follow command needs fresh stationary qualification and stand.
+  auto stageFollow = [] {
+    flyMode = NoseMode::off;
+    stopped = false;
+    armed = false;
+    gaitFrames = 0;
+    newCmdIdx = 0;
+    us = 0;
+    cmd(T_SKILL, "up");
+    flyUsbCommand(true, 0);
+    cmd('?', "follow");
+    assert(flyUsbCommand(true, T_SKILL));
+  };
+  stageFollow();
+  assert(!armed);
+  levelcheck::passed = levelcheck::live = true;
+  stageFollow();
+  assert(armed);
+  int initialWrites = writes;
+  flynose::status = flynose::Follow::wait;
+  flyBeforeReaction();
+  assert(writes == initialWrites);
+  flynose::status = flynose::Follow::advance;
+  // At 10ms steps 116-frame stock wkF crosses cycle boundaries repeatedly.
+  for (int i = 0; i < 1500; ++i) {
+    us = i * 10000;
+    flyBeforeReaction();
+  }
+  assert(gaitFrames == 1500 && writes == initialWrites + 1500 * 8);
+  us = 15000000;
+  flyBeforeReaction();
+  assert(stopped && token == T_REST && gaitFrames == 1500);
+
+  for (auto guard : {flynose::Follow::pauseNear, flynose::Follow::near,
+                     flynose::Follow::loss, flynose::Follow::decoy, flynose::Follow::stale}) {
+    stageFollow();
+    flynose::status = flynose::Follow::advance;
+    flyBeforeReaction();
+    const int before = writes;
+    flynose::status = guard;
+    us = 10000;
+    flyBeforeReaction();
+    assert(stopped && token == T_REST && writes == before);
+  }
+  stageFollow();
+  flynose::status = flynose::Follow::advance;
+  flyBeforeReaction();
+  levelcheck::live = false;
+  us = 10000;
+  flyBeforeReaction();
+  assert(stopped && token == T_REST && gaitFrames == 1);
 }

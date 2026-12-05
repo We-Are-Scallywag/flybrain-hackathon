@@ -1,6 +1,6 @@
 # Running the olfactory circuit inside a Bittle X
 
-The BiBoard receives BLE advertisements, computes the selected 4,337-neuron FlyWire circuit and evaluates the target locally. USB arms a single 60-second trial and carries diagnostics. One reboot is required before another trial. Only the two compiled session selectors produce packet records. They identify advertised sessions and provide no origin authentication.
+The BiBoard receives BLE advertisements, computes the selected 4,337-neuron FlyWire circuit and evaluates the target locally. USB arms a single 60-second sensing session and carries diagnostics. A separately armed continuous-walk mode permits up to 15 seconds of forward gait after target recognition. One reboot is required before another trial. Only the two compiled session selectors produce packet records. They identify advertised sessions and provide no origin authentication.
 
 The tested replacement identifies itself as Bittle X, B10_250717. Its 4 MiB flash contains two 1,966,080-byte application slots. The strongest source match is Petoi commit `00266bdcf3d65ca61afdf34acfb690bb1e671749`, which encodes the same model, date, IMU task setup and configuration schema. We cannot identify the exact vendor compilation from a date string. This port keeps the calibration schema and module indexes. On boot it first opens the existing configuration read-only and halts on a different birthmark, version or module count. The stock BLE, classic Bluetooth and Micro:bit client are disabled to give the scanner sole use of the radio. The unused camera and quick demo are also disabled. USB commands and the existing battery-voltage checks are retained. [Petoi source at the matched revision](https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot/tree/00266bdcf3d65ca61afdf34acfb690bb1e671749)
 
@@ -29,6 +29,8 @@ An IMU-corrected stationary qualification build has SHA-256 `03e99d82b6d96a67148
 
 ## Bench commands
 
+The continuous-walk candidate includes the corrected ICM filter and uses 1,581,856 bytes in the application slot with 52,216 bytes of static RAM. Its SHA-256 is `f4a55fc3d217ae3e847b6e8a419968f8176876ef1e4f75e4581707d3b1ea910a`. The partition table matches the stock backup. The preceding stationary-only qualification on this unit yielded 572 fresh ICM samples in four seconds, zero exception flags and zero drops. Pitch ranged from −4.91° to +0.96°, roll from +1.61° to +6.03°. A fresh level test is required on the actual run.
+
 Commands below use USB at 115200 and end with a newline. After arming, read passively. An incoming command can cancel the trial.
 
 | Command | Required state | Onboard behavior |
@@ -38,10 +40,13 @@ Commands below use USB at 115200 and end with a newline. After arming, read pass
 | `?sniff` | Stock reports low battery or a USB full rest immediately preceded this command | Runs recognition and reports changes in walking eligibility. The sensor-only branch skips the stock motion loop and writes no servo commands. Any incoming byte cancels inference. The board stays in that isolated mode until reboot. |
 | `?nose` | Prior USB `d` fully acknowledged, feet clear, charged pack, clear queue and no IMU exception | Sends a bounded joint-0 head cue relative to its starting angle. Loss of its target lease returns the head. Stock commands and exceptions override the cue. |
 | `?trail` | Prior USB `kup` fully acknowledged, charged pack, clear queue, no IMU exception, supervised and aligned lane | Waits for the measured paired target condition. Plays at most a 250 ms prefix of Petoi's `wkF` keyframes, then selects stock rest. Each leg write rechecks the local deadline and signal gate. The firmware never queues an indefinite walking skill. |
+| `?follow` | The 4 s stationary check passed within the past minute, bench isolation is active, and a fresh USB stand is acknowledged | Uses Petoi's repeating 116-frame `wkF` table after paired recognition. It commands joint targets every 10 ms with a 4° maximum increment per joint. It rechecks signal eligibility, its 15 s maximum gait lease and recent valid IMU data before each joint write. Near-target indication, missing or stale evidence, decoy dominance and an operator command terminate further gait frames and request stock rest. The robot starts prealigned to the phone on a supervised clear lane. |
+
+The level check tests every captured sample for finite readings, pitch and roll within 15°, accelerometer norm between 7.5 and 12.5 m/s², and zero stock exception flags. At least 40 samples, zero queue drops and no 250 ms gap are required. During walking the controller checks that a valid attitude update has occurred within the preceding 250 ms.
 
 The paired gate requires two consecutive 1 s windows. Each needs at least two reports from each handset, target similarity at least 0.5 and above the decoy, target median RSSI at least 4 dB stronger than the decoy, and target median below −55 dBm. The older of the latest two handset reports expires after 750 ms. These are experimental proximity thresholds. The gate has no estimate of bearing, target coordinates, obstacle clearance or actual arrival. Servo stopping, displacement and physical link-loss response require independent observation.
 
-The sensor-only diagnostic `FN shadow eligible=1` means the paired signal would allow a gait request in the powered, expressly armed mode. It never requests one. The `motor_writes=0` field identifies the code path. It is not a measurement of physical motor current. A 250 ms deadline bounds emission of gait frames, not mechanical settling time.
+The sensor-only diagnostic `FN shadow eligible=1` means the paired signal would allow a gait request in the powered, expressly armed mode. It never requests one. The `motor_writes=0` field identifies the code path. It is not a measurement of physical motor current. The 250 ms and 15 s deadlines bound the issuing of gait frames. Mechanical settling time requires an independent observation.
 
 To run the stock-loop integration checks from this directory:
 
