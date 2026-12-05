@@ -31,7 +31,7 @@ class CircuitPolicy:
         adverts = [] if median is None else [Advert((f"uuid:{self.target}",), median)]
         if not self.taught and adverts:
             self.model.learn(adverts)
-            self.taught = True
+            self.taught = bool(self.model.pattern.any())
             self.missing_ticks = 0
             self.approach = self.model.sniff(adverts).approach
             return None

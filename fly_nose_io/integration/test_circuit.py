@@ -31,6 +31,31 @@ class CircuitSmoke(unittest.TestCase):
                 self.assertEqual(rows[-1]["safety"], "signal_loss")
                 self.assertEqual(rows[-1]["approach"], 0.0)
 
+    def test_weak_teaching_window_can_recover(self):
+        from fly_nose_io.competition.linux_ble.discriminate import score_capture
+
+        def stream(levels):
+            rows = [{"type": "tick", "timestamp_ms": 0}]
+            for i, level in enumerate(levels):
+                rows.append({"type": "packet", "timestamp_ms": i * 500 + 100,
+                             "session_id": TARGET, "rssi_dbm": level})
+                rows.append({"type": "tick", "timestamp_ms": (i + 1) * 500})
+            return rows
+
+        weak = stream([-112, -106])
+        report = score_capture(weak, TARGET, DECOY, self.model)
+        self.assertIsNone(report["teaching_end_ms"])
+        self.assertTrue(all(row["fly_similarity"] == [None, None] for row in report["windows"]))
+
+        recovered = stream([-112, -106, -50, -50])
+        decisions = list(replay(recovered, TARGET, DECOY, self.model))
+        self.assertEqual([r["taught"] for r in decisions], [False, False, True, True])
+        self.assertTrue(all(r["request"] is None for r in decisions[:3]))
+        report = score_capture(recovered, TARGET, DECOY, self.model)
+        self.assertEqual(report["teaching_end_ms"], 1500)
+        self.assertEqual([r["scored"] for r in report["windows"]], [False, False, False, True])
+        self.assertEqual(report["summary"]["fly"]["target_selections"], 1)
+
     def test_room_safety_overrides_circuit(self):
         for room, expected in ((Room(name="wall", wall_x_m=0.79), "obstacle"),
                                (Room(name="loss", target_off_ms=1000), "signal_loss")):

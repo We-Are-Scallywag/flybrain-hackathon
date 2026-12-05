@@ -16,14 +16,19 @@ def score_capture(rows, target, decoy, model):
     enrollments = (target, decoy)
     observations = [list(windows(rows, s, enrollments)) for s in enrollments]
     samples = list(zip(*observations, strict=True))
-    teaching_index = next((i for i, pair in enumerate(samples) if pair[0]["packet_count"]), None)
-    if teaching_index is None:
-        raise ValueError("no target teaching window; collect a positive capture")
+
     def advert(idx, obs):
         return Advert(("uuid:" + enrollments[idx],), obs["median_rssi_dbm"])
 
-    model.learn([advert(0, samples[teaching_index][0])])
-    unique = {advert(i, obs) for pair in samples for i, obs in enumerate(pair) if obs["packet_count"]}
+    teaching_index = None
+    for index, (target_obs, _) in enumerate(samples):
+        if target_obs["packet_count"]:
+            model.learn([advert(0, target_obs)])
+            if model.pattern.any():
+                teaching_index = index
+                break
+    after_teaching = [] if teaching_index is None else samples[teaching_index:]
+    unique = {advert(i, obs) for pair in after_teaching for i, obs in enumerate(pair) if obs["packet_count"]}
     # Bound working memory when the input trace contains many signal levels.
     ordered = sorted(unique, key=lambda a: (a.tokens, a.rssi_dbm))
     scores = {}
@@ -44,10 +49,11 @@ def score_capture(rows, target, decoy, model):
     for index, pair in enumerate(samples):
         level = [o["median_rssi_dbm"] for o in pair]
         counts = [o["packet_count"] for o in pair]
-        similarity = [scores[advert(i, obs)] if obs["packet_count"] else None
+        has_pattern = teaching_index is not None and index >= teaching_index
+        similarity = [scores[advert(i, obs)] if has_pattern and obs["packet_count"] else None
                       for i, obs in enumerate(pair)]
         results.append(dict(end_ms=pair[0]["timestamp_ms"], counts=counts, median_rssi_dbm=level,
-                            fly_similarity=similarity, scored=index > teaching_index,
+                            fly_similarity=similarity, scored=teaching_index is not None and index > teaching_index,
                             selected={"fly": select(similarity, 0.5), "strongest": select(level, -127),
                                       "exact": "target" if counts[0] else "abstain"}))
     summary = {}
@@ -57,7 +63,7 @@ def score_capture(rows, target, decoy, model):
                              decoy_selections=sum(r["selected"][name]=="decoy" for r in scored),
                              abstentions=sum(r["selected"][name]=="abstain" for r in scored),
                              ties=sum(r["selected"][name]=="tie" for r in scored))
-    return dict(roles=["target","decoy"], window_ms=500, teaching_end_ms=results[teaching_index]["end_ms"],
+    return dict(roles=["target","decoy"], window_ms=500, teaching_end_ms=results[teaching_index]["end_ms"] if teaching_index is not None else None,
                 threshold=0.5, summary=summary, windows=results)
 
 
