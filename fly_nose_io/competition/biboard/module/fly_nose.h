@@ -12,4 +12,7 @@ bool trailEligible();
 enum class Follow { wait, advance, pauseNear, near, loss, decoy, stale, expired };
 Follow followState();
 const char *followName(Follow state);
+enum class Contact { wait, advance, slow, loss, decoy, stale, expired };
+Contact contactState();
+const char *contactName(Contact state);
 }

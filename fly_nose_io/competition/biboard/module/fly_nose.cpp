@@ -7,6 +7,7 @@
 #pragma GCC push_options
 #pragma GCC optimize("O2","no-fast-math","fp-contract=off")
 #include "follow.h"
+#include "contact.h"
 #pragma GCC pop_options
 
 #include <Arduino.h>
@@ -23,6 +24,7 @@ portMUX_TYPE mux = portMUX_INITIALIZER_UNLOCKED;
 Gate gate;
 FreshPair recent;
 FollowGate followGate;
+ContactGate contactGate;
 Selector ids[2];
 fly::Queue fifo;
 fly::Window window;
@@ -121,11 +123,15 @@ void scan(fly::Responder &model) {
         const auto start = esp_timer_get_time();
         auto d = model.evaluate(window, enrollment::targetChannels, enrollment::decoyChannels);
         const auto cost = esp_timer_get_time() - start;
-        const auto paired = pairedReportMs(window, d, epoch);
+        const auto contactPair = pairedReportMs(window, d, epoch, true);
+        const auto paired = d.levels[0] >= nearRssiDbm ? -1 : contactPair;
         portENTER_CRITICAL(&mux);
         bool accepted = gate.publish(nowMs(), epoch + window.end,
                                      d.selected == fly::Selection::target, paired);
-        if (accepted) followGate.observe(epoch + window.end, d);
+        if (accepted) {
+            followGate.observe(epoch + window.end, d);
+            contactGate.observe(epoch + window.end, d, contactPair);
+        }
         else if (!fault) failLocked("expired");
         portEXIT_CRITICAL(&mux);
         if (!accepted) {
@@ -193,6 +199,20 @@ void stop() {
     portENTER_CRITICAL(&mux);
     gate.stop();
     portEXIT_CRITICAL(&mux);
+}
+
+const char *contactName(Contact s) {
+    const char *const names[]={"wait","advance","slow","loss","decoy","stale","expired"};
+    return names[static_cast<unsigned>(s)];
+}
+
+Contact contactState() {
+    portENTER_CRITICAL(&mux);
+    const auto now=nowMs();
+    const Contact s=contactGate.poll(now, gate.running(now),
+                                     recent.contactRadio(now, contactGate.waiting()));
+    portEXIT_CRITICAL(&mux);
+    return s;
 }
 
 const char *followName(Follow s) {

@@ -48,6 +48,12 @@ class FreshPair {
         const double decoy = .5 * (samples[1][3].rssi + samples[1][4].rssi);
         return target < nearRssiDbm && target - decoy >= 4.;
     }
+    Radio contactRadio(int64_t now, bool opening) const {
+        if (!fresh(now)) return Radio::loss;
+        const double target=level(0,now), decoy=level(1,now);
+        if ((opening && target-decoy < 4.) || decoy-target >= 4.) return Radio::decoy;
+        return target >= nearRssiDbm ? Radio::near : Radio::valid;
+    }
     Radio followRadio(int64_t now) const {
         if (!fresh(now)) return Radio::loss;
         const double target = level(0,now), decoy = level(1,now);
@@ -56,10 +62,10 @@ class FreshPair {
     }
 };
 
-inline int64_t pairedReportMs(const fly::Window &w, const fly::Decision &d, int64_t epochMs) {
+inline int64_t pairedReportMs(const fly::Window &w, const fly::Decision &d, int64_t epochMs, bool allowNear = false) {
     if (d.selected != fly::Selection::target || d.scores[0] < .5 ||
         d.scores[0] <= d.scores[1] || d.counts[0] < 2 || d.counts[1] < 2 ||
-        d.levels[0] >= nearRssiDbm || d.levels[0] - d.levels[1] < 4.) return -1;
+        (!allowNear && d.levels[0] >= nearRssiDbm) || d.levels[0] - d.levels[1] < 4.) return -1;
     int64_t last[2] = {-1, -1};
     for (unsigned i = 0; i < w.size; ++i) {
         const auto &p = w.raw[i];
