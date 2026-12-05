@@ -1,0 +1,45 @@
+# Running the olfactory circuit inside a Bittle X
+
+The BiBoard receives BLE advertisements, computes the selected 4,337-neuron FlyWire circuit and evaluates the target locally. USB arms a single 60-second trial and carries diagnostics. One reboot is required before another trial. Only the two compiled session selectors produce packet records. They identify advertised sessions and provide no origin authentication.
+
+The tested replacement identifies itself as Bittle X, B10_250717. Its 4 MiB flash contains two 1,966,080-byte application slots. The strongest source match is Petoi commit `00266bdcf3d65ca61afdf34acfb690bb1e671749`, which encodes the same model, date, IMU task setup and configuration schema. We cannot identify the exact vendor compilation from a date string. This port keeps the calibration schema and module indexes. On boot it first opens the existing configuration read-only and halts on a different birthmark, version or module count. The stock BLE, classic Bluetooth and Micro:bit client are disabled to give the scanner sole use of the radio. The unused camera and quick demo are also disabled. USB commands and the existing battery-voltage checks are retained. [Petoi source at the matched revision](https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot/tree/00266bdcf3d65ca61afdf34acfb690bb1e671749)
+
+## Build without connecting a device
+
+Use Python 3.12+, Git, uv and unzip. The Espressif release archive is SDK 4.4.5. Espressif published the package as 2.0.12 with an internal `package.json` and version header still reporting 2.0.11. Pin the archive digest.
+
+```bash
+work=$(mktemp -d)
+git clone --filter=blob:none --no-checkout https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot "$work/opencat"
+curl -fLsS https://github.com/espressif/arduino-esp32/releases/download/2.0.12/esp32-2.0.12.zip -o "$work/esp32.zip"
+echo "9a4f844ca67812c547a9635cdb0dd2c347cae7a3e855f95f9d490b2f8d340dbe  $work/esp32.zip" | sha256sum --check
+unzip -q "$work/esp32.zip" -d "$work/core"
+export FLYNOSE_ARDUINO_CORE="$work/core/esp32-2.0.12"
+python fly_nose_io/competition/biboard/build.py "$work/opencat" "$work/firmware" \
+  --target 707832c4-b2f2-4f2b-86c6-2a4950960bc3 \
+  --second 99967528-0625-472c-8271-6963cb45c351
+uv run --no-project --with platformio==6.1.18 pio run -d "$work/firmware"
+```
+
+The reference build's application image occupies 1,576,640 bytes, with 389,440 bytes left in the measured application slot. Static RAM was 51,528 bytes. The staged partition table matched the saved original table byte for byte. The linker retained the strong Arduino `btInUse` definition that preserves Bluetooth controller memory on startup. Reference application SHA-256 is `33afff0c43640d7012c6edf79fbd0e257631086003e188eeade11cd546fe200b`. Build timestamps can change the image digest. Radio initialization, heap use under load, accuracy and movement require observed device trials.
+
+## Bench commands
+
+Commands below use USB at 115200 and end with a newline. After arming, read passively. An incoming command can cancel the trial.
+
+| Command | Required state | Onboard behavior |
+|---|---|---|
+| `?sniff` | Stock reports low battery or a USB full rest immediately preceded this command | Runs recognition and reports changes in walking eligibility. The sensor-only branch skips the stock motion loop and writes no servo commands. Any incoming byte cancels inference. The board stays in that isolated mode until reboot. |
+| `?nose` | Prior USB `d` fully acknowledged, feet clear, charged pack, clear queue and no IMU exception | Sends a bounded joint-0 head cue relative to its starting angle. Loss of its target lease returns the head. Stock commands and exceptions override the cue. |
+| `?trail` | Prior USB `kup` fully acknowledged, charged pack, clear queue, no IMU exception, supervised and aligned lane | Waits for the measured paired target condition. Plays at most a 250 ms prefix of Petoi's `wkF` keyframes, then selects stock rest. Each leg write rechecks the local deadline and signal gate. The firmware never queues an indefinite walking skill. |
+
+The paired gate requires two consecutive 500 ms windows. Each needs at least two reports from each handset, target similarity at least 0.5 and above the decoy, target median RSSI at least 4 dB stronger than the decoy, and target median below −55 dBm. The older of the latest two handset reports expires after 750 ms. These are experimental proximity thresholds. The gate has no estimate of bearing, target coordinates, obstacle clearance or actual arrival. Servo stopping, displacement and physical link-loss response require independent observation.
+
+The sensor-only diagnostic `FN shadow eligible=1` means the paired signal would allow a gait request in the powered, expressly armed mode. It never requests one. The `motor_writes=0` field identifies the code path. It is not a measurement of physical motor current. A 250 ms deadline bounds emission of gait frames, not mechanical settling time.
+
+To run the stock-loop integration checks from this directory:
+
+```bash
+c++ -std=c++17 -Wall -Wextra -Werror -I. -Itests/shim tests/robot_hooks_test.cpp -o "$work/robot-hooks-test"
+"$work/robot-hooks-test"
+```
