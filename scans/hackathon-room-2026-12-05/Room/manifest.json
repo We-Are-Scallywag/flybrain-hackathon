@@ -1,0 +1,68 @@
+{
+  "alignment" : {
+    "method" : "first",
+    "toZone" : [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "coordinateSystem" : "ARKit world space of this capture session: meters, +Y up (gravity), right-handed. Rooms, structure, mesh and photo poses all share it. For house sessions, the house's house.json maps it into the house frame: zone.toHouse × session.alignment.toZone.",
+  "createdAt" : "2026-12-05T20:22:19Z",
+  "depthFrameCount" : 1515,
+  "depthFrames" : "depth\/frames.json",
+  "device" : "iPhone17,1",
+  "endedAt" : "2026-12-05T20:29:00Z",
+  "format" : "house-capture\/5",
+  "house" : "2026-12-05 12.22.18",
+  "houseName" : "Hackathon",
+  "mesh" : {
+    "anchors" : 0,
+    "faces" : 2794935,
+    "file" : "mesh\/room-0.ply",
+    "vertices" : 1546146
+  },
+  "photoCount" : 157,
+  "photos" : "photos\/photos.json",
+  "rooms" : [
+    {
+      "capturedAt" : "2026-12-05T20:28:42Z",
+      "coverage" : 0.5108538,
+      "detailPhotos" : 157,
+      "detailSeconds" : 384.9646739959717,
+      "doors" : 10,
+      "file" : "rooms\/room-0.json",
+      "index" : 0,
+      "mesh" : {
+        "anchors" : 0,
+        "faces" : 2794935,
+        "file" : "mesh\/room-0.ply",
+        "vertices" : 1546146
+      },
+      "name" : "Outside",
+      "objects" : 22,
+      "openings" : 2,
+      "photoCoverage" : 51,
+      "usdz" : "rooms\/room-0.usdz",
+      "walls" : 33,
+      "windows" : 10
+    }
+  ],
+  "sceneReconstruction" : "ARRoomCaptureConfiguration reconstruction=27 semantics=8 video=1920x1440 worldMap=false",
+  "session" : "2026-12-05 12.22.19",
+  "systemVersion" : "27.2.1",
+  "zone" : "area-1"
+}

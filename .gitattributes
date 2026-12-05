@@ -1,0 +1,6 @@
+scans/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+scans/**/*.f16z filter=lfs diff=lfs merge=lfs -text
+scans/**/*.conf filter=lfs diff=lfs merge=lfs -text
+scans/**/*.ply filter=lfs diff=lfs merge=lfs -text
+scans/**/*.bin filter=lfs diff=lfs merge=lfs -text
+scans/**/*.usdz filter=lfs diff=lfs merge=lfs -text
