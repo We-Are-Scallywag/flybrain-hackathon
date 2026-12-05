@@ -1,0 +1,13 @@
+{"event":"safety","now_ms":0,"obstacle":false,"stop":false,"signal_ok":true}
+{"event":"arm","now_ms":0}
+{"event":"command","now_ms":10,"action":"forward","duration_ms":250,"seq":1}
+{"event":"tick","now_ms":260}
+{"event":"command","now_ms":300,"action":"left","duration_ms":150,"seq":2}
+{"event":"safety","now_ms":310,"obstacle":true,"stop":false,"signal_ok":true}
+{"event":"safety","now_ms":400,"obstacle":false,"stop":false,"signal_ok":true}
+{"event":"command","now_ms":401,"action":"right","duration_ms":100,"seq":3}
+{"event":"arm","now_ms":405}
+{"event":"command","now_ms":406,"action":"right","duration_ms":100,"seq":3}
+{"event":"command","now_ms":407,"action":"right","duration_ms":100,"seq":4}
+{"event":"safety","now_ms":410,"obstacle":false,"stop":false,"signal_ok":false}
+{"event":"command","now_ms":450,"action":"stop","duration_ms":0,"seq":5}

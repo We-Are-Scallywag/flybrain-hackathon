@@ -1,0 +1,411 @@
+{
+  "model": "Petoi Bittle X \u2014 articulated V1 visual geometry",
+  "units": "metres in GLB; mm in this report",
+  "frames": "Report values are in the MJCF torso frame: +X forward, +Y left, +Z up, origin at torso body origin. GLB root node rotates MJCF Z-up into glTF Y-up; in each file the torso node is raised so the lowest vertex touches glTF y = 0.",
+  "source": {
+    "repo": "https://github.com/MarcHesse/bittle-mujoco",
+    "commit": "e00a6ab1495c421c0ed522cdf4eb1d3fc436c249",
+    "pinned_commit": "e00a6ab1495c421c0ed522cdf4eb1d3fc436c249",
+    "bittle_xml_sha256": "e6a5caeab29a43a1f81b442018dfa78f0b83940fa41c6dd8c132537bce0312ca",
+    "mesh_sha256": {
+      "base_link": "feea5f01be4cff94c9da04fa046e5ba1590d0659b8d976cf4feee4516574901d",
+      "battery_1": "2373cf00c7fa3cedf3f2edabdebe0c2d1e324b014d92cda4c72157b4ff7f9295",
+      "c_neck__1": "aec5a44d572e48f8ae28f3957a273977a94b2e2b750cac4e87e073436fefbf1f",
+      "c_thlf_1": "1ddbc8c59b10d9ccc0ac95060034df5818c5caa8f34c1111634aab23dec55f16",
+      "c_thlr_1": "f53a5e4a6dcc9ef36b8a7fb4875ec5b02ba3f9499af52a28f804d0e1acc609f1",
+      "c_tholf_1": "4e8ef8714bd27439da51560f0cfc6c93c3589a37aba38ab1ed11e8f418c55f7e",
+      "c_tholr__1": "3b90d14953a0ce407f1bade4ce998ebd98f4d0484fc173c65bb8725bbe4fc029",
+      "c_thorf_1": "4e205c71c52be47cba35d6da1d867c335f588929764b9a15c3a12bbe8a250737",
+      "c_thorr_1": "f298267e7260561ca71fc5fe50542fd0b70aba36912ff4655d4aa8ffd427c1bc",
+      "c_thrf__1": "3a2a8d5ec5163111875b66af888ebc2b4323a4f12569d972f078668a23721551",
+      "c_thrr_1": "330e0288ebd594092556503d34b3617a5d88cfc30d88803e6a58edf0d5681748",
+      "cover_1": "c6047b8b12121a4317f13a843d597e83015547ed50c906a7a6f3350b6fe9434f",
+      "front__1": "639a8e88416c371b9d752014cce0e1878961ccba64569b4d9fe1ecca7a2e2e93",
+      "head__1": "26c6f53c4232c027b1880853c32cd42e10aa2be2e74cccdcdd3120a71726a05d",
+      "jaw_1": "84091c18b58df7449d723149300f774e72b725366e6b2b153c2571b988bd7ec7",
+      "rear__1": "c94f4d6013d261155b28a91cfa88b33fe53241faf9251f1d895427d71ce1aeaf",
+      "servo_lfs_1": "9f46fc78ce16aa1fe948be62fb0dc14ddec6af2359d0bc4d3fc2f66d2a0776aa",
+      "servo_lrs__1": "8c933fd247473ee5fc7de4726c935211353982ef4d9d824b6327d808f897485c",
+      "servo_neck__1": "b11d3ba0bc0ccd3a7a6c265339e9e40e4a97dbdf0785e55a081137b2408015c4",
+      "servo_rfs_1": "cdfacca23d409df0210a3af49186897216805cb960d38e9c2ba44abc5997d452",
+      "servo_rrs__1": "3db16fd5e06ba779bcb6063fdfb92fbfb7f5335a6eca723c55a41ff7b322a0c5",
+      "servos_lf_1": "415a3df52eb53a36a52b5b8f9bc0c8177f2909656bdd4b5bcb6ac98ae0ee8cc7",
+      "servos_lr_1": "3b6e563d03263d59ed37ddb61b3f5aa6f72b654b2296613195596d46b5d0cd8a",
+      "servos_rf_1": "39b616e4d6de71b7e789983b5f888de414a5a76a198492aaae80ba34bb2a5b9d",
+      "servos_rr_1": "9c4a70aadcc7aca90e7517f6b349083fe1aedf91c2efa307cd77e033ef49d5a9",
+      "shank_lf_1": "c3a2263eba7bfd852db0c2b14a4550bba2c26cf9f20148ab745ec806e1988c90",
+      "shank_lr_1": "f0c849e5e902684eab82f93fe12ba31881e5322caf68e8f98d35f98d1865cef4",
+      "shank_rf_1": "8b1f41a284a1309b1532d70ef5ad9a4c2e5ae872c6b54e16e188dadb7d90c540",
+      "shank_rr_1": "40b1c4b031bfb8e8acddc4efeb249b2dfb49e20b5b27e8895697fafa6a222533",
+      "th_lf_1": "a38f53db2e4b8ab5ce22894825edd538c2c644a628f6b2662077485102f0b585",
+      "th_lr__1": "b15e99fba54652dc9fc00d72773cacd85fb9ac573248d68b3884b3f082fc164d",
+      "th_rf_1": "af441ff9c44dd5361a7b5b00b12fbf5bc38b4664bf0b8ae7d85f6912d2c47828",
+      "th_rr_1": "774f45f47a72cfcce904aabee503480a5a71a42d7aaa4ae9653b31eec8bd603a",
+      "tho_lf_1": "a260461ac22dc11fff7b926c92553da84b52bf34ad7ab96c80d9a71f9206df3d",
+      "tho_lr_1": "13b2b850d6d5b779d04401f7cc444a4426e7a7535d4b2fc24c0d0a614e4379d2",
+      "tho_rf__1": "e262b1e7d9e7f16f0c3bff8b9a979f9e390b0fa08252b6a4c6352ea0288f54fc",
+      "tho_rr_1": "7c83ea851c06d11eb23c50025106daa01cb9c5d972c412c598a7d3f88f78d549",
+      "tube__1": "57e966b84ccfff6e9513c2c334f6982a293c2b91a87a7fa4b04ca174f7a38c37",
+      "tube_lf_1": "c8c60499be6bd22c5539f04809972bfac15815e0eabf1e79f64e1927a66c3ea2",
+      "tube_lr_1": "65c656b50bc84b6114094e3210b3f29c922c70e24e32077ad9d3f05f77c16970",
+      "tube_rr_1": "d2da80e7e129b33b6311add257c7b58153e3b47e86bfaa08284e93053216815f"
+    }
+  },
+  "mesh_scale_applied": [
+    0.001,
+    0.001,
+    0.001
+  ],
+  "parts": {
+    "visual_mesh_count": 41,
+    "triangles_total": 336938,
+    "triangles_per_mesh": {
+      "base_link": 23192,
+      "front__1": 10146,
+      "rear__1": 10146,
+      "cover_1": 20180,
+      "battery_1": 20868,
+      "c_neck__1": 2392,
+      "servo_neck__1": 516,
+      "jaw_1": 12320,
+      "head__1": 20474,
+      "servo_rfs_1": 516,
+      "c_thrf__1": 15178,
+      "th_rf_1": 5174,
+      "tho_rf__1": 5176,
+      "c_thorf_1": 15168,
+      "servos_rf_1": 548,
+      "shank_rf_1": 6672,
+      "tube__1": 5744,
+      "servo_rrs__1": 516,
+      "c_thrr_1": 15178,
+      "th_rr_1": 5174,
+      "tho_rr_1": 5176,
+      "c_thorr_1": 15168,
+      "servos_rr_1": 548,
+      "shank_rr_1": 6672,
+      "tube_rr_1": 5744,
+      "servo_lfs_1": 516,
+      "c_thlf_1": 15178,
+      "th_lf_1": 5174,
+      "tho_lf_1": 5176,
+      "c_tholf_1": 15168,
+      "servos_lf_1": 548,
+      "shank_lf_1": 6672,
+      "tube_lf_1": 5744,
+      "servo_lrs__1": 516,
+      "c_thlr_1": 15178,
+      "th_lr__1": 5174,
+      "tho_lr_1": 5176,
+      "c_tholr__1": 15168,
+      "servos_lr_1": 548,
+      "shank_lr_1": 6672,
+      "tube_lr_1": 5744
+    }
+  },
+  "joints": {
+    "neck_joint": {
+      "body": "servo_neck__1",
+      "pos_torso_frame_mm": [
+        47.554,
+        0.0,
+        35.941
+      ],
+      "axis_torso_frame": [
+        -0.5,
+        0.0,
+        -0.866025
+      ],
+      "range_rad": [
+        -0.5,
+        0.5
+      ],
+      "axis_local": [
+        -0.5,
+        0.0,
+        -0.866025
+      ],
+      "stand_rad": -0.48
+    },
+    "shrfs_joint": {
+      "body": "c_thrf__1",
+      "pos_torso_frame_mm": [
+        52.5,
+        -48.5,
+        22.0
+      ],
+      "axis_torso_frame": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range_rad": [
+        -2.6,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "stand_rad": -0.7854
+    },
+    "shrft_joint": {
+      "body": "servos_rf_1",
+      "pos_torso_frame_mm": [
+        8.067,
+        -47.08,
+        10.094
+      ],
+      "axis_torso_frame": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range_rad": [
+        -1.22173,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "stand_rad": 1.9199
+    },
+    "shrrs_joint": {
+      "body": "c_thrr_1",
+      "pos_torso_frame_mm": [
+        -52.5,
+        -48.5,
+        22.0
+      ],
+      "axis_torso_frame": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "range_rad": [
+        -2.6,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "stand_rad": 0.7854
+    },
+    "shrrt_joint": {
+      "body": "servos_rr_1",
+      "pos_torso_frame_mm": [
+        -96.933,
+        -47.08,
+        10.094
+      ],
+      "axis_torso_frame": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range_rad": [
+        -1.22173,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "stand_rad": 1.9199
+    },
+    "shlfs_joint": {
+      "body": "c_thlf_1",
+      "pos_torso_frame_mm": [
+        52.5,
+        48.5,
+        22.0
+      ],
+      "axis_torso_frame": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range_rad": [
+        -2.6,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "stand_rad": -0.7854
+    },
+    "shlft_joint": {
+      "body": "servos_lf_1",
+      "pos_torso_frame_mm": [
+        8.067,
+        47.08,
+        10.094
+      ],
+      "axis_torso_frame": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range_rad": [
+        -1.22173,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "stand_rad": 1.9199
+    },
+    "shlrs_joint": {
+      "body": "c_thlr_1",
+      "pos_torso_frame_mm": [
+        -52.5,
+        48.5,
+        22.0
+      ],
+      "axis_torso_frame": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "range_rad": [
+        -2.6,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "stand_rad": 0.7854
+    },
+    "shlrt_joint": {
+      "body": "servos_lr_1",
+      "pos_torso_frame_mm": [
+        -96.933,
+        47.082,
+        10.094
+      ],
+      "axis_torso_frame": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range_rad": [
+        -1.22173,
+        2.6
+      ],
+      "axis_local": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "stand_rad": 1.9199
+    }
+  },
+  "leg_geometry_zero_pose": {
+    "rf": {
+      "shoulder_to_knee_axis_mm": 46.0,
+      "knee_axis_to_shank_mesh_tip_mm": 53.48,
+      "knee_axis_to_mjcf_foot_site_mm": 29.19,
+      "mjcf_foot_site_inside_shank_mesh_bbox": false
+    },
+    "rr": {
+      "shoulder_to_knee_axis_mm": 46.0,
+      "knee_axis_to_shank_mesh_tip_mm": 53.48,
+      "knee_axis_to_mjcf_foot_site_mm": 28.95,
+      "mjcf_foot_site_inside_shank_mesh_bbox": false
+    },
+    "lf": {
+      "shoulder_to_knee_axis_mm": 46.0,
+      "knee_axis_to_shank_mesh_tip_mm": 53.48,
+      "knee_axis_to_mjcf_foot_site_mm": 29.17,
+      "mjcf_foot_site_inside_shank_mesh_bbox": false
+    },
+    "lr": {
+      "shoulder_to_knee_axis_mm": 46.0,
+      "knee_axis_to_shank_mesh_tip_mm": 53.48,
+      "knee_axis_to_mjcf_foot_site_mm": 28.93,
+      "mjcf_foot_site_inside_shank_mesh_bbox": false
+    }
+  },
+  "shoulder_axis_spacing_mm": {
+    "front_to_rear_x": 105.0,
+    "left_to_right_y": 97.0
+  },
+  "poses": {
+    "zero": {
+      "bbox_torso_frame_mm": {
+        "min": [
+          -107.96,
+          -55.03,
+          0.41
+        ],
+        "max": [
+          96.39,
+          55.03,
+          88.65
+        ],
+        "size_LxWxH": [
+          204.35,
+          110.06,
+          88.24
+        ]
+      },
+      "foot_site_z_torso_frame_mm": {
+        "rf_foot_site": -12.33,
+        "rr_foot_site": -12.14,
+        "lf_foot_site": -12.32,
+        "lr_foot_site": -12.13
+      },
+      "lowest_geometry_z_torso_frame_mm": 0.41,
+      "glb_torso_height_above_ground_mm": -0.41
+    },
+    "stand": {
+      "bbox_torso_frame_mm": {
+        "min": [
+          -84.91,
+          -55.03,
+          -68.44
+        ],
+        "max": [
+          102.57,
+          55.03,
+          87.44
+        ],
+        "size_LxWxH": [
+          187.47,
+          110.06,
+          155.88
+        ]
+      },
+      "foot_site_z_torso_frame_mm": {
+        "rf_foot_site": -44.25,
+        "rr_foot_site": -44.04,
+        "lf_foot_site": -44.24,
+        "lr_foot_site": -44.02
+      },
+      "lowest_geometry_z_torso_frame_mm": -68.44,
+      "glb_torso_height_above_ground_mm": 68.44
+    }
+  },
+  "outputs": {
+    "bittle_x_v1_stand.glb": {
+      "bytes": 6092332,
+      "sha256": "8f0602ce40cc73caa38555fc3b4982ab86edec69754129a48f352fd666f58a89"
+    },
+    "bittle_x_v1_zero.glb": {
+      "bytes": 6092016,
+      "sha256": "e73e9c6d27937932dcccb41abb421c01869142217a39d332b43f940ee76485b6"
+    }
+  }
+}
