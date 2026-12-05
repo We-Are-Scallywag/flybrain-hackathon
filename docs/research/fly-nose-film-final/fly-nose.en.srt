@@ -1,0 +1,120 @@
+1
+00:00:00,180 --> 00:00:06,438
+Can a fly’s smell circuit recognize a changing
+radio signal and help a robot find its source?
+
+2
+00:00:06,972 --> 00:00:10,594
+We extracted a right-side olfactory circuit from FlyWire.
+
+3
+00:00:10,714 --> 00:00:18,063
+It contains 4,337 neurons and 46,665 signed connections.
+
+4
+00:00:18,183 --> 00:00:23,582
+Bluetooth identifiers select receptor
+inputs. Signal strength sets their intensity.
+
+5
+00:00:24,138 --> 00:00:27,795
+One teaching window stores a pattern of active Kenyon cells.
+
+6
+00:00:27,915 --> 00:00:30,981
+Much of that pattern survives when the target gets weaker.
+
+7
+00:00:31,101 --> 00:00:35,164
+A louder decoy produces a different
+pattern. These packets are synthetic.
+
+8
+00:00:35,722 --> 00:00:40,586
+We ran the same synthetic recognition
+test on three wiring diagrams.
+
+9
+00:00:40,706 --> 00:00:50,401
+The real wiring gave a target-to-decoy score ratio
+of 4.66. Rewiring gave 2.38. Random wiring gave 3.98.
+
+10
+00:00:50,521 --> 00:00:53,504
+All three rejected every louder decoy tested.
+
+11
+00:00:54,055 --> 00:00:59,279
+In our scanned room, the circuit controls
+a virtual robot. The radio is simulated.
+
+12
+00:00:59,399 --> 00:01:03,800
+Facing the target, the robot arrives in four simulated seconds.
+
+13
+00:01:04,347 --> 00:01:08,654
+From a harder start, it travels
+fifteen centimeters before timing out.
+
+14
+00:01:08,774 --> 00:01:13,000
+An in-place turn samples the same
+point in this distance-only field.
+
+15
+00:01:13,555 --> 00:01:19,314
+Here a scripted forward probe approaches a chair. The
+receiver stops it while target packets still arrive.
+
+16
+00:01:19,847 --> 00:01:25,094
+Each controller arrived in two of sixteen
+matched starts, both facing the target.
+
+17
+00:01:25,214 --> 00:01:30,683
+The fly circuit changed fourteen command sequences
+and gained zero arrivals over the baseline.
+
+18
+00:01:30,803 --> 00:01:35,307
+A session filter already selects the
+target in these navigation trials.
+
+19
+00:01:35,847 --> 00:01:39,748
+The three-dimensional gait experiment
+uses a separate physics model.
+
+20
+00:01:39,868 --> 00:01:45,916
+The walking command expires after half a second. The
+body travels another nineteen millimeters as it settles.
+
+21
+00:01:46,472 --> 00:01:54,715
+Preserving every connection, sparse computation reduced median inference
+from thirteen milliseconds to under one on our laptop processor.
+
+22
+00:01:55,263 --> 00:01:59,965
+Our browser replay calculates all sixteen circuit updates locally.
+
+23
+00:02:00,085 --> 00:02:05,983
+Two Linux engines matched Python on every
+cell decision across six synthetic windows.
+
+24
+00:02:06,103 --> 00:02:09,853
+Physical iPhone footage and live radio measurements are pending.
+
+25
+00:02:10,388 --> 00:02:14,556
+Fly Nose brings measured fly wiring into a robot experiment.
+
+26
+00:02:14,676 --> 00:02:19,413
+Next we will add a short forward probe after
+each turn to give the circuit new evidence.
