@@ -25,6 +25,14 @@ Signals (all are ~0..1.5 so the controller's fixed DELTA = 0.02 means the same t
   the connectome in the open room, vs -0.75 per device) and the best signal wins. Here the
   nose must also tell target from the same-manufacturer decoy: compare with rssi_naive.
   ``nose_nolearn`` stores the pattern of a random odor instead of the target (ablation).
+* code="pop" (``fly-nose-trials --code pop``, second attempt): with identity given, the
+  intensity signal above is a near-monotone copy of the RSSI, so the controller made the same
+  choices as rssi_filtered (168/225 identical held-out trials). Here the target's median RSSI is
+  a population code instead: level tokens ``lvl:-100 .. lvl:-40`` every 4 dB, each at Gaussian
+  strength (sigma 8 dB, fixed before any trial from the approach-vs-RSSI curve) around the
+  reading, capped at the learned 1 m level. The signal is the KC match with the pattern learned
+  at 1 m (``approach``) alone, no intensity term, so how the match falls off with distance is
+  set by the wiring (rewired/random get the identical code). Blind variants are not run.
 The signal is averaged over each decision's windows for every policy.
 Missing data (no packets for that policy's signal) leaves the filter unchanged and counts toward
 the controller's no-signal timeout (20 ticks); it is never read as a weak signal.
@@ -39,7 +47,7 @@ from collections.abc import Sequence
 import numpy as np
 
 from . import controller as ctl
-from .encoder import Advert
+from .encoder import RSSI_FLOOR_DBM, RSSI_SPAN_DB, Advert
 from .interface import FORWARD, LEFT, RIGHT, STOP, action, device_tokens, uuid_token
 from .model import FlyNose, load_variant
 
@@ -68,6 +76,18 @@ def per_device(adverts: Sequence[Advert]) -> list[Advert]:
     for a in adverts:
         by[a.tokens].append(a.rssi_dbm)
     return [Advert(t, float(statistics.median(v))) for t, v in by.items()]
+
+
+POP_BINS = np.arange(-100.0, -39.0, 4.0)
+POP_SIGMA_DB = 8.0
+
+
+def pop_odor(rssi_dbm: float) -> list[Advert]:
+    """RSSI as a population code: one odor per level bin, strength = Gaussian of the distance
+    in dB (written as the rssi that encoder.concentration maps to that strength)."""
+    w = np.exp(-0.5 * ((POP_BINS - rssi_dbm) / POP_SIGMA_DB) ** 2)
+    return [Advert((f"lvl:{b:.0f}",), RSSI_FLOOR_DBM + RSSI_SPAN_DB * float(x))
+            for b, x in zip(POP_BINS, w) if x > 0.05]
 
 
 def conc(rssi_dbm: float) -> float:
@@ -171,8 +191,10 @@ class Nose(Policy):
 
     name = "nose"
 
-    def __init__(self, hold, gain, variant="connectome", seed=0, learn=True, blind=False):
-        self.variant, self.learns, self.blind = variant, learn, blind
+    def __init__(self, hold, gain, variant="connectome", seed=0, learn=True, blind=False, code="intensity"):
+        self.variant, self.learns, self.blind, self.code = variant, learn, blind, code
+        if code == "pop" and blind:
+            raise ValueError("pop code is only defined for the identity-given nose")
         self.nose = get_nose(variant, seed)
         super().__init__(hold, gain, seed)
 
@@ -185,6 +207,14 @@ class Nose(Policy):
         if not learn_adverts:
             self.i_ref = 1.0
             return
+        if self.code == "pop":
+            self.r_learn = float(statistics.median(a.rssi_dbm for a in learn_adverts))
+            if self.learns:
+                self.nose.learn(pop_odor(self.r_learn))
+            else:  # ablation: a random odor (same rule as the intensity code)
+                rng = np.random.default_rng([self.seed, int(1e3 * learn_adverts[0].rssi_dbm) & 0xFFFF])
+                self.nose.learn([Advert((f"uuid:rand-{rng.integers(1 << 40):x}",), -59.0)])
+            return
         if self.learns:
             odor = [Advert(learn_adverts[0].tokens if self.blind else (learn_adverts[0].tokens[-1],),
                            float(statistics.median(a.rssi_dbm for a in learn_adverts)))]
@@ -196,6 +226,11 @@ class Nose(Policy):
         self.i_ref = max(self.nose.sniff(odor).intensity, 1e-6)
 
     def measure(self, obs):
+        if self.code == "pop":
+            r = obs["median_rssi_dbm"]
+            if r is None:
+                return None
+            return self.nose.sniff(pop_odor(min(r, self.r_learn))).approach
         if self.blind:
             by: dict[str, list[float]] = defaultdict(list)
             for r in obs.get("reports") or []:
@@ -210,18 +245,19 @@ class Nose(Policy):
         return max(s.approach * min(s.intensity / self.i_ref, INTENSITY_CAP) for s in smells)
 
 
-def make_policy(name: str, hold: float, gain: float, seed: int = 0) -> Policy:
+def make_policy(name: str, hold: float, gain: float, seed: int = 0, code: str = "intensity") -> Policy:
     """rssi_filtered | rssi_naive | nose_{connectome,rewired,random} | nose_nolearn, and
-    nose_{connectome,rewired,random}_blind (no target id; reads the ``reports`` extension)."""
+    nose_{connectome,rewired,random}_blind (no target id; reads the ``reports`` extension).
+    ``code`` picks the nose's signal (see the module docstring); the baselines ignore it."""
     if name == "rssi_filtered":
         return RssiFiltered(hold, gain, seed)
     if name == "rssi_naive":
         return RssiNaive(hold, gain, seed)
     if name == "nose_nolearn":
-        return Nose(hold, gain, "connectome", seed, learn=False)
+        return Nose(hold, gain, "connectome", seed, learn=False, code=code)
     if name.startswith("nose_"):
         blind = name.endswith("_blind")
-        return Nose(hold, gain, name[5:].removesuffix("_blind"), seed, blind=blind)
+        return Nose(hold, gain, name[5:].removesuffix("_blind"), seed, blind=blind, code=code)
     raise ValueError(name)
 
 

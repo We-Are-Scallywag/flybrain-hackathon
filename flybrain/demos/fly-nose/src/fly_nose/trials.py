@@ -34,9 +34,9 @@ COLUMNS = [
 
 
 def run_trial(task: tuple) -> dict:
-    policy, seed, layout, field_seed, split, hold, gain = task
+    policy, seed, layout, field_seed, split, hold, gain, code = task
     sim = Sim(make_field(layout, field_seed))
-    p = make_policy(policy, hold, gain, seed)
+    p = make_policy(policy, hold, gain, seed, code)
     p.reset(sim.learning_adverts())
     obs = sim.reset()
     while not sim.done:
@@ -49,10 +49,12 @@ def run_trial(task: tuple) -> dict:
     )
 
 
-def instances(quick: bool) -> list[tuple[str, int]]:
+def instances(quick: bool, code: str = "intensity") -> list[tuple[str, int]]:
     seeds = (0,) if quick else NOSE_SEEDS
     out = []
     for name in POLICIES:
+        if code == "pop" and name.endswith("_blind"):
+            continue
         sd = seeds[:2] if name.endswith("_blind") else seeds  # blind: 2 net seeds, budget
         out += [(name, 0)] if name.startswith("rssi") else [(name, s) for s in sd]
     return out
@@ -71,17 +73,17 @@ def _pool_map(pool, tasks, label):
     return rows
 
 
-def run_all(quick: bool, workers: int) -> list[dict]:
+def run_all(quick: bool, workers: int, code: str = "intensity") -> list[dict]:
     from .policies import make_policy as mk
 
     n_train, n_held = (2, 3) if quick else (6, 15)
     train = fields(TRAIN_LAYOUTS, 100, n_train)
     held = fields(HELD_LAYOUTS, 5000, n_held)
-    insts = instances(quick)
+    insts = instances(quick, code)
     # sort so a worker's consecutive tasks reuse its cached noses
     with mp.Pool(workers) as pool:
         tasks = [
-            (pol, sd, lay, fs, "train", a, g)
+            (pol, sd, lay, fs, "train", a, g, code)
             for pol, sd in insts
             for a, g in mk(pol, 3, 1.0, sd).grid
             for lay, fs in train
@@ -99,7 +101,7 @@ def run_all(quick: bool, workers: int) -> list[dict]:
         for r in train_rows:
             r["selected"] = int((r["hold"], r["gain"]) == best[(r["policy"], r["seed"])])
         htasks = [
-            (pol, sd, lay, fs, "heldout", *best[(pol, sd)]) for pol, sd in insts for lay, fs in held
+            (pol, sd, lay, fs, "heldout", *best[(pol, sd)], code) for pol, sd in insts for lay, fs in held
         ]
         print(f"held-out: {len(htasks)} trials on {len(held)} fields", flush=True)
         held_rows = _pool_map(pool, htasks, "heldout")
@@ -159,13 +161,15 @@ def paired(rows, a: str, b: str, rng) -> str:
     for r in rows:
         (fa if r["policy"] == a else fb if r["policy"] == b else {}).setdefault(r["field_id"], []).append(float(r["success"]))
     ids = sorted(set(fa) & set(fb))
+    if not ids:
+        return f"| {a} - {b} | 0 | not run | |"
     d = np.array([np.mean(fa[i]) - np.mean(fb[i]) for i in ids])
     boots = [d[rng.integers(0, len(d), len(d))].mean() for _ in range(2000)]
     lo, hi = np.percentile(boots, [2.5, 97.5])
     return f"| {a} - {b} | {len(d)} | {100 * d.mean():+.1f} pp | {100 * lo:+.1f} to {100 * hi:+.1f} |"
 
 
-def write_outputs(rows: list[dict], out: Path, quick: bool, elapsed: float) -> None:
+def write_outputs(rows: list[dict], out: Path, quick: bool, elapsed: float, code: str = "intensity") -> None:
     out.mkdir(parents=True, exist_ok=True)
     with open(out / "trials.csv", "w", newline="") as f:
         w = csv.DictWriter(f, COLUMNS)
@@ -178,6 +182,7 @@ def write_outputs(rows: list[dict], out: Path, quick: bool, elapsed: float) -> N
     L = [
         "# fly-nose results" + ("  (QUICK smoke run, not the real numbers)" if quick else ""),
         "",
+        *([f"**Nose signal: {code} code** (see policies.py). Baselines are rerun unchanged.", ""] if code != "intensity" else []),
         f"Held-out: {len(held)} trials on {len({r['field_id'] for r in held})} fields "
         f"(new seeds, plus the unseen two_walls layout); tuning: {len(train)} trials on "
         f"{len({r['field_id'] for r in train})} train fields. Run took {elapsed:.0f}s. "
@@ -236,11 +241,13 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="fly-nose-trials", description=__doc__)
     ap.add_argument("--quick", action="store_true", help="~2 minute smoke run")
     ap.add_argument("--workers", type=int, default=os.cpu_count() or 1)
-    ap.add_argument("--out", type=Path, default=Path(__file__).resolve().parents[2] / "results")
+    ap.add_argument("--code", choices=("intensity", "pop"), default="intensity", help="nose signal (policies.py)")
+    ap.add_argument("--out", type=Path, default=None, help="default results/, or results/pop/ for --code pop")
     a = ap.parse_args(argv)
+    out = a.out or Path(__file__).resolve().parents[2] / "results" / ("" if a.code == "intensity" else a.code)
     t0 = time.time()
-    rows = run_all(a.quick, a.workers)
-    write_outputs(rows, a.out, a.quick, time.time() - t0)
+    rows = run_all(a.quick, a.workers, a.code)
+    write_outputs(rows, out, a.quick, time.time() - t0, a.code)
     return 0
 
 
