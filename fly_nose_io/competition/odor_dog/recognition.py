@@ -22,13 +22,13 @@ def normalize(rows):
 
 
 class Recognizer:
-    def __init__(self, method, channels):
+    def __init__(self, method, channels, network_seed=NETWORK_SEED):
         if method not in METHODS:
             raise ValueError(method)
         pack = load_variant(
-            "connectome" if method == "class_mean" else method, NETWORK_SEED
+            "connectome" if method == "class_mean" else method, network_seed
         )
-        self.network = None if method == "class_mean" else FlyNose(pack, NETWORK_SEED)
+        self.network = None if method == "class_mean" else FlyNose(pack, network_seed)
         self.groups, _ = input_index(pack, channels)
 
     def encode(self, drive_rows):

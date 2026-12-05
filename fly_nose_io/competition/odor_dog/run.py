@@ -17,6 +17,7 @@ from fly_nose.model import load_variant
 from fly_nose_io.actuator.mock import MockActuator
 from fly_nose_io.competition.embodied.run import Body, PIN, load_source
 from fly_nose_io.competition.olfactory_reliability.experiment import (
+    DEV,
     K,
     episode,
     input_index,
@@ -80,7 +81,15 @@ def label_result(cause, xy, centers, target_station):
 
 
 def run_trial(
-    body_source, solids, recognizer, ep, target_station, condition, scene, by_slot
+    body_source,
+    solids,
+    recognizer,
+    ep,
+    target_station,
+    condition,
+    scene,
+    by_slot,
+    keep_poses,
 ):
     model, controls, stand = body_source
     body = Body(model, controls, stand, resume_phase=True)
@@ -95,7 +104,6 @@ def run_trial(
     commands = []
     poses = []
     contacts = 0
-    keep_poses = ep == EPISODES.start
     start_ref = body.initial
 
     def pose(t):
@@ -225,11 +233,14 @@ def run_trial(
 
 
 def evaluate(args):
-    method, model_root, out = args
-    chemistry = source()
-    pack = load_variant("connectome", NETWORK_SEED)
+    return evaluate_panel(*args, EPISODES, NETWORK_SEED, DEV)
+
+
+def evaluate_panel(method, model_root, out, episodes, network_seed, chemistry_panel):
+    chemistry = source(chemistry_panel)
+    pack = load_variant("connectome", network_seed)
     groups, norn = input_index(pack, chemistry[0])
-    recognizer = Recognizer(method, chemistry[0])
+    recognizer = Recognizer(method, chemistry[0], network_seed)
     solids = load_solids()
     base = load_source(model_root)
     compiled = room_body(model_root, base, START, solids).model
@@ -247,12 +258,12 @@ def evaluate(args):
         gzip.GzipFile(fileobj=f, mode="wb", mtime=0, filename="") as compressed,
         io.TextIOWrapper(compressed, encoding="utf8") as stream,
     ):
-        for ep in EPISODES:
+        for ep in episodes:
             scene, gallery, by_slot = world(ep, chemistry, groups, norn)
             desc.append(scene)
             recognizer.enroll(gallery, scene["target_slot"])
             orders = [(0, "nominal"), (1, "nominal")]
-            if ep == EPISODES.start:
+            if ep == episodes.start:
                 orders.extend([(1, "no_emission"), (1, "offline")])
             for position, condition in orders:
                 record = run_trial(
@@ -264,6 +275,7 @@ def evaluate(args):
                     condition,
                     scene,
                     by_slot,
+                    ep == episodes.start,
                 )
                 record["method"] = method
                 stream.write(
