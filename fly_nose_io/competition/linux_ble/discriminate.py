@@ -1,4 +1,4 @@
-"""Score both enrolled BLE sessions before selecting the taught source."""
+"""Score the target and any enrolled decoy before selecting the taught source."""
 import argparse
 import hashlib
 import json
@@ -13,7 +13,7 @@ def score_capture(rows, target, decoy, model):
         raise ValueError("two distinct enrollments required")
     if not rows or rows[-1].get("type") != "tick":
         raise ValueError("missing terminal tick")
-    enrollments = (target, decoy)
+    enrollments = (target,) if decoy is None else (target, decoy)
     observations = [list(windows(rows, s, enrollments)) for s in enrollments]
     samples = list(zip(*observations, strict=True))
 
@@ -21,7 +21,8 @@ def score_capture(rows, target, decoy, model):
         return Advert(("uuid:" + enrollments[idx],), obs["median_rssi_dbm"])
 
     teaching_index = None
-    for index, (target_obs, _) in enumerate(samples):
+    for index, sample in enumerate(samples):
+        target_obs = sample[0]
         if target_obs["packet_count"]:
             model.learn([advert(0, target_obs)])
             if model.pattern.any():
@@ -63,7 +64,7 @@ def score_capture(rows, target, decoy, model):
                              decoy_selections=sum(r["selected"][name]=="decoy" for r in scored),
                              abstentions=sum(r["selected"][name]=="abstain" for r in scored),
                              ties=sum(r["selected"][name]=="tie" for r in scored))
-    return dict(roles=["target","decoy"], window_ms=500, teaching_end_ms=results[teaching_index]["end_ms"] if teaching_index is not None else None,
+    return dict(roles=["target","decoy"][:len(enrollments)], window_ms=500, teaching_end_ms=results[teaching_index]["end_ms"] if teaching_index is not None else None,
                 threshold=0.5, summary=summary, windows=results)
 
 
@@ -72,7 +73,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("capture", type=Path)
     parser.add_argument("--target", required=True, type=canonical)
-    parser.add_argument("--decoy", required=True, type=canonical)
+    parser.add_argument("--decoy", type=canonical)
     parser.add_argument("--source", required=True, choices=["virtual-hci", "physical-linux", "physical-xiao", "synthetic"])
     args = parser.parse_args()
     if args.capture.name.endswith(".partial"):

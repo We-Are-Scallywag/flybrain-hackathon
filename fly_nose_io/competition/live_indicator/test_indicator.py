@@ -40,6 +40,24 @@ class IndicatorChecks(unittest.TestCase):
         self.assertEqual(live[-1]['selected']['fly'],'abstain')
         self.assertEqual(live[-1]['fly_similarity'],[None,None])
 
+    def test_single_target_has_no_decoy_slot(self):
+        stream = io.StringIO()
+        indicator = Indicator([TARGET], factory(), stream)
+        rows = [tick(0), packet(100, TARGET, -50), tick(500),
+                packet(700, TARGET, -50), tick(1000), tick(1500)]
+        for row in rows:
+            indicator.receive(row)
+        online = list(map(json.loads, stream.getvalue().splitlines()))
+        reference = score_capture(rows, TARGET, None, factory())
+        self.assertEqual(reference["roles"], ["target"])
+        self.assertEqual([r["counts"] for r in online], [[1], [1], [0]])
+        self.assertEqual(online[-1]["fly_similarity"], [None])
+        self.assertEqual(reference["summary"]["fly"]["target_selections"], 1)
+        self.assertEqual([r["selected"] for r in online],
+                         [r["selected"] for r in reference["windows"]])
+        with self.assertRaises(ValueError):
+            indicator.receive(packet(1510, DECOY, -50))
+
     def test_ignored_bystander_no_scores_and_duplicate_enrollment(self):
         out=io.StringIO();p=Indicator((TARGET,DECOY),None,out);p.receive(tick(0))
         with self.assertRaises(ValueError):p.receive(packet(25,'55555555-5555-4555-8555-555555555555',-20))
