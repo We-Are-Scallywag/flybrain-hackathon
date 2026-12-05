@@ -159,39 +159,38 @@ reaches the target in nine seconds. The
 signal-strength control tied that time.
 
 35
-00:02:24,805 --> 00:02:31,036
-On battery power, an operator sent our Bittle
-a quarter-second wireless gait command. Its
+00:02:24,805 --> 00:02:30,440
+On battery power, a manual quarter-second gait
+cycled the supported feet. An early reply
 
 36
-00:02:31,036 --> 00:02:34,151
-supported feet cycled briefly, then stayed
-still.
+00:02:30,440 --> 00:02:32,050
+triggered a backup stand.
 
 37
-00:02:34,271 --> 00:02:40,472
-An early reply triggered a backup stand. Stop
-latency remains unmeasured. On the floor, the
+00:02:32,170 --> 00:02:37,028
+For a separate three-second wireless floor
+command, the operator reported, “Center
 
 38
-00:02:40,472 --> 00:02:43,780
-board acknowledged one and three second gait
-commands.
+00:02:37,028 --> 00:02:42,328
+entered the circle and dog stopped upright.”
+Physical stop latency remains unmeasured.
 
 39
-00:02:43,900 --> 00:02:49,110
+00:02:42,448 --> 00:02:47,758
 Brian installed the signed app on his iPhone
 sixteen Pro. The first twelve-second listen
 
 40
-00:02:49,110 --> 00:02:50,599
+00:02:47,758 --> 00:02:49,275
 heard zero enrolled packets.
 
 41
-00:02:51,138 --> 00:02:56,025
+00:02:49,805 --> 00:02:54,692
 The original wiring underperformed on
 recognition. Its steering advantage remains
 
 42
-00:02:56,025 --> 00:02:56,514
+00:02:54,692 --> 00:02:55,180
 unproven.

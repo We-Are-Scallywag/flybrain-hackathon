@@ -157,7 +157,8 @@ def frame(scene):
         put(d,62,560,'Fly minus shuffled: −9.7 percentage points  (paired 95% CI  −12.9 to −6.4)',23,GOLD)
     elif scene=='phone':
         evidence=ROOT/'fly_nose_io/competition/untethered/evidence'
-        observed=json.loads((evidence/'observations.json').read_text())['battery-supported-pulse']
+        observations=json.loads((evidence/'observations.json').read_text())
+        observed=observations['battery-supported-pulse']
         with (evidence/'battery-supported-pulse.jsonl').open() as f:
             supported=list(map(json.loads,f))
         if (supported[0]['duration_ms']!=250 or observed['physical_stopping_latency_ms'] is not None
@@ -172,6 +173,13 @@ def frame(scene):
             replies=[bytes.fromhex(r['hex']).strip() for r in floor[sent+1:] if r.get('event')=='rx']
             if floor[0]['duration_ms']!=ms or replies[:4]!=[b'wkF',b'wkF',b'up',b'k']:
                 raise ValueError('Review changed floor command receipts.')
+            if ms==3000:
+                stand=next(r for r in floor[sent+1:] if r.get('event')=='tx' and r['hex']==b'kup\n'.hex())
+                stand_delay=(stand['elapsed_ms']-floor[sent]['elapsed_ms'])/1000
+        floor_report=observations['battery-floor-circle-3s']
+        if (floor_report['verbatim']!='Center entered the circle and dog stopped upright'
+                or floor_report['circle_entry'] is not True or floor_report['upright_stop'] is not True):
+            raise ValueError('Review changed floor observation.')
         radio=ROOT/'fly_nose_io/competition/linux_ble/evidence/physical-signed-iphone16-initial.jsonl'
         with radio.open() as f:
             reports=list(map(json.loads,f))
@@ -179,13 +187,14 @@ def frame(scene):
         duration=reports[-1]['timestamp_ms']/1000
         if heard or duration!=12:
             raise ValueError('Review changed first signed-iPhone listen.')
-        put(d,62,229,'Supported feet  /  250 ms wireless gait request',32,TEAL,'bold')
-        put(d,62,283,'“'+observed['verbatim']+'.”',37,WHITE,'serif')
-        put(d,62,350,'Early return triggered backup stand. Physical stop latency unknown.',23,QUIET)
-        d.line((62,406,1218,406),fill=RULE)
-        put(d,62,435,'Floor runs  ·  Board replied to 1 s and 3 s gait commands.',27,WHITE)
-        put(d,62,495,'Signed app on Brian’s iPhone 16 Pro',28,GOLD,'bold')
-        put(d,62,544,f'First {duration:g} s listen: {heard} enrolled advertising reports.',27,WHITE)
+        put(d,62,225,'3 s manual wireless floor command',30,TEAL,'bold')
+        put(d,62,276,'“'+floor_report['verbatim']+'”',39,WHITE,'serif')
+        put(d,62,337,f'Host requested stand at +{stand_delay:.4f} s. Physical stop latency unknown.',23,QUIET)
+        d.line((62,391,1218,391),fill=RULE)
+        put(d,62,414,'Supported 250 ms trial: feet cycled briefly, then remained still.',26,WHITE)
+        put(d,62,463,'Early reply triggered a backup stand. The 1 s floor outcome was unobserved.',22,QUIET)
+        put(d,62,523,'Signed iPhone 16 Pro app',25,GOLD,'bold')
+        put(d,62,562,f'First {duration:g} s listen: {heard} enrolled reports. Floor motion was operator-commanded.',23,WHITE)
     elif scene=='close':
         put(d,62,247,'Field overlap won recognition.',45,WHITE,'serif')
         put(d,62,314,'Fly wiring showed no steering advantage.',45,TEAL,'serif')

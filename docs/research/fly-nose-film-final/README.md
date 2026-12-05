@@ -2,7 +2,7 @@
 
 [Play the narrated film](fly-nose-judging-cut.mp4) · [Read the English captions](fly-nose.en.srt) · [Scene timings](chapters.json)
 
-The private team master follows a simulated robot choosing between two phones, then compares its fly wiring with shuffled wiring and conventional algorithms. The original wiring scored lower on recognition, and steering showed no advantage over the controls. A separate battery-only Bittle trial ended with an operator observing its feet cycle and then remain still. The hardware chapter presents the records. All moving robot images in the film come from logged simulations. Narration is synthetic. Submission remains with the team.
+The private team master follows a simulated robot choosing between two phones, then compares its fly wiring with shuffled wiring and conventional algorithms. The original wiring scored lower on recognition, and steering showed no advantage over the controls. In a separate battery-only trial, an operator saw the Bittle’s center enter a marked circle and the dog stop upright after a manual wireless command. The hardware chapter presents the records. All moving robot images in the film come from logged simulations. Narration is synthetic. Submission remains with the team.
 
 ## What appears on screen
 
@@ -18,8 +18,8 @@ The private team master follows a simulated robot choosing between two phones, t
 | 1:37–1:54 | A separate 75-field matched study yields 25/75 vs 16/75 target arrivals for spatial and filtered RSSI. Real and shuffled gates leave the spatial commands unchanged. |
 | 1:54–2:10 | Scanned geometry cuts the walk at 16 cm torso clearance. Removing the wall lets the probe proceed. |
 | 2:10–2:25 | MuJoCo on flat ground. Restarting the gait times out. Resuming reaches the goal at 9.05 simulated seconds, as does the conventional control. |
-| 2:25–2:51 | Physical bench records. The supported feet cycled briefly after an operator sent a wireless gait. The floor commands and signed-iPhone listen were separate. |
-| 2:51–2:57 | Results and credits. |
+| 2:25–2:50 | Operator observation from a 3 s manual wireless gait. The Bittle’s center entered the marked circle and it stopped upright. A separate signed-iPhone listen heard zero enrolled reports. |
+| 2:50–2:56 | Results and credits. |
 
 ## Reading the evidence
 
@@ -31,7 +31,7 @@ The team’s population-code steering panel supplied target identity on 75 simul
 
 The spatial follow-up used 75 fresh matched fields across five layouts and the same target-filtered interface. Spatial fitting reached 25 targets (33.3%) and filtered RSSI reached 16 (21.3%). The 15 gains, 6 losses and 54 ties give a two-sided exact paired p-value of 0.078. The layout-stratified 95% bootstrap interval for the 12.0-point difference is +1.3 to +24.0 points. Spatial search recorded 1,562 contact ticks versus 752 for filtered RSSI. Repeated contact can generate multiple ticks. All 75 command sequences were identical for spatial alone, spatial with the fly gate, and spatial with the shuffled gate. The card recounts arrivals, contact ticks, paired signs and command hashes directly from the held-out CSV. In the team’s target-filtered simulator, the wrong-target flag is a property of a failed trajectory’s proximity to the decoy. Candidate selection is measured separately in the two-phone panel. [Frozen protocol](../../../fly_nose_io/competition/matched_search/PROTOCOL.md) · [Matched CSV](../../../fly_nose_io/competition/matched_search/results/heldout.csv) · [Independent audit](../../../fly_nose_io/competition/matched_search/audit.py)
 
-The physical chapter uses the identified Bittle X, firmware B10_260527, powered by its own battery. With the feet supported, an operator sent one 250 ms gait request through stock Bluetooth GATT. The operator reported “Feet cycled briefly, then stayed still.” An early firmware notification triggered a fallback powered stand. Physical stopping latency remains unmeasured. The board subsequently acknowledged separate operator-issued 1 s and 3 s floor commands. Board replies establish command exchanges. Brian installed the signed advertiser on his iPhone 16 Pro. The first 12 s listen on the Spark recorded zero enrolled packets. These motor and phone trials were independent. [Bench records and operator observation](../../../fly_nose_io/competition/untethered/evidence/README.md) · [Supported command](../../../fly_nose_io/competition/untethered/evidence/battery-supported-pulse.jsonl) · [First signed-iPhone capture](../../../fly_nose_io/competition/linux_ble/evidence/physical-signed-iphone16-initial.jsonl)
+The physical chapter uses the identified Bittle X, firmware B10_260527, powered by its own battery. With the feet supported, an operator sent one 250 ms gait request through stock Bluetooth GATT. The operator reported “Feet cycled briefly, then stayed still.” An early firmware notification triggered a fallback powered stand. Physical stopping latency remains unmeasured. The 1 s floor command has a board acknowledgment only. During the separate 3 s manual wireless floor command, the operator reported “Center entered the circle and dog stopped upright”. The host requested stand 3.0033 s after the forward write began. That interval measures two host writes. The operator placed the circle and commanded the gait. The trial provides no measurement of autonomous phone homing. Brian installed the signed advertiser on his iPhone 16 Pro. The first 12 s listen on the Spark recorded zero enrolled packets. These motor and phone trials were independent. [Bench records and operator observation](../../../fly_nose_io/competition/untethered/evidence/README.md) · [Three-second floor exchange](../../../fly_nose_io/competition/untethered/evidence/battery-floor-circle-3s.jsonl) · [Verbatim floor observation](../../../fly_nose_io/competition/untethered/evidence/observations.json) · [Supported command](../../../fly_nose_io/competition/untethered/evidence/battery-supported-pulse.jsonl) · [First signed-iPhone capture](../../../fly_nose_io/competition/linux_ble/evidence/physical-signed-iphone16-initial.jsonl)
 
 The [24-second 3D shot](heldout-3d.mp4) reconstructs seed 1000 of the separate spatial-fit panel. [Trace schema, camera, selection rule, licenses and standalone reproduction](HELDOUT.md) · [Wiring and recognition tests](../../../fly_nose_io/competition/recognition/README.md) · [Radio transfer](../../../fly_nose_io/competition/navigation/results/transfer.json)
 
@@ -70,9 +70,9 @@ To rebuild the two-source insert, run `uv run --no-project --python 3.12 --with 
 
 ## Delivery verification
 
-FFmpeg decoded all 4,245 video frames and the complete audio stream. FilmCraft and FFprobe identified 1280 × 720 H.264 at 24 fps with mono 48 kHz AAC. The encoded container runs 176.900 seconds. The 42 ordered English cues end at 00:02:56.514. Integrated loudness measured -16.7 LUFS with a -1.0 dBTP true peak. All 12 chapter midpoints and the MuJoCo arrival and timeout frames were checked. The corrected steering card, matched-search card and physical bench card were compared with their underlying data.
+FFmpeg decoded all 4,213 video frames and the complete audio stream. FilmCraft and FFprobe identified 1280 × 720 H.264 at 24 fps with mono 48 kHz AAC. The encoded container runs 175.600 seconds. The 42 ordered English cues end at 00:02:55.180. Integrated loudness measured -16.7 LUFS with a -1.2 dBTP true peak. All 12 chapter midpoints and the MuJoCo arrival and timeout frames were checked. The corrected steering card, matched-search card and physical bench card were compared with their underlying data.
 
-The MP4 is 5,716,216 bytes. SHA-256 `72f01539b4a5e6ee65bd6c014a20137ab9248065fac1b468fa8484f94af11dfb`.
+The MP4 is 5,721,420 bytes. SHA-256 `5faede327d34681821729b3b0276eb95bd3bd0252ab272cd46bb4578063ed880`.
 
 ## Credits
 

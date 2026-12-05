@@ -71,8 +71,8 @@
   {
     "id": "phone",
     "lines": [
-      "On battery power, an operator sent our Bittle a quarter-second wireless gait command. Its supported feet cycled briefly, then stayed still.",
-      "An early reply triggered a backup stand. Stop latency remains unmeasured. On the floor, the board acknowledged one and three second gait commands.",
+      "On battery power, a manual quarter-second gait cycled the supported feet. An early reply triggered a backup stand.",
+      "For a separate three-second wireless floor command, the operator reported, “Center entered the circle and dog stopped upright.” Physical stop latency remains unmeasured.",
       "Brian installed the signed app on his iPhone sixteen Pro. The first twelve-second listen heard zero enrolled packets."
     ]
   },
