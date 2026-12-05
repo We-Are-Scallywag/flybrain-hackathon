@@ -4,6 +4,7 @@ import csv
 import gzip
 import json
 import math
+import shutil
 import subprocess
 import tempfile
 import textwrap
@@ -80,12 +81,11 @@ def frame(scene):
         img.paste(panel,((W-panel.width)//2,0))
         return img
     heads={'circuit':('Circuit extraction','Right-hemisphere fly wiring'),
-           'team_benchmark':('Target identity supplied  /  75 held-out fields','Can the fly steer using the target’s signal?'),
-           'phase_results':('MuJoCo gait trials','Which targets did the bodies reach?'),
+           'team_benchmark':('Target identity supplied  /  75 simulated fields','Can the fly steer using the target’s signal?'),
+           'recognition':('Preregistered  /  one-shot recognition','Which of ten adverts is the target?'),
            'navigation':('48 kinematic room fields','Which controller finds the phone?'),
-           'compute':('On-site ARM CPU','Same circuit, sparse computation'),
-           'phone':('Portable replay','A circuit small enough to carry'),
-           'close':('Fly Nose','One circuit, two different jobs')}
+           'phone':('Real Bittle X  /  serial evidence','What reached the physical robot?'),
+           'close':('Fly Nose','What the wiring contributed')}
     tag,title=heads[scene]
     put(d,62,53,tag.upper(),21,TEAL,'mono')
     put(d,59,107,title,59,WHITE,'serif')
@@ -97,7 +97,7 @@ def frame(scene):
         put(d,62,430,'Receptor input  →  Antennal lobe  →  Mushroom body',33,GOLD)
         put(d,62,492,'FlyWire v783  ·  Pair threshold ≥ 5 synapses  ·  16 rate updates',24,QUIET)
     elif scene=='team_benchmark':
-        with (ROOT/'flybrain/demos/fly-nose/results/trials.csv').open(newline='') as f:
+        with (ROOT/'flybrain/demos/fly-nose/results/pop/trials.csv').open(newline='') as f:
             runs=[r for r in csv.DictReader(f) if r['split']=='heldout']
         nfields=len({r['field_id'] for r in runs})
         for i,(name,key) in enumerate([('Fly circuit','nose_connectome'),('Rewired','nose_rewired'),
@@ -126,43 +126,46 @@ def frame(scene):
             put(d,739,y,f"{stat['arrivals']:2} / {stat['n']}",28,WHITE,'mono')
         put(d,62,515,'Gold = arrival within 7 cm in ≤45 simulated seconds. Each tile is one field.',23,GOLD)
         put(d,62,556,'Severe transfer: unchanged fit 0 / 48 on fresh synthetic distortions.',22,QUIET)
-    elif scene=='phase_results':
-        resume=json.loads((EMBODIED/'results/phase/measurements.json').read_text())['scenarios']
-        restart=json.loads((EMBODIED/'results/measurements.json').read_text())['scenarios']
-        put(d,62,232,'250 ms motion commands',24,QUIET)
-        put(d,663,232,'Fly circuit',26,TEAL,'bold')
-        put(d,925,232,'RSSI probe',26,GOLD,'bold')
-        for i,(label,row) in enumerate([
-                ('Ahead  ·  restart frame',restart['aligned']),
-                ('Ahead  ·  resume frame',resume['aligned']),
-                ('Side  ·  resume frame',resume['lateral'])]):
-            y=300+i*74
-            put(d,62,y,label,30,WHITE)
-            for x,key in [(663,'fly'),(925,'probe')]:
-                result=row[key]
-                arrived=result['outcome']=='arrival'
-                value=(f"Arrived {result['trial_end_ms']/1000:.2f} s" if arrived
-                       else f"Timeout {result['trial_end_ms']/1000:g} s")
-                put(d,x,y,value,26,TEAL if arrived else QUIET)
-        put(d,62,548,'24 cm target offset   ·   7 cm arrival radius   ·   V1 body model   ·   flat floor',22,QUIET)
-    elif scene=='compute':
-        r=json.loads((RESEARCH/'fly-nose-device/results.json').read_text())
-        for x,key in [(62,'dense'),(661,'csr')]:
-            put(d,x,240,{'dense':'Dense weights','csr':'Sparse weights'}[key],29,QUIET)
-            put(d,x,302,f"{r['time_ms'][key]['p50']:.2f} ms",83,WHITE,'serif')
-            put(d,x,418,f"{r[key+'_weight_bytes']/1e6:.2f} MB of weight arrays",24,TEAL)
-        put(d,62,519,'Warm single-window call  ·  112 calls per representation  ·  RTX Spark N1X CPU',22,QUIET)
+    elif scene=='recognition':
+        source=ROOT/'flybrain/demos/fly-nose/results/recognition/trials.csv'
+        with source.open(newline='') as f:
+            trials=list(csv.DictReader(f))
+        for i,(key,label,color) in enumerate([('connectome','Fly wiring',TEAL),('rewired','Shuffled wiring',RULE),
+                                              ('jaccard','Field overlap (Jaccard)',GOLD)]):
+            rows=[r for r in trials if r['method']==key]
+            correct=sum(int(r['correct']) for r in rows)
+            rate=correct/len(rows); y=250+83*i
+            put(d,62,y,label,29,WHITE)
+            d.rectangle((418,y+1,418+int(735*rate),y+29),fill=color)
+            put(d,920,y-3,f'{100*rate:.1f}%',34,WHITE,'bold')
+            put(d,1066,y+1,f'{correct}/{len(rows)}',23,QUIET,'mono')
+        put(d,62,512,'One noisy teaching advert  ·  Nine louder decoys  ·  Synthetic inputs',25,QUIET)
+        put(d,62,560,'Fly minus shuffled: −9.7 percentage points  (paired 95% CI  −12.9 to −6.4)',23,GOLD)
     elif scene=='phone':
-        put(d,62,240,'109,074 / 109,074',78,TEAL,'serif')
-        put(d,62,340,'Kenyon-cell decisions matched Python in 42 synthetic windows.',29,WHITE)
-        put(d,62,434,'iPhone Swift core  ·  release build on ARM64 Linux',27,QUIET)
-        put(d,62,507,'Physical iPhone capture and live radio measurements pending.',25,GOLD)
+        receipt=json.loads((ROOT/'fly_nose_io/actuator/recognition-cue-receipt.json').read_text())['events']
+        request=next(r for r in receipt if r.get('event')=='cue_request')
+        reply=next(r for r in receipt if r.get('event')=='cue_reply')
+        ms=(reply['monotonic_ns']-request['monotonic_ns'])/1e6
+        evidence=ROOT/'fly_nose_io/competition/live_search/evidence'
+        with (evidence/'preflight.raw.jsonl').open() as f:
+            rows=list(map(json.loads,f))
+        packets=sum(r.get('type')=='packet' for r in rows)
+        with (evidence/'trial.jsonl').open() as f:
+            end=next(row for row in map(json.loads,f) if row.get('event')=='end')
+        if packets or end['accepted_motion_commands'] or end['serial_opened'] or not receipt[-1].get('acknowledged'):
+            raise ValueError('Physical evidence changed. Review the narration and card before rebuilding.')
+        put(d,62,244,'Replay → Spark circuit → Bittle USB',32,TEAL,'bold')
+        put(d,62,306,f'Buzzer command acknowledged after {ms:.0f} ms.',34,WHITE)
+        put(d,62,363,'Audibility was unverified.',22,QUIET)
+        d.line((62,417,1218,417),fill=RULE)
+        put(d,62,450,'Live two-phone search  /  30 seconds',29,GOLD,'bold')
+        put(d,62,512,f'{packets} enrolled packets.  No gait command issued.',33,WHITE)
     elif scene=='close':
-        put(d,62,247,'Recognize the enrolled signal.',45,WHITE,'serif')
-        put(d,62,314,'Move to collect new evidence.',45,TEAL,'serif')
+        put(d,62,247,'One-shot learning helped steering.',45,WHITE,'serif')
+        put(d,62,314,'Field overlap won recognition.',45,TEAL,'serif')
         put(d,62,418,'Scallywag  /  Fly Nose     ·     Berkeley, December 2026',25,GOLD)
         put(d,62,473,'FlyWire Consortium · Neuraffica starter kit · Petoi · Bittle MuJoCo model',22,QUIET)
-        put(d,62,520,'Venue geometry from OpenPlan3D. Packet inputs and robot movement simulated.',21,QUIET)
+        put(d,62,520,'OpenPlan3D venue geometry  ·  All robot motion shown is simulated.',21,QUIET)
     return img
 
 
@@ -184,7 +187,7 @@ def caption_parts(line):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('waves',type=Path);p.add_argument('--out',type=Path,default=HERE)
-    p.add_argument('--phone-footage', type=Path, help='Real device capture. Plays at normal speed in the phone chapter.')
+    p.add_argument('--phone-footage', type=Path, help='Observed physical-device clip for the evidence chapter. Plays at normal speed.')
     p.add_argument('--script', type=Path, default=HERE/'narration.json')
     args=p.parse_args();out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
     scenes=json.loads(args.script.read_text())
@@ -236,14 +239,23 @@ def main():
                     img=temp/f'{key}.png';frame(key).save(img)
                     input_args=['-loop',1,'-framerate',FPS,'-i',img];filt='null'
                 ffmpeg(*input_args,'-vf',filt,'-frames:v',n,'-an','-c:v','libx264','-threads',4,'-preset','veryfast','-crf',19,'-pix_fmt','yuv420p',seg)
+        if timeline > 180*FPS:
+            raise ValueError(f'Judging cut exceeds the three-minute limit: {timeline/FPS:.3f} s')
         chapters=out/'chapters.json';chapters.write_text(json.dumps(timing,indent=2)+'\n')
         srt=out/'fly-nose.en.srt';srt.write_text('\n'.join(titles),encoding='utf-8')
         manifest=temp/'clips.txt';manifest.write_text(''.join(f"file '{s}'\n" for s in segments))
         style="FontName=Liberation Sans,FontSize=16,Outline=0,Shadow=0,MarginV=8,PrimaryColour=&H00F5F3EC,Alignment=2"
+        rendered=temp/'judging-cut.mp4'
         ffmpeg('-f','concat','-safe',0,'-i',manifest,'-i',audio_path,
                '-vf',f"subtitles=filename='{srt}':force_style='{style}'",'-af','loudnorm=I=-16:TP=-1.5:LRA=7',
                '-c:v','libx264','-threads','4','-preset','fast','-crf','19','-pix_fmt','yuv420p',
-               '-c:a','aac','-ar',48000,'-b:a','112k','-movflags','+faststart',out/'fly-nose-judging-cut.mp4')
+               '-c:a','aac','-ar',48000,'-b:a','112k','-movflags','+faststart',rendered)
+        duration=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration',
+                                                '-of','default=nw=1:nk=1',rendered],text=True))
+        if not 0 < duration <= 180:
+            raise ValueError(f'Encoded container exceeds the three-minute limit: {duration:.3f} s')
+        # Copy across filesystems when the build directory lives outside /tmp.
+        shutil.copyfile(rendered,out/'fly-nose-judging-cut.mp4')
         print(f'{timeline/FPS:.3f} s; {len(titles)} captions; {len(segments)} chapters')
 
 if __name__=='__main__':

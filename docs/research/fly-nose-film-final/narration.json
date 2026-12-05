@@ -2,7 +2,7 @@
   {
     "id": "open",
     "lines": [
-      "Two phones are transmitting. Can a robot use a fly’s smell circuit to reach the one we taught it?"
+      "In our simulation, two phones are transmitting. Can a robot use a fly’s smell circuit to reach the one we taught it?"
     ]
   },
   {
@@ -29,10 +29,17 @@
     ]
   },
   {
+    "id": "recognition",
+    "lines": [
+      "What if the identity itself is uncertain? We taught one noisy synthetic advert, then asked each method to pick the target from ten.",
+      "The fly picked correctly twenty-seven percent of the time. Shuffled wiring scored thirty-seven percent. A plain field-overlap matcher scored fifty-nine."
+    ]
+  },
+  {
     "id": "team_benchmark",
     "lines": [
-      "In a separate test across seventy-five fields, these four methods were given the target’s signal. Learning raised fly arrivals from eight percent to nineteen.",
-      "Rewired reached twenty percent. Filtered signal strength reached twenty-five. The original wiring showed no advantage here."
+      "Across seventy-five simulated fields, each controller received the target signal. Learning raised fly arrivals from five percent to eighteen.",
+      "Shuffled wiring also reached about nineteen percent. Filtering signal strength reached twenty-five."
     ]
   },
   {
@@ -59,32 +66,20 @@
   {
     "id": "embodied",
     "lines": [
-      "Now the body moves in physics simulation. A target starts twenty-four centimeters straight ahead. Both robots run the same fly circuit.",
-      "After each stop, the left gait restarts and times out. The right resumes and arrives in nine point zero five seconds."
-    ]
-  },
-  {
-    "id": "phase_results",
-    "lines": [
-      "The signal-strength probe arrived at the same time. Both timed out on the side target. The gait timing of a real robot remains unmeasured."
-    ]
-  },
-  {
-    "id": "compute",
-    "lines": [
-      "On the Spark’s ARM processor, sparse weights cut median inference time to under a millisecond."
+      "In physics simulation, a target starts twenty-four centimeters ahead. Both bodies run the fly circuit.",
+      "Restarting the gait times out. Resuming it reaches the target in nine seconds. The signal-strength control tied that time."
     ]
   },
   {
     "id": "phone",
     "lines": [
-      "On Linux, our iPhone app’s Swift core matched Python on every cell decision across forty-two synthetic windows. A physical phone recording and live radio measurements are pending."
+      "Our real Bittle acknowledged a buzzer command selected by the fly circuit from replay. The live two-phone search heard zero enrolled packets and issued no gait."
     ]
   },
   {
     "id": "close",
     "lines": [
-      "Fly Nose turns reconstructed fly wiring into an experiment you can run."
+      "Learning helped the robot steer. The original wiring lost the harder recognition test."
     ]
   }
 ]

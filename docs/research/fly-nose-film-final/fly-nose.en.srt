@@ -1,190 +1,190 @@
 1
-00:00:00,180 --> 00:00:05,327
-Two phones are transmitting. Can a robot use a
-fly’s smell circuit to reach the one we taught
+00:00:00,180 --> 00:00:04,546
+In our simulation, two phones are
+transmitting. Can a robot use a fly’s smell
 
 2
-00:00:05,327 --> 00:00:05,613
-it?
+00:00:04,546 --> 00:00:07,041
+circuit to reach the one we taught it?
 
 3
-00:00:06,138 --> 00:00:10,955
+00:00:07,597 --> 00:00:12,413
 We extracted four thousand, three hundred
 thirty-seven neurons from the right-side fly
 
 4
-00:00:10,955 --> 00:00:11,758
+00:00:12,413 --> 00:00:13,216
 smell circuit.
 
 5
-00:00:11,878 --> 00:00:17,044
+00:00:13,336 --> 00:00:18,502
 Bluetooth identifiers drive receptor inputs.
 Signal strength sets their intensity.
 
 6
-00:00:17,597 --> 00:00:23,186
+00:00:19,055 --> 00:00:24,645
 In a kinematic room simulation, the robots
 share a start and a movement algorithm. The
 
 7
-00:00:23,186 --> 00:00:28,031
+00:00:24,645 --> 00:00:29,489
 fly selector reaches its taught target.
 Following the loudest signal takes the robot
 
 8
-00:00:28,031 --> 00:00:29,149
+00:00:29,489 --> 00:00:30,607
 to the decoy.
 
 9
-00:00:29,269 --> 00:00:35,420
+00:00:30,727 --> 00:00:36,878
 Across forty-eight simulated fields, the fly
 reached twenty-seven targets and zero decoys.
 
 10
-00:00:35,420 --> 00:00:39,520
+00:00:36,878 --> 00:00:40,979
 Strongest signal reached five targets and
 twenty-six decoys.
 
 11
-00:00:39,640 --> 00:00:45,217
+00:00:41,099 --> 00:00:46,675
 Exact identifier matching reached twenty-eight
 targets. Rewiring tied the fly at
 
 12
-00:00:45,217 --> 00:00:45,724
+00:00:46,675 --> 00:00:47,182
 twenty-seven.
 
 13
-00:00:46,263 --> 00:00:49,851
+00:00:47,722 --> 00:00:51,309
 One teaching window stores a pattern of active
 Kenyon cells.
 
 14
-00:00:49,971 --> 00:00:52,966
+00:00:51,429 --> 00:00:54,425
 Much of that pattern survives when the target
 gets weaker.
 
 15
-00:00:53,086 --> 00:00:57,196
+00:00:54,545 --> 00:00:58,654
 A louder decoy produces a different pattern.
 These packets are synthetic.
 
 16
-00:00:57,722 --> 00:01:03,424
-In a separate test across seventy-five fields,
-these four methods were given the target’s
+00:00:59,180 --> 00:01:04,844
+What if the identity itself is uncertain? We
+taught one noisy synthetic advert, then asked
 
 17
-00:01:03,424 --> 00:01:07,497
-signal. Learning raised fly arrivals from
-eight percent to nineteen.
+00:01:04,844 --> 00:01:07,864
+each method to pick the target from ten.
 
 18
-00:01:07,617 --> 00:01:12,102
-Rewired reached twenty percent. Filtered
-signal strength reached twenty-five. The
+00:01:07,984 --> 00:01:13,376
+The fly picked correctly twenty-seven percent
+of the time. Shuffled wiring scored
 
 19
-00:01:12,102 --> 00:01:14,792
-original wiring showed no advantage here.
+00:01:13,376 --> 00:01:16,970
+thirty-seven percent. A plain field-overlap
+matcher scored fifty-nine.
 
 20
-00:01:15,347 --> 00:01:21,154
+00:01:17,513 --> 00:01:22,188
+Across seventy-five simulated fields, each
+controller received the target signal.
+
+21
+00:01:22,188 --> 00:01:26,395
+Learning raised fly arrivals from five percent
+to eighteen.
+
+22
+00:01:26,515 --> 00:01:31,666
+Shuffled wiring also reached about nineteen
+percent. Filtering signal strength reached
+
+23
+00:01:31,666 --> 00:01:32,134
+twenty-five.
+
+24
+00:01:32,680 --> 00:01:38,487
 This three-dimensional replay follows logged
 kinematic poses in our captured room. Short
 
-21
-00:01:21,154 --> 00:01:24,542
+25
+00:01:38,487 --> 00:01:41,875
 probes sample radio strength at different
 positions.
 
-22
-00:01:24,662 --> 00:01:30,792
+26
+00:01:41,995 --> 00:01:48,125
 The estimated location guides each turn. Only
 the viewer sees the map. The robot arrives in
 
-23
-00:01:30,792 --> 00:01:31,941
+27
+00:01:48,125 --> 00:01:49,275
 fifteen simulated seconds.
 
-24
-00:01:32,472 --> 00:01:36,974
+28
+00:01:49,805 --> 00:01:54,308
 Spatial fitting reached thirty-two of
 forty-eight targets with or without the fly
 
-25
-00:01:36,974 --> 00:01:40,726
+29
+00:01:54,308 --> 00:01:58,060
 gate. The simple probe reached five. Stock fly
 reached two.
 
-26
-00:01:40,846 --> 00:01:46,686
+30
+00:01:58,180 --> 00:02:04,020
 With severe simulated radio distortion, the
 unchanged fit reached zero of forty-eight.
 
-27
-00:01:47,222 --> 00:01:52,854
+31
+00:02:04,555 --> 00:02:10,187
 In physics simulation, the scanned wall
 triggers a stop when the torso comes within
 
-28
-00:01:52,854 --> 00:01:56,475
+32
+00:02:10,187 --> 00:02:13,808
 sixteen centimeters. Target and decoy packets
 are still arriving.
 
-29
-00:01:56,595 --> 00:02:02,063
+33
+00:02:13,928 --> 00:02:19,396
 Remove only that wall, and the signal-strength
 probe keeps walking through the same pose.
 
-30
-00:02:02,597 --> 00:02:07,807
-Now the body moves in physics simulation. A
-target starts twenty-four centimeters straight
-
-31
-00:02:07,807 --> 00:02:11,014
-ahead. Both robots run the same fly circuit.
-
-32
-00:02:11,134 --> 00:02:17,423
-After each stop, the left gait restarts and
-times out. The right resumes and arrives in
-
-33
-00:02:17,423 --> 00:02:19,389
-nine point zero five seconds.
-
 34
-00:02:19,930 --> 00:02:25,356
-The signal-strength probe arrived at the same
-time. Both timed out on the side target. The
+00:02:19,930 --> 00:02:25,298
+In physics simulation, a target starts
+twenty-four centimeters ahead. Both bodies run
 
 35
-00:02:25,356 --> 00:02:28,069
-gait timing of a real robot remains
-unmeasured.
+00:02:25,298 --> 00:02:26,641
+the fly circuit.
 
 36
-00:02:28,597 --> 00:02:33,982
-On the Spark’s ARM processor, sparse weights
-cut median inference time to under a
+00:02:26,761 --> 00:02:32,210
+Restarting the gait times out. Resuming it
+reaches the target in nine seconds. The
 
 37
-00:02:33,982 --> 00:02:34,367
-millisecond.
+00:02:32,210 --> 00:02:34,156
+signal-strength control tied that time.
 
 38
-00:02:34,888 --> 00:02:41,261
-On Linux, our iPhone app’s Swift core matched
-Python on every cell decision across forty-two
+00:02:34,930 --> 00:02:40,925
+Our real Bittle acknowledged a buzzer command
+selected by the fly circuit from replay. The
 
 39
-00:02:41,261 --> 00:02:46,359
-synthetic windows. A physical phone recording
-and live radio measurements are pending.
+00:02:40,925 --> 00:02:45,321
+live two-phone search heard zero enrolled
+packets and issued no gait.
 
 40
-00:02:46,888 --> 00:02:51,846
-Fly Nose turns reconstructed fly wiring into
-an experiment you can run.
+00:02:45,847 --> 00:02:50,595
+Learning helped the robot steer. The original
+wiring lost the harder recognition test.
