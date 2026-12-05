@@ -3,14 +3,38 @@
   "subtitle": "Recognition test: learn a phone from 1 noisy advert, pick it out of 10 (900 trials, rules committed before the run)",
   "pending_text": "Recognition test: results at 2:20 PM PT",
   "pending": false,
-  "columns": ["Method", "Picked the right phone (95% CI)"],
-  "rows": [
-    ["Simple overlap matcher", "59.2% (56.0-62.4)"],
-    ["Field-match matcher", "54.3% (51.1-57.6)"],
-    ["Scrambled fly wiring", "36.7% (33.6-39.9)"],
-    ["Fly circuit (real wiring)", "27.0% (24.2-30.0)"],
-    ["Random wiring", "16.3% (14.1-18.9)"],
-    ["Chance", "10.0%"]
+  "columns": [
+    "Method",
+    "Picked the right phone (95% CI)"
   ],
-  "note": "Source: flybrain/demos/fly-nose/results/recognition/summary.md, a675fbe. Real wiring was worse than scrambled: -9.7 pts (95% CI -12.9 to -6.4)."
+  "rows": [
+    [
+      "Simple overlap matcher",
+      "59.2% (56.0-62.4)"
+    ],
+    [
+      "Field-match matcher",
+      "54.3% (51.1-57.6)"
+    ],
+    [
+      "Scrambled fly wiring",
+      "36.7% (33.6-39.9)"
+    ],
+    [
+      "Fly circuit (real wiring)",
+      "27.0% (24.2-30.0)"
+    ],
+    [
+      "Random wiring",
+      "16.3% (14.1-18.9)"
+    ],
+    [
+      "Chance",
+      "10.0%"
+    ]
+  ],
+  "note": "Real wiring did worse than scrambled wiring: -9.7 points (95% CI -12.9 to -6.4). 900 trials, rules committed before the run.",
+  "highlight": [
+    3
+  ]
 }

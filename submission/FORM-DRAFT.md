@@ -72,8 +72,8 @@ inside each cell group, and with random wiring; the real wiring did not beat the
 ### Baseline and numbers
 *Your measure, your model's result and a standard baseline's result, on the same task.*
 
-Short version: the fly wiring did not help. A simple baseline won both tests. The part that
-worked was one-shot learning.
+Short version: the fly connectome did not help steering or recognition (simulated, 95% CIs).
+A simple baseline won both tests, and the real wiring did no better than a shuffled copy.
 
 1. Search (simulated). Measure: share of runs that reach the phone (within 0.5 m, 180 s limit) in
    75 rooms the model never saw while being tuned (18 practice rooms used for tuning).
@@ -81,7 +81,6 @@ worked was one-shot learning.
    - Fly circuit, real wiring: 18.2% (7.1 points worse, 95% CI -17.3 to +2.7)
    - Same circuit, shuffled wiring: 18.7% (real minus shuffled: -0.4 points, 95% CI -8.0 to +7.1)
    - Same circuit, random wiring: 17.8%
-   - Fly circuit with no learning step: 5.3%
 
 2. Recognition (rules written down and committed before the run). Measure: after one noisy look
    at a phone's Bluetooth advert, pick it out of 10 candidates (chance is 10%), 900 trials.
@@ -89,12 +88,11 @@ worked was one-shot learning.
    - Fly circuit, real wiring: 27.0%
    - Shuffled wiring: 36.7% (real is 9.7 points worse, 95% CI -12.9 to -6.4)
 
-3. What worked: learning the target once at 1 m adds 12.9 points of search success over no
-   learning (95% CI +6.7 to +20.0).
+3. Most search runs fail for every controller: in 147 of 225 paired runs both the fly circuit
+   and the baseline ran out the 180 s limit.
 
-Why the wiring didn't matter for steering: once the robot knows which phone it is after, the
-circuit's output mostly follows signal strength, so 149 of 225 runs took the same path as the
-baseline.
+Not measured: whether learning the target in one shot helps. Our "no learning" control was not
+a fair comparison, so we make no claim about it.
 
 All runs above are simulated. Every trial is in a CSV in the repo.
 
@@ -145,10 +143,8 @@ simulation; PRs #1 and #2 in our repo).
 | 18.7% shuffled | Baseline and numbers | results/pop/summary.md (nose_rewired); RESULTS-CARD.md item 1 |
 | -0.4 pts, CI -8.0 to +7.1 | Baseline and numbers | results/pop/summary.md (paired: nose_connectome - nose_rewired); RESULTS-CARD.md item 1 |
 | 17.8% random wiring | Baseline and numbers | results/pop/summary.md (nose_random) |
-| 5.3% no learning | Baseline and numbers | results/pop/summary.md (nose_nolearn) |
-| +12.9 pts, CI +6.7 to +20.0 | Baseline and numbers | results/pop/summary.md (paired: nose_connectome - nose_nolearn); RESULTS-CARD.md item 3 |
-| learning "once at 1 m" | Baseline and numbers | RESULTS-CARD.md item 3 |
-| 149 of 225 runs | Baseline and numbers | RESULTS-CARD.md item 4 |
+| 147 of 225 paired runs both timed out at 180 s | Baseline and numbers | RESULTS-CARD.md item 3 (at 937f273) |
+| Headline wording; one-shot learning "not measured" | Baseline and numbers | RESULTS-CARD.md title and item 4 (at 937f273) |
 | 10 candidates, chance 10% | Baseline and numbers | results/recognition/PREREG.md (K = 10); results/recognition/summary.md |
 | 900 trials | Baseline and numbers | results/recognition/PREREG.md; results/recognition/summary.md |
 | 59.2% field-overlap matcher (jaccard) | Baseline and numbers | results/recognition/summary.md; RESULTS-CARD.md item 2 |
