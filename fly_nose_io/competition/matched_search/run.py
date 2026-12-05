@@ -76,8 +76,9 @@ def summarize(rows, out):
     for arm in ARMS:
         arm_rows = [by[f,arm] for f in fields]
         result['by_arm'][arm] = {k:sum(r[k] for r in arm_rows) for k in ('success','wrong_target','decoy_touched','collisions','stop_ticks')}
-        result['by_arm'][arm]['rejected'] = sum(r['rejected'] or 0 for r in arm_rows)
-        result['by_arm'][arm]['heard'] = sum(r['heard'] or 0 for r in arm_rows)
+        for name in ('rejected','heard'):
+            result['by_arm'][arm][name] = (sum(r[name] for r in arm_rows)
+                                           if all(r[name] != '' for r in arm_rows) else None)
         result['by_arm'][arm]['success_by_layout'] = {layout:sum(r['success'] for r in arm_rows if r['layout']==layout) for layout in LAYOUTS}
     signs = [{'field':f} for f in fields]
     for a,b in COMPARISONS:
