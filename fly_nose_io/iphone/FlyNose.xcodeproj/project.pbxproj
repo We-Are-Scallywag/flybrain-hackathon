@@ -1,0 +1,136 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        F10000000000000000000001 /* FlyNoseApp.swift in Sources */ = {
+            isa = PBXBuildFile;
+            fileRef = F10000000000000000000003;
+        };
+        F10000000000000000000002 /* Advertiser.swift in Sources */ = {
+            isa = PBXBuildFile;
+            fileRef = F10000000000000000000004;
+        };
+        F10000000000000000000003 /* FlyNoseApp.swift */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = FlyNoseApp.swift;
+            sourceTree = "<group>";
+        };
+        F10000000000000000000004 /* Advertiser.swift */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = Advertiser.swift;
+            sourceTree = "<group>";
+        };
+        F10000000000000000000005 /* FlyNose.app */ = {
+            isa = PBXFileReference;
+            explicitFileType = wrapper.application;
+            includeInIndex = 0;
+            path = FlyNose.app;
+            sourceTree = BUILT_PRODUCTS_DIR;
+        };
+        F10000000000000000000006 = {
+            isa = PBXGroup;
+            children = (F10000000000000000000007, F10000000000000000000012, F10000000000000000000008);
+            sourceTree = "<group>";
+        };
+        F10000000000000000000007 /* FlyNose */ = {
+            isa = PBXGroup;
+            children = (F10000000000000000000003, F10000000000000000000004);
+            path = FlyNose;
+            sourceTree = "<group>";
+        };
+        F10000000000000000000008 /* Products */ = {
+            isa = PBXGroup;
+            children = (F10000000000000000000005);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        F10000000000000000000009 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (F10000000000000000000001, F10000000000000000000002);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        F1000000000000000000000A /* FlyNose */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = F1000000000000000000000D;
+            buildPhases = (F10000000000000000000009);
+            buildRules = ();
+            dependencies = ();
+            name = FlyNose;
+            productName = FlyNose;
+            productReference = F10000000000000000000005;
+            productType = "com.apple.product-type.application";
+        };
+        F1000000000000000000000B /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                LastUpgradeCheck = 1600;
+            };
+            buildConfigurationList = F1000000000000000000000C;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = F10000000000000000000006;
+            productRefGroup = F10000000000000000000008;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (F1000000000000000000000A);
+        };
+        F1000000000000000000000C /* Project configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (F1000000000000000000000E, F1000000000000000000000F);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        F1000000000000000000000D /* Target configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (F10000000000000000000010, F10000000000000000000011);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        F1000000000000000000000E /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                SDKROOT = iphoneos;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        F1000000000000000000000F /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_VERSION = 5.0;
+            };
+            name = Release;
+        };
+        F10000000000000000000010 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = F10000000000000000000012;
+            buildSettings = {};
+            name = Debug;
+        };
+        F10000000000000000000011 /* Release */ = {
+            isa = XCBuildConfiguration;
+            baseConfigurationReference = F10000000000000000000012;
+            buildSettings = {};
+            name = Release;
+        };
+        F10000000000000000000012 /* App.xcconfig */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = text.xcconfig;
+            path = App.xcconfig;
+            sourceTree = SOURCE_ROOT;
+        };
+    };
+    rootObject = F1000000000000000000000B;
+}
