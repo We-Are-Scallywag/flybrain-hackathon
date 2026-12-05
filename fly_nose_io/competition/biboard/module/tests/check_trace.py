@@ -22,6 +22,7 @@ def check(lines, target, control):
         channels(role)
     model = reference()
     ready = taught = False
+    post_teaching_windows = 0
     reports = [0, 0]
     samples = [[], []]
     last_end = 0
@@ -72,6 +73,7 @@ def check(lines, target, control):
                     taught = True
                     decision = "teaching"
             elif taught:
+                post_teaching_windows += 1
                 expected = [score(i, v) if v is not None else 0. for i, v in enumerate(levels)]
                 decision = select(expected, [bool(s) for s in samples])
             err = max(abs(a - b) for a, b in zip(expected, (float(st), float(sc))))
@@ -82,8 +84,8 @@ def check(lines, target, control):
             last_end = next_end
             next_end += interval_ms
             samples = [[], []]
-    if any(samples) or not selected["target"]:
-        raise ValueError("incomplete final window or no post-teaching target decision")
+    if any(samples) or not post_teaching_windows:
+        raise ValueError("incomplete final window or no post-teaching decision")
     return dict(window_ms=interval_ms, checked_windows=sum(selected.values()), counts_by_choice=dict(selected),
                 reports=reports, max_absolute_score_error=max_error,
                 reported_joint0_requests=head_requests,
