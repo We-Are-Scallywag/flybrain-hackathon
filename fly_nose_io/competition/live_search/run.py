@@ -1,10 +1,12 @@
 """Run one supervised, straight-lane physical trial from fresh Linux radio reports."""
 import argparse
 import asyncio
-from contextlib import ExitStack
+from contextlib import AsyncExitStack, asynccontextmanager
 import json
+import math
 from pathlib import Path
 import signal
+import threading
 import time
 
 from fly_nose_io.competition.linux_ble.capture import capture
@@ -14,11 +16,43 @@ from fly_nose_io.replay import canonical, windows
 SOURCE = "physical-linux"
 
 
-async def trial(args):
+class _AsyncSerialBoard:
+    def __init__(self, robot):
+        self.robot = robot
+
+    async def identify_and_stand(self):
+        return await asyncio.to_thread(self.robot.identify_and_stand)
+
+    async def forward(self, seq, duration, *, dispatch_before):
+        return await asyncio.to_thread(
+            self.robot.forward, seq, duration, dispatch_before=dispatch_before
+        )
+
+    async def stop(self):
+        return await asyncio.to_thread(self.robot.stop)
+
+
+@asynccontextmanager
+async def serial_board_session(args, stopped):
+    import serial
+    from fly_nose_io.competition.live_search.transport import GuardedBittle
+
+    port = serial.Serial(port=None, baudrate=115200, timeout=.02, write_timeout=.1, exclusive=True)
+    port.dtr = port.rts = False
+    port.port = args.port
+    # Port open and close run as one synchronous lifetime around the guarded link.
+    with port:
+        robot = GuardedBittle(port, supervised=lambda: not stopped.is_set(),
+                              max_commands=args.max_commands, trial_s=10)
+        yield _AsyncSerialBoard(robot)
+
+
+serial_board_session.transport_name = "usb_serial"
+
+
+async def trial(args, board_session=serial_board_session):
     from fly_nose.encoder import Advert
     from fly_nose.model import FlyNose, load_variant
-    from fly_nose_io.competition.live_search.transport import GuardedBittle
-    import serial
 
     if not (args.supervised_clear_lane is True and args.receiver_travels_with_robot is True):
         raise ValueError("present operator and moving physical receiver required")
@@ -27,17 +61,20 @@ async def trial(args):
     args.output.mkdir(parents=True, exist_ok=False)
     model = FlyNose(load_variant("connectome"), seed=0)
     ids = [args.target, args.decoy]
-    stopped = asyncio.Event()
+    stopped = threading.Event()
     loop = asyncio.get_running_loop()
-    for sig in (signal.SIGINT, signal.SIGTERM):
-        loop.add_signal_handler(sig, stopped.set)
-    with ExitStack() as stack:
+    async with AsyncExitStack() as stack:
+        for sig in (signal.SIGINT, signal.SIGTERM):
+            loop.add_signal_handler(sig, stopped.set)
+            stack.callback(loop.remove_signal_handler, sig)
         journal = stack.enter_context((args.output / "trial.jsonl").open("x"))
         def log(event, **data):
             journal.write(json.dumps(dict(event=event, recorded_ns=time.monotonic_ns(), **data))+"\n")
             journal.flush()
 
-        log("start", source=SOURCE, receiver="travelling Spark, hci0",
+        transport_name = getattr(board_session, "transport_name", None) or getattr(
+            board_session, "__name__", type(board_session).__name__)
+        log("start", source=SOURCE, receiver="travelling Spark, hci0", transport=transport_name,
             trial_tag=args.output.name, target=args.target, decoy=args.decoy,
             safety="operator-monitored clear lane and physical power switch",
             position_measurement="external operator", max_commands=args.max_commands)
@@ -62,13 +99,28 @@ async def trial(args):
             return
 
         try:
-            port = serial.Serial(port=None, baudrate=115200, timeout=.02, write_timeout=.1, exclusive=True)
-            port.dtr = port.rts = False
-            port.port = args.port
-            port = stack.enter_context(port)
-            robot = GuardedBittle(port,supervised=lambda: not stopped.is_set(),max_commands=args.max_commands,trial_s=10)
-            stack.callback(robot.stop)
-            identity = await asyncio.to_thread(robot.identify_and_stand)
+            robot = await stack.enter_async_context(board_session(args, stopped))
+            stop_requested = False
+
+            async def stop_board():
+                nonlocal stop_requested
+                stopped.set()
+                if not stop_requested:
+                    stop_requested = True
+                    await robot.stop()
+
+            stack.push_async_callback(stop_board)
+            # A canceled await cannot stop a thread reading serial. Keep the board
+            # open until identification has observed the stop and returned.
+            identifying = asyncio.create_task(robot.identify_and_stand())
+            try:
+                identity = await asyncio.shield(identifying)
+            except asyncio.CancelledError:
+                try:
+                    await stop_board()
+                finally:
+                    await asyncio.gather(identifying, return_exceptions=True)
+                raise
         except Exception as exc:
             log("end", reason="serial_setup_error", detail=str(exc), arrival=None)
             raise
@@ -87,7 +139,7 @@ async def trial(args):
         raw = stack.enter_context((args.output / "live.raw.jsonl").open("x"))
         acquisition = asyncio.create_task(capture(0,ids,10000,raw,True,on_row=receive))
         movement = None
-        pending_seq = None
+        pending_seq = pending_duration = None
         motion_replies = 0
         reason = "capture_ended"
         acquisition_deadline = time.monotonic() + 8
@@ -105,6 +157,12 @@ async def trial(args):
                 now = round((time.monotonic()-started)*1000)
                 if movement and movement.done():
                     reply=movement.result()
+                    if (not isinstance(reply, dict) or type(reply.get("seq")) is not int
+                            or reply["seq"] != pending_seq or type(reply.get("duration_ms")) is not int
+                            or reply["duration_ms"] != pending_duration
+                            or type(reply.get("terminal_k_s")) not in (int, float)
+                            or not math.isfinite(reply["terminal_k_s"])):
+                        raise ValueError("missing or mismatched native completion receipt")
                     motion_replies+=1
                     log("native_timed_reply", reply=reply)
                     decision=policy.acknowledge_stop(pending_seq, now)
@@ -146,10 +204,10 @@ async def trial(args):
                 if stopped.is_set() or current_ms >= cutoff:
                     reason="stale_dispatch"
                     break
-                pending_seq=action["seq"]
+                pending_seq, pending_duration = action["seq"], action["duration_ms"]
                 log("dispatch", action=action)
-                movement=asyncio.create_task(asyncio.to_thread(robot.forward,pending_seq,action["duration_ms"],
-                                                             dispatch_before=started + cutoff/1000))
+                movement=asyncio.create_task(robot.forward(pending_seq, pending_duration,
+                                                          dispatch_before=started + cutoff/1000))
             if acquisition.done():
                 await acquisition
         except Exception as exc:
@@ -158,7 +216,7 @@ async def trial(args):
             raise
         finally:
             try:
-                robot.stop()
+                await stop_board()
             finally:
                 if movement is not None:
                     result=await asyncio.gather(movement,return_exceptions=True)

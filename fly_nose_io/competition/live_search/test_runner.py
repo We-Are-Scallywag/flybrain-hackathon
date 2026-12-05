@@ -7,7 +7,7 @@ import sys
 import tempfile
 import time
 import unittest
-from contextlib import ExitStack
+from contextlib import ExitStack, asynccontextmanager
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -136,6 +136,7 @@ class RunnerTests(unittest.IsolatedAsyncioTestCase):
         delay=0.0,
         max_commands=1,
         expect_error=None,
+        board_session=None,
     ):
         from fly_nose import model as model_module
 
@@ -189,7 +190,7 @@ class RunnerTests(unittest.IsolatedAsyncioTestCase):
                 patch.object(loop, "remove_signal_handler", return_value=True)
             )
             stack.enter_context(
-                patch.dict(sys.modules, {"serial": SimpleNamespace(Serial=serial)})
+                patch.dict(sys.modules, {"serial": None if board_session else SimpleNamespace(Serial=serial)})
             )
             stack.enter_context(patch.object(run, "capture", capture))
             stack.enter_context(patch.object(transport, "GuardedBittle", FixtureGuard))
@@ -199,11 +200,12 @@ class RunnerTests(unittest.IsolatedAsyncioTestCase):
             stack.enter_context(
                 patch.object(model_module, "FlyNose", return_value=Circuit(delay))
             )
+            kwargs = {"board_session": board_session} if board_session else {}
             if expect_error is None:
-                await asyncio.wait_for(run.trial(args), timeout=5)
+                await asyncio.wait_for(run.trial(args, **kwargs), timeout=5)
             else:
                 with self.assertRaises(expect_error):
-                    await asyncio.wait_for(run.trial(args), timeout=5)
+                    await asyncio.wait_for(run.trial(args, **kwargs), timeout=5)
             journal = [
                 json.loads(line)
                 for line in (output / "trial.jsonl").read_text().splitlines()
@@ -221,6 +223,7 @@ class RunnerTests(unittest.IsolatedAsyncioTestCase):
         rows, port, opens = await self.exercise(preflight=False)
         self.assertFalse(opens)
         self.assertFalse(port.writes)
+        self.assertEqual(rows[0]["transport"], "usb_serial")
         self.assertEqual(rows[-1]["reason"], "no_recent_teachable_target")
         self.assertEqual(rows[-1]["accepted_motion_commands"], 0)
 
@@ -291,3 +294,49 @@ class RunnerTests(unittest.IsolatedAsyncioTestCase):
         self.assertFalse(opens)
         self.assertFalse(port.writes)
         self.assertEqual(rows[-1]["reason"], "preflight_error")
+
+    async def test_injected_async_transport_session(self):
+        for fault in (None, "identify", "receipt"):
+            with self.subTest(fault=fault):
+                events = []
+
+                @asynccontextmanager
+                async def session(args, stopped):
+                    case = self
+                    class Board:
+                        async def identify_and_stand(self):
+                            events.append("identify")
+                            if fault == "identify":
+                                raise ValueError("fixture identification fault")
+                            return ["Bittle X", "B10_260527"]
+
+                        async def forward(self, seq, duration, *, dispatch_before):
+                            events.append("forward")
+                            case.assertFalse(stopped.is_set())
+                            case.assertLess(time.monotonic(), dispatch_before)
+                            case.assertEqual(duration, 250)
+                            return {"seq": seq + int(fault == "receipt"), "duration_ms": duration,
+                                    "terminal_k_s": time.monotonic()}
+
+                        async def stop(self):
+                            case.assertTrue(stopped.is_set())
+                            events.append("stop")
+
+                    try:
+                        yield Board()
+                    finally:
+                        events.append("close")
+
+                rows, _, opens = await self.exercise(
+                    board_session=session, expect_error=ValueError if fault else None
+                )
+                self.assertFalse(opens)
+                self.assertEqual(rows[0]["transport"], "session")
+                self.assertEqual(events, ["identify"] + ([] if fault == "identify" else ["forward"])
+                                 + ["stop", "close"])
+                if fault == "identify":
+                    self.assertEqual(rows[-1]["reason"], "serial_setup_error")
+                else:
+                    self.assertEqual(rows[-1]["confirmed_native_completions"], int(fault is None))
+                    self.assertEqual(rows[-1]["reason"], "live_acquisition_or_transport_error"
+                                     if fault else "command_budget")
