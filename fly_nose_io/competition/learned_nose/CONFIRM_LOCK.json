@@ -1,0 +1,9 @@
+{
+  "prereg_commit": "39eb212c2884af7518c76ef7a8c0c0ab59d05b69",
+  "sha256": {
+    "CONFIRM_PREREG.md": "ed2465df40ef798cd5c65e41e003a64482f9d390aa3ddf21a6e05aa0cc323fb1",
+    "confirm.py": "1cc4316bab452b628a65673bb50599fca34ce730992e77818b566091b5e20977",
+    "confirm_audit.py": "7b1c7b1a2e0b6117f8f6ca8d5e7155023cfd80ac1eb9f500fb1517f7c6553637",
+    "run.py": "8bfb773565ea029a5f88f1b413e1dbd4b43363ad9fa927bcbb754c08ea3623a3"
+  }
+}
