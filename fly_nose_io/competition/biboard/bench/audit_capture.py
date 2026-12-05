@@ -1,6 +1,6 @@
 """Archive enrolled radio data and motor decisions from a completed JSONL observer capture."""
 import argparse
-from collections import Counter
+from collections import Counter, defaultdict
 import hashlib
 import json
 from pathlib import Path
@@ -20,6 +20,27 @@ def audit(source, prefix, target, control):
     diags = [m for row in lines if (m := WINDOW.fullmatch(row))]
     pkt = [m for row in lines if (m := PACKET.fullmatch(row))]
     choices = Counter(m[6] for m in diags)
+    interval = next((int(s.split("=")[1]) for s in lines if s.startswith("FN interval_ms=")),500)
+    per_window = defaultdict(lambda:[[],[]])
+    for m in pkt:
+        per_window[(int(m[1])//interval+1)*interval][int(m[2])].append(int(m[3]))
+    stronger = Counter()
+    exact = Counter()
+    taught = False
+    for m in diags:
+        if m[6]=="teaching":
+            taught=True
+            continue
+        if not taught:
+            continue
+        levels=per_window[int(m[1])]
+        t,d=[median(v) if v else None for v in levels]
+        if t is not None and d is not None:
+            strongest="target" if t>d else "decoy" if t<d else "tie"
+            stronger[f"circuit_{m[6]}_stronger_{strongest}"] += 1
+        selector="target" if t is not None else "none"
+        exact[f"circuit_{m[6]}_exact_{selector}"] += 1
+
     summary = {
         "source_sha256": hashlib.sha256(raw).hexdigest(),
         "enrolled_reports": [sum(int(m[2]) == i for m in pkt) for i in [0,1]],
@@ -28,6 +49,8 @@ def audit(source, prefix, target, control):
             for i in [0,1]],
         "closed_windows": len(diags), "simultaneous_windows": sum(int(m[2])>0 and int(m[3])>0 for m in diags),
         "device_choices": dict(choices),
+        "both_present_post_teach_comparison_with_stronger_median_rssi": dict(stronger),
+        "post_teach_comparison_with_known_exact_target_selector": dict(exact),
         "compute_median_us_by_choice": {
             c:median(int(m[7]) for m in diags if m[6]==c) for c in choices},
         "motion_events": [r for r in kept if r.get("rx","").startswith(
