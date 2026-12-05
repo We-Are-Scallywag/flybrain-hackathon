@@ -24,7 +24,9 @@ def main():
     for level in range(-90, -49, 5):
         inputs.extend([[Advert(target, level)], [Advert(decoy, level)],
                        [Advert(target, level), Advert(decoy, -55)]])
-    dense = model.W
+    # Exercise each chosen matrix even when the team model defaults to its own CSR.
+    model.use_sparse = False
+    dense = pack.W
     sparse = csr_matrix(dense)
     outputs = {}
     times = {"dense": [], "csr": []}

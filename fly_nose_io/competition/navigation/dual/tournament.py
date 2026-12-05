@@ -198,7 +198,8 @@ def run(split, out):
     models = {}
     for name in ("connectome", "rewired"):
         model = FlyNose(load_variant(name, seed=0), seed=0)
-        model.W = csr_matrix(model.W)
+        if not getattr(model, "use_sparse", False):
+            model.W = csr_matrix(model.pack.W)
         models[name] = model
     cases = []
     with (

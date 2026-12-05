@@ -221,7 +221,9 @@ def main():
     models = {}
     for name in ("connectome", "rewired"):
         model = FlyNose(load_variant(name, seed=0), seed=0)
-        dense = model.W
+        # The audit explicitly selects the matrix used for each independent check.
+        model.use_sparse = False
+        dense = model.pack.W
         model.W = csr_matrix(dense)
         models[name] = (model, dense)
     stats = defaultdict(Counter)

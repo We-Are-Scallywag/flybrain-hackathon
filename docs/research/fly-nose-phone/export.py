@@ -31,13 +31,14 @@ def main():
     if pack_hash != EXPECTED_PACK:
         raise ValueError(f"pack changed: {pack_hash}")
     model = FlyNose(load_variant("connectome"), seed=0)
-    post, pre = np.nonzero(model.W)
+    weights = model.pack.W
+    post, pre = np.nonzero(weights)
     n = model.pack.n_neurons
     offsets = np.r_[0, np.cumsum(np.bincount(post, minlength=n))]
     data = {
         "n": n, "edges": len(post), "pack_sha256": pack_hash,
         "offset": blob(offsets, "<u4"), "pre": blob(pre, "<u2"),
-        "weight": blob(model.W[post, pre], "<f4"),
+        "weight": blob(weights[post, pre], "<f4"),
         "gain": blob(model.gain, "<f4"), "theta": blob(model.theta, "<f4"),
         "kcWeight": blob(model.kc_weight, "<f4"),
         "ornGlom": blob(model.orn_glom, "<i2"),
