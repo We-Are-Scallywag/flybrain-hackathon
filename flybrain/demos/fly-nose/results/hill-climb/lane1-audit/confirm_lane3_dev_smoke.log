@@ -1,0 +1,23 @@
+DEV SMOKE on seeds (61090, 61091): not a result
+noise RNG end state identical across variants for every (config, seed): True
+split+orn_noise rec_hi : connectome 0.300 rewired 0.338 random 0.188 glom_shuffle 0.338 | connectome-rewired -3.7 pp (-5.0, -2.5) | connectome-random +11.3 pp (+7.5, +15.0) | connectome-glom_shuffle -3.8 pp (-7.5, +0.0) | glom_shuffle-rewired +0.0 pp (-5.0, +5.0) | glom_cos 0.500 | connectome-glom_cos -20.0 pp (-22.5, -17.5)
+split+orn_noise rec_lo : connectome 0.575 rewired 0.450 random 0.213 glom_shuffle 0.650 | connectome-rewired +12.5 pp (+7.5, +17.5) | connectome-random +36.3 pp (+35.0, +37.5) | connectome-glom_shuffle -7.5 pp (-10.0, -5.0) | glom_shuffle-rewired +20.0 pp (+17.5, +22.5) | glom_cos 0.850 | connectome-glom_cos -27.5 pp (-27.5, -27.5)
+split+orn_noise pooled : connectome 0.438 rewired 0.394 random 0.200 glom_shuffle 0.494 | connectome-rewired +4.4 pp (+2.5, +6.2) | connectome-random +23.8 pp (+22.5, +25.0) | connectome-glom_shuffle -5.6 pp (-8.8, -2.5) | glom_shuffle-rewired +10.0 pp (+8.8, +11.3) | glom_cos 0.675 | connectome-glom_cos -23.8 pp (-25.0, -22.5)
+detect1.0       rec_hi : connectome 0.300 rewired 0.338 random 0.237 glom_shuffle 0.312 | connectome-rewired -3.7 pp (-10.0, +2.5) | connectome-random +6.2 pp (+0.0, +12.5) | connectome-glom_shuffle -1.2 pp (-2.5, +0.0) | glom_shuffle-rewired -2.5 pp (-7.5, +2.5) | glom_cos 0.525 | connectome-glom_cos -22.5 pp (-30.0, -15.0)
+detect1.0       rec_lo : connectome 0.637 rewired 0.650 random 0.388 glom_shuffle 0.663 | connectome-rewired -1.3 pp (-5.0, +2.5) | connectome-random +25.0 pp (+17.5, +32.5) | connectome-glom_shuffle -2.5 pp (-7.5, +2.5) | glom_shuffle-rewired +1.3 pp (+0.0, +2.5) | glom_cos 0.863 | connectome-glom_cos -22.5 pp (-27.5, -17.5)
+detect1.0       pooled : connectome 0.469 rewired 0.494 random 0.312 glom_shuffle 0.487 | connectome-rewired -2.5 pp (-3.7, -1.3) | connectome-random +15.6 pp (+15.0, +16.3) | connectome-glom_shuffle -1.9 pp (-3.7, +0.0) | glom_shuffle-rewired -0.6 pp (-3.7, +2.5) | glom_cos 0.694 | connectome-glom_cos -22.5 pp (-23.7, -21.3)
+detect0.4       rec_hi : connectome 0.300 rewired 0.150 random 0.188 glom_shuffle 0.338 | connectome-rewired +15.0 pp (+15.0, +15.0) | connectome-random +11.2 pp (+10.0, +12.5) | connectome-glom_shuffle -3.8 pp (-7.5, +0.0) | glom_shuffle-rewired +18.8 pp (+15.0, +22.5) | glom_cos 0.475 | connectome-glom_cos -17.5 pp (-22.5, -12.5)
+detect0.4       rec_lo : connectome 0.487 rewired 0.338 random 0.275 glom_shuffle 0.500 | connectome-rewired +15.0 pp (+10.0, +20.0) | connectome-random +21.2 pp (+12.5, +30.0) | connectome-glom_shuffle -1.3 pp (-2.5, +0.0) | glom_shuffle-rewired +16.2 pp (+10.0, +22.5) | glom_cos 0.825 | connectome-glom_cos -33.8 pp (-35.0, -32.5)
+detect0.4       pooled : connectome 0.394 rewired 0.244 random 0.231 glom_shuffle 0.419 | connectome-rewired +15.0 pp (+12.5, +17.5) | connectome-random +16.2 pp (+11.2, +21.2) | connectome-glom_shuffle -2.5 pp (-5.0, +0.0) | glom_shuffle-rewired +17.5 pp (+12.5, +22.5) | glom_cos 0.650 | connectome-glom_cos -25.6 pp (-28.7, -22.5)
+unfixed         rec_hi : connectome 0.287 rewired 0.438 random 0.150 glom_shuffle 0.325 | connectome-rewired -15.0 pp (-15.0, -15.0) | connectome-random +13.8 pp (+10.0, +17.5) | connectome-glom_shuffle -3.7 pp (-7.5, +0.0) | glom_shuffle-rewired -11.3 pp (-15.0, -7.5)
+unfixed         rec_lo : connectome 0.588 rewired 0.712 random 0.237 glom_shuffle 0.675 | connectome-rewired -12.5 pp (-17.5, -7.5) | connectome-random +35.0 pp (+32.5, +37.5) | connectome-glom_shuffle -8.7 pp (-10.0, -7.5) | glom_shuffle-rewired -3.7 pp (-7.5, +0.0)
+unfixed         pooled : connectome 0.438 rewired 0.575 random 0.194 glom_shuffle 0.500 | connectome-rewired -13.8 pp (-16.3, -11.2) | connectome-random +24.4 pp (+23.8, +25.0) | connectome-glom_shuffle -6.2 pp (-7.5, -5.0) | glom_shuffle-rewired -7.5 pp (-11.3, -3.7)
+trend rec_hi : (connectome-rewired at detect0.4) - (same at detect1.0) +18.7 pp (+12.5, +25.0)
+trend rec_hi : (connectome-glom_shuffle at detect0.4) - (same at detect1.0) -2.5 pp (-7.5, +2.5)
+trend rec_lo : (connectome-rewired at detect0.4) - (same at detect1.0) +16.3 pp (+7.5, +25.0)
+trend rec_lo : (connectome-glom_shuffle at detect0.4) - (same at detect1.0) +1.3 pp (-2.5, +5.0)
+trend pooled : (connectome-rewired at detect0.4) - (same at detect1.0) +17.5 pp (+16.2, +18.8)
+trend pooled : (connectome-glom_shuffle at detect0.4) - (same at detect1.0) -0.6 pp (-1.3, +0.0)
+scorers rec_hi: match 0.550 jaccard 0.575
+scorers rec_lo: match 0.863 jaccard 0.912
+scorers pooled: match 0.706 jaccard 0.744

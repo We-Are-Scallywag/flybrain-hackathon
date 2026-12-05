@@ -16,7 +16,7 @@ from flybrain_data.controls import make_control
 from flybrain_data.pack import CircuitPack
 
 from .build import ROLES, pack_file
-from .encoder import Advert, orn_drive
+from .encoder import Advert, orn_drive, orn_drive_lane3
 
 STEPS = 16  # ORN -> PN -> KC -> MBON takes 3 steps; the rest lets LN/APL feedback settle
 LEAK = 0.5  # rate update r <- (1-LEAK) r + LEAK f(pre); damps the delayed APL/LN feedback
@@ -36,8 +36,59 @@ def load_variant(variant: str = "connectome", seed: int = 0) -> CircuitPack:
         return pack
     role = np.array(pack.metadata["role"])
     coarse = dataclasses.replace(pack, cell_type=role)
-    out = make_control(coarse, variant, seed=seed)
+    if variant == "glom_shuffle":
+        out = _glom_shuffle(pack, make_control(coarse, "rewired", seed=seed), seed)
+    else:
+        out = make_control(coarse, variant, seed=seed)
     return dataclasses.replace(out, cell_type=pack.cell_type)
+
+
+def _glom_shuffle(real: CircuitPack, rewired: CircuitPack, seed: int) -> CircuitPack:
+    """The role shuffle ("rewired", same seed) everywhere except ORN->PN. That block is the real
+    one after degree-preserving double-edge swaps restricted to edges with the same (ORN
+    glomerulus, PN glomerulus) labels; an empty label is its own group. So every PN keeps its
+    in-degree from every glomerulus: which glomerulus feeds which PN is real, which ORN of that
+    glomerulus does it is scrambled. Counts travel with the presynaptic end, as in rewire()."""
+    role = np.array(real.metadata["role"])
+    glom = np.array(real.metadata["glomerulus"])
+    orn, pn = np.flatnonzero(role == "ORN"), np.flatnonzero(role == "PN")
+    block = real.counts[np.ix_(pn, orn)]
+    r, c = np.nonzero(block)
+    pre, post = orn[c], pn[r]
+    groups: dict[tuple[str, str], list[int]] = {}
+    for i, (a, b) in enumerate(zip(pre, post, strict=True)):
+        groups.setdefault((glom[a], glom[b]), []).append(i)
+    rng = np.random.default_rng([seed, 1])  # own stream: the role shuffle's draws are untouched
+    new_post = post.copy()
+    present = set(zip(post.tolist(), pre.tolist(), strict=True))
+    accepted = 0
+    for edges in groups.values():
+        e = np.asarray(edges)
+        if len(e) < 2:
+            continue
+        for i, j in rng.choice(e, (20 * len(e), 2)):
+            a, b, c2, d = pre[i], new_post[i], pre[j], new_post[j]
+            if a == c2 or b == d or (d, a) in present or (b, c2) in present:
+                continue
+            present -= {(b, a), (d, c2)}
+            present |= {(d, a), (b, c2)}
+            new_post[i], new_post[j] = d, b
+            accepted += 1
+    assert len(present) == len(pre)
+    assert np.array_equal(np.bincount(post), np.bincount(new_post))  # PN in-degree
+    assert np.array_equal(glom[new_post], glom[post])  # each edge still lands in its glomerulus
+    counts = rewired.counts.copy()
+    counts[np.ix_(pn, orn)] = 0
+    counts[new_post, pre] = real.counts[post, pre]
+    assert counts[np.ix_(pn, orn)].sum() == block.sum()
+    return rewired.replace_counts(
+        counts,
+        variant="glom_shuffle",
+        control="rewired (role shuffle) except ORN->PN: real block, glomerulus-preserving swaps",
+        glom_swaps_accepted=accepted,
+        glom_edges_moved=int((new_post != post).sum()),
+        glom_edges=len(pre),
+    )
 
 
 @dataclass
@@ -48,9 +99,14 @@ class Smell:
 
 
 class FlyNose:
-    def __init__(self, pack: CircuitPack, seed: int = 0):
+    def __init__(self, pack: CircuitPack, seed: int = 0, lane3: dict | None = None):
+        """lane3 (hill-climb lane 3; None = original model). Keys:
+        split_apl: bool, PN divisive normalisation scales only PN->KC input, not APL->KC.
+        encoding: "glom" (default) | "orn_norm" | "orn_noise"; rssi_sd_db, p_detect, noise_seed."""
         self.pack = pack
         self.seed = seed
+        self.lane3 = dict(lane3 or {})
+        self._noise_rng = np.random.default_rng(self.lane3.get("noise_seed", 0))
         role = np.array(pack.metadata["role"])
         glom = np.array(pack.metadata["glomerulus"])
         self.idx = {r: np.flatnonzero(role == r) for r in ROLES}
@@ -60,6 +116,7 @@ class FlyNose:
         self.W = pack.W  # dense copy: used only for the weight slices below and the equality test
         n = pack.n_neurons
         self.Wsp = sp.csr_matrix(self.W)  # 46k edges: the stepping loop uses this
+        self.W_kc_pn = sp.csr_matrix(self.W[np.ix_(self.idx["KC"], self.idx["PN"])])
         self.use_sparse = True
         self.role_of = np.zeros(n, dtype=np.int8)
         for i, r in enumerate(ROLES):
@@ -87,14 +144,26 @@ class FlyNose:
             inp = self.Wsp @ r if self.use_sparse else self.W @ r
             if self.pn_ref > 0:  # divisive normalisation of Kenyon-cell input by total PN activity
                 total = r[self.idx["PN"]].sum(0)
-                inp[self.idx["KC"]] *= np.minimum(self.pn_ref / np.maximum(total, 1e-6), NORM_MAX)
+                scale = np.minimum(self.pn_ref / np.maximum(total, 1e-6), NORM_MAX)
+                if self.lane3.get("split_apl"):  # lane 3 fix (a): scale only the PN->KC part
+                    inp[self.idx["KC"]] += (scale - 1.0) * (self.W_kc_pn @ r[self.idx["PN"]])
+                else:
+                    inp[self.idx["KC"]] *= scale
             pre = self.gain[:, None] * inp
             pre[self.idx["ORN"]] = drive
             r = (1 - LEAK) * r + LEAK * np.clip(pre - self.theta[:, None], 0.0, RATE_MAX)
         return r, pre
 
     def _drive(self, adverts_batch: list[list[Advert]]) -> np.ndarray:
-        cols = [orn_drive(a, self.orn_glom, len(self.glomeruli)) for a in adverts_batch]
+        enc = self.lane3.get("encoding", "glom")
+        if enc == "glom":
+            cols = [orn_drive(a, self.orn_glom, len(self.glomeruli)) for a in adverts_batch]
+        else:
+            kw = {k: self.lane3[k] for k in ("rssi_sd_db", "p_detect") if k in self.lane3}
+            cols = [
+                orn_drive_lane3(a, self.orn_glom, len(self.glomeruli), enc, self._noise_rng, **kw)
+                for a in adverts_batch
+            ]
         return np.stack(cols, axis=1).astype(np.float32)
 
     # ---- calibration (identical for every variant) --------------------------------------

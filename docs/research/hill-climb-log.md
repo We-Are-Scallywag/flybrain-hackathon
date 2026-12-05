@@ -49,7 +49,14 @@ What C2 does not show, kept with the result:
 - Forking paths the PREREG did not list: `orn_norm` also lost; the pooled metric replaced "both
   regimes" after DEV showed a thin test-noise margin (each regime passed anyway).
 - Random wiring is a weak null (degenerate calibration). Simulation only.
-- Brian's decision on use: pending. (C1: left out of the video and form, repo notes only.)
+- Brian's decision (Dec 5, about 3:35 PM PT, relayed by comms): C2 is left out of the video and
+  form; repo notes only, with the wording above. Same for C1.
+- Everything for C2 is on main: prereg, runner, raw rows and printed output in
+  `flybrain/demos/fly-nose/results/hill-climb/` (`PREREG-lane3.md`, `confirm_lane3.py`,
+  `confirm_lane3_trials.csv`, `confirm_lane3_selftest.csv`, `confirm_lane3_output.txt`); DEV
+  write-ups in `hill-climb/lane3.md`, `lane3-dose.md`, `lane1-audit.md`. The model changes are
+  flag-gated (`FlyNose(..., lane3=...)`); the default model is unchanged (checked after the merge:
+  `selftest.evaluate` on seed 63000 reproduces the C1 rows exactly).
 
 What C1 does and does not show (refuter's weaknesses, kept with the result):
 - The target score is exactly 1.0 in all 90 rows, so the ratio is just 1 / decoy score. The only
