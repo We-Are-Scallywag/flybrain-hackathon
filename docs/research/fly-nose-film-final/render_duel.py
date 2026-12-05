@@ -63,7 +63,7 @@ def main():
         for fi in range(SECONDS*FPS):
             t=min(longest,max(0,int((fi/FPS-1.5)*longest/17.5)))
             im=Image.new('RGB',(1280,720),BG);d=ImageDraw.Draw(im)
-            put(d,47,29,'TWO ENROLLED PHONES   /   CLOSED-LOOP TOURNAMENT',18,TEAL,'mono')
+            put(d,47,29,'TWO ENROLLED PHONES   /   KINEMATIC ROOM SIMULATION',18,TEAL,'mono')
             put(d,43,76,'Which phone does the robot actually reach?',48,WHITE,'serif')
             m=base.copy();md=ImageDraw.Draw(m)
             for policy,color in [('strongest_rssi',PINK),('connectome',TEAL)]:

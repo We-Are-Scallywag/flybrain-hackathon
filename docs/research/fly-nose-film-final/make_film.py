@@ -1,5 +1,6 @@
 """Assemble the evidence cut using recorded clips, saved results and line-aligned audio."""
 import argparse
+import csv
 import json
 import math
 import subprocess
@@ -15,6 +16,7 @@ HERE = Path(__file__).resolve().parent
 RESEARCH = HERE.parent
 ROOT = HERE.parents[2]
 SOURCE = RESEARCH / 'fly-nose-video'
+EMBODIED = ROOT / 'fly_nose_io/competition/embodied'
 FPS = 24
 W, H = 1280, 720
 TOP = 612
@@ -54,8 +56,9 @@ def frame(scene):
         img.paste(panel,((W-panel.width)//2,0))
         return img
     heads={'circuit':('Circuit extraction','Right-hemisphere fly wiring'),
-           'controls':('Recognition experiment','Does connectivity change the score?'),
-           'navigation':('Held-out navigation','Which controller finds the phone?'),
+           'team_benchmark':('Target identity supplied  /  75 held-out fields','Can the fly steer using the target’s signal?'),
+           'phase_results':('MuJoCo gait trials','Which targets did the bodies reach?'),
+           'navigation':('48 kinematic room fields','Which controller finds the phone?'),
            'compute':('On-site ARM CPU','Same circuit, sparse computation'),
            'phone':('Portable replay','A circuit small enough to carry'),
            'close':('Fly Nose','One circuit, two different jobs')}
@@ -69,20 +72,22 @@ def frame(scene):
             put(d,x,246,num,67,WHITE,'serif'); put(d,x,326,label,23,QUIET)
         put(d,62,430,'Receptor input  →  Antennal lobe  →  Mushroom body',33,GOLD)
         put(d,62,492,'FlyWire v783  ·  Pair threshold ≥ 5 synapses  ·  16 rate updates',24,QUIET)
-    elif scene=='controls':
-        put(d,62,241,'Mean target / decoy score',28,QUIET)
-        put(d,688,241,'Held-out rank accuracy',28,QUIET)
-        for i,(name,value) in enumerate([('Fly',4.66),('Rewired',2.38),('Random',3.98)]):
-            y=305+i*63
-            put(d,62,y,name,26,WHITE)
-            d.rectangle((199,y+3,199+int(225*value/5),y+20),fill=TEAL if i==0 else RULE)
-            put(d,453,y,f'{value:.2f}×',28,WHITE,'bold')
-        for i,(name,value) in enumerate([('Fly',82.1),('Token template',100.0)]):
-            y=305+i*72
-            put(d,688,y,name,26,WHITE)
-            put(d,1000,y-4,f'{value:g}%',35,GOLD,'bold')
-        put(d,62,525,'Teaching stimulus included; 3 wiring seeds.',21,QUIET)
-        put(d,688,525,'64 held-out pairs × 4 identifiable conditions.',21,QUIET)
+    elif scene=='team_benchmark':
+        with (ROOT/'flybrain/demos/fly-nose/results/trials.csv').open(newline='') as f:
+            runs=[r for r in csv.DictReader(f) if r['split']=='heldout']
+        nfields=len({r['field_id'] for r in runs})
+        for i,(name,key) in enumerate([('Fly circuit','nose_connectome'),('Rewired','nose_rewired'),
+                                       ('No learning','nose_nolearn'),('Filtered RSSI','rssi_filtered')]):
+            rows=[r for r in runs if r['policy']==key]
+            wins=sum(int(r['success']) for r in rows)
+            rate=wins/len(rows)
+            y=242+i*63
+            put(d,62,y,name,28,WHITE)
+            d.rectangle((354,y+5,354+int(1270*rate),y+24),fill=TEAL if i==0 else GOLD if i==3 else RULE)
+            put(d,735,y-3,f'{100*rate:.1f}%',33,WHITE,'bold')
+            put(d,960,y,f'{wins} / {len(rows)}',25,QUIET,'mono')
+        put(d,62,522,f'{len(runs):,} held-out trials across all arms   ·   {nfields} fields   ·   3 neural seeds',22,QUIET)
+        put(d,62,562,'Arrival within 0.5 m in 180 s   ·   Each plotted arm receives only target windows.',21,GOLD)
     elif scene=='navigation':
         r=json.loads((ROOT/'fly_nose_io/competition/navigation/results/heldout.json').read_text())
         methods=[('Stock fly','stock_fly'),('RSSI probe','probe_m0'),('Spatial fit','fit_l1'),('Spatial fit + fly gate','flyfit_l1_g0.2')]
@@ -97,6 +102,25 @@ def frame(scene):
             put(d,739,y,f"{stat['arrivals']:2} / {stat['n']}",28,WHITE,'mono')
         put(d,62,515,'Gold = arrival within 7 cm in ≤45 simulated seconds. Each tile is one field.',23,GOLD)
         put(d,62,556,'Severe transfer: unchanged fit 0 / 48 on fresh synthetic distortions.',22,QUIET)
+    elif scene=='phase_results':
+        resume=json.loads((EMBODIED/'results/phase/measurements.json').read_text())['scenarios']
+        restart=json.loads((EMBODIED/'results/measurements.json').read_text())['scenarios']
+        put(d,62,232,'250 ms motion commands',24,QUIET)
+        put(d,663,232,'Fly circuit',26,TEAL,'bold')
+        put(d,925,232,'RSSI probe',26,GOLD,'bold')
+        for i,(label,row) in enumerate([
+                ('Ahead  ·  restart frame',restart['aligned']),
+                ('Ahead  ·  resume frame',resume['aligned']),
+                ('Side  ·  resume frame',resume['lateral'])]):
+            y=300+i*74
+            put(d,62,y,label,30,WHITE)
+            for x,key in [(663,'fly'),(925,'probe')]:
+                result=row[key]
+                arrived=result['outcome']=='arrival'
+                value=(f"Arrived {result['trial_end_ms']/1000:.2f} s" if arrived
+                       else f"Timeout {result['trial_end_ms']/1000:g} s")
+                put(d,x,y,value,26,TEAL if arrived else QUIET)
+        put(d,62,548,'24 cm target offset   ·   7 cm arrival radius   ·   V1 body model   ·   flat floor',22,QUIET)
     elif scene=='compute':
         r=json.loads((RESEARCH/'fly-nose-device/results.json').read_text())
         for x,key in [(62,'dense'),(661,'csr')]:
@@ -105,10 +129,10 @@ def frame(scene):
             put(d,x,418,f"{r[key+'_weight_bytes']/1e6:.2f} MB of weight arrays",24,TEAL)
         put(d,62,519,'Warm single-window call  ·  112 calls per representation  ·  RTX Spark N1X CPU',22,QUIET)
     elif scene=='phone':
-        put(d,62,240,'490 KB',81,WHITE,'serif'); put(d,62,335,'Standalone HTML, fixed packets',25,QUIET)
-        put(d,665,240,'15,582 / 15,582',58,TEAL,'serif'); put(d,667,335,'Kenyon-cell bits matched Python',25,QUIET)
-        put(d,62,437,'Node.js + WebKitGTK JavaScriptCore  /  ARM64 Linux',29,WHITE)
-        put(d,62,502,'Physical iPhone run remains to be filmed.',25,GOLD)
+        put(d,62,240,'109,074 / 109,074',78,TEAL,'serif')
+        put(d,62,340,'Kenyon-cell decisions matched Python in 42 synthetic windows.',29,WHITE)
+        put(d,62,434,'iPhone Swift core  ·  release build on ARM64 Linux',27,QUIET)
+        put(d,62,507,'Physical iPhone capture and live radio measurements pending.',25,GOLD)
     elif scene=='close':
         put(d,62,247,'Recognize the enrolled signal.',45,WHITE,'serif')
         put(d,62,314,'Move to collect new evidence.',45,TEAL,'serif')
@@ -163,6 +187,8 @@ def main():
                     sound.writeframesraw(chunk);n_samples+=count
                     gap=round(.12*rate); sound.writeframesraw(bytes(2*gap));n_samples+=gap
                 n=math.ceil((n_samples/rate+.22)*FPS)
+                if key == 'embodied':
+                    n=max(n,15*FPS)  # Keep the original one-second lead and full 12 s physics clock.
                 # Fractional samples at frame boundaries are rounded against the full timeline.
                 total=round((start+n)*rate/FPS)-round(start*rate/FPS)
                 sound.writeframesraw(bytes((total-n_samples)*2))
@@ -174,6 +200,10 @@ def main():
                     input_args=['-i',args.phone_footage]
                     filt=(f'fps={FPS},scale=1280:612:force_original_aspect_ratio=decrease,'
                           f'pad={W}:{H}:(ow-iw)/2:(612-ih)/2:color=0x0e2626,tpad=stop_mode=clone:stop_duration={duration:.4f}')
+                elif key == 'embodied':
+                    input_args=['-i',EMBODIED/'bittle-closed-loop.mp4']
+                    filt=(f'fps={FPS},scale=1088:612,pad={W}:{H}:96:0:color=0x0e2626,'
+                          f'tpad=stop_mode=clone:stop_duration={duration:.4f}')
                 elif key in CLIPS:
                     name,ss,span=CLIPS[key]
                     input_args=['-ss',ss,'-t',span,'-i',(HERE if key in ('hero','duel') else SOURCE)/name]

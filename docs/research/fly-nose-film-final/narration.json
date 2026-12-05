@@ -2,7 +2,7 @@
   {
     "id": "open",
     "lines": [
-      "Two phones are transmitting. Can a robot use a fly\u2019s smell circuit to reach the one we taught it?"
+      "Two phones are transmitting. Can a robot use a fly’s smell circuit to reach the one we taught it?"
     ]
   },
   {
@@ -15,7 +15,7 @@
   {
     "id": "duel",
     "lines": [
-      "Here are two runs with the same start, phones and movement algorithm. The fly selector reaches its taught target. Following the loudest signal takes the robot to the decoy.",
+      "In a kinematic room simulation, the robots share a start and a movement algorithm. The fly selector reaches its taught target. Following the loudest signal takes the robot to the decoy.",
       "Across forty-eight simulated fields, the fly reached twenty-seven targets and zero decoys. Strongest signal reached five targets and twenty-six decoys.",
       "Exact identifier matching reached twenty-eight targets. Rewiring tied the fly at twenty-seven."
     ]
@@ -29,16 +29,16 @@
     ]
   },
   {
-    "id": "controls",
+    "id": "team_benchmark",
     "lines": [
-      "The original wiring separated target from decoys more strongly than either wiring control in the first test.",
-      "Recognition on unseen identifiers was tougher. The fly ranked eighty-two percent correctly. A direct token template got every identifiable case."
+      "In a separate test across seventy-five fields, these four methods were given the target’s signal. Learning raised fly arrivals from eight percent to nineteen.",
+      "Rewired reached twenty percent. Filtered signal strength reached twenty-five. The original wiring showed no advantage here."
     ]
   },
   {
     "id": "hero",
     "lines": [
-      "How does the robot find a direction? In this milder field, short forward probes collect signal readings at different positions.",
+      "This three-dimensional replay follows logged kinematic poses in our captured room. Short probes sample radio strength at different positions.",
       "The estimated location guides each turn. Only the viewer sees the map. The robot arrives in fifteen simulated seconds."
     ]
   },
@@ -56,21 +56,28 @@
     ]
   },
   {
-    "id": "gait",
+    "id": "embodied",
     "lines": [
-      "A physics replay shows the body travels nineteen millimeters after its walking command expires."
+      "Now the body moves in physics simulation. A target starts twenty-four centimeters straight ahead. Both robots run the same fly circuit.",
+      "After each stop, the left gait restarts and times out. The right resumes and arrives in nine point zero five seconds."
+    ]
+  },
+  {
+    "id": "phase_results",
+    "lines": [
+      "The signal-strength probe arrived at the same time. Both timed out on the side target. The gait timing of a real robot remains unmeasured."
     ]
   },
   {
     "id": "compute",
     "lines": [
-      "Sparse storage kept every connection and cut median laptop inference time to under a millisecond."
+      "On the Spark’s ARM processor, sparse weights cut median inference time to under a millisecond."
     ]
   },
   {
     "id": "phone",
     "lines": [
-      "The standalone browser replay matched Python on all cell decisions across six synthetic windows. Physical iPhone footage and live radio measurements are pending."
+      "On Linux, our iPhone app’s Swift core matched Python on every cell decision across forty-two synthetic windows. A physical phone recording and live radio measurements are pending."
     ]
   },
   {
