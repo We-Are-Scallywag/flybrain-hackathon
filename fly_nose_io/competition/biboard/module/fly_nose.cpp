@@ -15,6 +15,7 @@ namespace flynose {
 namespace {
 portMUX_TYPE mux = portMUX_INITIALIZER_UNLOCKED;
 Gate gate;
+FreshPair recent;
 Selector ids[2];
 fly::Queue fifo;
 fly::Window window;
@@ -66,8 +67,10 @@ void gap(esp_gap_ble_cb_event_t event, esp_ble_gap_cb_param_t *p) {
         if (role < 0) return;
         portENTER_CRITICAL(&mux);
         auto now = nowMs();
-        if (epochMs >= 0 && gate.running(now) && !fifo.push(now - epochMs, role, r.rssi))
-            failLocked("queue_overflow");
+        if (epochMs >= 0 && gate.running(now)) {
+            recent.push(role, now, r.rssi);
+            if (!fifo.push(now - epochMs, role, r.rssi)) failLocked("queue_overflow");
+        }
         portEXIT_CRITICAL(&mux);
     } else if (event == ESP_GAP_BLE_SCAN_STOP_COMPLETE_EVT) {
         fail("scan_stopped");
@@ -117,7 +120,11 @@ void scan(fly::Responder &model) {
                                      d.selected == fly::Selection::target, paired);
         if (!accepted && !fault) failLocked("expired");
         portEXIT_CRITICAL(&mux);
-        if (!accepted) break;
+        if (!accepted) {
+            Serial.printf("FN rejected end=%u compute_us=%lu lag_ms=%lld\n",
+                          window.end, (unsigned long)cost, nowMs() - epoch - window.end);
+            break;
+        }
         const char *names[] = {"none", "teaching", "target", "decoy", "tie"};
         // UART logging stays on this worker after gate publication. A saturated
         // queue or late next window prevents any fresh cue from being issued.
@@ -146,6 +153,7 @@ void worker(void *) {
         started = startRadio();
         if (!started) fail("radio_init");
         else {
+            Serial.printf("FN interval_ms=%u\n", intervalMs);
             Serial.printf("FN ready target=%s control=%s\n", ids[0].text, ids[1].text);
             scan(*model);
         }
@@ -181,7 +189,8 @@ void stop() {
 
 bool trailEligible() {
     portENTER_CRITICAL(&mux);
-    bool eligible = gate.trailEligible(nowMs());
+    const auto now = nowMs();
+    bool eligible = gate.trailEligible(now) && recent.eligible(now);
     portEXIT_CRITICAL(&mux);
     return eligible;
 }

@@ -1,0 +1,25 @@
+{"elapsed_ms":543,"rx":"Low power: 2.27V. The robot won't move."}
+{"elapsed_ms":549,"rx":"Bittle X"}
+{"elapsed_ms":2044,"tx":"?"}
+{"elapsed_ms":2787,"rx":"Bittle X"}
+{"elapsed_ms":2787,"rx":"B10_250717"}
+{"elapsed_ms":3433,"tx":"?sniff"}
+{"elapsed_ms":5588,"rx":"FN sniff accepted lowBattery=1 imu=0 prior=0 last=109 rest=0 up=0 queueClear=1"}
+{"elapsed_ms":5589,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":7441,"rx":"FN ready target=707832c4-b2f2-4f2b-86c6-2a4950960bc3 control=99967528-0625-472c-8271-6963cb45c351"}
+{"elapsed_ms":8383,"rx":"FN packet=9,1,-56"}
+{"elapsed_ms":8383,"rx":"FN packet=43,1,-56"}
+{"elapsed_ms":8384,"rx":"FN packet=156,1,-52"}
+{"elapsed_ms":8384,"rx":"FN packet=193,1,-51"}
+{"elapsed_ms":8384,"rx":"FN packet=225,0,-72"}
+{"elapsed_ms":8384,"rx":"FN packet=225,1,-51"}
+{"elapsed_ms":8394,"rx":"FN packet=298,1,-50"}
+{"elapsed_ms":8394,"rx":"FN packet=331,1,-53"}
+{"elapsed_ms":8394,"rx":"FN packet=336,0,-65"}
+{"elapsed_ms":8394,"rx":"FN packet=366,1,-52"}
+{"elapsed_ms":8395,"rx":"FN packet=441,0,-63"}
+{"elapsed_ms":8395,"rx":"FN packet=460,1,-50"}
+{"elapsed_ms":8402,"rx":"FN packet=474,0,-68"}
+{"elapsed_ms":8403,"rx":"FN packet=488,1,-50"}
+{"elapsed_ms":8403,"rx":"FN window=500 counts=4,10 scores=0.0000,0.0000 selected=teaching us=431254"}
+{"elapsed_ms":9295,"rx":"FN ended=expired"}

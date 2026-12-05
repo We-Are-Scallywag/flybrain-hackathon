@@ -28,7 +28,7 @@ def check(lines, target, control):
     max_error = 0.
     selected = Counter()
     head_requests = []
-    next_end = 500
+    interval_ms = next_end = 500
 
     @lru_cache(None)
     def score(role, rssi):
@@ -36,7 +36,11 @@ def check(lines, target, control):
 
     for line in lines:
         line = line.strip()
-        if line.startswith("FN ready "):
+        if line.startswith("FN interval_ms="):
+            if ready: raise ValueError("session clock changed after startup")
+            interval_ms = next_end = int(line.split("=")[1])
+            if interval_ms not in (500, 1000): raise ValueError("unsupported window size")
+        elif line.startswith("FN ready "):
             if ready or line != f"FN ready target={target} control={control}":
                 raise ValueError("unexpected enrollment or second boot")
             ready = True
@@ -76,11 +80,11 @@ def check(lines, target, control):
             max_error = max(max_error, err)
             selected[choice] += 1
             last_end = next_end
-            next_end += 500
+            next_end += interval_ms
             samples = [[], []]
     if any(samples) or not selected["target"]:
         raise ValueError("incomplete final window or no post-teaching target decision")
-    return dict(checked_windows=sum(selected.values()), counts_by_choice=dict(selected),
+    return dict(window_ms=interval_ms, checked_windows=sum(selected.values()), counts_by_choice=dict(selected),
                 reports=reports, max_absolute_score_error=max_error,
                 reported_joint0_requests=head_requests,
                 scope="Logged software joint requests; physical movement requires observation.")

@@ -1,5 +1,6 @@
 #pragma once
 #include "fly_nose.h"
+#include "interval.h"
 #include <stdint.h>
 
 namespace flynose {
@@ -24,17 +25,19 @@ class Gate {
         return running(now) && pairedWindows >= 2 && now < pairUntil;
     }
     bool publish(int64_t now, int64_t windowEnd, bool target, int64_t pairedReport = -1) {
-        if (!running(now) || now < windowEnd || now >= windowEnd + 500) {
+        if (!running(now) || now < windowEnd || now >= windowEnd + intervalMs) {
             stop();
             return false;
         }
-        // The next 500ms window must close AND finish computing by this time.
-        validUntil = target ? windowEnd + 1000 : 0;
+        // The next observation window must close AND finish computing by this time.
+        validUntil = target ? windowEnd + 2 * intervalMs : 0;
         if (target && pairedReport >= 0 && pairedReport < windowEnd &&
-            windowEnd - pairedReport <= 500 && now < pairedReport + 750) {
-            pairedWindows = pairedWindows && windowEnd == previousPairEnd + 500 ? 2 : 1;
+            windowEnd - pairedReport <= 500) {
+            pairedWindows = pairedWindows && windowEnd == previousPairEnd + intervalMs ? 2 : 1;
             previousPairEnd = windowEnd;
-            pairUntil = pairedReport + 750;
+            // Limit the age of the neural result. The radio guard independently
+            // checks four packets received during or after this computation.
+            pairUntil = intervalMs == 500 ? pairedReport + 750 : windowEnd + 1500;
         } else {
             pairedWindows = 0;
             pairUntil = 0;

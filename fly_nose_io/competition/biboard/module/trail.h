@@ -1,4 +1,5 @@
 #pragma once
+#include "interval.h"
 #include "window.h"
 
 namespace flynose {
@@ -9,6 +10,26 @@ namespace flynose {
 #endif
 constexpr double nearRssiDbm = FLY_NOSE_TRAIL_NEAR_DBM;
 static_assert(nearRssiDbm > -127 && nearRssiDbm < 0, "unusable near RSSI cutoff");
+
+static_assert(fly::windowMs == intervalMs, "window reducer and gate configuration differ");
+
+class FreshPair {
+    struct Sample { int64_t ms = -1; int rssi = 0; };
+    Sample samples[2][2];
+  public:
+    void push(unsigned role, int64_t ms, int rssi) {
+        samples[role][0] = samples[role][1];
+        samples[role][1].ms = ms;
+        samples[role][1].rssi = rssi;
+    }
+    bool eligible(int64_t now) const {
+        if (samples[0][0].ms < 0 || samples[1][0].ms < 0 ||
+            now - samples[0][0].ms >= 750 || now - samples[1][0].ms >= 750) return false;
+        const double target = .5 * (samples[0][0].rssi + samples[0][1].rssi);
+        const double decoy = .5 * (samples[1][0].rssi + samples[1][1].rssi);
+        return target < nearRssiDbm && target - decoy >= 4.;
+    }
+};
 
 inline int64_t pairedReportMs(const fly::Window &w, const fly::Decision &d, int64_t epochMs) {
     if (d.selected != fly::Selection::target || d.scores[0] < .5 ||
