@@ -2,23 +2,24 @@
 
 [Play the narrated film](fly-nose-judging-cut.mp4) · [Read the English captions](fly-nose.en.srt) · [Scene timings](chapters.json)
 
-The 2:51.00 private team master follows a simulated robot that must choose between two phones. It shows where one-shot learning helped steering, how the original fly wiring performed against shuffled wiring and a field-overlap matcher, and what the physical robot acknowledged. All on-screen robot movement comes from logged simulation traces. The physical chapter uses the actual USB and radio trial records. The audio is synthetic narration. The film has not been submitted.
+The private team master follows a simulated robot choosing between two phones, then compares its fly wiring with shuffled wiring and conventional algorithms. The original wiring scored lower on recognition, and steering showed no advantage over the controls. A separate battery-only Bittle trial ended with an operator observing its feet cycle and then remain still. The hardware chapter presents the records. All moving robot images in the film come from logged simulations. Narration is synthetic. Submission remains with the team.
 
 ## What appears on screen
 
 | Time | Evidence |
 |---|---|
-| 0:00–0:19 | Photo-based V2 Bittle model and the 4,337 selected FlyWire neurons. |
-| 0:19–0:48 | Two enrolled phones in a kinematic room simulation. In seed 4001 the fly reaches the target and the loudest-signal selector reaches the decoy. Results from all 48 paired fields appear beside the replay. |
-| 0:48–0:59 | Kenyon-cell activity under weaker target and louder decoy input. |
-| 0:59–1:17 | One noisy synthetic learning advert and ten candidates. Across 900 trials per approach, fly wiring picked the target 27.0% of the time, shuffled wiring 36.7%, and the Jaccard field-overlap matcher 59.2%. |
-| 1:17–1:33 | Population-code steering on 75 unseen simulated fields with target identity supplied. Filtered signal strength reaches 25.3%, fly 18.2%, shuffled 18.7%, and fly without learning 5.3%. |
-| 1:33–1:50 | 3D replay of logged kinematic poses from the first conventional-probe miss recovered by the estimator. The map shows the viewer ground truth. |
-| 1:50–2:04 | On 48 paired kinematic fields, both spatial-fit methods reach 32 targets, the simple probe 5 and the stock fly 2. The unchanged fit reaches zero on the severe transfer panel. |
-| 2:04–2:20 | A scanned wall cuts forward motion when the simulated torso is 16.00 cm away. Removing that wall lets the conventional probe continue through the same pose. |
-| 2:20–2:35 | MuJoCo trial replay. Restarting the gait times out. Resuming the gait reaches the goal at 9.05 simulated seconds, as does the signal-strength control. |
-| 2:35–2:46 | The Bittle acknowledges a replay-driven buzzer command. A separate 30-second live radio trial hears zero enrolled packets and sends no gait command. |
-| 2:46–2:51 | Conclusions and credits. |
+| 0:00–0:07 | A photo-based Bittle V2 proxy introduces the two-phone task. |
+| 0:07–0:19 | The right-side FlyWire olfactory subgraph contributes 4,337 neurons. |
+| 0:19–0:41 | Seed 4001 and aggregate arrivals across 48 two-phone fields. Motion is kinematic. |
+| 0:41–0:53 | Pattern overlap under a weaker target and a louder synthetic decoy. |
+| 0:53–1:11 | One noisy teaching advert and ten candidates. In 900 trials per method, fly wiring identifies the target 27.0% of the time, shuffled wiring 36.7%, and field overlap 59.2%. |
+| 1:11–1:28 | Target-given population steering. Fly reaches 18.2%, shuffled 18.7%, and filtered RSSI 25.3%. The unrelated-odor control leaves the effect of learning unresolved. |
+| 1:28–1:37 | A 3D replay follows estimated-source steering in the captured room. Ground truth appears only to the viewer. |
+| 1:37–1:54 | A separate 75-field matched study yields 25/75 vs 16/75 target arrivals for spatial and filtered RSSI. Real and shuffled gates leave the spatial commands unchanged. |
+| 1:54–2:10 | Scanned geometry cuts the walk at 16 cm torso clearance. Removing the wall lets the probe proceed. |
+| 2:10–2:25 | MuJoCo on flat ground. Restarting the gait times out. Resuming reaches the goal at 9.05 simulated seconds, as does the conventional control. |
+| 2:25–2:51 | Physical bench records. The supported feet cycled briefly after an operator sent a wireless gait. The floor commands and signed-iPhone listen were separate. |
+| 2:51–2:57 | Results and credits. |
 
 ## Reading the evidence
 
@@ -26,9 +27,11 @@ The [two-phone insert](two-phone-trials.mp4) shows the first held-out seed where
 
 The preregistered recognition task teaches each method one synthetic advert, drops or replaces fields independently, and presents ten candidates including nine louder decoys. Of 900 matched trials per method, the fly correctly selected 243, shuffled wiring 330 and the strongest conventional matcher 533. Jaccard scores the intersection of advertised fields divided by their union. Fly minus shuffled was −9.7 percentage points (paired 95% bootstrap interval −12.9 to −6.4). This test measures recognition in corrupted synthetic packets. The 48-field duel measures arrival with intact session IDs. The figure recounts the raw trial rows at build time. [Preregistered rules](../../../flybrain/demos/fly-nose/results/recognition/PREREG.md) · [All six methods and intervals](../../../flybrain/demos/fly-nose/results/recognition/summary.md) · [Trial rows](../../../flybrain/demos/fly-nose/results/recognition/trials.csv)
 
-The 75-field panel uses the team’s current population-code readout. Of 1,050 held-out trials across all arms, the fly reached the target in 41/225, shuffled in 42/225, no-learning in 12/225 and filtered RSSI in 19/75. Neural policies pool three seeds. The chart counts arrivals within 0.5 m in 180 simulated seconds. The fly gained 12.9 percentage points over no learning (field-cluster bootstrap 95% interval +6.7 to +20.0). Its difference from filtered RSSI was −7.1 points (−17.3 to +2.7) and from shuffled wiring −0.4 points (−8.0 to +7.1). The earlier scalar-readout version returned 19.1%, 20.4%, 8.0% and 25.3% for those same arms. [Team scorecard](../../../flybrain/demos/fly-nose/results/RESULTS-CARD.md) · [Current benchmark and intervals](../../../flybrain/demos/fly-nose/results/pop/summary.md) · [Current trial rows](../../../flybrain/demos/fly-nose/results/pop/trials.csv) · [Earlier readout](../../../flybrain/demos/fly-nose/results/summary.md)
+The team’s population-code steering panel supplied target identity on 75 simulated fields. The fly reached the target in 41/225 runs (18.2%), shuffled wiring in 42/225 (18.7%) and filtered RSSI in 19/75 (25.3%). Neural policies pool three seeds. Arrivals use a 0.5 m radius and 180 simulated seconds. Fly minus filtered was −7.1 percentage points (95% field-cluster bootstrap interval −17.3 to +2.7). Fly minus shuffled was −0.4 points (−8.0 to +7.1). The intended learning control learned an unrelated odor, produced a nearly flat response and averaged 54 wall hits per run. These comparisons leave the value of one-shot learning unresolved. [Corrected team scorecard](../../../flybrain/demos/fly-nose/results/RESULTS-CARD.md) · [Population readout and intervals](../../../flybrain/demos/fly-nose/results/pop/summary.md) · [Trial rows](../../../flybrain/demos/fly-nose/results/pop/trials.csv)
 
-In the physical chapter, virtual HCI reports drove the circuit on the Spark CPU. The selected target prompted one USB buzzer request to the identified Bittle X. Its token reply arrived 402.8 ms later. The receipt establishes a command exchange. The video includes no buzzer recording. In the distinct live two-phone attempt, zero enrolled reports reached the receiver in 30 seconds, preflight ended before the serial device opened, and the trial record has zero accepted motion commands. [Buzzer receipt](../../../fly_nose_io/actuator/recognition-cue-receipt.json) · [Live trial](../../../fly_nose_io/competition/live_search/evidence/trial.jsonl) · [Radio capture](../../../fly_nose_io/competition/live_search/evidence/preflight.raw.jsonl)
+The spatial follow-up used 75 fresh matched fields across five layouts and the same target-filtered interface. Spatial fitting reached 25 targets (33.3%) and filtered RSSI reached 16 (21.3%). The 15 gains, 6 losses and 54 ties give a two-sided exact paired p-value of 0.078. The layout-stratified 95% bootstrap interval for the 12.0-point difference is +1.3 to +24.0 points. Spatial search recorded 1,562 contact ticks versus 752 for filtered RSSI. Repeated contact can generate multiple ticks. All 75 command sequences were identical for spatial alone, spatial with the fly gate, and spatial with the shuffled gate. The card recounts arrivals, contact ticks, paired signs and command hashes directly from the held-out CSV. In the team’s target-filtered simulator, the wrong-target flag is a property of a failed trajectory’s proximity to the decoy. Candidate selection is measured separately in the two-phone panel. [Frozen protocol](../../../fly_nose_io/competition/matched_search/PROTOCOL.md) · [Matched CSV](../../../fly_nose_io/competition/matched_search/results/heldout.csv) · [Independent audit](../../../fly_nose_io/competition/matched_search/audit.py)
+
+The physical chapter uses the identified Bittle X, firmware B10_260527, powered by its own battery. With the feet supported, an operator sent one 250 ms gait request through stock Bluetooth GATT. The operator reported “Feet cycled briefly, then stayed still.” An early firmware notification triggered a fallback powered stand. Physical stopping latency remains unmeasured. The board subsequently acknowledged separate operator-issued 1 s and 3 s floor commands. Board replies establish command exchanges. Brian installed the signed advertiser on his iPhone 16 Pro. The first 12 s listen on the Spark recorded zero enrolled packets. These motor and phone trials were independent. [Bench records and operator observation](../../../fly_nose_io/competition/untethered/evidence/README.md) · [Supported command](../../../fly_nose_io/competition/untethered/evidence/battery-supported-pulse.jsonl) · [First signed-iPhone capture](../../../fly_nose_io/competition/linux_ble/evidence/physical-signed-iphone16-initial.jsonl)
 
 The [24-second 3D shot](heldout-3d.mp4) reconstructs seed 1000 of the separate spatial-fit panel. [Trace schema, camera, selection rule, licenses and standalone reproduction](HELDOUT.md) · [Wiring and recognition tests](../../../fly_nose_io/competition/recognition/README.md) · [Radio transfer](../../../fly_nose_io/competition/navigation/results/transfer.json)
 
@@ -40,7 +43,7 @@ The [15-second gait comparison](../../../fly_nose_io/competition/embodied/bittle
 
 ## Optional observed device insert
 
-The complete cut includes a physical evidence card. If the team supplies an observed phone or Bittle recording, the editor can replace the chapter at 2:35. Keep the original take and identify whether it shows replay or a live signal. Review the visible result against the corresponding receipt before changing the narration.
+The complete cut includes a physical evidence card. If the team supplies an observed phone or Bittle recording, the editor can replace the chapter marked `phone` in [the timing file](chapters.json). Keep the original take and identify whether it shows replay or a live signal. Review the visible result against the corresponding receipt before changing the narration.
 
 Copy `narration.json` and update the `phone` lines to match the footage. Pass `--script /path/to/edited.json` to both rebuild commands and add `--phone-footage /path/to/observed.mov` to `make_film.py`. The editor plays the picture at normal speed, uses the supplied narration as the audio, and sizes the chapter to those lines. Trim lead-in and supply enough footage to cover the chapter. The export checks both picture and encoded container duration against the three-minute limit.
 
@@ -67,9 +70,9 @@ To rebuild the two-source insert, run `uv run --no-project --python 3.12 --with 
 
 ## Delivery verification
 
-FFmpeg decoded all 4,103 video frames and the complete mono narration. FilmCraft CLI 0.17.0 and FFprobe identified H.264, 1280 × 720, 24 fps and 48 kHz AAC. Video duration is 170.958 s and container duration is 171.000 s. The 40 English cues are ordered, with the last ending at 170.595 s. Integrated loudness measured −16.6 LUFS and true peak −1.2 dBTP. All 12 chapter midpoints and the physics arrival and timeout frames were inspected. The recognition, steering and physical evidence cards were checked against the raw rows. Only logged kinematic and MuJoCo renders appear as moving robot shots.
+FFmpeg decoded all 4,245 video frames and the complete audio stream. FilmCraft and FFprobe identified 1280 × 720 H.264 at 24 fps with mono 48 kHz AAC. The encoded container runs 176.900 seconds. The 42 ordered English cues end at 00:02:56.514. Integrated loudness measured -16.7 LUFS with a -1.0 dBTP true peak. All 12 chapter midpoints and the MuJoCo arrival and timeout frames were checked. The corrected steering card, matched-search card and physical bench card were compared with their underlying data.
 
-MP4 size is 5,806,892 bytes. SHA-256 `6028c29a197b6a5a1e82d5c373298e4b95d9048b77ec485b1d10c61bf9cf9431`.
+The MP4 is 5,716,216 bytes. SHA-256 `72f01539b4a5e6ee65bd6c014a20137ab9248065fac1b468fa8484f94af11dfb`.
 
 ## Credits
 

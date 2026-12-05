@@ -12,51 +12,51 @@
   {
     "scene": "duel",
     "start_s": 18.875,
-    "end_s": 47.541666666666664
+    "end_s": 41.083333333333336
   },
   {
     "scene": "cells",
-    "start_s": 47.541666666666664,
-    "end_s": 59.0
+    "start_s": 41.083333333333336,
+    "end_s": 52.541666666666664
   },
   {
     "scene": "recognition",
-    "start_s": 59.0,
-    "end_s": 77.33333333333333
+    "start_s": 52.541666666666664,
+    "end_s": 70.875
   },
   {
     "scene": "team_benchmark",
-    "start_s": 77.33333333333333,
-    "end_s": 92.5
+    "start_s": 70.875,
+    "end_s": 87.91666666666667
   },
   {
     "scene": "hero",
-    "start_s": 92.5,
-    "end_s": 109.625
+    "start_s": 87.91666666666667,
+    "end_s": 97.45833333333333
   },
   {
-    "scene": "navigation",
-    "start_s": 109.625,
-    "end_s": 124.375
+    "scene": "matched",
+    "start_s": 97.45833333333333,
+    "end_s": 114.25
   },
   {
     "scene": "venue_wall",
-    "start_s": 124.375,
-    "end_s": 139.75
+    "start_s": 114.25,
+    "end_s": 129.625
   },
   {
     "scene": "embodied",
-    "start_s": 139.75,
-    "end_s": 154.75
+    "start_s": 129.625,
+    "end_s": 144.625
   },
   {
     "scene": "phone",
-    "start_s": 154.75,
-    "end_s": 165.66666666666666
+    "start_s": 144.625,
+    "end_s": 170.95833333333334
   },
   {
     "scene": "close",
-    "start_s": 165.66666666666666,
-    "end_s": 170.95833333333334
+    "start_s": 170.95833333333334,
+    "end_s": 176.875
   }
 ]

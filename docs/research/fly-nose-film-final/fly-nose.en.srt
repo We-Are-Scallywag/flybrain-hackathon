@@ -22,169 +22,176 @@ Bluetooth identifiers drive receptor inputs.
 Signal strength sets their intensity.
 
 6
-00:00:19,055 --> 00:00:24,645
-In a kinematic room simulation, the robots
-share a start and a movement algorithm. The
+00:00:19,055 --> 00:00:24,696
+In this simulated room, both robots share a
+movement algorithm. The fly selects its taught
 
 7
-00:00:24,645 --> 00:00:29,489
-fly selector reaches its taught target.
-Following the loudest signal takes the robot
+00:00:24,696 --> 00:00:27,704
+phone. The loudest signal leads to the decoy.
 
 8
-00:00:29,489 --> 00:00:30,607
-to the decoy.
+00:00:27,824 --> 00:00:33,157
+Across forty-eight fields, the fly reached
+twenty-seven targets and zero decoys. Loudest
 
 9
-00:00:30,727 --> 00:00:36,878
-Across forty-eight simulated fields, the fly
-reached twenty-seven targets and zero decoys.
+00:00:33,157 --> 00:00:38,490
+signal reached five targets and twenty-six
+decoys. Exact matching and shuffled wiring
 
 10
-00:00:36,878 --> 00:00:40,979
-Strongest signal reached five targets and
-twenty-six decoys.
+00:00:38,490 --> 00:00:40,712
+tied or beat the fly.
 
 11
-00:00:41,099 --> 00:00:46,675
-Exact identifier matching reached twenty-eight
-targets. Rewiring tied the fly at
-
-12
-00:00:46,675 --> 00:00:47,182
-twenty-seven.
-
-13
-00:00:47,722 --> 00:00:51,309
+00:00:41,263 --> 00:00:44,851
 One teaching window stores a pattern of active
 Kenyon cells.
 
-14
-00:00:51,429 --> 00:00:54,425
+12
+00:00:44,971 --> 00:00:47,966
 Much of that pattern survives when the target
 gets weaker.
 
-15
-00:00:54,545 --> 00:00:58,654
+13
+00:00:48,086 --> 00:00:52,196
 A louder decoy produces a different pattern.
 These packets are synthetic.
 
-16
-00:00:59,180 --> 00:01:04,844
+14
+00:00:52,722 --> 00:00:58,385
 What if the identity itself is uncertain? We
 taught one noisy synthetic advert, then asked
 
-17
-00:01:04,844 --> 00:01:07,864
+15
+00:00:58,385 --> 00:01:01,406
 each method to pick the target from ten.
 
-18
-00:01:07,984 --> 00:01:13,376
+16
+00:01:01,526 --> 00:01:06,918
 The fly picked correctly twenty-seven percent
 of the time. Shuffled wiring scored
 
-19
-00:01:13,376 --> 00:01:16,970
+17
+00:01:06,918 --> 00:01:10,512
 thirty-seven percent. A plain field-overlap
 matcher scored fifty-nine.
 
+18
+00:01:11,055 --> 00:01:17,431
+On seventy-five simulated fields, fly wiring
+reached eighteen percent of targets. Shuffled
+
+19
+00:01:17,431 --> 00:01:22,212
+wiring reached nineteen percent. Filtered
+signal strength reached twenty-five.
+
 20
-00:01:17,513 --> 00:01:22,188
-Across seventy-five simulated fields, each
-controller received the target signal.
+00:01:22,332 --> 00:01:26,810
+The intended learning control learned an
+unrelated odor. The benefit of learning
 
 21
-00:01:22,188 --> 00:01:26,395
-Learning raised fly arrivals from five percent
-to eighteen.
+00:01:26,810 --> 00:01:27,557
+remains unknown.
 
 22
-00:01:26,515 --> 00:01:31,666
-Shuffled wiring also reached about nineteen
-percent. Filtering signal strength reached
+00:01:28,097 --> 00:01:33,566
+In our captured room, this replay follows
+logged poses. The robot samples radio strength
 
 23
-00:01:31,666 --> 00:01:32,134
-twenty-five.
+00:01:33,566 --> 00:01:37,083
+as it moves. Only the viewer sees the target.
 
 24
-00:01:32,680 --> 00:01:38,487
-This three-dimensional replay follows logged
-kinematic poses in our captured room. Short
+00:01:37,638 --> 00:01:42,874
+On seventy-five fresh matched fields, spatial
+search reached twenty-five targets. Filtered
 
 25
-00:01:38,487 --> 00:01:41,875
-probes sample radio strength at different
-positions.
+00:01:42,874 --> 00:01:48,111
+signal strength reached sixteen. Spatial
+search also hit walls more often.
 
 26
-00:01:41,995 --> 00:01:48,125
-The estimated location guides each turn. Only
-the viewer sees the map. The robot arrives in
+00:01:48,231 --> 00:01:53,520
+Adding the fly or shuffled gate changed no
+commands. These gains belong to the search
 
 27
-00:01:48,125 --> 00:01:49,275
-fifteen simulated seconds.
+00:01:53,520 --> 00:01:53,873
+algorithm.
 
 28
-00:01:49,805 --> 00:01:54,308
-Spatial fitting reached thirty-two of
-forty-eight targets with or without the fly
-
-29
-00:01:54,308 --> 00:01:58,060
-gate. The simple probe reached five. Stock fly
-reached two.
-
-30
-00:01:58,180 --> 00:02:04,020
-With severe simulated radio distortion, the
-unchanged fit reached zero of forty-eight.
-
-31
-00:02:04,555 --> 00:02:10,187
+00:01:54,430 --> 00:02:00,062
 In physics simulation, the scanned wall
 triggers a stop when the torso comes within
 
-32
-00:02:10,187 --> 00:02:13,808
+29
+00:02:00,062 --> 00:02:03,683
 sixteen centimeters. Target and decoy packets
 are still arriving.
 
-33
-00:02:13,928 --> 00:02:19,396
+30
+00:02:03,803 --> 00:02:09,271
 Remove only that wall, and the signal-strength
 probe keeps walking through the same pose.
 
-34
-00:02:19,930 --> 00:02:25,298
+31
+00:02:09,805 --> 00:02:15,173
 In physics simulation, a target starts
 twenty-four centimeters ahead. Both bodies run
 
-35
-00:02:25,298 --> 00:02:26,641
+32
+00:02:15,173 --> 00:02:16,516
 the fly circuit.
 
-36
-00:02:26,761 --> 00:02:32,210
+33
+00:02:16,636 --> 00:02:22,085
 Restarting the gait times out. Resuming it
 reaches the target in nine seconds. The
 
-37
-00:02:32,210 --> 00:02:34,156
+34
+00:02:22,085 --> 00:02:24,031
 signal-strength control tied that time.
 
+35
+00:02:24,805 --> 00:02:31,036
+On battery power, an operator sent our Bittle
+a quarter-second wireless gait command. Its
+
+36
+00:02:31,036 --> 00:02:34,151
+supported feet cycled briefly, then stayed
+still.
+
+37
+00:02:34,271 --> 00:02:40,472
+An early reply triggered a backup stand. Stop
+latency remains unmeasured. On the floor, the
+
 38
-00:02:34,930 --> 00:02:40,925
-Our real Bittle acknowledged a buzzer command
-selected by the fly circuit from replay. The
+00:02:40,472 --> 00:02:43,780
+board acknowledged one and three second gait
+commands.
 
 39
-00:02:40,925 --> 00:02:45,321
-live two-phone search heard zero enrolled
-packets and issued no gait.
+00:02:43,900 --> 00:02:49,110
+Brian installed the signed app on his iPhone
+sixteen Pro. The first twelve-second listen
 
 40
-00:02:45,847 --> 00:02:50,595
-Learning helped the robot steer. The original
-wiring lost the harder recognition test.
+00:02:49,110 --> 00:02:50,599
+heard zero enrolled packets.
+
+41
+00:02:51,138 --> 00:02:56,025
+The original wiring underperformed on
+recognition. Its steering advantage remains
+
+42
+00:02:56,025 --> 00:02:56,514
+unproven.

@@ -15,9 +15,8 @@
   {
     "id": "duel",
     "lines": [
-      "In a kinematic room simulation, the robots share a start and a movement algorithm. The fly selector reaches its taught target. Following the loudest signal takes the robot to the decoy.",
-      "Across forty-eight simulated fields, the fly reached twenty-seven targets and zero decoys. Strongest signal reached five targets and twenty-six decoys.",
-      "Exact identifier matching reached twenty-eight targets. Rewiring tied the fly at twenty-seven."
+      "In this simulated room, both robots share a movement algorithm. The fly selects its taught phone. The loudest signal leads to the decoy.",
+      "Across forty-eight fields, the fly reached twenty-seven targets and zero decoys. Loudest signal reached five targets and twenty-six decoys. Exact matching and shuffled wiring tied or beat the fly."
     ]
   },
   {
@@ -38,22 +37,21 @@
   {
     "id": "team_benchmark",
     "lines": [
-      "Across seventy-five simulated fields, each controller received the target signal. Learning raised fly arrivals from five percent to eighteen.",
-      "Shuffled wiring also reached about nineteen percent. Filtering signal strength reached twenty-five."
+      "On seventy-five simulated fields, fly wiring reached eighteen percent of targets. Shuffled wiring reached nineteen percent. Filtered signal strength reached twenty-five.",
+      "The intended learning control learned an unrelated odor. The benefit of learning remains unknown."
     ]
   },
   {
     "id": "hero",
     "lines": [
-      "This three-dimensional replay follows logged kinematic poses in our captured room. Short probes sample radio strength at different positions.",
-      "The estimated location guides each turn. Only the viewer sees the map. The robot arrives in fifteen simulated seconds."
+      "In our captured room, this replay follows logged poses. The robot samples radio strength as it moves. Only the viewer sees the target."
     ]
   },
   {
-    "id": "navigation",
+    "id": "matched",
     "lines": [
-      "Spatial fitting reached thirty-two of forty-eight targets with or without the fly gate. The simple probe reached five. Stock fly reached two.",
-      "With severe simulated radio distortion, the unchanged fit reached zero of forty-eight."
+      "On seventy-five fresh matched fields, spatial search reached twenty-five targets. Filtered signal strength reached sixteen. Spatial search also hit walls more often.",
+      "Adding the fly or shuffled gate changed no commands. These gains belong to the search algorithm."
     ]
   },
   {
@@ -73,13 +71,15 @@
   {
     "id": "phone",
     "lines": [
-      "Our real Bittle acknowledged a buzzer command selected by the fly circuit from replay. The live two-phone search heard zero enrolled packets and issued no gait."
+      "On battery power, an operator sent our Bittle a quarter-second wireless gait command. Its supported feet cycled briefly, then stayed still.",
+      "An early reply triggered a backup stand. Stop latency remains unmeasured. On the floor, the board acknowledged one and three second gait commands.",
+      "Brian installed the signed app on his iPhone sixteen Pro. The first twelve-second listen heard zero enrolled packets."
     ]
   },
   {
     "id": "close",
     "lines": [
-      "Learning helped the robot steer. The original wiring lost the harder recognition test."
+      "The original wiring underperformed on recognition. Its steering advantage remains unproven."
     ]
   }
 ]

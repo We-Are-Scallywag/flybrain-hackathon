@@ -83,8 +83,8 @@ def frame(scene):
     heads={'circuit':('Circuit extraction','Right-hemisphere fly wiring'),
            'team_benchmark':('Target identity supplied  /  75 simulated fields','Can the fly steer using the target’s signal?'),
            'recognition':('Preregistered  /  one-shot recognition','Which of ten adverts is the target?'),
-           'navigation':('48 kinematic room fields','Which controller finds the phone?'),
-           'phone':('Real Bittle X  /  serial evidence','What reached the physical robot?'),
+           'matched':('New matched steering trial  /  75 simulated fields','Moving to sample the signal'),
+           'phone':('Physical Bittle and iPhone  /  bench records','What did the operator see?'),
            'close':('Fly Nose','What the wiring contributed')}
     tag,title=heads[scene]
     put(d,62,53,tag.upper(),21,TEAL,'mono')
@@ -101,31 +101,45 @@ def frame(scene):
             runs=[r for r in csv.DictReader(f) if r['split']=='heldout']
         nfields=len({r['field_id'] for r in runs})
         for i,(name,key) in enumerate([('Fly circuit','nose_connectome'),('Rewired','nose_rewired'),
-                                       ('No learning','nose_nolearn'),('Filtered RSSI','rssi_filtered')]):
+                                       ('Filtered RSSI','rssi_filtered')]):
             rows=[r for r in runs if r['policy']==key]
             wins=sum(int(r['success']) for r in rows)
             rate=wins/len(rows)
             y=242+i*63
             put(d,62,y,name,28,WHITE)
-            d.rectangle((354,y+5,354+int(1270*rate),y+24),fill=TEAL if i==0 else GOLD if i==3 else RULE)
+            d.rectangle((354,y+5,354+int(1270*rate),y+24),fill=TEAL if i==0 else GOLD if i==2 else RULE)
             put(d,735,y-3,f'{100*rate:.1f}%',33,WHITE,'bold')
             put(d,960,y,f'{wins} / {len(rows)}',25,QUIET,'mono')
-        put(d,62,522,f'{len(runs):,} held-out trials across all arms   ·   {nfields} fields   ·   3 neural seeds',22,QUIET)
-        put(d,62,562,'Arrival within 0.5 m in 180 s   ·   Each plotted arm receives only target windows.',21,GOLD)
-    elif scene=='navigation':
-        r=json.loads((ROOT/'fly_nose_io/competition/navigation/results/heldout.json').read_text())
-        methods=[('Stock fly','stock_fly'),('RSSI probe','probe_m0'),('Spatial fit','fit_l1'),('Spatial fit + fly gate','flyfit_l1_g0.2')]
-        for i,(name,key) in enumerate(methods):
-            y=236+i*67
-            put(d,62,y,name,27,WHITE)
-            for k,trial in enumerate(r['cases']):
-                arrived=trial['policies'][key]['outcome']=='arrival'
-                x=355+14*(k%24); row=y+16*(k//24)
-                d.rectangle((x,row,x+10,row+10),fill=GOLD if arrived else '#344f4b')
-            stat=r['summary'][key]
-            put(d,739,y,f"{stat['arrivals']:2} / {stat['n']}",28,WHITE,'mono')
-        put(d,62,515,'Gold = arrival within 7 cm in ≤45 simulated seconds. Each tile is one field.',23,GOLD)
-        put(d,62,556,'Severe transfer: unchanged fit 0 / 48 on fresh synthetic distortions.',22,QUIET)
+        put(d,62,473,f'Arrival within 0.5 m in 180 s   ·   {nfields} unseen fields   ·   3 neural seeds',23,QUIET)
+        put(d,62,535,'Unrelated-odor control leaves the value of one-shot learning unresolved.',24,GOLD)
+    elif scene=='matched':
+        base=ROOT/'fly_nose_io/competition/matched_search/results'
+        with (base/'heldout.csv').open(newline='') as f:
+            arms={}
+            for r in csv.DictReader(f):
+                arms.setdefault(r['arm'],{})[r['field']]=r
+        spatial,filtered=arms['spatial'],arms['rssi_filtered']
+        matched=sorted(spatial)
+        signs=[int(spatial[k]['success'])-int(filtered[k]['success']) for k in matched]
+        if any(spatial[k]['action_sha256']!=arms[arm][k]['action_sha256']
+               for arm in ('spatial_fly','spatial_rewired') for k in matched):
+            raise ValueError('Some commands changed with the circuit gate. Review the narration.')
+        wins,losses,ties=(signs.count(s) for s in (1,-1,0))
+        n=wins+losses
+        exact=2*sum(math.comb(n,i) for i in range(min(wins,losses)+1))/2**n
+        put(d,62,224,'Method',20,QUIET)
+        put(d,645,224,'Targets reached',20,QUIET)
+        put(d,952,224,'Wall-contact ticks',20,QUIET)
+        for i,(name,rows,color) in enumerate([('Spatial search',spatial,TEAL),
+                                               ('Filtered signal strength',filtered,GOLD)]):
+            y=270+i*65
+            put(d,62,y,name,34,color,'bold')
+            put(d,645,y,f"{sum(int(r['success']) for r in rows.values())} / {len(rows)}",34,WHITE,'bold')
+            put(d,952,y,f"{sum(int(r['collisions']) for r in rows.values()):,}",34,WHITE,'bold')
+        d.line((62,407,1218,407),fill=RULE)
+        put(d,62,435,f'{wins} field wins   ·   {losses} losses   ·   {ties} ties   ·   paired exact p = {exact:.3f}',26,WHITE)
+        put(d,62,500,'Spatial alone, with fly gate, or with shuffled gate:',26,QUIET)
+        put(d,62,544,f'identical motion commands in all {len(matched)} fields.',30,TEAL,'bold')
     elif scene=='recognition':
         source=ROOT/'flybrain/demos/fly-nose/results/recognition/trials.csv'
         with source.open(newline='') as f:
@@ -142,27 +156,39 @@ def frame(scene):
         put(d,62,512,'One noisy teaching advert  ·  Nine louder decoys  ·  Synthetic inputs',25,QUIET)
         put(d,62,560,'Fly minus shuffled: −9.7 percentage points  (paired 95% CI  −12.9 to −6.4)',23,GOLD)
     elif scene=='phone':
-        receipt=json.loads((ROOT/'fly_nose_io/actuator/recognition-cue-receipt.json').read_text())['events']
-        request=next(r for r in receipt if r.get('event')=='cue_request')
-        reply=next(r for r in receipt if r.get('event')=='cue_reply')
-        ms=(reply['monotonic_ns']-request['monotonic_ns'])/1e6
-        evidence=ROOT/'fly_nose_io/competition/live_search/evidence'
-        with (evidence/'preflight.raw.jsonl').open() as f:
-            rows=list(map(json.loads,f))
-        packets=sum(r.get('type')=='packet' for r in rows)
-        with (evidence/'trial.jsonl').open() as f:
-            end=next(row for row in map(json.loads,f) if row.get('event')=='end')
-        if packets or end['accepted_motion_commands'] or end['serial_opened'] or not receipt[-1].get('acknowledged'):
-            raise ValueError('Physical evidence changed. Review the narration and card before rebuilding.')
-        put(d,62,244,'Replay → Spark circuit → Bittle USB',32,TEAL,'bold')
-        put(d,62,306,f'Buzzer command acknowledged after {ms:.0f} ms.',34,WHITE)
-        put(d,62,363,'Audibility was unverified.',22,QUIET)
-        d.line((62,417,1218,417),fill=RULE)
-        put(d,62,450,'Live two-phone search  /  30 seconds',29,GOLD,'bold')
-        put(d,62,512,f'{packets} enrolled packets.  No gait command issued.',33,WHITE)
+        evidence=ROOT/'fly_nose_io/competition/untethered/evidence'
+        observed=json.loads((evidence/'observations.json').read_text())['battery-supported-pulse']
+        with (evidence/'battery-supported-pulse.jsonl').open() as f:
+            supported=list(map(json.loads,f))
+        if (supported[0]['duration_ms']!=250 or observed['physical_stopping_latency_ms'] is not None
+                or observed['verbatim']!='Feet cycled briefly, then stayed still'
+                or not any(r.get('reason')=='early up cannot confirm a timed forward' for r in supported)):
+            raise ValueError('Review changed supported-pulse evidence.')
+        for stem,ms in [('battery-floor-circle',1000),('battery-floor-circle-3s',3000)]:
+            with (evidence/(stem+'.jsonl')).open() as f:
+                floor=list(map(json.loads,f))
+            cmd=f'kwkF {ms}\n'.encode().hex()
+            sent=next(i for i,r in enumerate(floor) if r.get('event')=='tx' and r['hex']==cmd)
+            replies=[bytes.fromhex(r['hex']).strip() for r in floor[sent+1:] if r.get('event')=='rx']
+            if floor[0]['duration_ms']!=ms or replies[:4]!=[b'wkF',b'wkF',b'up',b'k']:
+                raise ValueError('Review changed floor command receipts.')
+        radio=ROOT/'fly_nose_io/competition/linux_ble/evidence/physical-signed-iphone16-initial.jsonl'
+        with radio.open() as f:
+            reports=list(map(json.loads,f))
+        heard=sum(r['type']=='packet' for r in reports)
+        duration=reports[-1]['timestamp_ms']/1000
+        if heard or duration!=12:
+            raise ValueError('Review changed first signed-iPhone listen.')
+        put(d,62,229,'Supported feet  /  250 ms wireless gait request',32,TEAL,'bold')
+        put(d,62,283,'“'+observed['verbatim']+'.”',37,WHITE,'serif')
+        put(d,62,350,'Early return triggered backup stand. Physical stop latency unknown.',23,QUIET)
+        d.line((62,406,1218,406),fill=RULE)
+        put(d,62,435,'Floor runs  ·  Board replied to 1 s and 3 s gait commands.',27,WHITE)
+        put(d,62,495,'Signed app on Brian’s iPhone 16 Pro',28,GOLD,'bold')
+        put(d,62,544,f'First {duration:g} s listen: {heard} enrolled advertising reports.',27,WHITE)
     elif scene=='close':
-        put(d,62,247,'One-shot learning helped steering.',45,WHITE,'serif')
-        put(d,62,314,'Field overlap won recognition.',45,TEAL,'serif')
+        put(d,62,247,'Field overlap won recognition.',45,WHITE,'serif')
+        put(d,62,314,'Fly wiring showed no steering advantage.',45,TEAL,'serif')
         put(d,62,418,'Scallywag  /  Fly Nose     ·     Berkeley, December 2026',25,GOLD)
         put(d,62,473,'FlyWire Consortium · Neuraffica starter kit · Petoi · Bittle MuJoCo model',22,QUIET)
         put(d,62,520,'OpenPlan3D venue geometry  ·  All robot motion shown is simulated.',21,QUIET)
