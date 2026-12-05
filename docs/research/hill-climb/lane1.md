@@ -117,3 +117,15 @@ Threshold per variant chosen on 61000-61014 (max balanced accuracy), applied unc
 
 Verdict: LOSS against shuffled. Detection does not favour the real wiring either; it beats
 random only. No candidate from lane 1b.
+
+### Refuter verdict on the tdr CONFIRM (via orchestrator 8e): HOLDS, narrowly
+
+No process break (prereg before run, pool untouched, code unchanged, rule applied as written).
+Weaknesses to carry: (1) real vs random is fragile: random fires more KCs (0.118 vs 0.109), and
+after dividing decoy score by active fraction the CI includes 0; real vs shuffled survives every
+normalisation. (2) tgt is exactly 1.0 in all 90 rows, so the ratio is just 1/decoy. (3) Beating
+the role shuffle is close to true by construction when stimuli are defined per glomerulus.
+(4) One real network; the CI covers stimuli and control draws only.
+Honest wording: "real wiring gives unrelated adverts lower match scores than role-shuffled wiring
+(robust) and slightly lower than random (not clearly beyond random's higher KC activity); it does
+not show better recognition."
