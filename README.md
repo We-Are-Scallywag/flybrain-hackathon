@@ -22,3 +22,8 @@ uv run jupyter lab
 - `firmware/blink` test sketch. Seeed XIAO ESP32S3: `arduino-cli compile --fqbn esp32:esp32:XIAO_ESP32S3 firmware/blink` then `arduino-cli upload -p /dev/cu.usbmodem* --fqbn esp32:esp32:XIAO_ESP32S3 firmware/blink`.
 
 Python 3.12 env (uv): torch (MPS/CUDA), torchvision, numpy, pandas, pyarrow, scipy, networkx, navis, brian2, mujoco, dm_control, gymnasium, stable-baselines3, opencv, flyvis, pyserial, esptool, cflib (Crazyflie drones), jupyterlab.
+
+## AI PC (RTX 4090)
+
+Same repo at `C:\Users\brian\Projects\scallywag-labs\flybrain-hackathon` on scallywagai (`ssh scallywagai`), CUDA 13.2 torch, `smoke_test.py` ALL OK. Run with `set PYTHONIOENCODING=utf-8` first.
+flyvis can't build its connectome cache on Windows (file-lock bug in datamate); the cache under `.venv\Lib\site-packages\flyvis\data\connectome` was copied from the Mac. If you rebuild the venv, copy it again (tar with `COPYFILE_DISABLE=1` so no `._` files).
