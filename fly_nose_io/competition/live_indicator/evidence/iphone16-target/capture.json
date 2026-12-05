@@ -1,0 +1,13 @@
+{
+  "source": "physical-linux-hci",
+  "adapter": 0,
+  "duration_ms": 20000,
+  "enrollments": [
+    "69f6aee6-9264-4773-b277-e8c8d79f6db5",
+    "22b0b10f-34cd-46ff-aebe-7129cec364e3"
+  ],
+  "capture_call_utc_ns": 1796508438319518008,
+  "capture_return_monotonic_ns": 8595955299908,
+  "network_seed": 0,
+  "model_pack_sha256": "9596f0404a6b78f2d0e4b749bf3c67ecfaa30af256e995c9d850637cc53fdf23"
+}
