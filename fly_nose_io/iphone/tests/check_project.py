@@ -108,14 +108,20 @@ def main():
 
     config = (ROOT / "App.xcconfig").read_text()
     check("NSBluetoothAlwaysUsageDescription" in config, "Bluetooth usage text")
-    check("UIBackgroundModes" not in config, "no background modes")
+    check("INFOPLIST_FILE = Info.plist" in config, "Info.plist is merged into the generated plist")
+    modes = re.search(r"<key>UIBackgroundModes</key>\s*<array>(.*?)</array>", (ROOT / "Info.plist").read_text(), re.S)
+    check(modes is not None and sorted(re.findall(r"<string>(.*?)</string>", modes.group(1)))
+          == ["bluetooth-central", "bluetooth-peripheral"], "background modes are the two Bluetooth modes only")
 
-    forbidden = re.compile(r"URLSession|import Network|NSLog|os_log|Logger\(|\bprint\(|UserDefaults|@AppStorage|"
+    forbidden = re.compile(r"URLSession|import Network|NSLog|os_log|Logger\(|\bprint\(|@AppStorage|"
                            r"write\(to|FileManager|CBCentralManagerOptionRestoreIdentifierKey|retrieveP")
     for path in (ROOT / "FlyNose").glob("*.swift"):
         text = path.read_text()
         hit = forbidden.search(text)
         check(hit is None, f"{path.name} uses {hit and hit.group(0)}")
+        # The advertiser stores its service UUID and nothing else; no other source stores anything.
+        stores = len(re.findall(r"UserDefaults", text))
+        check(stores == (2 if path.name == "Advertiser.swift" else 0), f"{path.name} uses UserDefaults {stores} times")
         stripped = re.sub(r'"(?:[^"\\\n]|\\.)*"|//[^\n]*', "", text)
         for a, b in ("{}", "()", "[]"):
             check(stripped.count(a) == stripped.count(b), f"{path.name} unbalanced {a}{b}")

@@ -9,22 +9,38 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
         case idle, waitingForBluetooth, addingService, starting, advertising
     }
 
+    /// The only value this app stores. It holds the service UUID text and nothing else.
+    private static let storageKey = "serviceUUID"
+
     @Published private(set) var phase: Phase = .idle
-    @Published private(set) var sessionID: String?
+    /// Created once on first launch, then reused by every Start until Refresh UUID is confirmed.
+    @Published private(set) var sessionID: String
     @Published private(set) var status = "Ready to start."
     private var manager: CBPeripheralManager?
 
     override init() {
+        sessionID = Self.storedID() ?? Self.storeNewID()
         super.init()
         NotificationCenter.default.addObserver(
-            self, selector: #selector(enteredBackground),
-            name: UIScene.didEnterBackgroundNotification, object: nil
+            self, selector: #selector(enteredForeground),
+            name: UIScene.willEnterForegroundNotification, object: nil
         )
+    }
+
+    private static func storedID() -> String? {
+        guard let text = UserDefaults.standard.string(forKey: storageKey),
+              let parsed = UUID(uuidString: text) else { return nil }
+        return parsed.uuidString.lowercased()
+    }
+
+    private static func storeNewID() -> String {
+        let id = UUID().uuidString.lowercased()
+        UserDefaults.standard.set(id, forKey: storageKey)
+        return id
     }
 
     func start() {
         guard phase == .idle, UIApplication.shared.applicationState == .active else { return }
-        sessionID = UUID().uuidString.lowercased()
         phase = .waitingForBluetooth
         status = "Waiting for Bluetooth permission and radio state."
         manager = CBPeripheralManager(delegate: self, queue: .main, options: [
@@ -36,10 +52,24 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
         endSession("Stopped.")
     }
 
-    @objc private func enteredBackground() {
-        if phase != .idle {
-            endSession("Stopped when the app entered the background.")
-        }
+    /// Replaces the stored UUID. Receivers enrolled on the old one must be enrolled again.
+    func refreshUUID() {
+        let wasRunning = phase != .idle
+        if wasRunning { endSession("Stopped to change the UUID.") }
+        sessionID = Self.storeNewID()
+        if wasRunning { start() }
+    }
+
+    /// In the background iOS advertises the service UUID only in Apple's overflow area.
+    /// Ask again on return so the UUID is back in the ordinary advertisement, and let
+    /// `peripheralManagerDidStartAdvertising` confirm it before the status says so.
+    @objc private func enteredForeground() {
+        guard let manager, manager.state == .poweredOn,
+              phase == .starting || phase == .advertising else { return }
+        manager.stopAdvertising()
+        phase = .starting
+        status = "Restarting advertising."
+        manager.startAdvertising([CBAdvertisementDataServiceUUIDsKey: [CBUUID(string: sessionID)]])
     }
 
     private func endSession(_ message: String) {
@@ -52,24 +82,18 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
             retiring.removeAllServices()
         }
         phase = .idle
-        sessionID = nil
         status = message
     }
 
     private func accepts(_ sender: CBPeripheralManager) -> Bool {
-        guard sender === manager else { return false }
-        guard UIApplication.shared.applicationState != .background else {
-            enteredBackground()
-            return false
-        }
-        return true
+        sender === manager
     }
 
     func peripheralManagerDidUpdateState(_ peripheral: CBPeripheralManager) {
         guard accepts(peripheral) else { return }
         switch peripheral.state {
         case .poweredOn:
-            guard phase == .waitingForBluetooth, let sessionID else { return }
+            guard phase == .waitingForBluetooth else { return }
             phase = .addingService
             status = "Publishing the session service."
             let service = CBMutableService(type: CBUUID(string: sessionID), primary: true)
@@ -81,10 +105,10 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
             peripheral.add(service)
         case .unknown:
             if phase != .waitingForBluetooth {
-                endSession("Bluetooth became unavailable. Start a new session when ready.")
+                endSession("Bluetooth became unavailable. Tap Start when ready.")
             }
         case .resetting:
-            endSession("Bluetooth is resetting. Start a new session when ready.")
+            endSession("Bluetooth is resetting. Tap Start when ready.")
         case .poweredOff:
             endSession("Bluetooth is off. Turn it on in Settings, then tap Start.")
         case .unauthorized:
@@ -100,7 +124,7 @@ final class Advertiser: NSObject, ObservableObject, @preconcurrency CBPeripheral
                            error: Error?) {
         guard accepts(peripheral), phase == .addingService else { return }
         guard error == nil, peripheral.state == .poweredOn,
-              let sessionID, service.uuid == CBUUID(string: sessionID) else {
+              service.uuid == CBUUID(string: sessionID) else {
             endSession("Could not publish the service. Check Bluetooth, then tap Start.")
             return
         }

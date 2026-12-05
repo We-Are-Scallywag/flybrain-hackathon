@@ -2,8 +2,9 @@ import CoreBluetooth
 import Combine
 import UIKit
 
-/// Opt-in foreground scanner. No central manager exists until Start, and none survives
-/// Stop, Bluetooth loss or backgrounding. Reports for sessions that were not enrolled are
+/// Opt-in scanner. No central manager exists until Start, and none survives Stop or
+/// Bluetooth loss. A session and its taught pattern are kept through lock and background,
+/// where iOS delivers fewer reports. Reports for sessions that were not enrolled are
 /// filtered by CoreBluetooth and, if any arrive anyway, dropped without being stored.
 /// Nothing is written to disk, logged or sent over a network.
 @MainActor
@@ -40,8 +41,8 @@ final class Sniffer: NSObject, ObservableObject, @preconcurrency CBCentralManage
     override init() {
         super.init()
         NotificationCenter.default.addObserver(
-            self, selector: #selector(enteredBackground),
-            name: UIScene.didEnterBackgroundNotification, object: nil
+            self, selector: #selector(enteredForeground),
+            name: UIScene.willEnterForegroundNotification, object: nil
         )
     }
 
@@ -89,10 +90,12 @@ final class Sniffer: NSObject, ObservableObject, @preconcurrency CBCentralManage
         endSession("Stopped. The taught pattern was discarded.")
     }
 
-    @objc private func enteredBackground() {
-        if phase != .idle {
-            endSession("Stopped when the app entered the background. The taught pattern was discarded.")
-        }
+    /// A background scan ignores the duplicates option and reports each phone rarely.
+    /// Ask again on return for the foreground duplicate stream and catch up the windows.
+    @objc private func enteredForeground() {
+        guard phase == .scanning, let manager, manager.state == .poweredOn else { return }
+        scan(manager)
+        closeWindows(at: ProcessInfo.processInfo.systemUptime)
     }
 
     private func endSession(_ message: String) {
@@ -120,10 +123,14 @@ final class Sniffer: NSObject, ObservableObject, @preconcurrency CBCentralManage
         readings = enrolled.mapValues { _ in .unknown("First window is open.") }
         phase = .scanning
         status = "Scanning in \(Int(Self.windowLength * 1000)) ms windows."
+        scan(central)
+        scheduleClose(after: windows.end(of: 0) - now)
+    }
+
+    private func scan(_ central: CBCentralManager) {
         // Duplicates are needed for a per-window RSSI series; Apple allows them in the foreground.
         central.scanForPeripherals(withServices: enrolled.values.map { CBUUID(nsuuid: $0) },
                                    options: [CBCentralManagerScanOptionAllowDuplicatesKey: true])
-        scheduleClose(after: windows.end(of: 0) - now)
     }
 
     private func scheduleClose(after delay: TimeInterval) {
@@ -168,12 +175,7 @@ final class Sniffer: NSObject, ObservableObject, @preconcurrency CBCentralManage
     }
 
     private func accepts(_ sender: CBCentralManager) -> Bool {
-        guard sender === manager else { return false }
-        guard UIApplication.shared.applicationState != .background else {
-            enteredBackground()
-            return false
-        }
-        return true
+        sender === manager
     }
 
     func centralManagerDidUpdateState(_ central: CBCentralManager) {

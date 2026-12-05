@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Opt-in scanner screen. Leaving it ends the scanning session.
+/// Opt-in scanner screen. Leaving it ends the scanning session; lock and background do not.
 struct ScannerView: View {
     @ObservedObject var sniffer: Sniffer
     @State private var targetText = ""
