@@ -1,3 +1,17 @@
+## Team assignments (Dec 5)
+
+This section updates the draft below where it differs. The owners work independently against the shared interface.
+
+**Brian — circuit and evaluation:** Extract a tractable FlyWire olfactory circuit; document dataset, neurons, weights, input/output mapping and fitted parameters. Build a rewired control and a filtered RSSI search baseline. Evaluate held-out simulated fields and report every trial. Test one-shot learning rather than assume it. Use the on-site RTX Spark N1X (128 GB) for experiments; benchmark a XIAO export.
+
+**BB Open — sensing and robot:** Advertise distinct opt-in session UUIDs on both iPhones; measure packet rate, RSSI variation and loss. Build XIAO logs and verify Bittle UART, voltage, stop behavior and watchdog before supervised movement. Supply actual logs and a scripted actuator to Brian. Start with a stationary target in one clear room.
+
+**Shared interface:** Timestamp, target session ID, median RSSI or null, packet count, window duration, last packet age, heading and validity, and obstacle/stop status. Actions are forward, left, right or stop with bounded duration and sequence number; validate local timeout and stop overrides. No packets means missing data, not weak RSSI. Service UUIDs identify a target but are not authentication.
+
+**Integration:** Exchange synthetic fixtures first, then replay recorded logs, then perform supervised matched trials. Compare controllers with equal observations, obstacle information and tuning budgets; record success, time, distance, wrong-target locks and interventions. Verify physical arrival independently. Add a decoy and nearby-office demo only once sensing and obstacle handling work. RF is an analogy to smell: it does not leave a trail or supply bearing from one RSSI sample.
+
+**Compute and delivery:** DGX Spark at home is available over the tailnet for extra compute; internet exposure is not needed. Both owners record a backup video by 3:30 and submit by 4:00. Brian supplies model provenance and results; BB Open records hardware. References: https://flygym.readthedocs.io/latest/tutorials/advanced_olfaction.html and https://link.springer.com/article/10.1007/s44430-026-00041-5
+
 # Plan: Fly Nose
 
 The robot dog finds a person's phone by "smelling" its Bluetooth signal, using the fruit fly's real smell circuit.
