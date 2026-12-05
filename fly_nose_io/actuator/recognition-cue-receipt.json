@@ -1,0 +1,86 @@
+{
+  "original_sha256": "399ae279f98004005ca2885d2fd55edc9c4b2a2b84d6c78264751248f16272c7",
+  "transcript_selection": "UTC/monotonic decision, identity and cue records; boot byte records excluded",
+  "operator_report": "camera rolling before command; audibility and recording contents unconfirmed",
+  "events": [
+    {
+      "utc_ns": 1796506451329766406,
+      "monotonic_ns": 6588761012742,
+      "source": "emulated BLE capture",
+      "sha256": "e31825aad9e8d7e2b6866030101de4c6449f055019b63542a784ba67b3f5b52c",
+      "inference": "Spark CPU",
+      "output": "physical Bittle buzzer"
+    },
+    {
+      "utc_ns": 1796506451715418130,
+      "monotonic_ns": 6589146665074,
+      "teaching_end_ms": 500,
+      "first_selection": {
+        "end_ms": 1000,
+        "counts": [
+          5,
+          5
+        ],
+        "median_rssi_dbm": [
+          -50,
+          -50
+        ],
+        "fly_similarity": [
+          1.0,
+          0.09646520018577576
+        ],
+        "scored": true,
+        "selected": {
+          "fly": "target",
+          "strongest": "tie",
+          "exact": "target"
+        }
+      },
+      "summary": {
+        "fly": {
+          "target_selections": 5,
+          "decoy_selections": 0,
+          "abstentions": 10,
+          "ties": 0
+        },
+        "strongest": {
+          "target_selections": 0,
+          "decoy_selections": 10,
+          "abstentions": 0,
+          "ties": 5
+        },
+        "exact": {
+          "target_selections": 5,
+          "decoy_selections": 0,
+          "abstentions": 10,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "utc_ns": 1796506474765871684,
+      "monotonic_ns": 6612197119588,
+      "identity": [
+        "Bittle X",
+        "B10_260527"
+      ]
+    },
+    {
+      "utc_ns": 1796506474766020836,
+      "monotonic_ns": 6612197267396,
+      "event": "cue_request",
+      "tx_hex": "623132203820313920340a"
+    },
+    {
+      "utc_ns": 1796506475168833241,
+      "monotonic_ns": 6612600080617,
+      "event": "cue_reply",
+      "rx_hex": "620d0a"
+    },
+    {
+      "utc_ns": 1796506476780999314,
+      "monotonic_ns": 6614212247042,
+      "acknowledged": true
+    }
+  ]
+}
