@@ -12,9 +12,14 @@ struct FlyNoseApp: App {
                     Section("Session") {
                         Text(advertiser.status)
                         if advertiser.phase == .idle {
-                            Button("Start") { advertiser.start() }
+                            Button("Start") { advertiser.activate() }
                         } else {
-                            Button("Stop", role: .destructive) { advertiser.stop() }
+                            if advertiser.phase == .paused {
+                                Button("Resume") { advertiser.activate() }
+                            } else {
+                                Button("Pause") { advertiser.pause() }
+                            }
+                            Button("End session", role: .destructive) { advertiser.end() }
                         }
                     }
                     if let id = advertiser.sessionID {
@@ -26,12 +31,15 @@ struct FlyNoseApp: App {
                         }
                     }
                     Section {
-                        NavigationLink("Circuit scanner") { ScannerView(sniffer: sniffer) }
+                        NavigationLink("Circuit scanner") {
+                            ScannerView(sniffer: sniffer)
+                                .onAppear { advertiser.pause("Paused while using the scanner. Tap Resume to advertise again.") }
+                        }
                     } footer: {
                         Text("Optional. Run this on a second phone to listen for enrolled sessions and compute the fly circuit's response on-device.")
                     }
                     Section {
-                        Text("Keep this app open and the phone unlocked during the trial. Each start creates a new UUID for scanner enrollment.")
+                        Text("The screen stays awake while advertising. After locking or switching apps, tap Resume to keep your enrolled UUID. End session retires it.")
                     }
                 }
                 .navigationTitle("Fly Nose")
