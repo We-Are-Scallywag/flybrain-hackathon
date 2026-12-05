@@ -20,6 +20,13 @@ Draft for discussion. Edit freely, or leave comments in a PR.
 
 Tracking: SPM epic [wu_GbW73aHoF0](https://pm.wearescallywag.com/workunits/wu_GbW73aHoF0), sprint [wu_iene7KLwCa](https://pm.wearescallywag.com/workunits/wu_iene7KLwCa), under project [wu_r6PYZvydsD](https://pm.wearescallywag.com/workunits/wu_r6PYZvydsD).
 
+## Status (12:10 PM PT)
+
+- **Step 1 done** (`f48da07`). `flybrain/demos/fly-nose`: right-side olfactory pack from FlyWire v783, 4,337 neurons (ORN 1134, PN 344, LN 213, KC 2597, APL 1, MBON 48), synapse threshold 5. Build with `cd flybrain && uv run fly-nose-build`.
+- **Selftest** (`uv run fly-nose-selftest`, synthetic adverts, 3 seeds, mean): target/decoy discrimination connectome **4.66**, rewired 2.38, random 3.98. KC sparseness 10.7%. Weak spot: concentration invariance 0.26 (loses the target near -90 dBm). Same-manufacturer decoys are hard for every variant, which Brett's per-phone session UUIDs address.
+- **Controller verified**: `formal/tla/SurgeCast.tla` (TLC, no errors, 116 states: stops on timeout, bounded casts, rising signal surges, lost signal ends stopped) and `formal/lean/SurgeCast.lean` (same rules proved for every TIMEOUT and CAST_MAX). Code in `fly_nose/controller.py` matches both; tests cover it.
+- **Next (Brian lane)**: filtered-RSSI baseline, held-out simulated fields with every trial reported, Z3 overflow proof for the XIAO export ([wu_c-rD0l_GxC](https://pm.wearescallywag.com/workunits/wu_c-rD0l_GxC)).
+
 ## The idea
 
 - Each Bluetooth device (or Wi-Fi network) the robot hears is one **odor**. Its signal strength is the **concentration**.
