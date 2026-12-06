@@ -1,0 +1,5 @@
+# Spontaneous-rate sensitivity on development odors
+
+A check against Hallem and Carlson’s Table S1 found that the DoOR-tabulated value for Or2a and 2-heptanone already includes the 8 spikes/s spontaneous baseline. The frozen evaluator added that baseline again. This is a post-hoc sensitivity study of the preprocessing assumption, separate from all confirmation results.
+
+Run the exact archived 12-way DEV assay with the same 55 chemicals, networks 61080–61082, the same 100 episodes, identical censoring, calibration, noise draws, and seven readouts. Retain every result from two transformations. First, rectify the DoOR table as distributed, using no further spontaneous-rate offset. Second, subtract each class’s spontaneous rate from DoOR and rectify to obtain positive odor-evoked changes. Divide by the same per-odor peak as before. Preserve the predictions and common per-episode input digests; compare to the archived double-offset rows. These two sensitivity runs cannot alter the preregistered tests.

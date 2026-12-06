@@ -1,0 +1,13 @@
+{
+  "sessions": [
+    "d86f5d29-2062-4dfb-9200-540987c7829c",
+    "69f6aee6-9264-4773-b277-e8c8d79f6db5"
+  ],
+  "domain_cases": 592,
+  "domain_bits_matched": 1537424,
+  "unique_patterns": 145,
+  "distinct_pairwise_scores_checked": 21025,
+  "max_pairwise_score_error": 9.379406640253052e-08,
+  "fixture_bits_matched": 109074,
+  "host_non_saturated_median_us": 293.344
+}

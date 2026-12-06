@@ -1,0 +1,26 @@
+[
+  {
+    "families": 64,
+    "method": "connectome",
+    "comparator": "template_jaccard",
+    "method_accuracy": 0.8209635416666667,
+    "comparator_accuracy": 1.0,
+    "difference": -0.17903645833333331,
+    "paired_bootstrap_95": [
+      -0.232421875,
+      -0.13020833333333331
+    ]
+  },
+  {
+    "families": 32,
+    "method": "connectome/normalized",
+    "comparator": "connectome/raw",
+    "method_accuracy": 0.9635416666666667,
+    "comparator_accuracy": 0.8776041666666666,
+    "difference": 0.0859375,
+    "paired_bootstrap_95": [
+      0.03645833333333333,
+      0.13802083333333334
+    ]
+  }
+]

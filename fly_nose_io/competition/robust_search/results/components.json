@@ -1,0 +1,9070 @@
+{
+ "metrics": {
+  "mild": {
+   "arrivals": 44,
+   "n": 48,
+   "outcomes": {
+    "arrival": 44,
+    "timeout": 2,
+    "obstacle": 2
+   },
+   "mean_closest_m": 0.08723710416666666,
+   "median_path_m": 2.855547,
+   "mean_capped_seconds": 24.690625
+  },
+  "outage": {
+   "arrivals": 42,
+   "n": 48,
+   "outcomes": {
+    "arrival": 42,
+    "obstacle": 1,
+    "timeout": 5
+   },
+   "mean_closest_m": 0.09192360416666667,
+   "median_path_m": 2.998055,
+   "mean_capped_seconds": 28.336458333333333
+  },
+  "temporal": {
+   "arrivals": 10,
+   "n": 48,
+   "outcomes": {
+    "timeout": 31,
+    "arrival": 10,
+    "obstacle": 7
+   },
+   "mean_closest_m": 0.4383394583333333,
+   "median_path_m": 4.700731,
+   "mean_capped_seconds": 43.29270833333333
+  },
+  "temporal+outage": {
+   "arrivals": 12,
+   "n": 48,
+   "outcomes": {
+    "arrival": 12,
+    "obstacle": 5,
+    "timeout": 31
+   },
+   "mean_closest_m": 0.5182117083333333,
+   "median_path_m": 4.084569999999999,
+   "mean_capped_seconds": 43.20729166666667
+  },
+  "spatial": {
+   "arrivals": 1,
+   "n": 48,
+   "outcomes": {
+    "timeout": 43,
+    "obstacle": 4,
+    "arrival": 1
+   },
+   "mean_closest_m": 0.8953436041666667,
+   "median_path_m": 5.158579,
+   "mean_capped_seconds": 44.827083333333334
+  },
+  "spatial+outage": {
+   "arrivals": 5,
+   "n": 48,
+   "outcomes": {
+    "timeout": 41,
+    "obstacle": 2,
+    "arrival": 5
+   },
+   "mean_closest_m": 0.7875370208333333,
+   "median_path_m": 4.5983374999999995,
+   "mean_capped_seconds": 44.24583333333333
+  },
+  "spatial+temporal": {
+   "arrivals": 1,
+   "n": 48,
+   "outcomes": {
+    "timeout": 41,
+    "obstacle": 6,
+    "arrival": 1
+   },
+   "mean_closest_m": 0.9178821458333333,
+   "median_path_m": 5.0665655,
+   "mean_capped_seconds": 44.54375
+  },
+  "spatial+temporal+outage": {
+   "arrivals": 0,
+   "n": 48,
+   "outcomes": {
+    "timeout": 43,
+    "obstacle": 5
+   },
+   "mean_closest_m": 0.8755667916666666,
+   "median_path_m": 4.4589755,
+   "mean_capped_seconds": 45.0
+  }
+ },
+ "cases": [
+  {
+   "seed": 2000,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 23550,
+   "path_m": 2.896436,
+   "closest_m": 0.046403,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     23550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2001,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 23100,
+   "path_m": 2.12578,
+   "closest_m": 0.063042,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     23100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2002,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 32700,
+   "path_m": 4.04086,
+   "closest_m": 0.063672,
+   "interventions": [
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     32700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2003,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 13550,
+   "path_m": 1.723321,
+   "closest_m": 0.055462,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     13550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2004,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 28600,
+   "path_m": 3.527238,
+   "closest_m": 0.048554,
+   "interventions": [
+    [
+     28600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2005,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 20200,
+   "path_m": 2.461035,
+   "closest_m": 0.0554,
+   "interventions": [
+    [
+     20200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2006,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 13600,
+   "path_m": 1.820735,
+   "closest_m": 0.062331,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     13600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2007,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 25200,
+   "path_m": 3.459389,
+   "closest_m": 0.069173,
+   "interventions": [
+    [
+     25200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2008,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 17200,
+   "path_m": 1.930776,
+   "closest_m": 0.046525,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     17200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2009,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 14250,
+   "path_m": 2.003421,
+   "closest_m": 0.052751,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     14250,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2010,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 29200,
+   "path_m": 3.293749,
+   "closest_m": 0.061982,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     29200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2011,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 13100,
+   "path_m": 1.387842,
+   "closest_m": 0.048405,
+   "interventions": [
+    [
+     13100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2012,
+   "components": "mild",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.855719,
+   "closest_m": 0.199687,
+   "interventions": [
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2013,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 21050,
+   "path_m": 2.866707,
+   "closest_m": 0.069792,
+   "interventions": [
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     21050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2014,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 28200,
+   "path_m": 2.90676,
+   "closest_m": 0.061654,
+   "interventions": [
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     28200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2015,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 12550,
+   "path_m": 1.339822,
+   "closest_m": 0.069379,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     12550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2016,
+   "components": "mild",
+   "outcome": "obstacle",
+   "end_ms": 14250,
+   "path_m": 1.738303,
+   "closest_m": 0.486319,
+   "interventions": [
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     14250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2017,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 24200,
+   "path_m": 2.946917,
+   "closest_m": 0.049688,
+   "interventions": [
+    [
+     24200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2018,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 30600,
+   "path_m": 2.986209,
+   "closest_m": 0.060167,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     30600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2019,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 11650,
+   "path_m": 1.766492,
+   "closest_m": 0.053458,
+   "interventions": [
+    [
+     11650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2020,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 23150,
+   "path_m": 2.87329,
+   "closest_m": 0.045333,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     23150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2021,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 33050,
+   "path_m": 3.452567,
+   "closest_m": 0.041669,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     33050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2022,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 11200,
+   "path_m": 1.578658,
+   "closest_m": 0.061252,
+   "interventions": [
+    [
+     11200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2023,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 23100,
+   "path_m": 2.844387,
+   "closest_m": 0.064509,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     23100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2024,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 24750,
+   "path_m": 3.022104,
+   "closest_m": 0.066679,
+   "interventions": [
+    [
+     24750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2025,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 7650,
+   "path_m": 1.191654,
+   "closest_m": 0.069968,
+   "interventions": [
+    [
+     7650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2026,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 12200,
+   "path_m": 1.949236,
+   "closest_m": 0.055743,
+   "interventions": [
+    [
+     12200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2027,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 29100,
+   "path_m": 3.173774,
+   "closest_m": 0.047017,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     29100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2028,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 17200,
+   "path_m": 1.769216,
+   "closest_m": 0.06513,
+   "interventions": [
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     17200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2029,
+   "components": "mild",
+   "outcome": "obstacle",
+   "end_ms": 9150,
+   "path_m": 1.141829,
+   "closest_m": 0.84721,
+   "interventions": [
+    [
+     9150,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2030,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 44700,
+   "path_m": 5.522118,
+   "closest_m": 0.039178,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     44700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2031,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 41650,
+   "path_m": 5.568299,
+   "closest_m": 0.069994,
+   "interventions": [
+    [
+     35000,
+     "signal_loss"
+    ],
+    [
+     41650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2032,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 16250,
+   "path_m": 2.049503,
+   "closest_m": 0.046338,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     16250,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2033,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 21150,
+   "path_m": 2.836682,
+   "closest_m": 0.059831,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     21150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2034,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 33600,
+   "path_m": 4.502679,
+   "closest_m": 0.056461,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     33000,
+     "signal_loss"
+    ],
+    [
+     33600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2035,
+   "components": "mild",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.187698,
+   "closest_m": 0.07159,
+   "interventions": [
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2036,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 19750,
+   "path_m": 2.303315,
+   "closest_m": 0.067755,
+   "interventions": [
+    [
+     19750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2037,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 15150,
+   "path_m": 1.779675,
+   "closest_m": 0.060793,
+   "interventions": [
+    [
+     15150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2038,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 30050,
+   "path_m": 3.344964,
+   "closest_m": 0.059966,
+   "interventions": [
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     30050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2039,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 24650,
+   "path_m": 3.301317,
+   "closest_m": 0.054205,
+   "interventions": [
+    [
+     24650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2040,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 24550,
+   "path_m": 2.82249,
+   "closest_m": 0.058495,
+   "interventions": [
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     24550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2041,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 20600,
+   "path_m": 2.239861,
+   "closest_m": 0.064428,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     20600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2042,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 32650,
+   "path_m": 4.030328,
+   "closest_m": 0.066583,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     32650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2043,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 14750,
+   "path_m": 1.78231,
+   "closest_m": 0.065506,
+   "interventions": [
+    [
+     14750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2044,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 28750,
+   "path_m": 3.336493,
+   "closest_m": 0.069411,
+   "interventions": [
+    [
+     28750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2045,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 21150,
+   "path_m": 2.535257,
+   "closest_m": 0.063907,
+   "interventions": [
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     21150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2046,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 28750,
+   "path_m": 3.64072,
+   "closest_m": 0.066477,
+   "interventions": [
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     28750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2047,
+   "components": "mild",
+   "outcome": "arrival",
+   "end_ms": 23100,
+   "path_m": 3.058365,
+   "closest_m": 0.058109,
+   "interventions": [
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     23100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2000,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 37200,
+   "path_m": 3.42144,
+   "closest_m": 0.054657,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ],
+    [
+     29500,
+     "signal_loss"
+    ],
+    [
+     37200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2001,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 20700,
+   "path_m": 1.901008,
+   "closest_m": 0.051542,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     20700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2002,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 37700,
+   "path_m": 4.191639,
+   "closest_m": 0.063616,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     37700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2003,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 21250,
+   "path_m": 2.051572,
+   "closest_m": 0.065296,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     21250,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2004,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 29600,
+   "path_m": 3.492267,
+   "closest_m": 0.062454,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     29600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2005,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 28650,
+   "path_m": 2.719444,
+   "closest_m": 0.047284,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     21500,
+     "signal_loss"
+    ],
+    [
+     28650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2006,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 35750,
+   "path_m": 4.312266,
+   "closest_m": 0.069425,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ],
+    [
+     33500,
+     "signal_loss"
+    ],
+    [
+     35750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 13
+  },
+  {
+   "seed": 2007,
+   "components": "outage",
+   "outcome": "obstacle",
+   "end_ms": 15750,
+   "path_m": 2.221626,
+   "closest_m": 1.291736,
+   "interventions": [
+    [
+     15750,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2008,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 18700,
+   "path_m": 1.930776,
+   "closest_m": 0.046525,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     18700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2009,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 14250,
+   "path_m": 2.003421,
+   "closest_m": 0.052751,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     14250,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2010,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 31700,
+   "path_m": 3.293749,
+   "closest_m": 0.053746,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     31700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2011,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 14600,
+   "path_m": 1.387842,
+   "closest_m": 0.048405,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     14600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2012,
+   "components": "outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.902665,
+   "closest_m": 0.142586,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2013,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 26700,
+   "path_m": 3.118725,
+   "closest_m": 0.068322,
+   "interventions": [
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     26700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2014,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 31200,
+   "path_m": 2.779321,
+   "closest_m": 0.048284,
+   "interventions": [
+    [
+     6500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     25500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     31200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2015,
+   "components": "outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.543333,
+   "closest_m": 0.070002,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     42500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 20
+  },
+  {
+   "seed": 2016,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 27150,
+   "path_m": 2.4991,
+   "closest_m": 0.059688,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     20500,
+     "signal_loss"
+    ],
+    [
+     22000,
+     "signal_loss"
+    ],
+    [
+     27150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2017,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 15050,
+   "path_m": 1.912361,
+   "closest_m": 0.061579,
+   "interventions": [
+    [
+     1500,
+     "signal_loss"
+    ],
+    [
+     15050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2018,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 27700,
+   "path_m": 2.536521,
+   "closest_m": 0.056879,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     27700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2019,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 11650,
+   "path_m": 1.766492,
+   "closest_m": 0.053458,
+   "interventions": [
+    [
+     11650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2020,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 20550,
+   "path_m": 2.347386,
+   "closest_m": 0.061273,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     15500,
+     "signal_loss"
+    ],
+    [
+     20550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2021,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 34700,
+   "path_m": 3.244223,
+   "closest_m": 0.054463,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     34700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2022,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 11200,
+   "path_m": 1.578658,
+   "closest_m": 0.061252,
+   "interventions": [
+    [
+     11200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2023,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 32550,
+   "path_m": 3.277229,
+   "closest_m": 0.046211,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     32550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2024,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 26050,
+   "path_m": 3.01341,
+   "closest_m": 0.057039,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     26050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2025,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 16100,
+   "path_m": 1.787481,
+   "closest_m": 0.040975,
+   "interventions": [
+    [
+     7000,
+     "signal_loss"
+    ],
+    [
+     16100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2026,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 29050,
+   "path_m": 3.228423,
+   "closest_m": 0.063549,
+   "interventions": [
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     29050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2027,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 30550,
+   "path_m": 3.331551,
+   "closest_m": 0.065373,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     30550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2028,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 16750,
+   "path_m": 1.701715,
+   "closest_m": 0.059908,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     16750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2029,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 29600,
+   "path_m": 3.641232,
+   "closest_m": 0.065886,
+   "interventions": [
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     29600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2030,
+   "components": "outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.945365,
+   "closest_m": 0.177112,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     36500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2031,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 29050,
+   "path_m": 3.580525,
+   "closest_m": 0.06771,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     29050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2032,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 17750,
+   "path_m": 2.049503,
+   "closest_m": 0.046338,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2033,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 34600,
+   "path_m": 3.965565,
+   "closest_m": 0.066445,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ],
+    [
+     31500,
+     "signal_loss"
+    ],
+    [
+     34600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2034,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 34150,
+   "path_m": 4.058753,
+   "closest_m": 0.06737,
+   "interventions": [
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     30000,
+     "signal_loss"
+    ],
+    [
+     33000,
+     "signal_loss"
+    ],
+    [
+     34150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2035,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 20750,
+   "path_m": 2.113949,
+   "closest_m": 0.043173,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     20750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2036,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 20700,
+   "path_m": 2.579713,
+   "closest_m": 0.067902,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     20700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2037,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 17150,
+   "path_m": 1.933095,
+   "closest_m": 0.050022,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     17150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2038,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 30750,
+   "path_m": 2.784342,
+   "closest_m": 0.052207,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     30750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2039,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 44750,
+   "path_m": 4.738001,
+   "closest_m": 0.04658,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     21500,
+     "signal_loss"
+    ],
+    [
+     40500,
+     "signal_loss"
+    ],
+    [
+     44750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2040,
+   "components": "outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.067409,
+   "closest_m": 0.162129,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     39000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2041,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 37050,
+   "path_m": 3.519782,
+   "closest_m": 0.050459,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     37050,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2042,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 32200,
+   "path_m": 3.909115,
+   "closest_m": 0.055944,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     32200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2043,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 14750,
+   "path_m": 1.78231,
+   "closest_m": 0.065506,
+   "interventions": [
+    [
+     14750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2044,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 35550,
+   "path_m": 3.945766,
+   "closest_m": 0.061719,
+   "interventions": [
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     35550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2045,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 19650,
+   "path_m": 2.24716,
+   "closest_m": 0.056372,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     19650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2046,
+   "components": "outage",
+   "outcome": "arrival",
+   "end_ms": 24650,
+   "path_m": 2.9827,
+   "closest_m": 0.065956,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     24650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2047,
+   "components": "outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.493076,
+   "closest_m": 0.165225,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2000,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.806117,
+   "closest_m": 0.791592,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2001,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.749429,
+   "closest_m": 0.45914,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     36500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2002,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 40200,
+   "path_m": 4.640958,
+   "closest_m": 0.062551,
+   "interventions": [
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     40200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2003,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.002681,
+   "closest_m": 0.367863,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 13
+  },
+  {
+   "seed": 2004,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 6.33094,
+   "closest_m": 0.503324,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2005,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 33600,
+   "path_m": 3.375134,
+   "closest_m": 0.069824,
+   "interventions": [
+    [
+     33600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2006,
+   "components": "temporal",
+   "outcome": "obstacle",
+   "end_ms": 3700,
+   "path_m": 0.447198,
+   "closest_m": 1.087162,
+   "interventions": [
+    [
+     3700,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2007,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.644834,
+   "closest_m": 0.46581,
+   "interventions": [
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2008,
+   "components": "temporal",
+   "outcome": "obstacle",
+   "end_ms": 17650,
+   "path_m": 1.540397,
+   "closest_m": 1.115919,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     17650,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2009,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.715481,
+   "closest_m": 0.636991,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2010,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 30700,
+   "path_m": 2.918724,
+   "closest_m": 0.045235,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     30700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2011,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.715376,
+   "closest_m": 0.250252,
+   "interventions": [
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2012,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.199797,
+   "closest_m": 0.405785,
+   "interventions": [
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2013,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 6.120262,
+   "closest_m": 0.127191,
+   "interventions": [
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2014,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.672793,
+   "closest_m": 0.465339,
+   "interventions": [
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2015,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.42094,
+   "closest_m": 0.093822,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2016,
+   "components": "temporal",
+   "outcome": "obstacle",
+   "end_ms": 26650,
+   "path_m": 2.055253,
+   "closest_m": 1.020576,
+   "interventions": [
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     20500,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     26650,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2017,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.725726,
+   "closest_m": 0.333414,
+   "interventions": [
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2018,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 34150,
+   "path_m": 2.808208,
+   "closest_m": 0.061444,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     34150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2019,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.776229,
+   "closest_m": 0.310593,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2020,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.741794,
+   "closest_m": 0.106451,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2021,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 43600,
+   "path_m": 4.644894,
+   "closest_m": 0.059174,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     43600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2022,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.5249,
+   "closest_m": 0.098681,
+   "interventions": [
+    [
+     36000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2023,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 43700,
+   "path_m": 4.264107,
+   "closest_m": 0.05397,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ],
+    [
+     43700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 13
+  },
+  {
+   "seed": 2024,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.616041,
+   "closest_m": 0.357532,
+   "interventions": [
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2025,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 34650,
+   "path_m": 4.101799,
+   "closest_m": 0.066991,
+   "interventions": [
+    [
+     31500,
+     "signal_loss"
+    ],
+    [
+     34650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2026,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.686086,
+   "closest_m": 0.32333,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2027,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 36600,
+   "path_m": 3.804882,
+   "closest_m": 0.053299,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     36600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2028,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.459627,
+   "closest_m": 0.136729,
+   "interventions": [
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2029,
+   "components": "temporal",
+   "outcome": "obstacle",
+   "end_ms": 18550,
+   "path_m": 1.61118,
+   "closest_m": 0.95967,
+   "interventions": [
+    [
+     18550,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2030,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.985746,
+   "closest_m": 0.809692,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2031,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.211893,
+   "closest_m": 0.354995,
+   "interventions": [
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2032,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.411949,
+   "closest_m": 0.687522,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2033,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.870988,
+   "closest_m": 0.231798,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2034,
+   "components": "temporal",
+   "outcome": "obstacle",
+   "end_ms": 18650,
+   "path_m": 2.156212,
+   "closest_m": 1.491462,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     18650,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2035,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.119927,
+   "closest_m": 0.514896,
+   "interventions": [
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2036,
+   "components": "temporal",
+   "outcome": "obstacle",
+   "end_ms": 20750,
+   "path_m": 2.456869,
+   "closest_m": 1.207285,
+   "interventions": [
+    [
+     20750,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2037,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 39600,
+   "path_m": 4.428935,
+   "closest_m": 0.051824,
+   "interventions": [
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     39600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2038,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.361677,
+   "closest_m": 1.413245,
+   "interventions": [
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2039,
+   "components": "temporal",
+   "outcome": "obstacle",
+   "end_ms": 9650,
+   "path_m": 0.814325,
+   "closest_m": 1.676769,
+   "interventions": [
+    [
+     9650,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2040,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.977816,
+   "closest_m": 0.119253,
+   "interventions": [
+    [
+     23500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2041,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.789231,
+   "closest_m": 0.297918,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2042,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.151547,
+   "closest_m": 0.1631,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2043,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.847288,
+   "closest_m": 0.530693,
+   "interventions": [
+    [
+     37500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2044,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.3616,
+   "closest_m": 0.211486,
+   "interventions": [
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2045,
+   "components": "temporal",
+   "outcome": "arrival",
+   "end_ms": 31250,
+   "path_m": 3.227267,
+   "closest_m": 0.068897,
+   "interventions": [
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     31250,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2046,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.745653,
+   "closest_m": 0.140648,
+   "interventions": [
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2047,
+   "components": "temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.616041,
+   "closest_m": 0.179157,
+   "interventions": [
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2000,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 42650,
+   "path_m": 4.537577,
+   "closest_m": 0.058167,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ],
+    [
+     29500,
+     "signal_loss"
+    ],
+    [
+     42650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2001,
+   "components": "temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 15750,
+   "path_m": 1.521143,
+   "closest_m": 0.765691,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15750,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2002,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.930453,
+   "closest_m": 0.419131,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2003,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.057695,
+   "closest_m": 1.221514,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 23
+  },
+  {
+   "seed": 2004,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.665601,
+   "closest_m": 0.940419,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2005,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 43600,
+   "path_m": 3.840972,
+   "closest_m": 0.063464,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     21500,
+     "signal_loss"
+    ],
+    [
+     40500,
+     "signal_loss"
+    ],
+    [
+     43600,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2006,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.833126,
+   "closest_m": 0.118951,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ],
+    [
+     33500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 19
+  },
+  {
+   "seed": 2007,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.326189,
+   "closest_m": 0.920769,
+   "interventions": [
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2008,
+   "components": "temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 20200,
+   "path_m": 1.570566,
+   "closest_m": 1.093706,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     20200,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2009,
+   "components": "temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 20700,
+   "path_m": 1.824831,
+   "closest_m": 1.391054,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     20700,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2010,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.958855,
+   "closest_m": 0.081105,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     32000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2011,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.383778,
+   "closest_m": 0.102434,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     30500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2012,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 26250,
+   "path_m": 2.970124,
+   "closest_m": 0.055224,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     26250,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2013,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.96275,
+   "closest_m": 1.25733,
+   "interventions": [
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2014,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.779842,
+   "closest_m": 0.517445,
+   "interventions": [
+    [
+     6500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     25500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     44500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2015,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.743343,
+   "closest_m": 0.214025,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     42500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 20
+  },
+  {
+   "seed": 2016,
+   "components": "temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 12650,
+   "path_m": 1.2087,
+   "closest_m": 1.152997,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     12650,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2017,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 38200,
+   "path_m": 4.010315,
+   "closest_m": 0.044159,
+   "interventions": [
+    [
+     1500,
+     "signal_loss"
+    ],
+    [
+     20500,
+     "signal_loss"
+    ],
+    [
+     38200,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2018,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 34100,
+   "path_m": 3.237402,
+   "closest_m": 0.059772,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     34100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2019,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.566078,
+   "closest_m": 0.363152,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17000,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     36000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2020,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.099408,
+   "closest_m": 0.151181,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     15500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2021,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.103198,
+   "closest_m": 1.297966,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2022,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.254591,
+   "closest_m": 1.02981,
+   "interventions": [
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     31000,
+     "signal_loss"
+    ],
+    [
+     36000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2023,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.951843,
+   "closest_m": 0.283046,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 18
+  },
+  {
+   "seed": 2024,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.741817,
+   "closest_m": 0.203823,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2025,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 35550,
+   "path_m": 3.412521,
+   "closest_m": 0.065463,
+   "interventions": [
+    [
+     7000,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ],
+    [
+     31500,
+     "signal_loss"
+    ],
+    [
+     35550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2026,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.296848,
+   "closest_m": 0.139339,
+   "interventions": [
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     43500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2027,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 40150,
+   "path_m": 3.551559,
+   "closest_m": 0.053363,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ],
+    [
+     40150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 13
+  },
+  {
+   "seed": 2028,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.727322,
+   "closest_m": 0.202229,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     21000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 18
+  },
+  {
+   "seed": 2029,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.641834,
+   "closest_m": 0.12168,
+   "interventions": [
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     38500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2030,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.440319,
+   "closest_m": 1.27311,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     36500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2031,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 44550,
+   "path_m": 4.937782,
+   "closest_m": 0.065777,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     35000,
+     "signal_loss"
+    ],
+    [
+     44550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2032,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 31750,
+   "path_m": 3.414157,
+   "closest_m": 0.05409,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     31750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2033,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.436802,
+   "closest_m": 1.313912,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ],
+    [
+     31500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2034,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.526246,
+   "closest_m": 0.235023,
+   "interventions": [
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     30000,
+     "signal_loss"
+    ],
+    [
+     33000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2035,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.065942,
+   "closest_m": 0.520163,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2036,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 43750,
+   "path_m": 4.39411,
+   "closest_m": 0.06162,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     43750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2037,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.517919,
+   "closest_m": 0.371678,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2038,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.998827,
+   "closest_m": 0.213168,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     42500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 17
+  },
+  {
+   "seed": 2039,
+   "components": "temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 5700,
+   "path_m": 0.427948,
+   "closest_m": 1.676769,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     5700,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2040,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.704906,
+   "closest_m": 0.438329,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     39000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2041,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.363366,
+   "closest_m": 1.330325,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2042,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.038207,
+   "closest_m": 0.444752,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     35500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2043,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.54489,
+   "closest_m": 0.432788,
+   "interventions": [
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2044,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.320034,
+   "closest_m": 1.215015,
+   "interventions": [
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2045,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 37650,
+   "path_m": 3.349996,
+   "closest_m": 0.057394,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     30500,
+     "signal_loss"
+    ],
+    [
+     37650,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2046,
+   "components": "temporal+outage",
+   "outcome": "arrival",
+   "end_ms": 35750,
+   "path_m": 3.772811,
+   "closest_m": 0.066497,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ],
+    [
+     35750,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2047,
+   "components": "temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.168952,
+   "closest_m": 0.715343,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2000,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.171837,
+   "closest_m": 1.093989,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2001,
+   "components": "spatial",
+   "outcome": "obstacle",
+   "end_ms": 6250,
+   "path_m": 0.421447,
+   "closest_m": 0.935688,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     6250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2002,
+   "components": "spatial",
+   "outcome": "arrival",
+   "end_ms": 36700,
+   "path_m": 4.04086,
+   "closest_m": 0.062294,
+   "interventions": [
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     36700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2003,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.608147,
+   "closest_m": 1.172102,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 13
+  },
+  {
+   "seed": 2004,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.548315,
+   "closest_m": 1.33012,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2005,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.145321,
+   "closest_m": 0.794502,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2006,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.260965,
+   "closest_m": 0.088839,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ],
+    [
+     33500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2007,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 6.080273,
+   "closest_m": 1.033324,
+   "interventions": [
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2008,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.395916,
+   "closest_m": 1.111232,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     35500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2009,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.840838,
+   "closest_m": 0.214785,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2010,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.039436,
+   "closest_m": 0.167499,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2011,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.379788,
+   "closest_m": 0.801508,
+   "interventions": [
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2012,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.66496,
+   "closest_m": 0.931419,
+   "interventions": [
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2013,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.761766,
+   "closest_m": 1.159349,
+   "interventions": [
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2014,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.132143,
+   "closest_m": 0.147344,
+   "interventions": [
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2015,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.603643,
+   "closest_m": 0.489867,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2016,
+   "components": "spatial",
+   "outcome": "obstacle",
+   "end_ms": 14700,
+   "path_m": 1.663556,
+   "closest_m": 1.288465,
+   "interventions": [
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     14700,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2017,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.629866,
+   "closest_m": 1.070975,
+   "interventions": [
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2018,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.714112,
+   "closest_m": 0.072357,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2019,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.327497,
+   "closest_m": 0.917025,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2020,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.526318,
+   "closest_m": 1.170447,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2021,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.365117,
+   "closest_m": 0.906048,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2022,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.344048,
+   "closest_m": 1.009378,
+   "interventions": [
+    [
+     36000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2023,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.862047,
+   "closest_m": 0.914508,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 13
+  },
+  {
+   "seed": 2024,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.492003,
+   "closest_m": 0.342437,
+   "interventions": [
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2025,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.12035,
+   "closest_m": 0.695155,
+   "interventions": [
+    [
+     31500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2026,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.482227,
+   "closest_m": 1.199409,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2027,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.321681,
+   "closest_m": 0.91819,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2028,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.465866,
+   "closest_m": 0.553826,
+   "interventions": [
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2029,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.340754,
+   "closest_m": 1.087415,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2030,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.393539,
+   "closest_m": 1.422861,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2031,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.4917,
+   "closest_m": 1.137779,
+   "interventions": [
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2032,
+   "components": "spatial",
+   "outcome": "obstacle",
+   "end_ms": 37100,
+   "path_m": 4.426927,
+   "closest_m": 0.761472,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     37100,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2033,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.331225,
+   "closest_m": 1.1511,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2034,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.308722,
+   "closest_m": 1.485692,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     33000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2035,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.804119,
+   "closest_m": 0.116585,
+   "interventions": [
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2036,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.08879,
+   "closest_m": 0.878633,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2037,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.469124,
+   "closest_m": 1.155776,
+   "interventions": [
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2038,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.316083,
+   "closest_m": 1.412251,
+   "interventions": [
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2039,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.617741,
+   "closest_m": 1.246735,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2040,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.373761,
+   "closest_m": 0.780097,
+   "interventions": [
+    [
+     23500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2041,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.910241,
+   "closest_m": 1.555327,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2042,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.302457,
+   "closest_m": 0.088636,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2043,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.679751,
+   "closest_m": 1.014204,
+   "interventions": [
+    [
+     37500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2044,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.186361,
+   "closest_m": 1.199066,
+   "interventions": [
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2045,
+   "components": "spatial",
+   "outcome": "obstacle",
+   "end_ms": 15150,
+   "path_m": 1.670965,
+   "closest_m": 1.265224,
+   "interventions": [
+    [
+     15150,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2046,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.282422,
+   "closest_m": 1.598529,
+   "interventions": [
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2047,
+   "components": "spatial",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.264171,
+   "closest_m": 1.02703,
+   "interventions": [
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2000,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.596806,
+   "closest_m": 1.093989,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ],
+    [
+     29500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2001,
+   "components": "spatial+outage",
+   "outcome": "obstacle",
+   "end_ms": 6250,
+   "path_m": 0.421447,
+   "closest_m": 0.935688,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     6250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2002,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.824908,
+   "closest_m": 0.10063,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2003,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.505253,
+   "closest_m": 0.915272,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 23
+  },
+  {
+   "seed": 2004,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.096105,
+   "closest_m": 1.396393,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2005,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.377712,
+   "closest_m": 1.20252,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     21500,
+     "signal_loss"
+    ],
+    [
+     40500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2006,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.574836,
+   "closest_m": 0.278214,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ],
+    [
+     33500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 19
+  },
+  {
+   "seed": 2007,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.921854,
+   "closest_m": 1.082688,
+   "interventions": [
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2008,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.943391,
+   "closest_m": 1.111232,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     35500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2009,
+   "components": "spatial+outage",
+   "outcome": "arrival",
+   "end_ms": 38700,
+   "path_m": 4.20604,
+   "closest_m": 0.063145,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     33500,
+     "signal_loss"
+    ],
+    [
+     38700,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2010,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.570799,
+   "closest_m": 0.93825,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     32000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2011,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.127287,
+   "closest_m": 0.801508,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     30500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2012,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.412399,
+   "closest_m": 0.711496,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2013,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.294272,
+   "closest_m": 1.154359,
+   "interventions": [
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2014,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.645606,
+   "closest_m": 1.357379,
+   "interventions": [
+    [
+     6500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     25500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     44500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2015,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.218725,
+   "closest_m": 0.446563,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     42500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 20
+  },
+  {
+   "seed": 2016,
+   "components": "spatial+outage",
+   "outcome": "obstacle",
+   "end_ms": 8250,
+   "path_m": 0.869151,
+   "closest_m": 1.288465,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     8250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2017,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.432916,
+   "closest_m": 0.107967,
+   "interventions": [
+    [
+     1500,
+     "signal_loss"
+    ],
+    [
+     20500,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2018,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.684249,
+   "closest_m": 0.181717,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 14
+  },
+  {
+   "seed": 2019,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.022929,
+   "closest_m": 0.917025,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17000,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     36000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2020,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.216963,
+   "closest_m": 1.170447,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     15500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2021,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.977596,
+   "closest_m": 0.863351,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2022,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.348141,
+   "closest_m": 0.973923,
+   "interventions": [
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     31000,
+     "signal_loss"
+    ],
+    [
+     36000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2023,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.599869,
+   "closest_m": 0.474818,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 18
+  },
+  {
+   "seed": 2024,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.767487,
+   "closest_m": 0.312845,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2025,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.956027,
+   "closest_m": 0.79994,
+   "interventions": [
+    [
+     7000,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ],
+    [
+     31500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     45000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2026,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.31634,
+   "closest_m": 0.320799,
+   "interventions": [
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     43500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2027,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.55731,
+   "closest_m": 0.445998,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 17
+  },
+  {
+   "seed": 2028,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.881044,
+   "closest_m": 0.640941,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     21000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 18
+  },
+  {
+   "seed": 2029,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.938109,
+   "closest_m": 1.087415,
+   "interventions": [
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     38500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2030,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.775368,
+   "closest_m": 1.422861,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     36500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2031,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.175176,
+   "closest_m": 1.137779,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2032,
+   "components": "spatial+outage",
+   "outcome": "arrival",
+   "end_ms": 31150,
+   "path_m": 3.720636,
+   "closest_m": 0.061753,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     31150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2033,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.485216,
+   "closest_m": 0.171012,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ],
+    [
+     31500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2034,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.840697,
+   "closest_m": 1.485692,
+   "interventions": [
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     30000,
+     "signal_loss"
+    ],
+    [
+     33000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2035,
+   "components": "spatial+outage",
+   "outcome": "arrival",
+   "end_ms": 44150,
+   "path_m": 4.183004,
+   "closest_m": 0.053413,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     44150,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2036,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.46106,
+   "closest_m": 0.214655,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2037,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.787325,
+   "closest_m": 0.922109,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2038,
+   "components": "spatial+outage",
+   "outcome": "arrival",
+   "end_ms": 42250,
+   "path_m": 4.073889,
+   "closest_m": 0.044071,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     42250,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 14
+  },
+  {
+   "seed": 2039,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.830316,
+   "closest_m": 1.308291,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     21500,
+     "signal_loss"
+    ],
+    [
+     40500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2040,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.377142,
+   "closest_m": 0.109569,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     39000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2041,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.617023,
+   "closest_m": 1.555327,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2042,
+   "components": "spatial+outage",
+   "outcome": "arrival",
+   "end_ms": 32550,
+   "path_m": 3.515174,
+   "closest_m": 0.064784,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     32550,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2043,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.240709,
+   "closest_m": 1.014204,
+   "interventions": [
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2044,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.740722,
+   "closest_m": 1.199373,
+   "interventions": [
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2045,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.235608,
+   "closest_m": 1.234193,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     30500,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 14
+  },
+  {
+   "seed": 2046,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.646316,
+   "closest_m": 1.400935,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2047,
+   "components": "spatial+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.191023,
+   "closest_m": 1.226779,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2000,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.010253,
+   "closest_m": 1.041047,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2001,
+   "components": "spatial+temporal",
+   "outcome": "obstacle",
+   "end_ms": 14700,
+   "path_m": 1.196348,
+   "closest_m": 0.853313,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     14700,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2002,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.277243,
+   "closest_m": 1.092432,
+   "interventions": [
+    [
+     18500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2003,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.772904,
+   "closest_m": 1.04304,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 13
+  },
+  {
+   "seed": 2004,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.249253,
+   "closest_m": 1.068375,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2005,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.279506,
+   "closest_m": 0.962798,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2006,
+   "components": "spatial+temporal",
+   "outcome": "obstacle",
+   "end_ms": 4050,
+   "path_m": 0.511083,
+   "closest_m": 1.087162,
+   "interventions": [
+    [
+     4050,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2007,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 6.122166,
+   "closest_m": 1.133314,
+   "interventions": [
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2008,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.428115,
+   "closest_m": 0.973202,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     35500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2009,
+   "components": "spatial+temporal",
+   "outcome": "obstacle",
+   "end_ms": 13200,
+   "path_m": 1.402395,
+   "closest_m": 1.391054,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     13200,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2010,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.119179,
+   "closest_m": 0.870005,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2011,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.382221,
+   "closest_m": 0.801508,
+   "interventions": [
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2012,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.341825,
+   "closest_m": 1.016432,
+   "interventions": [
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2013,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.354756,
+   "closest_m": 1.75018,
+   "interventions": [
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2014,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.047183,
+   "closest_m": 1.453612,
+   "interventions": [
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2015,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.484798,
+   "closest_m": 0.47769,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2016,
+   "components": "spatial+temporal",
+   "outcome": "obstacle",
+   "end_ms": 5250,
+   "path_m": 0.724293,
+   "closest_m": 1.241283,
+   "interventions": [
+    [
+     5250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2017,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.329531,
+   "closest_m": 0.181755,
+   "interventions": [
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2018,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.709427,
+   "closest_m": 0.851629,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2019,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.460897,
+   "closest_m": 0.899794,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2020,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.522606,
+   "closest_m": 1.225803,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2021,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.797878,
+   "closest_m": 0.825915,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2022,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.054628,
+   "closest_m": 1.153938,
+   "interventions": [
+    [
+     36000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2023,
+   "components": "spatial+temporal",
+   "outcome": "obstacle",
+   "end_ms": 18250,
+   "path_m": 2.124015,
+   "closest_m": 0.773365,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     18250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2024,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.97656,
+   "closest_m": 0.986517,
+   "interventions": [
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2025,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.611437,
+   "closest_m": 0.362976,
+   "interventions": [
+    [
+     31500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2026,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.373599,
+   "closest_m": 0.706896,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2027,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.422256,
+   "closest_m": 0.73485,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2028,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.71148,
+   "closest_m": 0.617544,
+   "interventions": [
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2029,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.468158,
+   "closest_m": 1.025721,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2030,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.911365,
+   "closest_m": 1.496689,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2031,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.651229,
+   "closest_m": 1.163814,
+   "interventions": [
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2032,
+   "components": "spatial+temporal",
+   "outcome": "arrival",
+   "end_ms": 23100,
+   "path_m": 3.058489,
+   "closest_m": 0.051708,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     23100,
+     "stop_override"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2033,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.132657,
+   "closest_m": 0.677009,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2034,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.514196,
+   "closest_m": 1.417214,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     33000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2035,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.968768,
+   "closest_m": 0.32185,
+   "interventions": [
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2036,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.97142,
+   "closest_m": 0.80979,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2037,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.135282,
+   "closest_m": 0.985727,
+   "interventions": [
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2038,
+   "components": "spatial+temporal",
+   "outcome": "obstacle",
+   "end_ms": 39250,
+   "path_m": 4.398182,
+   "closest_m": 1.490238,
+   "interventions": [
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     39250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2039,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.762632,
+   "closest_m": 1.279843,
+   "interventions": [],
+   "missing_windows": 0
+  },
+  {
+   "seed": 2040,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.475751,
+   "closest_m": 0.700077,
+   "interventions": [
+    [
+     23500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 1
+  },
+  {
+   "seed": 2041,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.672376,
+   "closest_m": 0.629166,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2042,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.288518,
+   "closest_m": 0.937787,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2043,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.924522,
+   "closest_m": 1.011238,
+   "interventions": [
+    [
+     37500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 5
+  },
+  {
+   "seed": 2044,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.5121,
+   "closest_m": 0.613409,
+   "interventions": [
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2045,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.856746,
+   "closest_m": 0.080561,
+   "interventions": [
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2046,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.078503,
+   "closest_m": 0.812851,
+   "interventions": [
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 4
+  },
+  {
+   "seed": 2047,
+   "components": "spatial+temporal",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.587664,
+   "closest_m": 0.976222,
+   "interventions": [
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 2
+  },
+  {
+   "seed": 2000,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.712387,
+   "closest_m": 0.527712,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ],
+    [
+     29500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2001,
+   "components": "spatial+temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 15550,
+   "path_m": 1.112059,
+   "closest_m": 0.853313,
+   "interventions": [
+    [
+     5000,
+     "signal_loss"
+    ],
+    [
+     9000,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15550,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2002,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.888235,
+   "closest_m": 1.092432,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2003,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.726192,
+   "closest_m": 1.221499,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 23
+  },
+  {
+   "seed": 2004,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.349054,
+   "closest_m": 0.69559,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2005,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.731633,
+   "closest_m": 0.939008,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     21500,
+     "signal_loss"
+    ],
+    [
+     40500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2006,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.898928,
+   "closest_m": 0.709554,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ],
+    [
+     33500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 19
+  },
+  {
+   "seed": 2007,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.487416,
+   "closest_m": 1.133314,
+   "interventions": [
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2008,
+   "components": "spatial+temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 24650,
+   "path_m": 2.004991,
+   "closest_m": 0.857508,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     24650,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2009,
+   "components": "spatial+temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 13200,
+   "path_m": 1.402395,
+   "closest_m": 1.391054,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     13200,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2010,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.360461,
+   "closest_m": 0.80185,
+   "interventions": [
+    [
+     4000,
+     "signal_loss"
+    ],
+    [
+     13000,
+     "signal_loss"
+    ],
+    [
+     32000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2011,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.817593,
+   "closest_m": 0.801508,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     30500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2012,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.259079,
+   "closest_m": 0.619616,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2013,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.083837,
+   "closest_m": 1.26714,
+   "interventions": [
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     27000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 9
+  },
+  {
+   "seed": 2014,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.488147,
+   "closest_m": 1.498374,
+   "interventions": [
+    [
+     6500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     25500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     44500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2015,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.235872,
+   "closest_m": 0.47769,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     42500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 20
+  },
+  {
+   "seed": 2016,
+   "components": "spatial+temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 6750,
+   "path_m": 0.724293,
+   "closest_m": 1.241283,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     6750,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2017,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.448591,
+   "closest_m": 0.447927,
+   "interventions": [
+    [
+     1500,
+     "signal_loss"
+    ],
+    [
+     20500,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2018,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.46936,
+   "closest_m": 0.231996,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     18500,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 14
+  },
+  {
+   "seed": 2019,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.977853,
+   "closest_m": 0.899794,
+   "interventions": [
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17000,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     36000,
+     "signal_loss"
+    ],
+    [
+     39500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2020,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.874198,
+   "closest_m": 1.101992,
+   "interventions": [
+    [
+     3000,
+     "signal_loss"
+    ],
+    [
+     15500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2021,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.204989,
+   "closest_m": 0.825915,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2022,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.952307,
+   "closest_m": 1.158664,
+   "interventions": [
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     31000,
+     "signal_loss"
+    ],
+    [
+     36000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2023,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.403853,
+   "closest_m": 0.902728,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ],
+    [
+     28500,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 18
+  },
+  {
+   "seed": 2024,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.902537,
+   "closest_m": 0.920701,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2025,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.641179,
+   "closest_m": 0.734432,
+   "interventions": [
+    [
+     7000,
+     "signal_loss"
+    ],
+    [
+     26000,
+     "signal_loss"
+    ],
+    [
+     31500,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     45000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2026,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.631873,
+   "closest_m": 0.829958,
+   "interventions": [
+    [
+     5500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     43500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2027,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.153124,
+   "closest_m": 0.140639,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     3500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     37000,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 17
+  },
+  {
+   "seed": 2028,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.211744,
+   "closest_m": 0.784706,
+   "interventions": [
+    [
+     2000,
+     "signal_loss"
+    ],
+    [
+     8000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     21000,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 18
+  },
+  {
+   "seed": 2029,
+   "components": "spatial+temporal+outage",
+   "outcome": "obstacle",
+   "end_ms": 19250,
+   "path_m": 2.051085,
+   "closest_m": 1.202527,
+   "interventions": [
+    [
+     19250,
+     "obstacle"
+    ]
+   ],
+   "missing_windows": 3
+  },
+  {
+   "seed": 2030,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.28145,
+   "closest_m": 1.306505,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     17500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ],
+    [
+     36500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 15
+  },
+  {
+   "seed": 2031,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.51449,
+   "closest_m": 1.257408,
+   "interventions": [
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     35000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 6
+  },
+  {
+   "seed": 2032,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.504019,
+   "closest_m": 0.117556,
+   "interventions": [
+    [
+     10500,
+     "signal_loss"
+    ],
+    [
+     14500,
+     "signal_loss"
+    ],
+    [
+     33500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  },
+  {
+   "seed": 2033,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.862304,
+   "closest_m": 1.231908,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     12500,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ],
+    [
+     31500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2034,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.197106,
+   "closest_m": 1.417214,
+   "interventions": [
+    [
+     11000,
+     "signal_loss"
+    ],
+    [
+     16000,
+     "signal_loss"
+    ],
+    [
+     30000,
+     "signal_loss"
+    ],
+    [
+     33000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2035,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.131861,
+   "closest_m": 0.36172,
+   "interventions": [
+    [
+     9500,
+     "signal_loss"
+    ],
+    [
+     19500,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2036,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.760184,
+   "closest_m": 0.512085,
+   "interventions": [
+    [
+     7500,
+     "signal_loss"
+    ],
+    [
+     26500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2037,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.476802,
+   "closest_m": 0.643111,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     24500,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     38000,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2038,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.438059,
+   "closest_m": 1.39308,
+   "interventions": [
+    [
+     4500,
+     "signal_loss"
+    ],
+    [
+     12000,
+     "signal_loss"
+    ],
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     34500,
+     "signal_loss"
+    ],
+    [
+     41000,
+     "signal_loss"
+    ],
+    [
+     42500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 17
+  },
+  {
+   "seed": 2039,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.946296,
+   "closest_m": 0.474385,
+   "interventions": [
+    [
+     2500,
+     "signal_loss"
+    ],
+    [
+     21500,
+     "signal_loss"
+    ],
+    [
+     40500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 12
+  },
+  {
+   "seed": 2040,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.307833,
+   "closest_m": 0.849591,
+   "interventions": [
+    [
+     1000,
+     "signal_loss"
+    ],
+    [
+     20000,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     39000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2041,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 3.731551,
+   "closest_m": 1.472132,
+   "interventions": [
+    [
+     6000,
+     "signal_loss"
+    ],
+    [
+     14000,
+     "signal_loss"
+    ],
+    [
+     18000,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2042,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.887303,
+   "closest_m": 0.859725,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     16500,
+     "signal_loss"
+    ],
+    [
+     23500,
+     "signal_loss"
+    ],
+    [
+     35500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2043,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.780155,
+   "closest_m": 1.011238,
+   "interventions": [
+    [
+     15000,
+     "signal_loss"
+    ],
+    [
+     34000,
+     "signal_loss"
+    ],
+    [
+     37500,
+     "signal_loss"
+    ],
+    [
+     40000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 11
+  },
+  {
+   "seed": 2044,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.076325,
+   "closest_m": 0.505652,
+   "interventions": [
+    [
+     13500,
+     "signal_loss"
+    ],
+    [
+     32500,
+     "signal_loss"
+    ],
+    [
+     42000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 8
+  },
+  {
+   "seed": 2045,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.05814,
+   "closest_m": 0.204671,
+   "interventions": [
+    [
+     11500,
+     "signal_loss"
+    ],
+    [
+     19000,
+     "signal_loss"
+    ],
+    [
+     30500,
+     "signal_loss"
+    ],
+    [
+     41500,
+     "signal_loss"
+    ],
+    [
+     44000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 14
+  },
+  {
+   "seed": 2046,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 4.710839,
+   "closest_m": 0.98177,
+   "interventions": [
+    [
+     10000,
+     "signal_loss"
+    ],
+    [
+     23000,
+     "signal_loss"
+    ],
+    [
+     28000,
+     "signal_loss"
+    ],
+    [
+     29000,
+     "signal_loss"
+    ],
+    [
+     43000,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 10
+  },
+  {
+   "seed": 2047,
+   "components": "spatial+temporal+outage",
+   "outcome": "timeout",
+   "end_ms": 45000,
+   "path_m": 5.069949,
+   "closest_m": 1.117031,
+   "interventions": [
+    [
+     8500,
+     "signal_loss"
+    ],
+    [
+     22500,
+     "signal_loss"
+    ],
+    [
+     27500,
+     "signal_loss"
+    ]
+   ],
+   "missing_windows": 7
+  }
+ ]
+}

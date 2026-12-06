@@ -1,0 +1,56 @@
+{
+  "scope": "Synthetic populated windows on physical XIAO, BLE disabled",
+  "receipt": "FLYNOSE USB-ENROLL/1 ACCEPTED d86f5d29-2062-4dfb-9200-540987c7829c 69f6aee6-9264-4773-b277-e8c8d79f6db5 22,2,7 51,3,10",
+  "records": [
+    {
+      "sample": 0,
+      "target_dbm": -60,
+      "decoy_dbm": null,
+      "role_count": 1,
+      "selected": 1,
+      "compute_us": 192204,
+      "target_score": 0.0,
+      "decoy_score": 0.0
+    },
+    {
+      "sample": 1,
+      "target_dbm": -65,
+      "decoy_dbm": -65,
+      "role_count": 2,
+      "selected": 2,
+      "compute_us": 386100,
+      "target_score": 0.963341,
+      "decoy_score": 0.04786
+    },
+    {
+      "sample": 2,
+      "target_dbm": -75,
+      "decoy_dbm": -50,
+      "role_count": 2,
+      "selected": 2,
+      "compute_us": 386067,
+      "target_score": 0.817956,
+      "decoy_score": 0.08863
+    },
+    {
+      "sample": 3,
+      "target_dbm": -55,
+      "decoy_dbm": -82,
+      "role_count": 2,
+      "selected": 2,
+      "compute_us": 386081,
+      "target_score": 0.948399,
+      "decoy_score": 0.017608
+    },
+    {
+      "sample": 4,
+      "target_dbm": -68,
+      "decoy_dbm": -66,
+      "role_count": 2,
+      "selected": 2,
+      "compute_us": 386070,
+      "target_score": 0.927463,
+      "decoy_score": 0.04786
+    }
+  ]
+}

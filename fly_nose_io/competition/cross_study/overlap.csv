@@ -1,0 +1,14 @@
+left,right,shared_channels,shared_odor_union,joint_cells,complete_odor_count,complete_channel_count,meets_size,complete_cells
+Hallem.2004.EN,Hallem.2006.EN,23,34,283,10,23,True,230
+Hallem.2006.EN,Kreher.2008.EN,5,17,85,17,5,True,85
+Bruyne.2001.WT,Hallem.2004.WT,8,10,80,10,8,True,80
+Bruyne.2010.WT,Marshall.2010.WT,7,8,56,8,7,True,56
+Dobritsa.2003.EN,Hallem.2004.EN,5,12,56,11,5,True,55
+Hallem.2004.EN,Kreher.2008.EN,5,16,61,11,5,True,55
+Dobritsa.2003.EN,Hallem.2006.EN,5,16,56,10,5,True,50
+Bruyne.2001.WT,Marshall.2010.WT,12,5,60,5,12,False,60
+Hallem.2004.WT,Marshall.2010.WT,9,9,42,4,9,False,36
+Bruyne.1999.WT,Marshall.2010.WT,5,4,17,3,5,False,15
+Hallem.2004.EN,Montague.2011.EN,5,0,0,0,0,False,0
+Hallem.2006.EN,Montague.2011.EN,5,0,0,0,0,False,0
+Kreher.2008.EN,Montague.2011.EN,10,0,0,0,0,False,0

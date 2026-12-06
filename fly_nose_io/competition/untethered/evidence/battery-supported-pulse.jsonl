@@ -1,0 +1,18 @@
+{"event": "start", "elapsed_ms": 0.5, "source": "physical enrolled Bittle, feet clear, battery only", "trigger": "operator", "service": "stock GATT", "duration_ms": 250}
+{"event": "tx", "elapsed_ms": 9056.5, "hex": "3f0a"}
+{"event": "rx", "elapsed_ms": 9122.2, "hex": "426974746c6520580d0a"}
+{"event": "rx", "elapsed_ms": 9122.4, "hex": "4231305f323630353237"}
+{"event": "rx", "elapsed_ms": 9122.4, "hex": "0d0a"}
+{"event": "rx", "elapsed_ms": 9124.3, "hex": "3f0d0a"}
+{"event": "tx", "elapsed_ms": 9176.9, "hex": "6b75700a"}
+{"event": "rx", "elapsed_ms": 9270.8, "hex": "75700d0a"}
+{"event": "rx", "elapsed_ms": 9270.9, "hex": "6b0d0a"}
+{"event": "identity_and_stand", "elapsed_ms": 9323.0, "model": "Bittle X", "firmware": "B10_260527"}
+{"event": "tx", "elapsed_ms": 9373.6, "hex": "6b776b46203235300a"}
+{"event": "rx", "elapsed_ms": 9463.5, "hex": "776b460d0a"}
+{"event": "rx", "elapsed_ms": 9608.2, "hex": "776b460d0a"}
+{"event": "rx", "elapsed_ms": 9853.4, "hex": "75700d0a"}
+{"event": "tx", "elapsed_ms": 9853.7, "hex": "6b75700a"}
+{"event": "fault", "elapsed_ms": 9948.1, "kind": "LinkError", "reason": "early up cannot confirm a timed forward"}
+{"event": "rx", "elapsed_ms": 10196.2, "hex": "6b0d0a"}
+{"event": "end", "elapsed_ms": 12628.1, "connection_closed": true, "operator_observation": "pending"}

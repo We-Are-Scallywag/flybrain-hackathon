@@ -1,0 +1,23 @@
+{
+  "battery-supported-pulse": {
+    "source": "operator report after the supported command",
+    "verbatim": "Feet cycled briefly, then stayed still",
+    "physical_stopping_latency_ms": null
+  },
+  "battery-floor-circle": {
+    "source": "GATT notifications only",
+    "circle_entry": null,
+    "upright_stop": null
+  },
+  "battery-floor-circle-3s": {
+    "source": "subsequent direct operator report",
+    "verbatim": "Center entered the circle and dog stopped upright",
+    "circle_entry": true,
+    "upright_stop": true,
+    "arrival_time_s": null,
+    "path_length_m": null,
+    "physical_stopping_latency_ms": null,
+    "command_trigger": "operator",
+    "phone_guided": false
+  }
+}

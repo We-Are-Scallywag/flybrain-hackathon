@@ -1,0 +1,1956 @@
+{
+ "split": "dev",
+ "summary": {
+  "probe_m0": {
+   "arrivals": 1,
+   "n": 12,
+   "outcomes": {
+    "obstacle": 4,
+    "timeout": 7,
+    "arrival": 1
+   },
+   "mean_closest_m": 0.32842241666666666,
+   "median_path_m": 8.9560525,
+   "mean_capped_seconds": 42.7625
+  },
+  "probe_m1": {
+   "arrivals": 1,
+   "n": 12,
+   "outcomes": {
+    "obstacle": 10,
+    "arrival": 1,
+    "timeout": 1
+   },
+   "mean_closest_m": 0.76856125,
+   "median_path_m": 4.895381,
+   "mean_capped_seconds": 43.141666666666666
+  },
+  "stock_fly": {
+   "arrivals": 0,
+   "n": 12,
+   "outcomes": {
+    "obstacle": 12
+   },
+   "mean_closest_m": 0.83078325,
+   "median_path_m": 2.6917655,
+   "mean_capped_seconds": 45.0
+  },
+  "fit_l1": {
+   "arrivals": 10,
+   "n": 12,
+   "outcomes": {
+    "arrival": 10,
+    "timeout": 1,
+    "obstacle": 1
+   },
+   "mean_closest_m": 0.15689875,
+   "median_path_m": 2.424519,
+   "mean_capped_seconds": 24.483333333333334
+  },
+  "flyfit_l1_g0.2": {
+   "arrivals": 10,
+   "n": 12,
+   "outcomes": {
+    "arrival": 10,
+    "timeout": 1,
+    "obstacle": 1
+   },
+   "mean_closest_m": 0.15689875,
+   "median_path_m": 2.424519,
+   "mean_capped_seconds": 24.483333333333334
+  },
+  "flyfit_l1_g0.6": {
+   "arrivals": 10,
+   "n": 12,
+   "outcomes": {
+    "arrival": 10,
+    "timeout": 1,
+    "obstacle": 1
+   },
+   "mean_closest_m": 0.15689875,
+   "median_path_m": 2.424519,
+   "mean_capped_seconds": 24.483333333333334
+  },
+  "fit_l2": {
+   "arrivals": 7,
+   "n": 12,
+   "outcomes": {
+    "obstacle": 3,
+    "arrival": 7,
+    "timeout": 2
+   },
+   "mean_closest_m": 0.2680288333333333,
+   "median_path_m": 2.712073,
+   "mean_capped_seconds": 32.00416666666667
+  },
+  "flyfit_l2_g0.2": {
+   "arrivals": 7,
+   "n": 12,
+   "outcomes": {
+    "obstacle": 3,
+    "arrival": 7,
+    "timeout": 2
+   },
+   "mean_closest_m": 0.2680288333333333,
+   "median_path_m": 2.712073,
+   "mean_capped_seconds": 32.00416666666667
+  },
+  "flyfit_l2_g0.6": {
+   "arrivals": 7,
+   "n": 12,
+   "outcomes": {
+    "obstacle": 3,
+    "arrival": 7,
+    "timeout": 2
+   },
+   "mean_closest_m": 0.2680288333333333,
+   "median_path_m": 2.712073,
+   "mean_capped_seconds": 32.00416666666667
+  }
+ },
+ "comparisons": [],
+ "cases": [
+  {
+   "seed": 100,
+   "start": [
+    -0.08319632054034631,
+    4.6789799700944075
+   ],
+   "target": [
+    -0.181106600141548,
+    5.688556677152755
+   ],
+   "start_heading": 1.9981672399192032,
+   "decoy": [
+    2.1701118577848524,
+    9.007900737494479
+   ],
+   "actual_forward_m_s": 0.5728337447979948,
+   "path_exponent": 2.2188343264964585,
+   "policies": {
+    "probe_m0": {
+     "outcome": "obstacle",
+     "end_ms": 6650,
+     "path_m": 1.374801,
+     "closest_m": 0.32965,
+     "interventions": [
+      [
+       6650,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 6100,
+     "path_m": 1.346159,
+     "closest_m": 0.32965,
+     "interventions": [
+      [
+       6100,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 6600,
+     "path_m": 1.632576,
+     "closest_m": 0.32965,
+     "interventions": [
+      [
+       6600,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 21150,
+     "path_m": 2.520468,
+     "closest_m": 0.053924,
+     "interventions": [
+      [
+       21150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 21150,
+     "path_m": 2.520468,
+     "closest_m": 0.053924,
+     "interventions": [
+      [
+       21150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 21150,
+     "path_m": 2.520468,
+     "closest_m": 0.053924,
+     "interventions": [
+      [
+       21150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l2": {
+     "outcome": "obstacle",
+     "end_ms": 3650,
+     "path_m": 0.51555,
+     "closest_m": 0.749209,
+     "interventions": [
+      [
+       3650,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "obstacle",
+     "end_ms": 3650,
+     "path_m": 0.51555,
+     "closest_m": 0.749209,
+     "interventions": [
+      [
+       3650,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "obstacle",
+     "end_ms": 3650,
+     "path_m": 0.51555,
+     "closest_m": 0.749209,
+     "interventions": [
+      [
+       3650,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    }
+   }
+  },
+  {
+   "seed": 101,
+   "start": [
+    0.9593609882759202,
+    6.4353767602131144
+   ],
+   "target": [
+    0.6998411904337869,
+    7.428187242889836
+   ],
+   "start_heading": -0.4388551316918843,
+   "decoy": [
+    1.1989626599621486,
+    4.857523547684883
+   ],
+   "actual_forward_m_s": 0.5843431849549697,
+   "path_exponent": 1.7886393168704378,
+   "policies": {
+    "probe_m0": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 9.203405,
+     "closest_m": 0.268955,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       16000,
+       "signal_loss"
+      ],
+      [
+       40000,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 21150,
+     "path_m": 5.054569,
+     "closest_m": 1.026169,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       16000,
+       "signal_loss"
+      ],
+      [
+       21150,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 16600,
+     "path_m": 4.294922,
+     "closest_m": 1.026169,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       16000,
+       "signal_loss"
+      ],
+      [
+       16600,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 18200,
+     "path_m": 2.16207,
+     "closest_m": 0.059759,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       16000,
+       "signal_loss"
+      ],
+      [
+       18200,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 18200,
+     "path_m": 2.16207,
+     "closest_m": 0.059759,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       16000,
+       "signal_loss"
+      ],
+      [
+       18200,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 18200,
+     "path_m": 2.16207,
+     "closest_m": 0.059759,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       16000,
+       "signal_loss"
+      ],
+      [
+       18200,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "fit_l2": {
+     "outcome": "arrival",
+     "end_ms": 15100,
+     "path_m": 1.95755,
+     "closest_m": 0.059438,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       15100,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 15100,
+     "path_m": 1.95755,
+     "closest_m": 0.059438,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       15100,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 15100,
+     "path_m": 1.95755,
+     "closest_m": 0.059438,
+     "interventions": [
+      [
+       11000,
+       "signal_loss"
+      ],
+      [
+       15100,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 1
+    }
+   }
+  },
+  {
+   "seed": 102,
+   "start": [
+    2.506206278575391,
+    5.912181457980654
+   ],
+   "target": [
+    2.568159831468738,
+    7.001852098197252
+   ],
+   "start_heading": 2.384231312154853,
+   "decoy": [
+    2.5820090145180297,
+    6.7224579750079645
+   ],
+   "actual_forward_m_s": 0.6188248931115007,
+   "path_exponent": 2.001695969352248,
+   "policies": {
+    "probe_m0": {
+     "outcome": "obstacle",
+     "end_ms": 14650,
+     "path_m": 3.341654,
+     "closest_m": 0.834412,
+     "interventions": [
+      [
+       14650,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 15150,
+     "path_m": 4.115186,
+     "closest_m": 0.834412,
+     "interventions": [
+      [
+       15150,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 15550,
+     "path_m": 4.517422,
+     "closest_m": 0.834412,
+     "interventions": [
+      [
+       15550,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 16050,
+     "path_m": 2.042122,
+     "closest_m": 0.055382,
+     "interventions": [
+      [
+       16050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 16050,
+     "path_m": 2.042122,
+     "closest_m": 0.055382,
+     "interventions": [
+      [
+       16050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 16050,
+     "path_m": 2.042122,
+     "closest_m": 0.055382,
+     "interventions": [
+      [
+       16050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l2": {
+     "outcome": "arrival",
+     "end_ms": 23050,
+     "path_m": 2.624436,
+     "closest_m": 0.059184,
+     "interventions": [
+      [
+       19000,
+       "signal_loss"
+      ],
+      [
+       23050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 23050,
+     "path_m": 2.624436,
+     "closest_m": 0.059184,
+     "interventions": [
+      [
+       19000,
+       "signal_loss"
+      ],
+      [
+       23050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 23050,
+     "path_m": 2.624436,
+     "closest_m": 0.059184,
+     "interventions": [
+      [
+       19000,
+       "signal_loss"
+      ],
+      [
+       23050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    }
+   }
+  },
+  {
+   "seed": 103,
+   "start": [
+    1.2703908975597116,
+    8.31894762603145
+   ],
+   "target": [
+    2.279773163753916,
+    8.563491304660142
+   ],
+   "start_heading": 0.5047596466956894,
+   "decoy": [
+    0.20533278451647963,
+    5.821050241689331
+   ],
+   "actual_forward_m_s": 0.6356715128978112,
+   "path_exponent": 2.19467194384279,
+   "policies": {
+    "probe_m0": {
+     "outcome": "obstacle",
+     "end_ms": 39200,
+     "path_m": 8.7087,
+     "closest_m": 0.221577,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       27500,
+       "signal_loss"
+      ],
+      [
+       30500,
+       "signal_loss"
+      ],
+      [
+       39200,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 4
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 29100,
+     "path_m": 7.055954,
+     "closest_m": 0.274515,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       27500,
+       "signal_loss"
+      ],
+      [
+       29100,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 9050,
+     "path_m": 2.415552,
+     "closest_m": 0.274515,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       9050,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 24050,
+     "path_m": 2.812846,
+     "closest_m": 0.063416,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       24050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 24050,
+     "path_m": 2.812846,
+     "closest_m": 0.063416,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       24050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 24050,
+     "path_m": 2.812846,
+     "closest_m": 0.063416,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       24050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "fit_l2": {
+     "outcome": "obstacle",
+     "end_ms": 14550,
+     "path_m": 1.77988,
+     "closest_m": 0.736805,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       14550,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "obstacle",
+     "end_ms": 14550,
+     "path_m": 1.77988,
+     "closest_m": 0.736805,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       14550,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 2
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "obstacle",
+     "end_ms": 14550,
+     "path_m": 1.77988,
+     "closest_m": 0.736805,
+     "interventions": [
+      [
+       4500,
+       "signal_loss"
+      ],
+      [
+       12500,
+       "signal_loss"
+      ],
+      [
+       14550,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 2
+    }
+   }
+  },
+  {
+   "seed": 104,
+   "start": [
+    2.5933432547725,
+    7.373596430507952
+   ],
+   "target": [
+    1.2354040751682345,
+    6.403428644969768
+   ],
+   "start_heading": -2.0124333718733913,
+   "decoy": [
+    2.047872729920644,
+    5.157482668229301
+   ],
+   "actual_forward_m_s": 0.6054864406818546,
+   "path_exponent": 1.7802227976222385,
+   "policies": {
+    "probe_m0": {
+     "outcome": "arrival",
+     "end_ms": 18150,
+     "path_m": 4.026485,
+     "closest_m": 0.059517,
+     "interventions": [
+      [
+       18150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "probe_m1": {
+     "outcome": "arrival",
+     "end_ms": 22700,
+     "path_m": 5.419104,
+     "closest_m": 0.066328,
+     "interventions": [
+      [
+       22700,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 14050,
+     "path_m": 3.965936,
+     "closest_m": 0.812992,
+     "interventions": [
+      [
+       14050,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 22750,
+     "path_m": 3.027432,
+     "closest_m": 0.049149,
+     "interventions": [
+      [
+       22750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 22750,
+     "path_m": 3.027432,
+     "closest_m": 0.049149,
+     "interventions": [
+      [
+       22750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 22750,
+     "path_m": 3.027432,
+     "closest_m": 0.049149,
+     "interventions": [
+      [
+       22750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l2": {
+     "outcome": "arrival",
+     "end_ms": 29750,
+     "path_m": 3.78429,
+     "closest_m": 0.050779,
+     "interventions": [
+      [
+       29750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 29750,
+     "path_m": 3.78429,
+     "closest_m": 0.050779,
+     "interventions": [
+      [
+       29750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 29750,
+     "path_m": 3.78429,
+     "closest_m": 0.050779,
+     "interventions": [
+      [
+       29750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    }
+   }
+  },
+  {
+   "seed": 105,
+   "start": [
+    1.1256102120171543,
+    6.79788697210188
+   ],
+   "target": [
+    1.8452253937002865,
+    8.164854207763993
+   ],
+   "start_heading": 0.09741070015948594,
+   "decoy": [
+    2.624448725080529,
+    8.55834879690995
+   ],
+   "actual_forward_m_s": 0.6072042365602339,
+   "path_exponent": 2.470820551419646,
+   "policies": {
+    "probe_m0": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 9.563467,
+     "closest_m": 0.168304,
+     "interventions": [],
+     "missing_windows": 0
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 18050,
+     "path_m": 4.736193,
+     "closest_m": 1.2905,
+     "interventions": [
+      [
+       18050,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 13150,
+     "path_m": 3.734306,
+     "closest_m": 1.2905,
+     "interventions": [
+      [
+       13150,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.806087,
+     "closest_m": 0.168474,
+     "interventions": [],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.806087,
+     "closest_m": 0.168474,
+     "interventions": [],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.806087,
+     "closest_m": 0.168474,
+     "interventions": [],
+     "missing_windows": 0
+    },
+    "fit_l2": {
+     "outcome": "arrival",
+     "end_ms": 11650,
+     "path_m": 1.758463,
+     "closest_m": 0.061696,
+     "interventions": [
+      [
+       11650,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 11650,
+     "path_m": 1.758463,
+     "closest_m": 0.061696,
+     "interventions": [
+      [
+       11650,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 11650,
+     "path_m": 1.758463,
+     "closest_m": 0.061696,
+     "interventions": [
+      [
+       11650,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    }
+   }
+  },
+  {
+   "seed": 106,
+   "start": [
+    1.4449497030602474,
+    6.923130898327889
+   ],
+   "target": [
+    2.514980899936072,
+    6.584968347907262
+   ],
+   "start_heading": -2.248212574857444,
+   "decoy": [
+    1.3322165905474932,
+    4.5291907836442
+   ],
+   "actual_forward_m_s": 0.5763066876862396,
+   "path_exponent": 1.8957499872994092,
+   "policies": {
+    "probe_m0": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 8.6446,
+     "closest_m": 0.24385,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       32000,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 5
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 24750,
+     "path_m": 6.05122,
+     "closest_m": 1.122195,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       24750,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 12650,
+     "path_m": 2.967979,
+     "closest_m": 1.122195,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       12650,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 27050,
+     "path_m": 2.910349,
+     "closest_m": 0.068987,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       27050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 27050,
+     "path_m": 2.910349,
+     "closest_m": 0.068987,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       27050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 27050,
+     "path_m": 2.910349,
+     "closest_m": 0.068987,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       27050,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "fit_l2": {
+     "outcome": "arrival",
+     "end_ms": 36750,
+     "path_m": 3.601917,
+     "closest_m": 0.064041,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       32000,
+       "signal_loss"
+      ],
+      [
+       36750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 5
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 36750,
+     "path_m": 3.601917,
+     "closest_m": 0.064041,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       32000,
+       "signal_loss"
+      ],
+      [
+       36750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 5
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 36750,
+     "path_m": 3.601917,
+     "closest_m": 0.064041,
+     "interventions": [
+      [
+       6000,
+       "signal_loss"
+      ],
+      [
+       32000,
+       "signal_loss"
+      ],
+      [
+       36750,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 5
+    }
+   }
+  },
+  {
+   "seed": 107,
+   "start": [
+    4.418856385516016,
+    8.388835175663733
+   ],
+   "target": [
+    2.984851693662786,
+    8.397669519989504
+   ],
+   "start_heading": 2.3580159001438226,
+   "decoy": [
+    1.7954238946633823,
+    8.390188501301148
+   ],
+   "actual_forward_m_s": 0.6009836288936448,
+   "path_exponent": 1.974339109702084,
+   "policies": {
+    "probe_m0": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 9.315246,
+     "closest_m": 0.190732,
+     "interventions": [
+      [
+       38000,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 3
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 6100,
+     "path_m": 1.562557,
+     "closest_m": 1.005888,
+     "interventions": [
+      [
+       6100,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 6100,
+     "path_m": 1.562557,
+     "closest_m": 1.005888,
+     "interventions": [
+      [
+       6100,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 21700,
+     "path_m": 2.824623,
+     "closest_m": 0.067271,
+     "interventions": [
+      [
+       21700,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 21700,
+     "path_m": 2.824623,
+     "closest_m": 0.067271,
+     "interventions": [
+      [
+       21700,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 21700,
+     "path_m": 2.824623,
+     "closest_m": 0.067271,
+     "interventions": [
+      [
+       21700,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l2": {
+     "outcome": "arrival",
+     "end_ms": 21600,
+     "path_m": 2.958041,
+     "closest_m": 0.051828,
+     "interventions": [
+      [
+       21600,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 21600,
+     "path_m": 2.958041,
+     "closest_m": 0.051828,
+     "interventions": [
+      [
+       21600,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 21600,
+     "path_m": 2.958041,
+     "closest_m": 0.051828,
+     "interventions": [
+      [
+       21600,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    }
+   }
+  },
+  {
+   "seed": 108,
+   "start": [
+    2.633140978798078,
+    7.752032235197861
+   ],
+   "target": [
+    3.24412282963375,
+    8.48350244734154
+   ],
+   "start_heading": 1.399470097147602,
+   "decoy": [
+    1.481340433784214,
+    5.680598725135384
+   ],
+   "actual_forward_m_s": 0.6391394535601299,
+   "path_exponent": 2.4540697171519334,
+   "policies": {
+    "probe_m0": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 9.587092,
+     "closest_m": 0.204863,
+     "interventions": [
+      [
+       34000,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 44100,
+     "path_m": 10.929285,
+     "closest_m": 0.477366,
+     "interventions": [
+      [
+       34000,
+       "signal_loss"
+      ],
+      [
+       44100,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 6250,
+     "path_m": 1.757633,
+     "closest_m": 0.477366,
+     "interventions": [
+      [
+       6250,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 18100,
+     "path_m": 2.300902,
+     "closest_m": 0.068232,
+     "interventions": [
+      [
+       18100,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 18100,
+     "path_m": 2.300902,
+     "closest_m": 0.068232,
+     "interventions": [
+      [
+       18100,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 18100,
+     "path_m": 2.300902,
+     "closest_m": 0.068232,
+     "interventions": [
+      [
+       18100,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l2": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 6.183035,
+     "closest_m": 0.108554,
+     "interventions": [
+      [
+       34000,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 6.183035,
+     "closest_m": 0.108554,
+     "interventions": [
+      [
+       34000,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 6.183035,
+     "closest_m": 0.108554,
+     "interventions": [
+      [
+       34000,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    }
+   }
+  },
+  {
+   "seed": 109,
+   "start": [
+    1.3259858678074365,
+    4.528486729963851
+   ],
+   "target": [
+    1.1531860921999437,
+    5.940392030325704
+   ],
+   "start_heading": 1.7844657155287322,
+   "decoy": [
+    4.4698118317621764,
+    7.742359957672768
+   ],
+   "actual_forward_m_s": 0.6020882651657502,
+   "path_exponent": 2.2189650405545174,
+   "policies": {
+    "probe_m0": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 9.783934,
+     "closest_m": 0.130529,
+     "interventions": [],
+     "missing_windows": 0
+    },
+    "probe_m1": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 11.439677,
+     "closest_m": 0.130529,
+     "interventions": [],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 17700,
+     "path_m": 5.087646,
+     "closest_m": 0.130529,
+     "interventions": [
+      [
+       17700,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 15150,
+     "path_m": 2.0471,
+     "closest_m": 0.06427,
+     "interventions": [
+      [
+       15150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 15150,
+     "path_m": 2.0471,
+     "closest_m": 0.06427,
+     "interventions": [
+      [
+       15150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 15150,
+     "path_m": 2.0471,
+     "closest_m": 0.06427,
+     "interventions": [
+      [
+       15150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l2": {
+     "outcome": "arrival",
+     "end_ms": 21150,
+     "path_m": 2.79971,
+     "closest_m": 0.063768,
+     "interventions": [
+      [
+       21150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 21150,
+     "path_m": 2.79971,
+     "closest_m": 0.063768,
+     "interventions": [
+      [
+       21150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 21150,
+     "path_m": 2.79971,
+     "closest_m": 0.063768,
+     "interventions": [
+      [
+       21150,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 0
+    }
+   }
+  },
+  {
+   "seed": 110,
+   "start": [
+    4.598619180932466,
+    5.934328030421919
+   ],
+   "target": [
+    3.876720068357817,
+    5.094103113298294
+   ],
+   "start_heading": 0.2640228994822702,
+   "decoy": [
+    1.700012754899434,
+    5.249008921773139
+   ],
+   "actual_forward_m_s": 0.5659993282224659,
+   "path_exponent": 2.033397105343342,
+   "policies": {
+    "probe_m0": {
+     "outcome": "obstacle",
+     "end_ms": 1700,
+     "path_m": 0.2547,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       1700,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 1700,
+     "path_m": 0.2547,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       1700,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 1700,
+     "path_m": 0.2547,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       1700,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "obstacle",
+     "end_ms": 6550,
+     "path_m": 0.452799,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       3000,
+       "signal_loss"
+      ],
+      [
+       6550,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "obstacle",
+     "end_ms": 6550,
+     "path_m": 0.452799,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       3000,
+       "signal_loss"
+      ],
+      [
+       6550,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "obstacle",
+     "end_ms": 6550,
+     "path_m": 0.452799,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       3000,
+       "signal_loss"
+      ],
+      [
+       6550,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "fit_l2": {
+     "outcome": "obstacle",
+     "end_ms": 1700,
+     "path_m": 0.2547,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       1700,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "obstacle",
+     "end_ms": 1700,
+     "path_m": 0.2547,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       1700,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "obstacle",
+     "end_ms": 1700,
+     "path_m": 0.2547,
+     "closest_m": 1.107753,
+     "interventions": [
+      [
+       1700,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    }
+   }
+  },
+  {
+   "seed": 111,
+   "start": [
+    3.4842276287670098,
+    5.040256621679152
+   ],
+   "target": [
+    2.255438806302841,
+    6.050589341176142
+   ],
+   "start_heading": -2.4643166685128515,
+   "decoy": [
+    4.1925832906733715,
+    8.170155232279935
+   ],
+   "actual_forward_m_s": 0.5679438181750958,
+   "path_exponent": 2.068033009123213,
+   "policies": {
+    "probe_m0": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 9.513059,
+     "closest_m": 0.180927,
+     "interventions": [
+      [
+       8500,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "probe_m1": {
+     "outcome": "obstacle",
+     "end_ms": 7750,
+     "path_m": 1.845817,
+     "closest_m": 1.55743,
+     "interventions": [
+      [
+       7750,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "stock_fly": {
+     "outcome": "obstacle",
+     "end_ms": 7750,
+     "path_m": 1.987803,
+     "closest_m": 1.55743,
+     "interventions": [
+      [
+       7750,
+       "obstacle"
+      ]
+     ],
+     "missing_windows": 0
+    },
+    "fit_l1": {
+     "outcome": "arrival",
+     "end_ms": 19600,
+     "path_m": 2.32857,
+     "closest_m": 0.056168,
+     "interventions": [
+      [
+       8500,
+       "signal_loss"
+      ],
+      [
+       19600,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l1_g0.2": {
+     "outcome": "arrival",
+     "end_ms": 19600,
+     "path_m": 2.32857,
+     "closest_m": 0.056168,
+     "interventions": [
+      [
+       8500,
+       "signal_loss"
+      ],
+      [
+       19600,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l1_g0.6": {
+     "outcome": "arrival",
+     "end_ms": 19600,
+     "path_m": 2.32857,
+     "closest_m": 0.056168,
+     "interventions": [
+      [
+       8500,
+       "signal_loss"
+      ],
+      [
+       19600,
+       "stop_override"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "fit_l2": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.266543,
+     "closest_m": 0.103291,
+     "interventions": [
+      [
+       8500,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l2_g0.2": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.266543,
+     "closest_m": 0.103291,
+     "interventions": [
+      [
+       8500,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    },
+    "flyfit_l2_g0.6": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.266543,
+     "closest_m": 0.103291,
+     "interventions": [
+      [
+       8500,
+       "signal_loss"
+      ]
+     ],
+     "missing_windows": 1
+    }
+   }
+  }
+ ]
+}

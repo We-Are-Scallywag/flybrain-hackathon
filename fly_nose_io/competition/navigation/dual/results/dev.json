@@ -1,0 +1,512 @@
+{
+ "split": "dev",
+ "summary": {
+  "exact_uuid": {
+   "outcomes": {
+    "target": 5,
+    "obstacle": 1
+   },
+   "selections": {
+    "windows": 280,
+    "both_visible": 260,
+    "selected": 272
+   },
+   "target_by_advantage_db": {
+    "0": 2,
+    "8": 3
+   }
+  },
+  "strongest_rssi": {
+   "outcomes": {
+    "decoy": 2,
+    "timeout": 3,
+    "target": 1
+   },
+   "selections": {
+    "windows": 418,
+    "both_visible": 396,
+    "selected": 418,
+    "wrong": 379,
+    "wrong_with_target_visible": 373,
+    "wrong_motion": 367,
+    "wrong_while_target_absent": 6
+   },
+   "target_by_advantage_db": {
+    "0": 1,
+    "8": 0
+   }
+  },
+  "connectome": {
+   "outcomes": {
+    "target": 5,
+    "obstacle": 1
+   },
+   "selections": {
+    "windows": 280,
+    "both_visible": 260,
+    "selected": 272
+   },
+   "target_by_advantage_db": {
+    "0": 2,
+    "8": 3
+   }
+  },
+  "rewired": {
+   "outcomes": {
+    "target": 5,
+    "obstacle": 1
+   },
+   "selections": {
+    "windows": 280,
+    "both_visible": 260,
+    "selected": 272
+   },
+   "target_by_advantage_db": {
+    "0": 2,
+    "8": 3
+   }
+  }
+ },
+ "comparisons": [
+  {
+   "contrast": [
+    "connectome",
+    "strongest_rssi"
+   ],
+   "wins": 4,
+   "losses": 0,
+   "ties": 2,
+   "arrival_rate_difference": 0.6666666666666666,
+   "paired_bootstrap_95pct": [
+    0.3333333333333333,
+    1.0
+   ],
+   "exact_sign_p_two_sided": 0.125
+  },
+  {
+   "contrast": [
+    "connectome",
+    "rewired"
+   ],
+   "wins": 0,
+   "losses": 0,
+   "ties": 6,
+   "arrival_rate_difference": 0.0,
+   "paired_bootstrap_95pct": [
+    0.0,
+    0.0
+   ],
+   "exact_sign_p_two_sided": 1.0
+  },
+  {
+   "contrast": [
+    "connectome",
+    "exact_uuid"
+   ],
+   "wins": 0,
+   "losses": 0,
+   "ties": 6,
+   "arrival_rate_difference": 0.0,
+   "paired_bootstrap_95pct": [
+    0.0,
+    0.0
+   ],
+   "exact_sign_p_two_sided": 1.0
+  }
+ ],
+ "cases": [
+  {
+   "seed": 3000,
+   "start": [
+    2.203275532740716,
+    6.116618404933925
+   ],
+   "start_heading": 0.8506531844767466,
+   "target": [
+    1.35853102082009,
+    6.9873324358569455
+   ],
+   "decoy": [
+    2.9480840193426774,
+    7.181047082414679
+   ],
+   "target_id": "5cee693a-0d20-451a-ac64-14fade2bf8c3",
+   "decoy_id": "180dfd37-ce28-4d3f-97a7-fdb914a707e3",
+   "decoy_power_advantage_db": 0,
+   "speed_m_s": 0.560393704717168,
+   "outcomes": {
+    "exact_uuid": {
+     "outcome": "target",
+     "end_ms": 36150,
+     "path_m": 4.006815,
+     "selections": {
+      "windows": 72,
+      "both_visible": 68,
+      "selected": 69
+     }
+    },
+    "strongest_rssi": {
+     "outcome": "decoy",
+     "end_ms": 25600,
+     "path_m": 2.998106,
+     "selections": {
+      "windows": 51,
+      "both_visible": 51,
+      "selected": 51,
+      "wrong": 51,
+      "wrong_with_target_visible": 51,
+      "wrong_motion": 50
+     }
+    },
+    "connectome": {
+     "outcome": "target",
+     "end_ms": 36150,
+     "path_m": 4.006815,
+     "selections": {
+      "windows": 72,
+      "both_visible": 68,
+      "selected": 69
+     }
+    },
+    "rewired": {
+     "outcome": "target",
+     "end_ms": 36150,
+     "path_m": 4.006815,
+     "selections": {
+      "windows": 72,
+      "both_visible": 68,
+      "selected": 69
+     }
+    }
+   }
+  },
+  {
+   "seed": 3001,
+   "start": [
+    0.47770564079670663,
+    6.270283699656241
+   ],
+   "start_heading": 2.688961040456676,
+   "target": [
+    1.9554695994325282,
+    7.151449261672544
+   ],
+   "decoy": [
+    0.8650324643988483,
+    5.064463784641446
+   ],
+   "target_id": "698ae649-e6d6-402b-906c-c742658d95c5",
+   "decoy_id": "7e70a483-6f09-4c68-b097-08b55fdf5d3a",
+   "decoy_power_advantage_db": 8,
+   "speed_m_s": 0.5980672057172265,
+   "outcomes": {
+    "exact_uuid": {
+     "outcome": "target",
+     "end_ms": 24650,
+     "path_m": 2.930529,
+     "selections": {
+      "windows": 49,
+      "both_visible": 47,
+      "selected": 47
+     }
+    },
+    "strongest_rssi": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.957946,
+     "selections": {
+      "windows": 90,
+      "both_visible": 85,
+      "selected": 90,
+      "wrong": 87,
+      "wrong_with_target_visible": 85,
+      "wrong_motion": 84,
+      "wrong_while_target_absent": 2
+     }
+    },
+    "connectome": {
+     "outcome": "target",
+     "end_ms": 24650,
+     "path_m": 2.930529,
+     "selections": {
+      "windows": 49,
+      "both_visible": 47,
+      "selected": 47
+     }
+    },
+    "rewired": {
+     "outcome": "target",
+     "end_ms": 24650,
+     "path_m": 2.930529,
+     "selections": {
+      "windows": 49,
+      "both_visible": 47,
+      "selected": 47
+     }
+    }
+   }
+  },
+  {
+   "seed": 3002,
+   "start": [
+    -0.13086371645177342,
+    7.40452018582608
+   ],
+   "start_heading": -2.1246628544283075,
+   "target": [
+    -0.501801124335011,
+    9.066077170595767
+   ],
+   "decoy": [
+    1.0844013036375795,
+    7.08710316919555
+   ],
+   "target_id": "d186aa27-2ba2-490b-8547-278dee9075ac",
+   "decoy_id": "289cbc01-6a69-41d3-ae3a-3921318a64ed",
+   "decoy_power_advantage_db": 0,
+   "speed_m_s": 0.5608641788925041,
+   "outcomes": {
+    "exact_uuid": {
+     "outcome": "obstacle",
+     "end_ms": 19600,
+     "path_m": 2.019111,
+     "selections": {
+      "windows": 39,
+      "both_visible": 37,
+      "selected": 37
+     }
+    },
+    "strongest_rssi": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.139759,
+     "selections": {
+      "windows": 90,
+      "both_visible": 87,
+      "selected": 90,
+      "wrong": 88,
+      "wrong_with_target_visible": 86,
+      "wrong_motion": 85,
+      "wrong_while_target_absent": 2
+     }
+    },
+    "connectome": {
+     "outcome": "obstacle",
+     "end_ms": 19600,
+     "path_m": 2.019111,
+     "selections": {
+      "windows": 39,
+      "both_visible": 37,
+      "selected": 37
+     }
+    },
+    "rewired": {
+     "outcome": "obstacle",
+     "end_ms": 19600,
+     "path_m": 2.019111,
+     "selections": {
+      "windows": 39,
+      "both_visible": 37,
+      "selected": 37
+     }
+    }
+   }
+  },
+  {
+   "seed": 3003,
+   "start": [
+    2.1731884515238775,
+    7.975696187435913
+   ],
+   "start_heading": -2.799742434545646,
+   "target": [
+    2.909812780654783,
+    7.021127598190182
+   ],
+   "decoy": [
+    0.8466194058638876,
+    6.948283500146186
+   ],
+   "target_id": "93e47ddc-d45a-4b94-8d4f-de0fdcd973ef",
+   "decoy_id": "72919320-c658-4bd4-863b-7e062b4cb658",
+   "decoy_power_advantage_db": 8,
+   "speed_m_s": 0.6346119310589846,
+   "outcomes": {
+    "exact_uuid": {
+     "outcome": "target",
+     "end_ms": 23750,
+     "path_m": 3.014407,
+     "selections": {
+      "windows": 47,
+      "both_visible": 44,
+      "selected": 46
+     }
+    },
+    "strongest_rssi": {
+     "outcome": "timeout",
+     "end_ms": 45000,
+     "path_m": 5.385317,
+     "selections": {
+      "windows": 90,
+      "both_visible": 86,
+      "selected": 90,
+      "wrong": 88,
+      "wrong_with_target_visible": 86,
+      "wrong_motion": 85,
+      "wrong_while_target_absent": 2
+     }
+    },
+    "connectome": {
+     "outcome": "target",
+     "end_ms": 23750,
+     "path_m": 3.014407,
+     "selections": {
+      "windows": 47,
+      "both_visible": 44,
+      "selected": 46
+     }
+    },
+    "rewired": {
+     "outcome": "target",
+     "end_ms": 23750,
+     "path_m": 3.014407,
+     "selections": {
+      "windows": 47,
+      "both_visible": 44,
+      "selected": 46
+     }
+    }
+   }
+  },
+  {
+   "seed": 3004,
+   "start": [
+    1.1875245693706102,
+    7.7352930763339405
+   ],
+   "start_heading": -3.04511914416825,
+   "target": [
+    2.2647801076388445,
+    7.590298749367606
+   ],
+   "decoy": [
+    1.0807243162843674,
+    9.064239257682576
+   ],
+   "target_id": "863c24e6-f791-4c52-b8c6-4909343a6346",
+   "decoy_id": "7975c7af-de87-4138-b38f-9302e7dd2de8",
+   "decoy_power_advantage_db": 0,
+   "speed_m_s": 0.6342277185558598,
+   "outcomes": {
+    "exact_uuid": {
+     "outcome": "target",
+     "end_ms": 19050,
+     "path_m": 2.251508,
+     "selections": {
+      "windows": 38,
+      "both_visible": 35,
+      "selected": 38
+     }
+    },
+    "strongest_rssi": {
+     "outcome": "target",
+     "end_ms": 15550,
+     "path_m": 2.092951,
+     "selections": {
+      "windows": 31,
+      "both_visible": 28,
+      "selected": 31,
+      "wrong": 7,
+      "wrong_with_target_visible": 7,
+      "wrong_motion": 6
+     }
+    },
+    "connectome": {
+     "outcome": "target",
+     "end_ms": 19050,
+     "path_m": 2.251508,
+     "selections": {
+      "windows": 38,
+      "both_visible": 35,
+      "selected": 38
+     }
+    },
+    "rewired": {
+     "outcome": "target",
+     "end_ms": 19050,
+     "path_m": 2.251508,
+     "selections": {
+      "windows": 38,
+      "both_visible": 35,
+      "selected": 38
+     }
+    }
+   }
+  },
+  {
+   "seed": 3005,
+   "start": [
+    1.5049895985386381,
+    8.121662248579788
+   ],
+   "start_heading": -0.3483545088896296,
+   "target": [
+    3.006219899023206,
+    8.53691017470074
+   ],
+   "decoy": [
+    2.0145068489003046,
+    6.825322103798902
+   ],
+   "target_id": "3eaf2783-01f3-4ecf-8267-eaf19a392cf3",
+   "decoy_id": "62d97209-47fc-45ba-8a56-db4013f25a6e",
+   "decoy_power_advantage_db": 8,
+   "speed_m_s": 0.5963151569326551,
+   "outcomes": {
+    "exact_uuid": {
+     "outcome": "target",
+     "end_ms": 17700,
+     "path_m": 2.322648,
+     "selections": {
+      "windows": 35,
+      "both_visible": 29,
+      "selected": 35
+     }
+    },
+    "strongest_rssi": {
+     "outcome": "decoy",
+     "end_ms": 33250,
+     "path_m": 4.174206,
+     "selections": {
+      "windows": 66,
+      "both_visible": 59,
+      "selected": 66,
+      "wrong": 58,
+      "wrong_with_target_visible": 58,
+      "wrong_motion": 57
+     }
+    },
+    "connectome": {
+     "outcome": "target",
+     "end_ms": 17700,
+     "path_m": 2.322648,
+     "selections": {
+      "windows": 35,
+      "both_visible": 29,
+      "selected": 35
+     }
+    },
+    "rewired": {
+     "outcome": "target",
+     "end_ms": 17700,
+     "path_m": 2.322648,
+     "selections": {
+      "windows": 35,
+      "both_visible": 29,
+      "selected": 35
+     }
+    }
+   }
+  }
+ ]
+}

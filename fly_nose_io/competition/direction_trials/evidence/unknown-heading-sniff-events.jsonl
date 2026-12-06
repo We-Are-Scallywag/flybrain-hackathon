@@ -1,0 +1,670 @@
+{"elapsed_ms":4001,"tx":"?"}
+{"elapsed_ms":5146,"rx":"Bittle X"}
+{"elapsed_ms":5147,"rx":"B10_250717"}
+{"elapsed_ms":5147,"tx":"P~"}
+{"elapsed_ms":5159,"tx":"?bench"}
+{"elapsed_ms":5166,"rx":"FN bench accepted optional_inputs=off"}
+{"elapsed_ms":5166,"tx":"d"}
+{"elapsed_ms":5663,"rx":"d"}
+{"elapsed_ms":5663,"tx":"?sniff"}
+{"elapsed_ms":5678,"rx":"FN sniff accepted lowBattery=1 imu=0 prior=0 last=100 rest=1 up=0 queueClear=1"}
+{"elapsed_ms":5679,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":7399,"rx":"FN interval_ms=1500"}
+{"elapsed_ms":7400,"rx":"FN ready target=707832c4-b2f2-4f2b-86c6-2a4950960bc3 control=99967528-0625-472c-8271-6963cb45c351"}
+{"elapsed_ms":9353,"rx":"FN packet=9,1,-80"}
+{"elapsed_ms":9354,"rx":"FN packet=45,0,-61"}
+{"elapsed_ms":9354,"rx":"FN packet=78,0,-60"}
+{"elapsed_ms":9354,"rx":"FN packet=147,0,-56"}
+{"elapsed_ms":9355,"rx":"FN packet=181,0,-57"}
+{"elapsed_ms":9355,"rx":"FN packet=215,0,-63"}
+{"elapsed_ms":9363,"rx":"FN packet=250,0,-62"}
+{"elapsed_ms":9363,"rx":"FN packet=252,1,-81"}
+{"elapsed_ms":9364,"rx":"FN packet=288,0,-59"}
+{"elapsed_ms":9364,"rx":"FN packet=294,1,-81"}
+{"elapsed_ms":9365,"rx":"FN packet=323,0,-62"}
+{"elapsed_ms":9365,"rx":"FN packet=354,0,-62"}
+{"elapsed_ms":9365,"rx":"FN packet=357,1,-84"}
+{"elapsed_ms":9375,"rx":"FN packet=420,0,-58"}
+{"elapsed_ms":9375,"rx":"FN packet=429,1,-76"}
+{"elapsed_ms":9376,"rx":"FN packet=494,0,-55"}
+{"elapsed_ms":9376,"rx":"FN packet=599,0,-63"}
+{"elapsed_ms":9376,"rx":"FN packet=612,1,-84"}
+{"elapsed_ms":9377,"rx":"FN packet=635,0,-62"}
+{"elapsed_ms":9385,"rx":"FN packet=642,1,-78"}
+{"elapsed_ms":9386,"rx":"FN packet=678,1,-81"}
+{"elapsed_ms":9387,"rx":"FN packet=717,1,-93"}
+{"elapsed_ms":9387,"rx":"FN packet=740,0,-58"}
+{"elapsed_ms":9387,"rx":"FN packet=841,0,-60"}
+{"elapsed_ms":9388,"rx":"FN packet=869,1,-82"}
+{"elapsed_ms":9397,"rx":"FN packet=910,0,-60"}
+{"elapsed_ms":9397,"rx":"FN packet=933,1,-79"}
+{"elapsed_ms":9398,"rx":"FN packet=979,0,-62"}
+{"elapsed_ms":9398,"rx":"FN packet=1010,1,-77"}
+{"elapsed_ms":9399,"rx":"FN packet=1021,0,-59"}
+{"elapsed_ms":9399,"rx":"FN packet=1055,0,-58"}
+{"elapsed_ms":9399,"rx":"FN packet=1142,1,-87"}
+{"elapsed_ms":9408,"rx":"FN packet=1168,0,-59"}
+{"elapsed_ms":9410,"rx":"FN packet=1244,1,-79"}
+{"elapsed_ms":9412,"rx":"FN packet=1279,0,-61"}
+{"elapsed_ms":9412,"rx":"FN packet=1406,1,-85"}
+{"elapsed_ms":9413,"rx":"FN packet=1415,0,-62"}
+{"elapsed_ms":9413,"rx":"FN packet=1446,0,-62"}
+{"elapsed_ms":9416,"rx":"FN packet=1481,0,-62"}
+{"elapsed_ms":9417,"rx":"FN window=1500 counts=24,15 scores=0.0000,0.0000 selected=teaching us=441557"}
+{"elapsed_ms":11248,"rx":"FN packet=1510,1,-77"}
+{"elapsed_ms":11248,"rx":"FN packet=1514,0,-61"}
+{"elapsed_ms":11249,"rx":"FN packet=1547,0,-63"}
+{"elapsed_ms":11249,"rx":"FN packet=1585,1,-77"}
+{"elapsed_ms":11249,"rx":"FN packet=1619,0,-55"}
+{"elapsed_ms":11249,"rx":"FN packet=1655,0,-55"}
+{"elapsed_ms":11259,"rx":"FN packet=1687,1,-75"}
+{"elapsed_ms":11259,"rx":"FN packet=1726,0,-60"}
+{"elapsed_ms":11260,"rx":"FN packet=1764,0,-60"}
+{"elapsed_ms":11260,"rx":"FN packet=1789,1,-86"}
+{"elapsed_ms":11260,"rx":"FN packet=1800,0,-59"}
+{"elapsed_ms":11260,"rx":"FN packet=1826,1,-75"}
+{"elapsed_ms":11270,"rx":"FN packet=1833,0,-62"}
+{"elapsed_ms":11271,"rx":"FN packet=1863,1,-76"}
+{"elapsed_ms":11271,"rx":"FN packet=1870,0,-62"}
+{"elapsed_ms":11271,"rx":"FN packet=1964,0,-57"}
+{"elapsed_ms":11272,"rx":"FN packet=2004,0,-59"}
+{"elapsed_ms":11272,"rx":"FN packet=2046,1,-83"}
+{"elapsed_ms":11281,"rx":"FN packet=2145,1,-79"}
+{"elapsed_ms":11281,"rx":"FN packet=2177,1,-77"}
+{"elapsed_ms":11282,"rx":"FN packet=2177,0,-62"}
+{"elapsed_ms":11282,"rx":"FN packet=2213,0,-60"}
+{"elapsed_ms":11282,"rx":"FN packet=2250,0,-60"}
+{"elapsed_ms":11283,"rx":"FN packet=2285,0,-62"}
+{"elapsed_ms":11292,"rx":"FN packet=2306,1,-80"}
+{"elapsed_ms":11293,"rx":"FN packet=2322,0,-64"}
+{"elapsed_ms":11293,"rx":"FN packet=2372,1,-91"}
+{"elapsed_ms":11294,"rx":"FN packet=2427,0,-66"}
+{"elapsed_ms":11294,"rx":"FN packet=2497,0,-64"}
+{"elapsed_ms":11294,"rx":"FN packet=2515,1,-83"}
+{"elapsed_ms":11303,"rx":"FN packet=2558,0,-61"}
+{"elapsed_ms":11304,"rx":"FN packet=2664,0,-68"}
+{"elapsed_ms":11304,"rx":"FN packet=2712,1,-77"}
+{"elapsed_ms":11305,"rx":"FN packet=2767,0,-63"}
+{"elapsed_ms":11305,"rx":"FN packet=2800,0,-63"}
+{"elapsed_ms":11305,"rx":"FN packet=2833,0,-59"}
+{"elapsed_ms":11314,"rx":"FN packet=2873,1,-80"}
+{"elapsed_ms":11314,"rx":"FN packet=2910,0,-66"}
+{"elapsed_ms":11314,"rx":"FN packet=2977,0,-65"}
+{"elapsed_ms":11315,"rx":"FN window=3000 counts=25,14 scores=0.9586,0.0000 selected=target us=837635"}
+{"elapsed_ms":12729,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":12730,"rx":"FN packet=3011,1,-76"}
+{"elapsed_ms":12730,"rx":"FN packet=3039,0,-62"}
+{"elapsed_ms":12730,"rx":"FN packet=3045,1,-76"}
+{"elapsed_ms":12730,"rx":"FN packet=3072,0,-62"}
+{"elapsed_ms":12739,"rx":"FN packet=3105,0,-57"}
+{"elapsed_ms":12740,"rx":"FN packet=3144,0,-57"}
+{"elapsed_ms":12740,"rx":"FN packet=3217,0,-64"}
+{"elapsed_ms":12741,"rx":"FN packet=3273,1,-85"}
+{"elapsed_ms":12741,"rx":"FN packet=3320,0,-61"}
+{"elapsed_ms":12741,"rx":"FN packet=3347,0,-62"}
+{"elapsed_ms":12750,"rx":"FN packet=3494,0,-60"}
+{"elapsed_ms":12751,"rx":"FN packet=3573,0,-66"}
+{"elapsed_ms":12751,"rx":"FN packet=3615,1,-77"}
+{"elapsed_ms":12752,"rx":"FN packet=3634,0,-64"}
+{"elapsed_ms":12752,"rx":"FN packet=3647,1,-77"}
+{"elapsed_ms":12752,"rx":"FN packet=3682,1,-71"}
+{"elapsed_ms":12761,"rx":"FN packet=3777,1,-75"}
+{"elapsed_ms":12761,"rx":"FN packet=3777,0,-61"}
+{"elapsed_ms":12762,"rx":"FN packet=3843,1,-77"}
+{"elapsed_ms":12762,"rx":"FN packet=3854,0,-67"}
+{"elapsed_ms":12763,"rx":"FN packet=3882,1,-78"}
+{"elapsed_ms":12763,"rx":"FN packet=3889,0,-68"}
+{"elapsed_ms":12772,"rx":"FN packet=3956,0,-64"}
+{"elapsed_ms":12773,"rx":"FN packet=3986,1,-78"}
+{"elapsed_ms":12773,"rx":"FN packet=4027,0,-60"}
+{"elapsed_ms":12774,"rx":"FN packet=4059,0,-61"}
+{"elapsed_ms":12774,"rx":"FN packet=4073,1,-75"}
+{"elapsed_ms":12774,"rx":"FN packet=4094,0,-60"}
+{"elapsed_ms":12783,"rx":"FN packet=4131,0,-65"}
+{"elapsed_ms":12784,"rx":"FN packet=4205,0,-63"}
+{"elapsed_ms":12784,"rx":"FN packet=4213,1,-73"}
+{"elapsed_ms":12784,"rx":"FN packet=4255,0,-64"}
+{"elapsed_ms":12785,"rx":"FN packet=4278,0,-63"}
+{"elapsed_ms":12785,"rx":"FN packet=4286,1,-72"}
+{"elapsed_ms":12794,"rx":"FN packet=4317,0,-59"}
+{"elapsed_ms":12795,"rx":"FN packet=4318,1,-75"}
+{"elapsed_ms":12795,"rx":"FN packet=4354,0,-60"}
+{"elapsed_ms":12796,"rx":"FN packet=4388,0,-60"}
+{"elapsed_ms":12796,"rx":"FN packet=4418,0,-63"}
+{"elapsed_ms":12796,"rx":"FN packet=4453,0,-64"}
+{"elapsed_ms":12800,"rx":"FN window=4500 counts=26,14 scores=0.9586,0.0000 selected=target us=817780"}
+{"elapsed_ms":13902,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":14221,"rx":"FN packet=4523,0,-62"}
+{"elapsed_ms":14222,"rx":"FN packet=4554,0,-62"}
+{"elapsed_ms":14222,"rx":"FN packet=4563,1,-73"}
+{"elapsed_ms":14222,"rx":"FN packet=4594,1,-77"}
+{"elapsed_ms":14223,"rx":"FN packet=4657,0,-61"}
+{"elapsed_ms":14223,"rx":"FN packet=4698,0,-59"}
+{"elapsed_ms":14231,"rx":"FN packet=4715,1,-91"}
+{"elapsed_ms":14232,"rx":"FN packet=4734,0,-64"}
+{"elapsed_ms":14233,"rx":"FN packet=4768,0,-64"}
+{"elapsed_ms":14233,"rx":"FN packet=4784,1,-88"}
+{"elapsed_ms":14233,"rx":"FN packet=4798,0,-64"}
+{"elapsed_ms":14233,"rx":"FN packet=4856,1,-78"}
+{"elapsed_ms":14243,"rx":"FN packet=4887,1,-73"}
+{"elapsed_ms":14244,"rx":"FN packet=4915,0,-59"}
+{"elapsed_ms":14244,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":14245,"rx":"FN packet=4926,1,-73"}
+{"elapsed_ms":14245,"rx":"FN packet=4952,0,-61"}
+{"elapsed_ms":14254,"rx":"FN packet=5084,1,-86"}
+{"elapsed_ms":14255,"rx":"FN packet=5090,0,-64"}
+{"elapsed_ms":14256,"rx":"FN packet=5126,0,-63"}
+{"elapsed_ms":14256,"rx":"FN packet=5191,1,-76"}
+{"elapsed_ms":14256,"rx":"FN packet=5192,0,-61"}
+{"elapsed_ms":14257,"rx":"FN packet=5331,1,-95"}
+{"elapsed_ms":14265,"rx":"FN packet=5356,0,-63"}
+{"elapsed_ms":14266,"rx":"FN packet=5442,1,-83"}
+{"elapsed_ms":14267,"rx":"FN packet=5462,0,-64"}
+{"elapsed_ms":14267,"rx":"FN packet=5495,0,-63"}
+{"elapsed_ms":14267,"rx":"FN packet=5516,1,-75"}
+{"elapsed_ms":14268,"rx":"FN packet=5563,0,-60"}
+{"elapsed_ms":14276,"rx":"FN packet=5597,0,-60"}
+{"elapsed_ms":14277,"rx":"FN packet=5636,0,-64"}
+{"elapsed_ms":14277,"rx":"FN packet=5674,0,-64"}
+{"elapsed_ms":14278,"rx":"FN packet=5712,0,-63"}
+{"elapsed_ms":14278,"rx":"FN packet=5748,0,-63"}
+{"elapsed_ms":14278,"rx":"FN packet=5813,0,-59"}
+{"elapsed_ms":14284,"rx":"FN packet=5888,0,-59"}
+{"elapsed_ms":14285,"rx":"FN packet=5998,0,-65"}
+{"elapsed_ms":14286,"rx":"FN window=6000 counts=24,12 scores=0.9398,0.0000 selected=target us=810204"}
+{"elapsed_ms":15402,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":15719,"rx":"FN packet=6046,1,-76"}
+{"elapsed_ms":15719,"rx":"FN packet=6074,0,-62"}
+{"elapsed_ms":15719,"rx":"FN packet=6114,0,-59"}
+{"elapsed_ms":15719,"rx":"FN packet=6151,0,-61"}
+{"elapsed_ms":15719,"rx":"FN packet=6198,0,-59"}
+{"elapsed_ms":15719,"rx":"FN packet=6211,1,-85"}
+{"elapsed_ms":15730,"rx":"FN packet=6282,1,-86"}
+{"elapsed_ms":15730,"rx":"FN packet=6318,1,-78"}
+{"elapsed_ms":15730,"rx":"FN packet=6348,1,-81"}
+{"elapsed_ms":15730,"rx":"FN packet=6357,0,-63"}
+{"elapsed_ms":15730,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":15741,"rx":"FN packet=6386,1,-85"}
+{"elapsed_ms":15741,"rx":"FN packet=6425,0,-60"}
+{"elapsed_ms":15741,"rx":"FN packet=6463,0,-59"}
+{"elapsed_ms":15741,"rx":"FN packet=6474,1,-69"}
+{"elapsed_ms":15741,"rx":"FN packet=6495,0,-60"}
+{"elapsed_ms":15741,"rx":"FN packet=6527,0,-66"}
+{"elapsed_ms":15752,"rx":"FN packet=6565,0,-65"}
+{"elapsed_ms":15752,"rx":"FN packet=6576,1,-75"}
+{"elapsed_ms":15752,"rx":"FN packet=6607,0,-64"}
+{"elapsed_ms":15752,"rx":"FN packet=6615,1,-79"}
+{"elapsed_ms":15752,"rx":"FN packet=6674,0,-62"}
+{"elapsed_ms":15753,"rx":"FN packet=6679,1,-76"}
+{"elapsed_ms":15763,"rx":"FN packet=6724,1,-72"}
+{"elapsed_ms":15763,"rx":"FN packet=6743,0,-59"}
+{"elapsed_ms":15763,"rx":"FN packet=6775,1,-72"}
+{"elapsed_ms":15764,"rx":"FN packet=6781,0,-61"}
+{"elapsed_ms":15764,"rx":"FN packet=6856,1,-89"}
+{"elapsed_ms":15764,"rx":"FN packet=6881,0,-68"}
+{"elapsed_ms":15774,"rx":"FN packet=6918,0,-63"}
+{"elapsed_ms":15774,"rx":"FN packet=6955,0,-65"}
+{"elapsed_ms":15774,"rx":"FN packet=6986,0,-64"}
+{"elapsed_ms":15774,"rx":"FN packet=6995,1,-79"}
+{"elapsed_ms":15775,"rx":"FN packet=7025,1,-79"}
+{"elapsed_ms":15775,"rx":"FN packet=7048,0,-60"}
+{"elapsed_ms":15785,"rx":"FN packet=7078,0,-62"}
+{"elapsed_ms":15786,"rx":"FN packet=7084,1,-71"}
+{"elapsed_ms":15786,"rx":"FN packet=7115,0,-67"}
+{"elapsed_ms":15786,"rx":"FN packet=7144,1,-75"}
+{"elapsed_ms":15786,"rx":"FN packet=7181,0,-67"}
+{"elapsed_ms":15786,"rx":"FN packet=7218,1,-81"}
+{"elapsed_ms":15796,"rx":"FN packet=7255,0,-62"}
+{"elapsed_ms":15797,"rx":"FN packet=7293,0,-64"}
+{"elapsed_ms":15797,"rx":"FN packet=7330,0,-61"}
+{"elapsed_ms":15797,"rx":"FN packet=7400,0,-60"}
+{"elapsed_ms":15797,"rx":"FN packet=7470,0,-66"}
+{"elapsed_ms":15799,"rx":"FN window=7500 counts=27,18 scores=0.9586,0.0000 selected=target us=809333"}
+{"elapsed_ms":16903,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":17231,"rx":"FN packet=7510,0,-63"}
+{"elapsed_ms":17231,"rx":"FN packet=7526,1,-84"}
+{"elapsed_ms":17232,"rx":"FN packet=7563,1,-86"}
+{"elapsed_ms":17232,"rx":"FN packet=7571,0,-61"}
+{"elapsed_ms":17232,"rx":"FN packet=7608,0,-57"}
+{"elapsed_ms":17233,"rx":"FN packet=7716,0,-62"}
+{"elapsed_ms":17241,"rx":"FN packet=7736,1,-75"}
+{"elapsed_ms":17242,"rx":"FN packet=7752,0,-62"}
+{"elapsed_ms":17242,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":17243,"rx":"FN packet=7770,1,-75"}
+{"elapsed_ms":17243,"rx":"FN packet=7791,0,-59"}
+{"elapsed_ms":17252,"rx":"FN packet=7856,0,-63"}
+{"elapsed_ms":17254,"rx":"FN packet=7887,0,-64"}
+{"elapsed_ms":17254,"rx":"FN packet=7923,0,-60"}
+{"elapsed_ms":17254,"rx":"FN packet=7963,0,-57"}
+{"elapsed_ms":17254,"rx":"FN packet=7989,0,-57"}
+{"elapsed_ms":17254,"rx":"FN packet=8026,0,-65"}
+{"elapsed_ms":17263,"rx":"FN packet=8044,1,-85"}
+{"elapsed_ms":17263,"rx":"FN packet=8061,0,-63"}
+{"elapsed_ms":17264,"rx":"FN packet=8076,1,-74"}
+{"elapsed_ms":17264,"rx":"FN packet=8100,0,-61"}
+{"elapsed_ms":17264,"rx":"FN packet=8136,0,-63"}
+{"elapsed_ms":17264,"rx":"FN packet=8178,1,-76"}
+{"elapsed_ms":17273,"rx":"FN packet=8278,1,-73"}
+{"elapsed_ms":17273,"rx":"FN packet=8281,0,-57"}
+{"elapsed_ms":17273,"rx":"FN packet=8320,1,-79"}
+{"elapsed_ms":17273,"rx":"FN packet=8351,1,-77"}
+{"elapsed_ms":17274,"rx":"FN packet=8379,0,-67"}
+{"elapsed_ms":17274,"rx":"FN packet=8389,1,-86"}
+{"elapsed_ms":17285,"rx":"FN packet=8480,0,-76"}
+{"elapsed_ms":17285,"rx":"FN packet=8513,0,-72"}
+{"elapsed_ms":17285,"rx":"FN packet=8524,1,-74"}
+{"elapsed_ms":17286,"rx":"FN packet=8552,0,-75"}
+{"elapsed_ms":17286,"rx":"FN packet=8591,0,-58"}
+{"elapsed_ms":17287,"rx":"FN packet=8623,0,-64"}
+{"elapsed_ms":17295,"rx":"FN packet=8631,1,-91"}
+{"elapsed_ms":17296,"rx":"FN packet=8659,0,-67"}
+{"elapsed_ms":17296,"rx":"FN packet=8695,0,-60"}
+{"elapsed_ms":17296,"rx":"FN packet=8720,0,-62"}
+{"elapsed_ms":17296,"rx":"FN packet=8762,0,-62"}
+{"elapsed_ms":17296,"rx":"FN packet=8794,0,-60"}
+{"elapsed_ms":17307,"rx":"FN packet=8822,0,-56"}
+{"elapsed_ms":17307,"rx":"FN packet=8853,1,-80"}
+{"elapsed_ms":17308,"rx":"FN packet=8887,0,-57"}
+{"elapsed_ms":17309,"rx":"FN packet=8891,1,-77"}
+{"elapsed_ms":17310,"rx":"FN packet=8927,0,-63"}
+{"elapsed_ms":17310,"rx":"FN packet=8932,1,-81"}
+{"elapsed_ms":17310,"rx":"FN packet=8958,0,-70"}
+{"elapsed_ms":17317,"rx":"FN packet=8967,1,-82"}
+{"elapsed_ms":17317,"rx":"FN packet=8992,0,-69"}
+{"elapsed_ms":17319,"rx":"FN window=9000 counts=32,17 scores=0.9586,0.0000 selected=target us=819364"}
+{"elapsed_ms":18403,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":18740,"rx":"FN packet=9063,0,-85"}
+{"elapsed_ms":18741,"rx":"FN packet=9069,1,-82"}
+{"elapsed_ms":18741,"rx":"FN packet=9135,0,-70"}
+{"elapsed_ms":18741,"rx":"FN packet=9173,0,-70"}
+{"elapsed_ms":18741,"rx":"FN packet=9182,1,-80"}
+{"elapsed_ms":18742,"rx":"FN packet=9209,0,-68"}
+{"elapsed_ms":18751,"rx":"FN packet=9218,1,-83"}
+{"elapsed_ms":18751,"rx":"FN packet=9249,0,-67"}
+{"elapsed_ms":18752,"rx":"FN packet=9362,1,-84"}
+{"elapsed_ms":18752,"rx":"FN packet=9376,0,-60"}
+{"elapsed_ms":18752,"rx":"FN packet=9391,0,-59"}
+{"elapsed_ms":18752,"rx":"FN packet=9429,0,-55"}
+{"elapsed_ms":18762,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":18762,"rx":"FN packet=9475,1,-80"}
+{"elapsed_ms":18762,"rx":"FN packet=9532,0,-58"}
+{"elapsed_ms":18762,"rx":"FN packet=9548,1,-79"}
+{"elapsed_ms":18763,"rx":"FN packet=9565,0,-60"}
+{"elapsed_ms":18773,"rx":"FN packet=9583,1,-79"}
+{"elapsed_ms":18773,"rx":"FN packet=9652,1,-82"}
+{"elapsed_ms":18774,"rx":"FN packet=9667,0,-61"}
+{"elapsed_ms":18774,"rx":"FN packet=9691,1,-83"}
+{"elapsed_ms":18775,"rx":"FN packet=9721,1,-80"}
+{"elapsed_ms":18775,"rx":"FN packet=9736,0,-55"}
+{"elapsed_ms":18783,"rx":"FN packet=9755,1,-80"}
+{"elapsed_ms":18786,"rx":"FN packet=9841,0,-58"}
+{"elapsed_ms":18787,"rx":"FN packet=9874,0,-59"}
+{"elapsed_ms":18787,"rx":"FN packet=9896,1,-84"}
+{"elapsed_ms":18787,"rx":"FN packet=9910,0,-60"}
+{"elapsed_ms":18788,"rx":"FN packet=9935,1,-80"}
+{"elapsed_ms":18794,"rx":"FN packet=9936,0,-84"}
+{"elapsed_ms":18795,"rx":"FN packet=10009,1,-77"}
+{"elapsed_ms":18795,"rx":"FN packet=10047,1,-77"}
+{"elapsed_ms":18795,"rx":"FN packet=10082,1,-76"}
+{"elapsed_ms":18795,"rx":"FN packet=10110,0,-61"}
+{"elapsed_ms":18795,"rx":"FN packet=10118,1,-78"}
+{"elapsed_ms":18806,"rx":"FN packet=10154,1,-78"}
+{"elapsed_ms":18807,"rx":"FN packet=10182,0,-62"}
+{"elapsed_ms":18807,"rx":"FN packet=10217,0,-61"}
+{"elapsed_ms":18808,"rx":"FN packet=10250,0,-77"}
+{"elapsed_ms":18808,"rx":"FN packet=10272,1,-80"}
+{"elapsed_ms":18808,"rx":"FN packet=10284,0,-62"}
+{"elapsed_ms":18817,"rx":"FN packet=10304,1,-76"}
+{"elapsed_ms":18818,"rx":"FN packet=10314,0,-57"}
+{"elapsed_ms":18818,"rx":"FN packet=10339,1,-76"}
+{"elapsed_ms":18818,"rx":"FN packet=10385,0,-59"}
+{"elapsed_ms":18819,"rx":"FN packet=10414,1,-78"}
+{"elapsed_ms":18819,"rx":"FN packet=10421,0,-64"}
+{"elapsed_ms":18825,"rx":"FN packet=10443,1,-78"}
+{"elapsed_ms":18827,"rx":"FN window=10500 counts=24,23 scores=0.9981,0.0000 selected=target us=829367"}
+{"elapsed_ms":19903,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":20238,"rx":"FN packet=10511,1,-85"}
+{"elapsed_ms":20239,"rx":"FN packet=10517,0,-62"}
+{"elapsed_ms":20239,"rx":"FN packet=10625,1,-77"}
+{"elapsed_ms":20240,"rx":"FN packet=10686,1,-77"}
+{"elapsed_ms":20240,"rx":"FN packet=10759,1,-79"}
+{"elapsed_ms":20249,"rx":"FN packet=10766,0,-64"}
+{"elapsed_ms":20249,"rx":"FN packet=10792,1,-78"}
+{"elapsed_ms":20250,"rx":"FN packet=10800,0,-66"}
+{"elapsed_ms":20250,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":20251,"rx":"FN packet=10829,0,-62"}
+{"elapsed_ms":20251,"rx":"FN packet=10833,1,-81"}
+{"elapsed_ms":20260,"rx":"FN packet=10862,1,-81"}
+{"elapsed_ms":20261,"rx":"FN packet=10904,0,-57"}
+{"elapsed_ms":20262,"rx":"FN packet=10936,1,-77"}
+{"elapsed_ms":20262,"rx":"FN packet=10964,1,-78"}
+{"elapsed_ms":20263,"rx":"FN packet=10979,0,-57"}
+{"elapsed_ms":20271,"rx":"FN packet=11011,0,-66"}
+{"elapsed_ms":20271,"rx":"FN packet=11083,0,-66"}
+{"elapsed_ms":20271,"rx":"FN packet=11119,0,-62"}
+{"elapsed_ms":20272,"rx":"FN packet=11149,0,-62"}
+{"elapsed_ms":20272,"rx":"FN packet=11182,0,-62"}
+{"elapsed_ms":20272,"rx":"FN packet=11239,1,-81"}
+{"elapsed_ms":20282,"rx":"FN packet=11255,0,-57"}
+{"elapsed_ms":20284,"rx":"FN packet=11275,1,-81"}
+{"elapsed_ms":20284,"rx":"FN packet=11325,1,-80"}
+{"elapsed_ms":20284,"rx":"FN packet=11325,0,-66"}
+{"elapsed_ms":20284,"rx":"FN packet=11356,1,-81"}
+{"elapsed_ms":20285,"rx":"FN packet=11364,0,-72"}
+{"elapsed_ms":20293,"rx":"FN packet=11398,1,-81"}
+{"elapsed_ms":20293,"rx":"FN packet=11409,0,-63"}
+{"elapsed_ms":20294,"rx":"FN packet=11439,0,-63"}
+{"elapsed_ms":20294,"rx":"FN packet=11471,1,-85"}
+{"elapsed_ms":20295,"rx":"FN packet=11536,1,-80"}
+{"elapsed_ms":20295,"rx":"FN packet=11543,0,-57"}
+{"elapsed_ms":20304,"rx":"FN packet=11617,0,-66"}
+{"elapsed_ms":20305,"rx":"FN packet=11648,0,-66"}
+{"elapsed_ms":20306,"rx":"FN packet=11653,1,-86"}
+{"elapsed_ms":20306,"rx":"FN packet=11685,0,-72"}
+{"elapsed_ms":20307,"rx":"FN packet=11785,1,-85"}
+{"elapsed_ms":20307,"rx":"FN packet=11789,0,-61"}
+{"elapsed_ms":20316,"rx":"FN packet=11827,0,-57"}
+{"elapsed_ms":20316,"rx":"FN packet=11851,1,-81"}
+{"elapsed_ms":20317,"rx":"FN packet=11931,1,-80"}
+{"elapsed_ms":20317,"rx":"FN packet=11938,0,-67"}
+{"elapsed_ms":20317,"rx":"FN packet=11958,0,-66"}
+{"elapsed_ms":20321,"rx":"FN window=12000 counts=24,20 scores=0.9398,0.0000 selected=target us=827570"}
+{"elapsed_ms":21044,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":21264,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":21403,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":21716,"rx":"FN packet=12055,0,-62"}
+{"elapsed_ms":21717,"rx":"FN packet=12066,1,-86"}
+{"elapsed_ms":21718,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":21718,"rx":"FN packet=12095,0,-63"}
+{"elapsed_ms":21718,"rx":"FN packet=12108,1,-79"}
+{"elapsed_ms":21727,"rx":"FN packet=12163,0,-75"}
+{"elapsed_ms":21728,"rx":"FN packet=12213,1,-80"}
+{"elapsed_ms":21728,"rx":"FN packet=12227,0,-66"}
+{"elapsed_ms":21729,"rx":"FN packet=12245,1,-78"}
+{"elapsed_ms":21729,"rx":"FN packet=12268,0,-66"}
+{"elapsed_ms":21729,"rx":"FN packet=12283,1,-81"}
+{"elapsed_ms":21739,"rx":"FN packet=12339,0,-72"}
+{"elapsed_ms":21739,"rx":"FN packet=12375,0,-72"}
+{"elapsed_ms":21740,"rx":"FN packet=12412,0,-77"}
+{"elapsed_ms":21740,"rx":"FN packet=12423,1,-79"}
+{"elapsed_ms":21740,"rx":"FN packet=12451,0,-58"}
+{"elapsed_ms":21749,"rx":"FN packet=12493,1,-78"}
+{"elapsed_ms":21750,"rx":"FN packet=12523,0,-67"}
+{"elapsed_ms":21750,"rx":"FN packet=12558,0,-66"}
+{"elapsed_ms":21750,"rx":"FN packet=12600,0,-66"}
+{"elapsed_ms":21751,"rx":"FN packet=12634,1,-84"}
+{"elapsed_ms":21751,"rx":"FN packet=12671,1,-81"}
+{"elapsed_ms":21760,"rx":"FN packet=12762,0,-59"}
+{"elapsed_ms":21761,"rx":"FN packet=12812,1,-78"}
+{"elapsed_ms":21762,"rx":"FN packet=12826,0,-66"}
+{"elapsed_ms":21762,"rx":"FN packet=12845,1,-78"}
+{"elapsed_ms":21762,"rx":"FN packet=12872,0,-66"}
+{"elapsed_ms":21762,"rx":"FN packet=12895,0,-66"}
+{"elapsed_ms":21771,"rx":"FN packet=12968,0,-74"}
+{"elapsed_ms":21772,"rx":"FN packet=13041,0,-58"}
+{"elapsed_ms":21772,"rx":"FN packet=13075,1,-76"}
+{"elapsed_ms":21773,"rx":"FN packet=13078,0,-58"}
+{"elapsed_ms":21773,"rx":"FN packet=13112,1,-76"}
+{"elapsed_ms":21773,"rx":"FN packet=13147,0,-67"}
+{"elapsed_ms":21783,"rx":"FN packet=13147,1,-77"}
+{"elapsed_ms":21784,"rx":"FN packet=13177,1,-78"}
+{"elapsed_ms":21784,"rx":"FN packet=13190,0,-66"}
+{"elapsed_ms":21784,"rx":"FN packet=13212,1,-82"}
+{"elapsed_ms":21785,"rx":"FN packet=13217,0,-66"}
+{"elapsed_ms":21785,"rx":"FN packet=13256,0,-66"}
+{"elapsed_ms":21794,"rx":"FN packet=13279,1,-80"}
+{"elapsed_ms":21794,"rx":"FN packet=13327,0,-58"}
+{"elapsed_ms":21795,"rx":"FN packet=13353,1,-80"}
+{"elapsed_ms":21795,"rx":"FN packet=13394,0,-57"}
+{"elapsed_ms":21795,"rx":"FN packet=13428,0,-63"}
+{"elapsed_ms":21802,"rx":"FN packet=13461,1,-77"}
+{"elapsed_ms":21803,"rx":"FN packet=13498,0,-60"}
+{"elapsed_ms":21804,"rx":"FN window=13500 counts=27,19 scores=0.7633,0.0000 selected=target us=805763"}
+{"elapsed_ms":22905,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":23227,"rx":"FN packet=13500,1,-77"}
+{"elapsed_ms":23228,"rx":"FN packet=13536,0,-62"}
+{"elapsed_ms":23228,"rx":"FN packet=13536,1,-81"}
+{"elapsed_ms":23229,"rx":"FN packet=13570,0,-60"}
+{"elapsed_ms":23229,"rx":"FN packet=13604,0,-83"}
+{"elapsed_ms":23238,"rx":"FN packet=13640,0,-89"}
+{"elapsed_ms":23239,"rx":"FN packet=13787,1,-76"}
+{"elapsed_ms":23239,"rx":"FN packet=13820,0,-63"}
+{"elapsed_ms":23240,"rx":"FN packet=13860,0,-62"}
+{"elapsed_ms":23240,"rx":"FN packet=13897,0,-63"}
+{"elapsed_ms":23240,"rx":"FN packet=13964,0,-57"}
+{"elapsed_ms":23249,"rx":"FN packet=13990,1,-87"}
+{"elapsed_ms":23249,"rx":"FN packet=13998,0,-58"}
+{"elapsed_ms":23249,"rx":"FN packet=14034,0,-62"}
+{"elapsed_ms":23252,"rx":"FN packet=14055,1,-75"}
+{"elapsed_ms":23252,"rx":"FN packet=14091,1,-76"}
+{"elapsed_ms":23252,"rx":"FN packet=14175,0,-63"}
+{"elapsed_ms":23260,"rx":"FN packet=14196,1,-84"}
+{"elapsed_ms":23260,"rx":"FN packet=14264,1,-84"}
+{"elapsed_ms":23260,"rx":"FN packet=14298,1,-86"}
+{"elapsed_ms":23260,"rx":"FN packet=14318,0,-60"}
+{"elapsed_ms":23261,"rx":"FN packet=14375,1,-81"}
+{"elapsed_ms":23261,"rx":"FN packet=14406,1,-83"}
+{"elapsed_ms":23271,"rx":"FN packet=14435,1,-83"}
+{"elapsed_ms":23272,"rx":"FN packet=14538,0,-57"}
+{"elapsed_ms":23272,"rx":"FN packet=14612,0,-58"}
+{"elapsed_ms":23273,"rx":"FN packet=14615,1,-76"}
+{"elapsed_ms":23273,"rx":"FN packet=14644,1,-73"}
+{"elapsed_ms":23273,"rx":"FN packet=14691,0,-59"}
+{"elapsed_ms":23282,"rx":"FN packet=14789,0,-61"}
+{"elapsed_ms":23282,"rx":"FN packet=14815,1,-82"}
+{"elapsed_ms":23282,"rx":"FN packet=14859,0,-84"}
+{"elapsed_ms":23283,"rx":"FN packet=14876,1,-80"}
+{"elapsed_ms":23283,"rx":"FN packet=14923,0,-60"}
+{"elapsed_ms":23291,"rx":"FN packet=14939,1,-78"}
+{"elapsed_ms":23291,"rx":"FN packet=14973,1,-85"}
+{"elapsed_ms":23293,"rx":"FN window=15000 counts=18,18 scores=0.9795,0.0000 selected=target us=816732"}
+{"elapsed_ms":23341,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":24085,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":24269,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":24403,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":24729,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":24730,"rx":"FN packet=15029,0,-73"}
+{"elapsed_ms":24730,"rx":"FN packet=15079,1,-85"}
+{"elapsed_ms":24731,"rx":"FN packet=15109,0,-57"}
+{"elapsed_ms":24731,"rx":"FN packet=15146,0,-57"}
+{"elapsed_ms":24739,"rx":"FN packet=15153,1,-80"}
+{"elapsed_ms":24740,"rx":"FN packet=15176,0,-56"}
+{"elapsed_ms":24741,"rx":"FN packet=15215,0,-72"}
+{"elapsed_ms":24741,"rx":"FN packet=15231,1,-89"}
+{"elapsed_ms":24742,"rx":"FN packet=15247,0,-60"}
+{"elapsed_ms":24742,"rx":"FN packet=15278,0,-60"}
+{"elapsed_ms":24750,"rx":"FN packet=15325,1,-87"}
+{"elapsed_ms":24751,"rx":"FN packet=15350,0,-62"}
+{"elapsed_ms":24751,"rx":"FN packet=15361,1,-88"}
+{"elapsed_ms":24752,"rx":"FN packet=15382,0,-60"}
+{"elapsed_ms":24752,"rx":"FN packet=15438,1,-83"}
+{"elapsed_ms":24761,"rx":"FN packet=15457,0,-57"}
+{"elapsed_ms":24762,"rx":"FN packet=15512,1,-78"}
+{"elapsed_ms":24763,"rx":"FN packet=15520,0,-71"}
+{"elapsed_ms":24764,"rx":"FN packet=15552,0,-63"}
+{"elapsed_ms":24764,"rx":"FN packet=15582,1,-76"}
+{"elapsed_ms":24764,"rx":"FN packet=15619,1,-86"}
+{"elapsed_ms":24773,"rx":"FN packet=15698,0,-75"}
+{"elapsed_ms":24773,"rx":"FN packet=15778,0,-88"}
+{"elapsed_ms":24774,"rx":"FN packet=15828,1,-78"}
+{"elapsed_ms":24775,"rx":"FN packet=15868,1,-79"}
+{"elapsed_ms":24775,"rx":"FN packet=15908,1,-86"}
+{"elapsed_ms":24776,"rx":"FN packet=15937,0,-61"}
+{"elapsed_ms":24784,"rx":"FN packet=15984,0,-62"}
+{"elapsed_ms":24785,"rx":"FN packet=16068,1,-80"}
+{"elapsed_ms":24785,"rx":"FN packet=16074,0,-58"}
+{"elapsed_ms":24786,"rx":"FN packet=16146,0,-62"}
+{"elapsed_ms":24786,"rx":"FN packet=16183,1,-78"}
+{"elapsed_ms":24786,"rx":"FN packet=16220,1,-87"}
+{"elapsed_ms":24795,"rx":"FN packet=16220,0,-62"}
+{"elapsed_ms":24796,"rx":"FN packet=16259,0,-62"}
+{"elapsed_ms":24796,"rx":"FN packet=16299,1,-86"}
+{"elapsed_ms":24796,"rx":"FN packet=16331,0,-85"}
+{"elapsed_ms":24797,"rx":"FN packet=16341,1,-80"}
+{"elapsed_ms":24797,"rx":"FN packet=16360,0,-57"}
+{"elapsed_ms":24806,"rx":"FN packet=16400,0,-57"}
+{"elapsed_ms":24807,"rx":"FN packet=16433,0,-64"}
+{"elapsed_ms":24807,"rx":"FN packet=16473,0,-63"}
+{"elapsed_ms":24808,"rx":"FN window=16500 counts=25,17 scores=0.9586,0.0000 selected=target us=817903"}
+{"elapsed_ms":25122,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":25184,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":25902,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":26216,"rx":"FN packet=16507,0,-62"}
+{"elapsed_ms":26216,"rx":"FN packet=16516,1,-84"}
+{"elapsed_ms":26217,"rx":"FN packet=16539,0,-61"}
+{"elapsed_ms":26217,"rx":"FN packet=16580,0,-60"}
+{"elapsed_ms":26218,"rx":"FN packet=16682,0,-103"}
+{"elapsed_ms":26227,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":26228,"rx":"FN packet=16751,0,-65"}
+{"elapsed_ms":26228,"rx":"FN packet=16865,0,-62"}
+{"elapsed_ms":26228,"rx":"FN packet=16895,0,-62"}
+{"elapsed_ms":26229,"rx":"FN packet=16937,0,-56"}
+{"elapsed_ms":26238,"rx":"FN packet=16971,0,-72"}
+{"elapsed_ms":26238,"rx":"FN packet=17046,1,-78"}
+{"elapsed_ms":26239,"rx":"FN packet=17059,0,-66"}
+{"elapsed_ms":26239,"rx":"FN packet=17070,0,-66"}
+{"elapsed_ms":26240,"rx":"FN packet=17105,0,-61"}
+{"elapsed_ms":26240,"rx":"FN packet=17137,0,-70"}
+{"elapsed_ms":26249,"rx":"FN packet=17168,0,-60"}
+{"elapsed_ms":26250,"rx":"FN packet=17194,1,-89"}
+{"elapsed_ms":26251,"rx":"FN packet=17199,0,-61"}
+{"elapsed_ms":26251,"rx":"FN packet=17234,1,-81"}
+{"elapsed_ms":26251,"rx":"FN packet=17315,0,-64"}
+{"elapsed_ms":26252,"rx":"FN packet=17378,0,-65"}
+{"elapsed_ms":26260,"rx":"FN packet=17382,1,-78"}
+{"elapsed_ms":26261,"rx":"FN packet=17409,0,-60"}
+{"elapsed_ms":26262,"rx":"FN packet=17475,0,-60"}
+{"elapsed_ms":26262,"rx":"FN packet=17486,1,-96"}
+{"elapsed_ms":26262,"rx":"FN packet=17513,0,-57"}
+{"elapsed_ms":26263,"rx":"FN packet=17522,1,-83"}
+{"elapsed_ms":26272,"rx":"FN packet=17547,0,-55"}
+{"elapsed_ms":26273,"rx":"FN packet=17557,1,-82"}
+{"elapsed_ms":26273,"rx":"FN packet=17592,1,-81"}
+{"elapsed_ms":26273,"rx":"FN packet=17616,0,-70"}
+{"elapsed_ms":26274,"rx":"FN packet=17632,1,-77"}
+{"elapsed_ms":26274,"rx":"FN packet=17666,1,-78"}
+{"elapsed_ms":26283,"rx":"FN packet=17683,0,-64"}
+{"elapsed_ms":26283,"rx":"FN packet=17718,0,-102"}
+{"elapsed_ms":26284,"rx":"FN packet=17770,1,-91"}
+{"elapsed_ms":26284,"rx":"FN packet=17780,0,-59"}
+{"elapsed_ms":26285,"rx":"FN packet=17926,0,-73"}
+{"elapsed_ms":26285,"rx":"FN packet=17931,1,-76"}
+{"elapsed_ms":26293,"rx":"FN packet=17958,0,-66"}
+{"elapsed_ms":26294,"rx":"FN packet=17997,1,-74"}
+{"elapsed_ms":26295,"rx":"FN window=18000 counts=27,14 scores=0.9586,0.0000 selected=target us=805667"}
+{"elapsed_ms":26563,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":26634,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":27403,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":27721,"rx":"FN packet=18041,0,-62"}
+{"elapsed_ms":27721,"rx":"FN packet=18190,0,-70"}
+{"elapsed_ms":27722,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":27722,"rx":"FN packet=18213,1,-77"}
+{"elapsed_ms":27723,"rx":"FN packet=18220,0,-71"}
+{"elapsed_ms":27731,"rx":"FN packet=18253,1,-78"}
+{"elapsed_ms":27732,"rx":"FN packet=18290,1,-81"}
+{"elapsed_ms":27732,"rx":"FN packet=18337,0,-61"}
+{"elapsed_ms":27732,"rx":"FN packet=18354,0,-60"}
+{"elapsed_ms":27732,"rx":"FN packet=18388,0,-62"}
+{"elapsed_ms":27733,"rx":"FN packet=18400,1,-79"}
+{"elapsed_ms":27743,"rx":"FN packet=18438,1,-82"}
+{"elapsed_ms":27744,"rx":"FN packet=18468,1,-84"}
+{"elapsed_ms":27744,"rx":"FN packet=18491,0,-58"}
+{"elapsed_ms":27745,"rx":"FN packet=18507,1,-74"}
+{"elapsed_ms":27745,"rx":"FN packet=18561,0,-67"}
+{"elapsed_ms":27754,"rx":"FN packet=18611,1,-79"}
+{"elapsed_ms":27754,"rx":"FN packet=18630,0,-64"}
+{"elapsed_ms":27754,"rx":"FN packet=18670,0,-64"}
+{"elapsed_ms":27754,"rx":"FN packet=18757,1,-81"}
+{"elapsed_ms":27754,"rx":"FN packet=18795,1,-83"}
+{"elapsed_ms":27755,"rx":"FN packet=18837,0,-72"}
+{"elapsed_ms":27765,"rx":"FN packet=18871,0,-74"}
+{"elapsed_ms":27765,"rx":"FN packet=18942,1,-79"}
+{"elapsed_ms":27766,"rx":"FN packet=18944,0,-64"}
+{"elapsed_ms":27766,"rx":"FN packet=18985,0,-66"}
+{"elapsed_ms":27766,"rx":"FN packet=19024,0,-64"}
+{"elapsed_ms":27766,"rx":"FN packet=19056,0,-84"}
+{"elapsed_ms":27776,"rx":"FN packet=19085,1,-93"}
+{"elapsed_ms":27777,"rx":"FN packet=19123,1,-79"}
+{"elapsed_ms":27778,"rx":"FN packet=19158,0,-77"}
+{"elapsed_ms":27778,"rx":"FN packet=19160,1,-80"}
+{"elapsed_ms":27778,"rx":"FN packet=19193,0,-75"}
+{"elapsed_ms":27778,"rx":"FN packet=19231,1,-83"}
+{"elapsed_ms":27786,"rx":"FN packet=19270,1,-87"}
+{"elapsed_ms":27787,"rx":"FN packet=19310,1,-76"}
+{"elapsed_ms":27788,"rx":"FN packet=19339,0,-65"}
+{"elapsed_ms":27788,"rx":"FN packet=19348,1,-75"}
+{"elapsed_ms":27788,"rx":"FN packet=19372,0,-64"}
+{"elapsed_ms":27788,"rx":"FN packet=19385,1,-75"}
+{"elapsed_ms":27796,"rx":"FN packet=19488,1,-77"}
+{"elapsed_ms":27798,"rx":"FN window=19500 counts=20,20 scores=0.8232,0.0000 selected=target us=809813"}
+{"elapsed_ms":28311,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":28590,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":28902,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":29185,"rx":"FN packet=19508,0,-61"}
+{"elapsed_ms":29186,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":29186,"rx":"FN packet=19523,1,-99"}
+{"elapsed_ms":29187,"rx":"FN packet=19590,1,-85"}
+{"elapsed_ms":29187,"rx":"FN packet=19617,0,-61"}
+{"elapsed_ms":29196,"rx":"FN packet=19625,1,-79"}
+{"elapsed_ms":29196,"rx":"FN packet=19635,0,-62"}
+{"elapsed_ms":29197,"rx":"FN packet=19656,1,-77"}
+{"elapsed_ms":29197,"rx":"FN packet=19675,0,-62"}
+{"elapsed_ms":29197,"rx":"FN packet=19690,1,-72"}
+{"elapsed_ms":29197,"rx":"FN packet=19711,0,-61"}
+{"elapsed_ms":29207,"rx":"FN packet=19730,1,-85"}
+{"elapsed_ms":29207,"rx":"FN packet=19739,0,-66"}
+{"elapsed_ms":29208,"rx":"FN packet=19767,1,-92"}
+{"elapsed_ms":29208,"rx":"FN packet=19774,0,-67"}
+{"elapsed_ms":29208,"rx":"FN packet=19797,1,-87"}
+{"elapsed_ms":29218,"rx":"FN packet=19838,1,-78"}
+{"elapsed_ms":29218,"rx":"FN packet=19846,0,-61"}
+{"elapsed_ms":29219,"rx":"FN packet=19877,0,-62"}
+{"elapsed_ms":29219,"rx":"FN packet=19946,1,-80"}
+{"elapsed_ms":29219,"rx":"FN packet=19984,0,-57"}
+{"elapsed_ms":29220,"rx":"FN packet=20020,0,-64"}
+{"elapsed_ms":29229,"rx":"FN packet=20024,1,-84"}
+{"elapsed_ms":29229,"rx":"FN packet=20055,0,-66"}
+{"elapsed_ms":29230,"rx":"FN packet=20091,0,-62"}
+{"elapsed_ms":29230,"rx":"FN packet=20095,1,-77"}
+{"elapsed_ms":29230,"rx":"FN packet=20117,0,-61"}
+{"elapsed_ms":29231,"rx":"FN packet=20125,1,-70"}
+{"elapsed_ms":29240,"rx":"FN packet=20155,0,-60"}
+{"elapsed_ms":29241,"rx":"FN packet=20155,1,-71"}
+{"elapsed_ms":29242,"rx":"FN packet=20191,1,-73"}
+{"elapsed_ms":29242,"rx":"FN packet=20217,0,-58"}
+{"elapsed_ms":29242,"rx":"FN packet=20333,0,-65"}
+{"elapsed_ms":29242,"rx":"FN packet=20336,1,-77"}
+{"elapsed_ms":29251,"rx":"FN packet=20371,1,-74"}
+{"elapsed_ms":29252,"rx":"FN packet=20371,0,-65"}
+{"elapsed_ms":29253,"rx":"FN packet=20434,1,-76"}
+{"elapsed_ms":29253,"rx":"FN packet=20440,0,-63"}
+{"elapsed_ms":29253,"rx":"FN packet=20473,0,-62"}
+{"elapsed_ms":29253,"rx":"FN packet=20546,1,-74"}
+{"elapsed_ms":29262,"rx":"FN packet=20549,0,-67"}
+{"elapsed_ms":29262,"rx":"FN packet=20575,1,-78"}
+{"elapsed_ms":29263,"rx":"FN packet=20624,0,-69"}
+{"elapsed_ms":29263,"rx":"FN packet=20656,0,-67"}
+{"elapsed_ms":29264,"rx":"FN packet=20690,1,-78"}
+{"elapsed_ms":29274,"rx":"FN packet=20694,0,-70"}
+{"elapsed_ms":29274,"rx":"FN packet=20721,1,-77"}
+{"elapsed_ms":29275,"rx":"FN packet=20781,1,-72"}
+{"elapsed_ms":29275,"rx":"FN packet=20817,1,-76"}
+{"elapsed_ms":29275,"rx":"FN packet=20829,0,-68"}
+{"elapsed_ms":29276,"rx":"FN packet=20854,1,-75"}
+{"elapsed_ms":29285,"rx":"FN packet=20891,1,-74"}
+{"elapsed_ms":29285,"rx":"FN packet=20908,0,-77"}
+{"elapsed_ms":29286,"rx":"FN window=21000 counts=26,26 scores=0.9520,0.0000 selected=target us=774311"}
+{"elapsed_ms":29289,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":29290,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":29302,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":29333,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":29344,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":29367,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":29658,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":29728,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":29944,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":30014,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":30272,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":30348,"rx":"FN shadow eligible=1 motor_writes=0"}
+{"elapsed_ms":30403,"rx":"FN shadow eligible=0 motor_writes=0"}
+{"elapsed_ms":30622,"tx":"d"}

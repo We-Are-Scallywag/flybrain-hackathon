@@ -1,0 +1,47 @@
+{
+  "listens": {
+    "radio.jsonl": {
+      "sha256": "771f1fcce26402a39d402f42e42b3534f6147142594b5aa0c88fc1dc62223688",
+      "duration_ms": 60000,
+      "enrolled_packets": 0
+    },
+    "confirmed-radio.jsonl": {
+      "sha256": "1adfa5200b2a56643e73a2ec41a13d968a1f3644ee55cafbe2787614ec4fb752",
+      "duration_ms": 60000,
+      "enrolled_packets": 0
+    },
+    "foreground-near.jsonl": {
+      "sha256": "a62f173e27c1b9a55f539a7c07a7ba6efab83fa0c83d47e66508ba5f31e8d7b7",
+      "duration_ms": 120000,
+      "enrolled_packets": 0
+    }
+  },
+  "controller_event_check": {
+    "controller_event_counts_only": {
+      "13": 1686
+    },
+    "enrolled_raw_matches": [],
+    "seconds": 18
+  },
+  "bluez_enrolled_only": {
+    "target": {
+      "count": 0,
+      "rssi_dbm": []
+    },
+    "decoy": {
+      "count": 0,
+      "rssi_dbm": []
+    },
+    "usb_named_bittle": {
+      "count": 5,
+      "rssi_dbm": [
+        -62,
+        -62,
+        -62,
+        -70,
+        -62
+      ],
+      "uart_service_announced": false
+    }
+  }
+}

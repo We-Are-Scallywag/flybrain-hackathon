@@ -1,0 +1,14 @@
+{
+  "source_sha256": "a8a4f20e2cf3686b1d20bc9fc397e69f0684f47df4c94f5d352884487dc36511",
+  "mode_requested": "trail",
+  "arm_result": "denied",
+  "arm_diagnostic": "FN trail denied lowBattery=0 imu=0 prior=107 last=107 rest=0 up=0 queueClear=1",
+  "onboard_neural_windows": 0,
+  "fly_triggered_gaits": 0,
+  "other_stock_robot_activity": "The stock firmware reported Front Left touch after the powered-up posture and before the rejected trail request; it emitted i and m. Physical travel was not measured.",
+  "final_host_command": "d",
+  "final_ack": {
+    "elapsed_ms": 71098,
+    "rx": "d"
+  }
+}

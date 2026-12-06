@@ -1,0 +1,88 @@
+{
+  "config": [
+    0.35,
+    1.2
+  ],
+  "contact_budget": 142,
+  "feasible_settings": 6,
+  "grid": [
+    {
+      "config": [
+        0.2,
+        0.6
+      ],
+      "success": 4,
+      "collisions": 114,
+      "wrong_target": 4,
+      "decoy_touched": 4,
+      "time_s": 2892.5,
+      "distance_m": 293.6255993911856,
+      "stop_ticks": 0
+    },
+    {
+      "config": [
+        0.2,
+        1.2
+      ],
+      "success": 5,
+      "collisions": 85,
+      "wrong_target": 3,
+      "decoy_touched": 5,
+      "time_s": 2876.0,
+      "distance_m": 301.3616895703338,
+      "stop_ticks": 0
+    },
+    {
+      "config": [
+        0.35,
+        0.6
+      ],
+      "success": 5,
+      "collisions": 100,
+      "wrong_target": 3,
+      "decoy_touched": 3,
+      "time_s": 2805.0,
+      "distance_m": 285.2627643845916,
+      "stop_ticks": 0
+    },
+    {
+      "config": [
+        0.35,
+        1.2
+      ],
+      "success": 6,
+      "collisions": 84,
+      "wrong_target": 3,
+      "decoy_touched": 3,
+      "time_s": 2864.0,
+      "distance_m": 300.6120973315973,
+      "stop_ticks": 0
+    },
+    {
+      "config": [
+        0.5,
+        0.6
+      ],
+      "success": 4,
+      "collisions": 82,
+      "wrong_target": 7,
+      "decoy_touched": 2,
+      "time_s": 2892.5,
+      "distance_m": 284.1276490030093,
+      "stop_ticks": 0
+    },
+    {
+      "config": [
+        0.5,
+        1.2
+      ],
+      "success": 5,
+      "collisions": 69,
+      "wrong_target": 1,
+      "decoy_touched": 4,
+      "time_s": 2876.0,
+      "distance_m": 294.6883694006851,
+      "stop_ticks": 0
+    }
+  ]
+}

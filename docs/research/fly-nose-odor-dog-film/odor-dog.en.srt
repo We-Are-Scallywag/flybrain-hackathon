@@ -1,0 +1,60 @@
+1
+00:00:00,260 --> 00:00:06,044
+Can a fly’s smell circuit tell a walking robot
+where to stop? We replayed measured fruit-fly
+
+2
+00:00:06,044 --> 00:00:08,213
+odor responses inside our scanned room.
+
+3
+00:00:08,900 --> 00:00:14,172
+On fifty-five unseen chemicals, the circuit
+identified odors ninety-five percent of the
+
+4
+00:00:14,172 --> 00:00:19,444
+time. Shuffled wiring scored eight percent.
+Averaging cells by receptor class reached
+
+5
+00:00:19,444 --> 00:00:19,883
+ninety-nine.
+
+6
+00:00:20,580 --> 00:00:26,896
+Swap the stations. On the far-target run, the
+fly passed the decoy and stopped at six point
+
+7
+00:00:26,896 --> 00:00:29,496
+five six seconds. Shuffled wiring kept walking.
+
+8
+00:00:29,656 --> 00:00:35,376
+On held-out runs, native wiring stopped
+correctly ninety-seven point five percent of the
+
+9
+00:00:35,376 --> 00:00:38,016
+time. Receptor means reached every target.
+
+10
+00:00:38,700 --> 00:00:44,852
+Which wiring matters? On a separate GPU test,
+shuffling connections inside each anatomical
+
+11
+00:00:44,852 --> 00:00:48,638
+channel barely changed accuracy. Simple pooling
+still won.
+
+12
+00:00:49,340 --> 00:00:55,587
+A separate test ran the circuit on a real
+microcontroller. It heard an enrolled iPhone and
+
+13
+00:00:55,587 --> 00:00:59,882
+issued fifty-nine target LED intents. Those
+signals never commanded the dog.

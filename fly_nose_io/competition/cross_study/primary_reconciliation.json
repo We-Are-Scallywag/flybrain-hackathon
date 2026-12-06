@@ -1,0 +1,14 @@
+{
+  "pdf_sha256": "de4b020b4a42db327800ee856130adfc3857d6695657477cd1feea3b9dd796c2",
+  "table": "S1, supplement p4",
+  "n_chemicals": 110,
+  "n_receptors": 23,
+  "n_matched_spontaneous_rates": 23,
+  "counts": {
+    "all": 2530,
+    "negative_published": 775,
+    "negative_door": 80,
+    "equal_after_subtracting_sfr": 2530,
+    "negative_equal_after_subtracting_sfr": 775
+  }
+}

@@ -22,14 +22,33 @@ class IdentityProbeTest(unittest.TestCase):
 
             def peer():
                 sent.append(os.read(master, 256))
-                os.write(master, b"synthetic identity\n")
+                os.write(master, b"Bittle X\r\nB10_260527\r\n?\r\n")
 
             worker = threading.Thread(target=peer, daemon=True)
             worker.start()
             log = io.StringIO()
-            record(port, log, startup_s=.05, response_s=.2)
+            result = record(port, log, startup_s=.05, response_s=.2)
+            self.assertEqual(result, ("Bittle X", "B10_260527"))
             worker.join(1)
             self.assertEqual(sent, [b"?\n"])
             rows = [json.loads(line) for line in log.getvalue().splitlines()]
             self.assertEqual(b"".join(bytes.fromhex(r["hex"]) for r in rows
-                                      if r["direction"] == "rx"), b"synthetic identity\n")
+                                      if r["direction"] == "rx"), b"Bittle X\r\nB10_260527\r\n?\r\n")
+
+
+    def test_startup_chatter_does_not_count_as_identity(self):
+        from unittest.mock import Mock
+        port = Mock()
+        port.read.side_effect = lambda _: b"Setup ESP32 PWM servo driver...\n"
+        port.write.return_value = 2
+        with self.assertRaisesRegex(ValueError, "missing model"):
+            record(port, io.StringIO(), startup_s=0.001, response_s=0.001)
+        port.write.assert_called_once_with(b"?\n")
+
+    def test_no_query_during_recognized_unfinished_boot(self):
+        from unittest.mock import Mock
+        port = Mock()
+        port.read.side_effect = lambda _: b"* Start *\nBittle X\n"
+        with self.assertRaisesRegex(ValueError, "startup still in progress"):
+            record(port, io.StringIO(), startup_s=0.001, response_s=0.001)
+        port.write.assert_not_called()

@@ -43,12 +43,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("capture", type=Path)
     parser.add_argument("--target", required=True)
-    parser.add_argument("--decoy", required=True)
+    parser.add_argument("--decoy", help="second enrolled emitter, if present in the capture")
     parser.add_argument("--window-ms", type=int, default=500)
     args = parser.parse_args()
     if args.capture.suffix == ".partial" or args.target == args.decoy:
-        parser.error("need a complete capture and two distinct sessions")
-    ids = [args.target, args.decoy]
+        parser.error("need a complete capture and distinct session identifiers")
+    ids = [args.target] if args.decoy is None else [args.target, args.decoy]
     try:
         for service in ids:
             print(json.dumps(summarize(args.capture, service, ids, args.window_ms)))

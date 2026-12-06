@@ -1,0 +1,332 @@
+{
+ "AOGQPLXWSUTHQB-UHFFFAOYSA-N": {
+  "n": 119,
+  "flynose": 1.0,
+  "ann": 1.0,
+  "class_mean": 1.0
+ },
+ "BDAGIHXWWSANSR-UHFFFAOYSA-N": {
+  "n": 168,
+  "flynose": 0.9583333333333334,
+  "ann": 0.9047619047619048,
+  "class_mean": 1.0
+ },
+ "BDERNNFJNOPAEC-UHFFFAOYSA-N": {
+  "n": 175,
+  "flynose": 0.92,
+  "ann": 0.8057142857142857,
+  "class_mean": 1.0
+ },
+ "BQOFWKZOCNGFEC-UHFFFAOYSA-N": {
+  "n": 182,
+  "flynose": 0.9615384615384616,
+  "ann": 0.8901098901098901,
+  "class_mean": 0.9615384615384616
+ },
+ "CATSNJVOTSVZJV-UHFFFAOYSA-N": {
+  "n": 133,
+  "flynose": 0.8421052631578947,
+  "ann": 0.9624060150375939,
+  "class_mean": 1.0
+ },
+ "DKMROQRQHGEIOW-UHFFFAOYSA-N": {
+  "n": 119,
+  "flynose": 1.0,
+  "ann": 0.9411764705882353,
+  "class_mean": 1.0
+ },
+ "FAMPSKZZVDUYOS-HRGUGZIWSA-N": {
+  "n": 126,
+  "flynose": 0.6111111111111112,
+  "ann": 0.7142857142857143,
+  "class_mean": 0.9444444444444444
+ },
+ "FERIUCNNQQJTOY-UHFFFAOYSA-N": {
+  "n": 168,
+  "flynose": 1.0,
+  "ann": 0.8988095238095238,
+  "class_mean": 1.0
+ },
+ "FKRCODPIKNYEAC-UHFFFAOYSA-N": {
+  "n": 105,
+  "flynose": 1.0,
+  "ann": 0.9047619047619048,
+  "class_mean": 1.0
+ },
+ "GHBSPIPJMLAMEP-UHFFFAOYSA-N": {
+  "n": 140,
+  "flynose": 0.75,
+  "ann": 0.6928571428571428,
+  "class_mean": 0.95
+ },
+ "GJRQTCIYDGXPES-UHFFFAOYSA-N": {
+  "n": 189,
+  "flynose": 1.0,
+  "ann": 0.9841269841269841,
+  "class_mean": 1.0
+ },
+ "GLZPCOQZEFWAFX-YFHOEESVSA-N": {
+  "n": 161,
+  "flynose": 0.9130434782608695,
+  "ann": 0.8198757763975155,
+  "class_mean": 1.0
+ },
+ "HGINCPLSRVDWNT-UHFFFAOYSA-N": {
+  "n": 154,
+  "flynose": 0.8636363636363636,
+  "ann": 0.6363636363636364,
+  "class_mean": 1.0
+ },
+ "HIGQPQRQIQDZMP-DHZHZOJOSA-N": {
+  "n": 168,
+  "flynose": 1.0,
+  "ann": 0.9880952380952381,
+  "class_mean": 1.0
+ },
+ "HRHOWZHRCRZVCU-WAYWQWQTSA-N": {
+  "n": 189,
+  "flynose": 1.0,
+  "ann": 0.9576719576719577,
+  "class_mean": 1.0
+ },
+ "HUMNYLRZRPPJDN-UHFFFAOYSA-N": {
+  "n": 126,
+  "flynose": 1.0,
+  "ann": 1.0,
+  "class_mean": 1.0
+ },
+ "IKHGUXGNUITLKF-UHFFFAOYSA-N": {
+  "n": 182,
+  "flynose": 0.9230769230769231,
+  "ann": 0.7582417582417582,
+  "class_mean": 1.0
+ },
+ "IPBFYZQJXZJBFQ-UHFFFAOYSA-N": {
+  "n": 175,
+  "flynose": 1.0,
+  "ann": 0.68,
+  "class_mean": 1.0
+ },
+ "JARKCYVAAOWBJS-UHFFFAOYSA-N": {
+  "n": 126,
+  "flynose": 1.0,
+  "ann": 0.9285714285714286,
+  "class_mean": 1.0
+ },
+ "JYVLIDXNZAXMDK-UHFFFAOYSA-N": {
+  "n": 168,
+  "flynose": 0.9583333333333334,
+  "ann": 0.8928571428571429,
+  "class_mean": 1.0
+ },
+ "KBPLFHHGFOOTCA-UHFFFAOYSA-N": {
+  "n": 161,
+  "flynose": 1.0,
+  "ann": 0.9627329192546584,
+  "class_mean": 1.0
+ },
+ "KIDHWZJUCRJVML-UHFFFAOYSA-N": {
+  "n": 189,
+  "flynose": 0.8888888888888888,
+  "ann": 0.8201058201058201,
+  "class_mean": 0.9259259259259259
+ },
+ "KXKVLQRXCPHEJC-UHFFFAOYSA-N": {
+  "n": 133,
+  "flynose": 1.0,
+  "ann": 1.0,
+  "class_mean": 1.0
+ },
+ "LCTONWCANYUPML-UHFFFAOYSA-N": {
+  "n": 105,
+  "flynose": 1.0,
+  "ann": 0.8285714285714286,
+  "class_mean": 1.0
+ },
+ "LZCLXQDLBQLTDK-UHFFFAOYSA-N": {
+  "n": 126,
+  "flynose": 1.0,
+  "ann": 0.873015873015873,
+  "class_mean": 1.0
+ },
+ "MBDOYVRWFFCFHM-SNAWJCMRSA-N": {
+  "n": 140,
+  "flynose": 1.0,
+  "ann": 0.9642857142857143,
+  "class_mean": 1.0
+ },
+ "MDHYEMXUFSJLGV-UHFFFAOYSA-N": {
+  "n": 154,
+  "flynose": 0.9545454545454546,
+  "ann": 0.9415584415584416,
+  "class_mean": 1.0
+ },
+ "MTZQAGJQAFMTAQ-UHFFFAOYSA-N": {
+  "n": 105,
+  "flynose": 0.8,
+  "ann": 0.8476190476190476,
+  "class_mean": 0.8666666666666667
+ },
+ "NBBJYMSMWIIQGU-UHFFFAOYSA-N": {
+  "n": 154,
+  "flynose": 0.9545454545454546,
+  "ann": 0.4090909090909091,
+  "class_mean": 0.9545454545454546
+ },
+ "NCDCLPBOMHPFCV-UHFFFAOYSA-N": {
+  "n": 126,
+  "flynose": 0.9126984126984127,
+  "ann": 0.8571428571428571,
+  "class_mean": 1.0
+ },
+ "NPNUFJAVOOONJE-GFUGXAQUSA-N": {
+  "n": 133,
+  "flynose": 0.8947368421052632,
+  "ann": 0.6766917293233082,
+  "class_mean": 0.9473684210526315
+ },
+ "NQPDZGIKBAWPEJ-UHFFFAOYSA-N": {
+  "n": 147,
+  "flynose": 0.8571428571428571,
+  "ann": 0.8707482993197279,
+  "class_mean": 1.0
+ },
+ "OBETXYAYXDNJHR-UHFFFAOYSA-N": {
+  "n": 196,
+  "flynose": 0.8928571428571429,
+  "ann": 0.5816326530612245,
+  "class_mean": 1.0
+ },
+ "OSWPMRLSEDHDFF-UHFFFAOYSA-N": {
+  "n": 168,
+  "flynose": 1.0,
+  "ann": 1.0,
+  "class_mean": 1.0
+ },
+ "OWBTYPJTUOEWEK-UHFFFAOYSA-N": {
+  "n": 182,
+  "flynose": 1.0,
+  "ann": 0.9945054945054945,
+  "class_mean": 1.0
+ },
+ "OYHQOLUKZRVURQ-HZJYTTRNSA-N": {
+  "n": 140,
+  "flynose": 0.95,
+  "ann": 0.9642857142857143,
+  "class_mean": 1.0
+ },
+ "PEDCQBHIVMGVHV-UHFFFAOYSA-N": {
+  "n": 189,
+  "flynose": 0.9629629629629629,
+  "ann": 0.8518518518518519,
+  "class_mean": 0.9629629629629629
+ },
+ "PHTQWCKDNZKARW-UHFFFAOYSA-N": {
+  "n": 175,
+  "flynose": 0.96,
+  "ann": 0.8457142857142858,
+  "class_mean": 1.0
+ },
+ "QMMFVYPAHWMCMS-UHFFFAOYSA-N": {
+  "n": 182,
+  "flynose": 1.0,
+  "ann": 0.9560439560439561,
+  "class_mean": 1.0
+ },
+ "QMVPMAAFGQKVCJ-SNVBAGLBSA-N": {
+  "n": 119,
+  "flynose": 0.8739495798319328,
+  "ann": 0.8067226890756303,
+  "class_mean": 0.8823529411764706
+ },
+ "QPJVMBTYPHYUOC-UHFFFAOYSA-N": {
+  "n": 147,
+  "flynose": 0.8571428571428571,
+  "ann": 0.9047619047619048,
+  "class_mean": 0.9047619047619048
+ },
+ "RRAFCDWBNXTKKO-UHFFFAOYSA-N": {
+  "n": 154,
+  "flynose": 1.0,
+  "ann": 0.974025974025974,
+  "class_mean": 1.0
+ },
+ "SHZIWNPUGXLXDT-UHFFFAOYSA-N": {
+  "n": 154,
+  "flynose": 1.0,
+  "ann": 0.9675324675324676,
+  "class_mean": 1.0
+ },
+ "UFLHIIWVXFIJGU-ARJAWSKDSA-N": {
+  "n": 182,
+  "flynose": 0.8846153846153846,
+  "ann": 0.9615384615384616,
+  "class_mean": 1.0
+ },
+ "UHEPJGULSIKKTP-UHFFFAOYSA-N": {
+  "n": 147,
+  "flynose": 1.0,
+  "ann": 0.9659863945578231,
+  "class_mean": 1.0
+ },
+ "UUIQMZJEGPQKFD-UHFFFAOYSA-N": {
+  "n": 182,
+  "flynose": 1.0,
+  "ann": 0.9945054945054945,
+  "class_mean": 1.0
+ },
+ "VHRGRCVQAFMJIZ-UHFFFAOYSA-N": {
+  "n": 189,
+  "flynose": 0.9629629629629629,
+  "ann": 0.7407407407407407,
+  "class_mean": 0.9259259259259259
+ },
+ "VHVMXWZXFBOANQ-UHFFFAOYSA-N": {
+  "n": 154,
+  "flynose": 1.0,
+  "ann": 0.8636363636363636,
+  "class_mean": 1.0
+ },
+ "VSMOENVRRABVKN-UHFFFAOYSA-N": {
+  "n": 196,
+  "flynose": 1.0,
+  "ann": 0.9489795918367347,
+  "class_mean": 1.0
+ },
+ "WBJINCZRORDGAQ-UHFFFAOYSA-N": {
+  "n": 140,
+  "flynose": 0.8,
+  "ann": 0.7642857142857142,
+  "class_mean": 1.0
+ },
+ "WUOACPNHFRMFPN-SECBINFHSA-N": {
+  "n": 147,
+  "flynose": 0.9047619047619048,
+  "ann": 0.6190476190476191,
+  "class_mean": 0.9523809523809523
+ },
+ "WVDDGKGOMKODPV-UHFFFAOYSA-N": {
+  "n": 154,
+  "flynose": 0.9545454545454546,
+  "ann": 0.7467532467532467,
+  "class_mean": 1.0
+ },
+ "WWZKQHOCKIZLMA-UHFFFAOYSA-N": {
+  "n": 168,
+  "flynose": 0.9583333333333334,
+  "ann": 0.875,
+  "class_mean": 1.0
+ },
+ "ZCHHRLHTBGRGOT-PLNGDYQASA-N": {
+  "n": 77,
+  "flynose": 0.8181818181818182,
+  "ann": 0.935064935064935,
+  "class_mean": 1.0
+ },
+ "ZFDIRQKJPRINOQ-HWKANZROSA-N": {
+  "n": 112,
+  "flynose": 0.8125,
+  "ann": 0.9107142857142857,
+  "class_mean": 1.0
+ }
+}

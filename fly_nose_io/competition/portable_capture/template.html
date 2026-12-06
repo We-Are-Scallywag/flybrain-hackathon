@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Fly Nose · Capture replay</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#0e211e;color:#eef5eb}
+body{max-width:720px;margin:0 auto;padding:clamp(14px,4vw,32px)} h1{font-size:clamp(32px,8vw,52px);margin:.25em 0;line-height:1.06}h2{font-size:22px;margin:20px 0 6px}
+label{display:block;font-size:15px;margin:.8rem 0} input,select{display:block;margin-top:4px;width:100%;font:16px system-ui;padding:9px;box-sizing:border-box;color:inherit;background:#19312c;border:1px solid #527b70;border-radius:5px}
+button{font:600 16px system-ui;border:1px solid #90c9af;border-radius:6px;padding:10px 14px;color:#062b20;background:#a0ddbb;margin:4px 4px 4px 0}
+button.secondary{background:transparent;color:#c4e8d2}button:disabled{opacity:.5}
+p{margin:.5rem 0 .9rem}small,summary{color:#bfcec3}table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{text-align:left;vertical-align:top;padding:5px 2px;border-bottom:1px solid #365449;font-variant-numeric:tabular-nums}
+#status{font-size:17px;font-weight:600}a{color:#9ddec3}details{margin:1.2rem 0}.scroll{overflow-x:auto}
+</style><main>
+<h1>Replay a BLE capture</h1><p>This device computes FlyWire similarity for two enrolled BLE sessions. Imported reports stay in this browser.</p>
+<form id="controls"><label>Completed capture (.jsonl)<input type="file" id="file"></label>
+<label>Enrolled target UUID<input id="target" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Lowercase UUID"></label>
+<label>Enrolled decoy UUID<input id="decoy" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="Lowercase UUID"></label>
+<label>Capture origin, as declared by the operator<select id="origin">
+<option value="unknown">Unknown</option><option value="physical-linux">Physical Linux receiver</option><option value="physical-xiao">Physical XIAO receiver</option><option value="virtual-hci">Virtual HCI</option><option value="synthetic">Synthetic</option></select></label>
+<label>Capture device or adapter (optional)<input id="captureDevice" placeholder="e.g. RTX Spark hci0"></label>
+<button type="submit">Run imported capture</button><button type="button" id="fixture" class="secondary">Run virtual HCI example</button>
+</form><p id="status" role="status" aria-live="polite">Ready. Select a file or run the installed example.</p>
+<section id="results" hidden><p id="provenance"></p><p id="teaching"></p><div class="scroll"><table><thead><tr><th>End</th><th>Packets<br>T / D</th><th>dBm<br>T / D</th><th>Fly score<br>T / D</th><th>Choice</th></tr></thead><tbody id="body"></tbody></table></div>
+<p><small id="foot"></small></p><button id="save">Save replay receipt</button></section>
+<details><summary>Model, teaching and attribution</summary>
+<p>The first completed target window with active Kenyon cells teaches a pattern. Earlier windows are unknown. Missing observations have no score. The 0.50 cutoff is applied separately to each candidate; a score tie is shown explicitly.</p>
+<p>4,337 neurons, 46,665 signed connections, 16 rate updates per observation. FlyWire v783, Dorkenwald et al. and Schlegel et al. (2024). <a href="https://doi.org/10.5281/zenodo.10676866">FlyWire data</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+<p>Adapted from Brian’s calibrated Fly Nose model and the team’s sparse phone replay. Required Notice: Copyright (c) 2026 Neuraffica, Inc. (https://neuraffica.com). <a href="https://polyformproject.org/licenses/noncommercial/1.0.0/">PolyForm Noncommercial 1.0.0</a>.</p></details>
+</main>
+<script id="pack" type="application/json">@@PACK@@</script>
+<script id="fixture-data" type="application/json">@@FIXTURE@@</script>
+<script id="engine">@@ENGINE@@</script>
+<script id="replay">@@REPLAY@@</script>
+<script>
+const $ = s=>document.getElementById(s);
+const pack=JSON.parse($('pack').textContent);
+let receipt=null;
+function clear() {receipt=null; $('results').hidden=true; $('body').textContent='';}
+$('controls').onchange=clear;
+$('controls').oninput=clear;
+function show(data) {
+  $('provenance').textContent='Capture origin (operator declaration, unverified): '+data.capture_origin+'. Receiver: '+(data.capture_device || 'unspecified')+'. Inference ran in this browser.';
+  $('teaching').textContent=data.teaching_end_ms===null?'No usable teaching window; fly choices remain unknown.':'Taught at '+data.teaching_end_ms+' ms. '+data.windows.filter(w=>w.scored).length+' subsequent windows scored.';
+  if (data.weak_teaching_windows) $('teaching').textContent+=' Weak target windows before teaching: '+data.weak_teaching_windows+'.';
+  for (const w of data.windows.slice(-24)) {
+    const tr=$('body').insertRow();
+    const pair=(v,f)=>v.map(x=>x===null?'—':f(x)).join(' / ');
+    [w.end_ms+' ms',w.counts.join(' / '),pair(w.median_rssi_dbm,String),pair(w.fly_similarity,x=>x.toFixed(3)),w.state==='unknown'?'unknown':w.selected.fly].forEach(v=>tr.insertCell().textContent=v);
+  }
+  $('foot').textContent='Showing the last '+Math.min(24,data.windows.length)+' of '+data.windows.length+' complete windows. T = target, D = decoy. The receipt includes every window and comparator choice.';
+  $('results').hidden=false;
+}
+async function run(example) {
+  clear();
+  const controls=Array.from($('controls').elements);
+  controls.forEach(c=>c.disabled=true);
+  try{
+    let bytes,target,decoy,origin,device;
+    if(example) {
+      bytes=new TextEncoder().encode(JSON.parse($('fixture-data').textContent));
+      target='97d2829f-b139-4319-a070-533b7772a921';decoy='d2acc310-b4fd-488a-b536-ee361e1daab4';
+      origin='virtual-hci';device='Linux virtual HCI fixture';
+    } else {
+      const file=$('file').files[0];
+      if(!file || file.name.endsWith('.partial')) throw Error('Choose a completed JSONL capture.');
+      bytes=new Uint8Array(await file.arrayBuffer());
+      target=$('target').value.trim();decoy=$('decoy').value.trim();
+      origin=$('origin').value;device=$('captureDevice').value.trim();
+    }
+    const hash=Array.from(await sha256(bytes),b=>b.toString(16).padStart(2,'0')).join('');
+    const raw=new TextDecoder('utf-8',{fatal:true}).decode(bytes);
+    const results=await replayCapture(pack,raw,target,decoy,async(i,n)=>{
+      $('status').textContent='Computing window '+(i+1)+' of '+n+'…';
+      await new Promise(resolve=>setTimeout(resolve,0));
+    });
+    receipt={format:'fly-nose-portable-capture-v1',capture_origin:origin,origin_verified:false,capture_device:device,
+      replay_browser:navigator.userAgent,replayed_at_utc:new Date().toISOString(),capture_sha256:hash,pack_sha256:pack.pack_sha256,
+      enrollment:[target,decoy],...results};
+    $('status').textContent=results.windows.length?'Replay complete.':'Capture contains no complete 500 ms windows.';
+    show(receipt);
+  }catch(e){clear();$('status').textContent='Replay stopped. '+e.message;}
+  finally{controls.forEach(c=>c.disabled=false);}
+}
+$('controls').onsubmit=e=>{e.preventDefault();run(false);};
+$('fixture').onclick=()=>run(true);
+$('save').onclick=()=>{
+  if(!receipt)return;
+  const a=document.createElement('a');
+  const url=URL.createObjectURL(new Blob([JSON.stringify(receipt,null,2)],{type:'application/json'}));
+  a.href=url;a.download='fly-nose-capture-replay.json';document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+};
+</script></html>

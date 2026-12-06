@@ -5,10 +5,10 @@ From the team repository root, point Python at the team's demo and data packages
 ```sh
 export PYTHONPATH="$PWD/flybrain/demos/fly-nose/src:$PWD/flybrain/packages/flybrain-data/src"
 export OPENBLAS_NUM_THREADS=4
-uv run --no-project --python 3.12 --with numpy==2.5.5 --with pandas==3.1.2 --with pyarrow==26.0.1 \
+uv run --no-project --python 3.12 --with numpy==2.5.5 --with scipy --with pandas==3.1.2 --with pyarrow==26.0.1 \
   python -m fly_nose_io.integration.circuit fly_nose_io/evidence/emulated_ble.jsonl \
   --target 97d2829f-b139-4319-a070-533b7772a921 --decoy d2acc310-b4fd-488a-b536-ee361e1daab4
-uv run --no-project --python 3.12 --with numpy==2.5.5 --with pandas==3.1.2 --with pyarrow==26.0.1 \
+uv run --no-project --python 3.12 --with numpy==2.5.5 --with scipy --with pandas==3.1.2 --with pyarrow==26.0.1 \
   python -m unittest -v fly_nose_io.integration.test_circuit
 ```
 

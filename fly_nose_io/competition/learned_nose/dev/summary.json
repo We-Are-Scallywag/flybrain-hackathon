@@ -1,0 +1,539 @@
+{
+  "arms": {
+    "class_mean": {
+      "correct": 3447,
+      "trials": 3600,
+      "accuracy_pc": 95.75,
+      "ci95_pc": [
+        91.84849024355505,
+        98.55506656783359
+      ],
+      "by_network": {
+        "61090": 1149,
+        "61091": 1149,
+        "61092": 1149
+      },
+      "minus_flynose_connectome_pp": 7.916666666666666,
+      "minus_flynose_connectome_ci95_pp": [
+        4.456906669904482,
+        11.705617402764044
+      ]
+    },
+    "flynose_connectome": {
+      "correct": 3162,
+      "trials": 3600,
+      "accuracy_pc": 87.83333333333333,
+      "ci95_pc": [
+        82.20502992181017,
+        92.74406743915593
+      ],
+      "by_network": {
+        "61090": 1053,
+        "61091": 1054,
+        "61092": 1055
+      },
+      "minus_flynose_connectome_pp": 0.0,
+      "minus_flynose_connectome_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "flynose_random": {
+      "correct": 279,
+      "trials": 3600,
+      "accuracy_pc": 7.75,
+      "ci95_pc": [
+        5.413056399681404,
+        10.310178805007942
+      ],
+      "by_network": {
+        "61090": 80,
+        "61091": 105,
+        "61092": 94
+      },
+      "minus_flynose_connectome_pp": -80.08333333333333,
+      "minus_flynose_connectome_ci95_pp": [
+        -85.47055063210723,
+        -73.93044906900329
+      ]
+    },
+    "flynose_rewired": {
+      "correct": 326,
+      "trials": 3600,
+      "accuracy_pc": 9.055555555555555,
+      "ci95_pc": [
+        5.476377487247053,
+        13.04887175733853
+      ],
+      "by_network": {
+        "61090": 98,
+        "61091": 105,
+        "61092": 123
+      },
+      "minus_flynose_connectome_pp": -78.77777777777779,
+      "minus_flynose_connectome_ci95_pp": [
+        -85.18541674315277,
+        -71.80715387472947
+      ]
+    },
+    "mlp_paired@0": {
+      "correct": 261,
+      "trials": 3600,
+      "accuracy_pc": 7.249999999999999,
+      "ci95_pc": [
+        4.988009410792131,
+        9.608305170962952
+      ],
+      "by_network": {
+        "61090": 93,
+        "61091": 92,
+        "61092": 76
+      },
+      "minus_flynose_connectome_pp": -80.58333333333333,
+      "minus_flynose_connectome_ci95_pp": [
+        -85.90167985426936,
+        -74.74728615441829
+      ]
+    },
+    "mlp_paired@1": {
+      "correct": 354,
+      "trials": 3600,
+      "accuracy_pc": 9.833333333333332,
+      "ci95_pc": [
+        7.672223293609123,
+        12.182897739800755
+      ],
+      "by_network": {
+        "61090": 122,
+        "61091": 117,
+        "61092": 115
+      },
+      "minus_flynose_connectome_pp": -78.0,
+      "minus_flynose_connectome_ci95_pp": [
+        -83.75641605504272,
+        -71.7946265963024
+      ]
+    },
+    "mlp_paired@1024": {
+      "correct": 2912,
+      "trials": 3600,
+      "accuracy_pc": 80.88888888888889,
+      "ci95_pc": [
+        72.77805196127923,
+        88.29169120810724
+      ],
+      "by_network": {
+        "61090": 986,
+        "61091": 962,
+        "61092": 964
+      },
+      "minus_flynose_connectome_pp": -6.944444444444445,
+      "minus_flynose_connectome_ci95_pp": [
+        -14.686612551256513,
+        -0.02709918727775928
+      ]
+    },
+    "mlp_paired@16": {
+      "correct": 1541,
+      "trials": 3600,
+      "accuracy_pc": 42.80555555555556,
+      "ci95_pc": [
+        33.47396884108698,
+        52.631935354542726
+      ],
+      "by_network": {
+        "61090": 517,
+        "61091": 506,
+        "61092": 518
+      },
+      "minus_flynose_connectome_pp": -45.02777777777778,
+      "minus_flynose_connectome_ci95_pp": [
+        -53.957147833398,
+        -36.41038844012487
+      ]
+    },
+    "mlp_paired@256": {
+      "correct": 2836,
+      "trials": 3600,
+      "accuracy_pc": 78.77777777777779,
+      "ci95_pc": [
+        70.95096132321183,
+        86.31837827205648
+      ],
+      "by_network": {
+        "61090": 940,
+        "61091": 959,
+        "61092": 937
+      },
+      "minus_flynose_connectome_pp": -9.055555555555555,
+      "minus_flynose_connectome_ci95_pp": [
+        -16.055331168866726,
+        -2.5317251173564714
+      ]
+    },
+    "mlp_paired@4": {
+      "correct": 730,
+      "trials": 3600,
+      "accuracy_pc": 20.27777777777778,
+      "ci95_pc": [
+        16.482087650651145,
+        24.708046224519094
+      ],
+      "by_network": {
+        "61090": 241,
+        "61091": 266,
+        "61092": 223
+      },
+      "minus_flynose_connectome_pp": -67.55555555555556,
+      "minus_flynose_connectome_ci95_pp": [
+        -73.53542000457772,
+        -61.12245256845412
+      ]
+    },
+    "mlp_paired@4096": {
+      "correct": 2702,
+      "trials": 3600,
+      "accuracy_pc": 75.05555555555556,
+      "ci95_pc": [
+        63.160103217407475,
+        85.55152111824854
+      ],
+      "by_network": {
+        "61090": 889,
+        "61091": 863,
+        "61092": 950
+      },
+      "minus_flynose_connectome_pp": -12.777777777777777,
+      "minus_flynose_connectome_ci95_pp": [
+        -22.816610242577703,
+        -4.433101576682416
+      ]
+    },
+    "mlp_paired@64": {
+      "correct": 2542,
+      "trials": 3600,
+      "accuracy_pc": 70.61111111111111,
+      "ci95_pc": [
+        60.45529293532621,
+        80.52319080670614
+      ],
+      "by_network": {
+        "61090": 895,
+        "61091": 860,
+        "61092": 787
+      },
+      "minus_flynose_connectome_pp": -17.22222222222222,
+      "minus_flynose_connectome_ci95_pp": [
+        -26.09136420595798,
+        -8.640677429223182
+      ]
+    },
+    "mlp_permuted@0": {
+      "correct": 261,
+      "trials": 3600,
+      "accuracy_pc": 7.249999999999999,
+      "ci95_pc": [
+        4.988009410792131,
+        9.608305170962952
+      ],
+      "by_network": {
+        "61090": 93,
+        "61091": 92,
+        "61092": 76
+      },
+      "minus_flynose_connectome_pp": -80.58333333333333,
+      "minus_flynose_connectome_ci95_pp": [
+        -85.90167985426936,
+        -74.74728615441829
+      ]
+    },
+    "mlp_permuted@1": {
+      "correct": 277,
+      "trials": 3600,
+      "accuracy_pc": 7.694444444444444,
+      "ci95_pc": [
+        5.585547184773989,
+        10.076911773943163
+      ],
+      "by_network": {
+        "61090": 95,
+        "61091": 101,
+        "61092": 81
+      },
+      "minus_flynose_connectome_pp": -80.13888888888889,
+      "minus_flynose_connectome_ci95_pp": [
+        -85.368394413722,
+        -74.28680639535902
+      ]
+    },
+    "mlp_permuted@1024": {
+      "correct": 359,
+      "trials": 3600,
+      "accuracy_pc": 9.972222222222223,
+      "ci95_pc": [
+        7.311924849835111,
+        12.854684872413541
+      ],
+      "by_network": {
+        "61090": 132,
+        "61091": 133,
+        "61092": 94
+      },
+      "minus_flynose_connectome_pp": -77.86111111111111,
+      "minus_flynose_connectome_ci95_pp": [
+        -83.27653322703165,
+        -71.59923974809472
+      ]
+    },
+    "mlp_permuted@16": {
+      "correct": 397,
+      "trials": 3600,
+      "accuracy_pc": 11.027777777777779,
+      "ci95_pc": [
+        7.766910710305554,
+        14.441413727098716
+      ],
+      "by_network": {
+        "61090": 118,
+        "61091": 133,
+        "61092": 146
+      },
+      "minus_flynose_connectome_pp": -76.80555555555556,
+      "minus_flynose_connectome_ci95_pp": [
+        -82.5768564997363,
+        -69.83573736374925
+      ]
+    },
+    "mlp_permuted@256": {
+      "correct": 464,
+      "trials": 3600,
+      "accuracy_pc": 12.88888888888889,
+      "ci95_pc": [
+        8.682739557739557,
+        17.400898014807584
+      ],
+      "by_network": {
+        "61090": 158,
+        "61091": 175,
+        "61092": 131
+      },
+      "minus_flynose_connectome_pp": -74.94444444444444,
+      "minus_flynose_connectome_ci95_pp": [
+        -81.5384069375871,
+        -66.96584799608993
+      ]
+    },
+    "mlp_permuted@4": {
+      "correct": 307,
+      "trials": 3600,
+      "accuracy_pc": 8.527777777777777,
+      "ci95_pc": [
+        6.056726393629124,
+        11.163141036596484
+      ],
+      "by_network": {
+        "61090": 89,
+        "61091": 115,
+        "61092": 103
+      },
+      "minus_flynose_connectome_pp": -79.30555555555556,
+      "minus_flynose_connectome_ci95_pp": [
+        -84.77753069899245,
+        -72.96043228506367
+      ]
+    },
+    "mlp_permuted@4096": {
+      "correct": 309,
+      "trials": 3600,
+      "accuracy_pc": 8.583333333333334,
+      "ci95_pc": [
+        6.041907385712458,
+        11.32839399191219
+      ],
+      "by_network": {
+        "61090": 108,
+        "61091": 113,
+        "61092": 88
+      },
+      "minus_flynose_connectome_pp": -79.25,
+      "minus_flynose_connectome_ci95_pp": [
+        -84.26784783618083,
+        -73.44756973069524
+      ]
+    },
+    "mlp_permuted@64": {
+      "correct": 409,
+      "trials": 3600,
+      "accuracy_pc": 11.36111111111111,
+      "ci95_pc": [
+        7.450966572761109,
+        15.865952662056559
+      ],
+      "by_network": {
+        "61090": 154,
+        "61091": 144,
+        "61092": 111
+      },
+      "minus_flynose_connectome_pp": -76.47222222222221,
+      "minus_flynose_connectome_ci95_pp": [
+        -82.43839840962382,
+        -68.94786171511464
+      ]
+    },
+    "raw_orn": {
+      "correct": 303,
+      "trials": 3600,
+      "accuracy_pc": 8.416666666666666,
+      "ci95_pc": [
+        6.085510843163119,
+        11.083174410288914
+      ],
+      "by_network": {
+        "61090": 101,
+        "61091": 101,
+        "61092": 101
+      },
+      "minus_flynose_connectome_pp": -79.41666666666667,
+      "minus_flynose_connectome_ci95_pp": [
+        -85.21873384362803,
+        -73.30899807932612
+      ]
+    }
+  },
+  "contrasts": {
+    "mlp_paired@256 - flynose_connectome": {
+      "diff_pp": -9.055555555555555,
+      "paired_ci95_pp": [
+        -16.055331168866726,
+        -2.5317251173564714
+      ]
+    },
+    "mlp_paired@256 - mlp_paired@0": {
+      "diff_pp": 71.52777777777779,
+      "paired_ci95_pp": [
+        63.60031419735257,
+        78.92099696209792
+      ]
+    },
+    "mlp_paired@256 - mlp_permuted@256": {
+      "diff_pp": 65.88888888888889,
+      "paired_ci95_pp": [
+        55.90524669312986,
+        75.3572678974536
+      ]
+    },
+    "flynose_connectome - flynose_rewired": {
+      "diff_pp": 78.77777777777779,
+      "paired_ci95_pp": [
+        71.80715387472947,
+        85.18541674315279
+      ]
+    },
+    "flynose_connectome - flynose_random": {
+      "diff_pp": 80.08333333333333,
+      "paired_ci95_pp": [
+        73.93044906900329,
+        85.47055063210723
+      ]
+    },
+    "class_mean - mlp_paired@256": {
+      "diff_pp": 16.97222222222222,
+      "paired_ci95_pp": [
+        10.359591270013443,
+        24.13802846480447
+      ]
+    },
+    "mlp_paired@0 - flynose_connectome": {
+      "diff_pp": -80.58333333333333,
+      "paired_ci95_pp": [
+        -85.90167985426936,
+        -74.74728615441829
+      ]
+    },
+    "mlp_paired@1 - flynose_connectome": {
+      "diff_pp": -78.0,
+      "paired_ci95_pp": [
+        -83.75641605504272,
+        -71.7946265963024
+      ]
+    },
+    "mlp_paired@4 - flynose_connectome": {
+      "diff_pp": -67.55555555555556,
+      "paired_ci95_pp": [
+        -73.53542000457772,
+        -61.12245256845412
+      ]
+    },
+    "mlp_paired@16 - flynose_connectome": {
+      "diff_pp": -45.02777777777778,
+      "paired_ci95_pp": [
+        -53.957147833398,
+        -36.41038844012487
+      ]
+    },
+    "mlp_paired@64 - flynose_connectome": {
+      "diff_pp": -17.22222222222222,
+      "paired_ci95_pp": [
+        -26.09136420595798,
+        -8.640677429223182
+      ]
+    },
+    "mlp_paired@1024 - flynose_connectome": {
+      "diff_pp": -6.944444444444445,
+      "paired_ci95_pp": [
+        -14.686612551256513,
+        -0.02709918727775928
+      ]
+    },
+    "mlp_paired@4096 - flynose_connectome": {
+      "diff_pp": -12.777777777777777,
+      "paired_ci95_pp": [
+        -22.816610242577703,
+        -4.433101576682416
+      ]
+    },
+    "mlp_paired@1 - mlp_permuted@1": {
+      "diff_pp": 2.138888888888889,
+      "paired_ci95_pp": [
+        -0.4710163365432306,
+        4.873066403553271
+      ]
+    },
+    "mlp_paired@4 - mlp_permuted@4": {
+      "diff_pp": 11.75,
+      "paired_ci95_pp": [
+        7.136865085011855,
+        16.630718190524632
+      ]
+    },
+    "mlp_paired@16 - mlp_permuted@16": {
+      "diff_pp": 31.77777777777778,
+      "paired_ci95_pp": [
+        21.18666394051346,
+        42.589215679988385
+      ]
+    },
+    "mlp_paired@64 - mlp_permuted@64": {
+      "diff_pp": 59.25,
+      "paired_ci95_pp": [
+        49.16643749427069,
+        69.69338471872305
+      ]
+    },
+    "mlp_paired@1024 - mlp_permuted@1024": {
+      "diff_pp": 70.91666666666666,
+      "paired_ci95_pp": [
+        63.24876026846599,
+        78.05540562363348
+      ]
+    },
+    "mlp_paired@4096 - mlp_permuted@4096": {
+      "diff_pp": 66.47222222222223,
+      "paired_ci95_pp": [
+        54.64351907963529,
+        76.55190677966101
+      ]
+    }
+  },
+  "primary_verdict": "FlyNose connectome"
+}

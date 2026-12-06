@@ -1,0 +1,33 @@
+[
+  {
+    "id": "open",
+    "lines": [
+      "Can a fly\u2019s smell circuit tell a walking robot where to stop? We replayed measured fruit-fly odor responses inside our scanned room."
+    ]
+  },
+  {
+    "id": "holdout",
+    "lines": [
+      "On fifty-five unseen chemicals, the circuit identified odors ninety-five percent of the time. Shuffled wiring scored eight percent. Averaging cells by receptor class reached ninety-nine."
+    ]
+  },
+  {
+    "id": "body",
+    "lines": [
+      "Swap the stations. On the far-target run, the fly passed the decoy and stopped at six point five six seconds. Shuffled wiring kept walking.",
+      "On held-out runs, native wiring stopped correctly ninety-seven point five percent of the time. Receptor means reached every target."
+    ]
+  },
+  {
+    "id": "gpu",
+    "lines": [
+      "Which wiring matters? On a separate GPU test, shuffling connections inside each anatomical channel barely changed accuracy. Simple pooling still won."
+    ]
+  },
+  {
+    "id": "chip",
+    "lines": [
+      "A separate test ran the circuit on a real microcontroller. It heard an enrolled iPhone and issued fifty-nine target LED intents. Those signals never commanded the dog."
+    ]
+  }
+]

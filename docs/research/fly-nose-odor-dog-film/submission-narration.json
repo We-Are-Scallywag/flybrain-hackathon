@@ -1,0 +1,65 @@
+[
+  {
+    "id": "open",
+    "lines": [
+      "Can a fly’s sense of smell tell a robot where to stop? This virtual dog is walking through a room we scanned. The gold ring marks its target."
+    ]
+  },
+  {
+    "id": "profiles",
+    "lines": [
+      "These published fruit-fly profiles describe two chemicals across twenty-three receptor classes.",
+      "Our simulator changes which neurons contribute to each sniff. The fly circuit gets one example per odor."
+    ]
+  },
+  {
+    "id": "body",
+    "lines": [
+      "Now swap the stations. Both dogs use the same gait. The fly circuit passes the near decoy and calls stop at the farther target. Shuffled wiring keeps walking until timeout."
+    ]
+  },
+  {
+    "id": "worlds",
+    "lines": [
+      "Across forty independent held-out episodes, the fly circuit stopped correctly in thirty-nine, under both station orders and all six calibrations.",
+      "One episode failed every time. Averaging neurons by receptor class got all forty. The shuffled and random networks rarely stopped correctly."
+    ]
+  },
+  {
+    "id": "holdout",
+    "lines": [
+      "We also tested recognition alone on fifty-five unseen chemicals. Native wiring identified the odor ninety-five percent of the time. Receptor-class averages reached ninety-nine percent."
+    ]
+  },
+  {
+    "id": "learned",
+    "lines": [
+      "On fresh samples, the fly scored ninety-four percent, against eighty-six for one neural network trained for two hundred fifty-six episodes. Receptor averages scored highest again."
+    ]
+  },
+  {
+    "id": "gpu",
+    "lines": [
+      "What detail mattered? In a separate one-layer experiment, shuffling individual connections inside the same anatomical channels barely moved accuracy. Preserving those channels appears more important here than preserving each connection."
+    ]
+  },
+  {
+    "id": "chip",
+    "lines": [
+      "Then we ran the circuit on a physical microcontroller, using Bluetooth as a substitute input. It heard four hundred ninety reports from an enrolled iPhone sixteen. Python replay agreed with all sixty on-chip decisions."
+    ]
+  },
+  {
+    "id": "pair",
+    "lines": [
+      "With the seventeen enrolled instead, the board heard only the sixteen acting as decoy. Every window reported stop. Those were diagnostic LED commands. Two-phone discrimination on the chip remains unproven."
+    ]
+  },
+  {
+    "id": "motor",
+    "lines": [
+      "We tested motion separately. An operator sent a three-second wireless walk command to the real dog, then saw it enter the circle and stop upright.",
+      "Our evidence connects odor recognition to simulated stopping. The physical dog still needs a phone-guided trial."
+    ]
+  }
+]

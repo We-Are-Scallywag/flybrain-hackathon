@@ -1,0 +1,86 @@
+{
+  "gait": {
+    "mode": "contact",
+    "termination": "imu_stale_or_exception",
+    "requested_gait_frames": 167,
+    "device_reported_gait_ms": 6223,
+    "physical_endpoint": "Requires operator observation or independent tracking."
+  },
+  "stationary_imu_checks": [
+    {
+      "elapsed_ms": 10596,
+      "rx": "FN level end samples=571 drops=0 pass=1"
+    }
+  ],
+  "source_sha256": "fab591ea385c450ae5acabfdc90292cd58d854fdda7f10777f571342c921a442",
+  "enrolled_reports": [
+    172,
+    128
+  ],
+  "median_packet_rssi_dbm": [
+    -41.0,
+    -75.0
+  ],
+  "closed_windows": 7,
+  "simultaneous_windows": 7,
+  "device_choices": {
+    "teaching": 1,
+    "target": 6
+  },
+  "both_present_post_teach_comparison_with_stronger_median_rssi": {
+    "circuit_target_stronger_target": 6
+  },
+  "post_teach_comparison_with_known_exact_target_selector": {
+    "circuit_target_exact_target": 6
+  },
+  "compute_median_us_by_choice": {
+    "teaching": 410531,
+    "target": 789507.0
+  },
+  "motion_events": [
+    {
+      "elapsed_ms": 11300,
+      "rx": "FN contact accepted lowBattery=0 imu=0 prior=107 last=107 rest=0 up=1 queueClear=1"
+    },
+    {
+      "elapsed_ms": 18393,
+      "rx": "FN contact start max_ms=8000"
+    },
+    {
+      "elapsed_ms": 18400,
+      "rx": "FN contact speed=slow"
+    },
+    {
+      "elapsed_ms": 24193,
+      "rx": "EXCEPTION: Fall over"
+    },
+    {
+      "elapsed_ms": 24615,
+      "rx": "FN contact ended=imu_stale_or_exception frames=167 elapsed_ms=6223"
+    }
+  ],
+  "last_host_command": {
+    "elapsed_ms": 24615,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 25143,
+    "rx": "d"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "window_ms": 1500,
+    "checked_windows": 7,
+    "counts_by_choice": {
+      "teaching": 1,
+      "target": 6
+    },
+    "reports": [
+      172,
+      128
+    ],
+    "max_absolute_score_error": 4.924269169569e-05,
+    "reported_joint0_requests": [],
+    "scope": "Logged software joint requests; physical movement requires observation."
+  }
+}

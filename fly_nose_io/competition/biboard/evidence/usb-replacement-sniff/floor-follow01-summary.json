@@ -1,0 +1,51 @@
+{
+  "stationary_imu_checks": [
+    {
+      "elapsed_ms": 8611,
+      "rx": "FN level end samples=571 drops=0 pass=1"
+    }
+  ],
+  "source_sha256": "72cd9824069ed1c20c0a92b0b72a311a28e24fc8263cec2dabdcfc9c07184f8b",
+  "enrolled_reports": [
+    0,
+    0
+  ],
+  "median_packet_rssi_dbm": [
+    null,
+    null
+  ],
+  "closed_windows": 0,
+  "simultaneous_windows": 0,
+  "device_choices": {},
+  "both_present_post_teach_comparison_with_stronger_median_rssi": {},
+  "post_teach_comparison_with_known_exact_target_selector": {},
+  "compute_median_us_by_choice": {},
+  "motion_events": [],
+  "last_host_command": {
+    "elapsed_ms": 8611,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 8651,
+    "rx": "d"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "status": "no_post_teaching_decision"
+  },
+  "host_posture_check": {
+    "passed": false,
+    "samples": 571,
+    "acceleration_outside_8_to_12_m_s2": [
+      {
+        "device_ms": 4159,
+        "norm_m_s2": 12.1619
+      },
+      {
+        "device_ms": 4166,
+        "norm_m_s2": 12.3064
+      }
+    ],
+    "consequence": "Host sent rest before it sent a follow command. No fly-triggered motion."
+  }
+}

@@ -1,0 +1,197 @@
+1
+00:00:00,180 --> 00:00:04,546
+In our simulation, two phones are
+transmitting. Can a robot use a fly’s smell
+
+2
+00:00:04,546 --> 00:00:07,041
+circuit to reach the one we taught it?
+
+3
+00:00:07,597 --> 00:00:12,413
+We extracted four thousand, three hundred
+thirty-seven neurons from the right-side fly
+
+4
+00:00:12,413 --> 00:00:13,216
+smell circuit.
+
+5
+00:00:13,336 --> 00:00:18,502
+Bluetooth identifiers drive receptor inputs.
+Signal strength sets their intensity.
+
+6
+00:00:19,055 --> 00:00:24,696
+In this simulated room, both robots share a
+movement algorithm. The fly selects its taught
+
+7
+00:00:24,696 --> 00:00:27,704
+phone. The loudest signal leads to the decoy.
+
+8
+00:00:27,824 --> 00:00:33,157
+Across forty-eight fields, the fly reached
+twenty-seven targets and zero decoys. Loudest
+
+9
+00:00:33,157 --> 00:00:38,490
+signal reached five targets and twenty-six
+decoys. Exact matching and shuffled wiring
+
+10
+00:00:38,490 --> 00:00:40,712
+tied or beat the fly.
+
+11
+00:00:41,263 --> 00:00:44,851
+One teaching window stores a pattern of active
+Kenyon cells.
+
+12
+00:00:44,971 --> 00:00:47,966
+Much of that pattern survives when the target
+gets weaker.
+
+13
+00:00:48,086 --> 00:00:52,196
+A louder decoy produces a different pattern.
+These packets are synthetic.
+
+14
+00:00:52,722 --> 00:00:58,385
+What if the identity itself is uncertain? We
+taught one noisy synthetic advert, then asked
+
+15
+00:00:58,385 --> 00:01:01,406
+each method to pick the target from ten.
+
+16
+00:01:01,526 --> 00:01:06,918
+The fly picked correctly twenty-seven percent
+of the time. Shuffled wiring scored
+
+17
+00:01:06,918 --> 00:01:10,512
+thirty-seven percent. A plain field-overlap
+matcher scored fifty-nine.
+
+18
+00:01:11,055 --> 00:01:17,431
+On seventy-five simulated fields, fly wiring
+reached eighteen percent of targets. Shuffled
+
+19
+00:01:17,431 --> 00:01:22,212
+wiring reached nineteen percent. Filtered
+signal strength reached twenty-five.
+
+20
+00:01:22,332 --> 00:01:26,810
+The intended learning control learned an
+unrelated odor. The benefit of learning
+
+21
+00:01:26,810 --> 00:01:27,557
+remains unknown.
+
+22
+00:01:28,097 --> 00:01:33,566
+In our captured room, this replay follows
+logged poses. The robot samples radio strength
+
+23
+00:01:33,566 --> 00:01:37,083
+as it moves. Only the viewer sees the target.
+
+24
+00:01:37,638 --> 00:01:42,874
+On seventy-five fresh matched fields, spatial
+search reached twenty-five targets. Filtered
+
+25
+00:01:42,874 --> 00:01:48,111
+signal strength reached sixteen. Spatial
+search also hit walls more often.
+
+26
+00:01:48,231 --> 00:01:53,520
+Adding the fly or shuffled gate changed no
+commands. These gains belong to the search
+
+27
+00:01:53,520 --> 00:01:53,873
+algorithm.
+
+28
+00:01:54,430 --> 00:02:00,062
+In physics simulation, the scanned wall
+triggers a stop when the torso comes within
+
+29
+00:02:00,062 --> 00:02:03,683
+sixteen centimeters. Target and decoy packets
+are still arriving.
+
+30
+00:02:03,803 --> 00:02:09,271
+Remove only that wall, and the signal-strength
+probe keeps walking through the same pose.
+
+31
+00:02:09,805 --> 00:02:15,173
+In physics simulation, a target starts
+twenty-four centimeters ahead. Both bodies run
+
+32
+00:02:15,173 --> 00:02:16,516
+the fly circuit.
+
+33
+00:02:16,636 --> 00:02:22,085
+Restarting the gait times out. Resuming it
+reaches the target in nine seconds. The
+
+34
+00:02:22,085 --> 00:02:24,031
+signal-strength control tied that time.
+
+35
+00:02:24,805 --> 00:02:30,539
+On battery power, a manual quarter-second gait
+cycled the supported feet. An early reply
+
+36
+00:02:30,539 --> 00:02:32,177
+triggered a backup stand.
+
+37
+00:02:32,297 --> 00:02:36,934
+For a separate three-second wireless floor
+command, the operator reported, “Center
+
+38
+00:02:36,934 --> 00:02:41,992
+entered the circle and dog stopped upright.”
+Physical stop latency remains unmeasured.
+
+39
+00:02:42,112 --> 00:02:47,217
+In a separate test, our receiver heard Brian’s
+iPhone twenty-eight times in twenty-five
+
+40
+00:02:47,217 --> 00:02:51,144
+seconds. Replaying those signals, the fly and
+both controls tied.
+
+41
+00:02:51,680 --> 00:02:56,567
+The original wiring underperformed on
+recognition. Its steering advantage remains
+
+42
+00:02:56,567 --> 00:02:57,055
+unproven.

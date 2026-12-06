@@ -1,0 +1,944 @@
+{
+ "model_commit": "e00a6ab1495c421c0ed522cdf4eb1d3fc436c249",
+ "mujoco": "3.3.7",
+ "package_sha256": "39470a19fb278872989d1e1610e43b60c34d971011261e48b7e6f074c78b2db7",
+ "safety_threshold_m": 0.16,
+ "scenes": {
+  "clear": [
+   [
+    0.0,
+    7.0
+   ],
+   [
+    0.24,
+    7.0
+   ],
+   [
+    -0.16,
+    6.95
+   ]
+  ],
+  "wall": [
+   [
+    4.75,
+    7.0
+   ],
+   [
+    5.2,
+    7.0
+   ],
+   [
+    4.59,
+    6.95
+   ]
+  ]
+ },
+ "solids": [
+  {
+   "identifier": "3643669D-D7FC-4F71-BAE4-84248C796B1C",
+   "kind": "wall",
+   "box": {
+    "cx": -2.6750000000000007,
+    "cy": 11.66,
+    "angle_rad": 0.0,
+    "width": 14.629999999999999,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "40620C48-62A3-4422-9108-008CB4C7823A",
+   "kind": "wall",
+   "box": {
+    "cx": -5.45,
+    "cy": 6.4750000000000005,
+    "angle_rad": -1.5707963267948966,
+    "width": 6.35,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "BFD8C627-AA4E-4025-80C0-7B25D57A8961",
+   "kind": "wall",
+   "box": {
+    "cx": 14.96,
+    "cy": 12.655000000000001,
+    "angle_rad": -1.5707963267948966,
+    "width": 5.85,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "1DF38659-003A-40F8-8385-069CF56B84C6",
+   "kind": "wall",
+   "box": {
+    "cx": -8.97,
+    "cy": -1.81,
+    "angle_rad": 3.141592653589793,
+    "width": 3.8400000000000007,
+    "depth": 0.15
+   },
+   "height": 3.81
+  },
+  {
+   "identifier": "FA5CC88F-4A08-41D8-9F65-810DE26F392A",
+   "kind": "wall",
+   "box": {
+    "cx": 13.120000000000001,
+    "cy": 9.73,
+    "angle_rad": 3.141592653589793,
+    "width": 3.6800000000000015,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "1131A7A7-62C1-4438-9922-C852C0BDDC8F",
+   "kind": "wall",
+   "box": {
+    "cx": 13.129999999999999,
+    "cy": -2.36,
+    "angle_rad": 0.0,
+    "width": 3.700000000000001,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "26415191-F061-4430-AB72-ADE21A7E3E46",
+   "kind": "wall",
+   "box": {
+    "cx": -4.395,
+    "cy": -1.9100000000000001,
+    "angle_rad": 3.141592653589793,
+    "width": 2.29,
+    "depth": 0.15
+   },
+   "height": 2.6399999000000003
+  },
+  {
+   "identifier": "B47F8EB3-FF1F-41EE-BCEE-18E137E57B82",
+   "kind": "wall",
+   "box": {
+    "cx": 9.57,
+    "cy": 3.63,
+    "angle_rad": 1.5707963267948966,
+    "width": 11.94,
+    "depth": 0.15
+   },
+   "height": 3.6299999
+  },
+  {
+   "identifier": "BB0C8040-E7AC-426F-92F9-84A0C59FF76E",
+   "kind": "wall",
+   "box": {
+    "cx": -6.99,
+    "cy": 6.5,
+    "angle_rad": 1.5707963267948966,
+    "width": 6.18,
+    "depth": 0.15
+   },
+   "height": 3.81
+  },
+  {
+   "identifier": "B2A4F11F-1ADE-4E43-AD33-2846294B272A",
+   "kind": "wall",
+   "box": {
+    "cx": -9.08,
+    "cy": 3.41,
+    "angle_rad": 0.0,
+    "width": 4.18,
+    "depth": 0.15
+   },
+   "height": 3.81
+  },
+  {
+   "identifier": "F8229B1E-5950-4613-A244-0D94DB8780F4",
+   "kind": "wall",
+   "box": {
+    "cx": 4.64,
+    "cy": 13.36,
+    "angle_rad": 1.5707963267948966,
+    "width": 3.4000000000000004,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "17A06AA4-4E55-4865-BAFC-B0186CA66FDC",
+   "kind": "wall",
+   "box": {
+    "cx": -7.05,
+    "cy": -0.895,
+    "angle_rad": 1.5707963267948966,
+    "width": 1.83,
+    "depth": 0.15
+   },
+   "height": 3.81
+  },
+  {
+   "identifier": "6157A174-AB99-4866-9B09-3C96E2621290",
+   "kind": "wall",
+   "box": {
+    "cx": -0.26,
+    "cy": 0.74,
+    "angle_rad": 1.5707963267948966,
+    "width": 1.44,
+    "depth": 0.15
+   },
+   "height": 3.81
+  },
+  {
+   "identifier": "AC2E0A5D-C5C2-4C2C-B8FE-E36729D5BCC4",
+   "kind": "wall",
+   "box": {
+    "cx": 14.71,
+    "cy": -7.59,
+    "angle_rad": -1.5707963267948966,
+    "width": 10.5,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "0947AB28-FF4F-4A29-9CEF-4C050C518C01",
+   "kind": "wall",
+   "box": {
+    "cx": 11.32,
+    "cy": 15.58,
+    "angle_rad": 0.0,
+    "width": 7.280000000000001,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "0E343951-0B63-4A57-871B-5980DCD78347",
+   "kind": "wall",
+   "box": {
+    "cx": 1.815,
+    "cy": 3.61,
+    "angle_rad": 0.0,
+    "width": 6.41,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "DC8E173A-7C70-4F85-BF78-CFCF1F6666B1",
+   "kind": "wall",
+   "box": {
+    "cx": 5.0200000000000005,
+    "cy": 6.6049999999999995,
+    "angle_rad": -1.5707963267948966,
+    "width": 5.99,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "ACC4F4B3-DE41-44DD-83AB-BF3DDB0FF460",
+   "kind": "wall",
+   "box": {
+    "cx": 5.0200000000000005,
+    "cy": 1.2650000000000001,
+    "angle_rad": -1.5707963267948966,
+    "width": 4.6899999999999995,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "264D8F78-2194-4B24-BBA5-DB7F0EE45862",
+   "kind": "wall",
+   "box": {
+    "cx": 6.0,
+    "cy": 15.06,
+    "angle_rad": 0.0,
+    "width": 2.7200000000000006,
+    "depth": 0.15
+   },
+   "height": 2.52
+  },
+  {
+   "identifier": "4F81AA55-19C9-43D4-999D-82B8C41DEBFF",
+   "kind": "wall",
+   "box": {
+    "cx": 7.295,
+    "cy": 9.6,
+    "angle_rad": 3.141592653589793,
+    "width": 4.55,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "0CF7F566-9F08-4B03-AE39-1B4CBA09B7A4",
+   "kind": "wall",
+   "box": {
+    "cx": 7.5200000000000005,
+    "cy": 15.315000000000001,
+    "angle_rad": 1.5707963267948966,
+    "width": 0.4900000000000002,
+    "depth": 0.15
+   },
+   "height": 2.52
+  },
+  {
+   "identifier": "E9ECF2B3-C80A-490F-BE71-2842B593368B",
+   "kind": "wall",
+   "box": {
+    "cx": -4.78,
+    "cy": 1.705,
+    "angle_rad": -1.5707963267948966,
+    "width": 3.01,
+    "depth": 0.15
+   },
+   "height": 3.81
+  },
+  {
+   "identifier": "2D0BE766-291C-407B-AB3A-2595B80699F9",
+   "kind": "wall",
+   "box": {
+    "cx": -5.54,
+    "cy": -1.73,
+    "angle_rad": -1.5707963267948966,
+    "width": 0.3600000000000001,
+    "depth": 0.15
+   },
+   "height": 3.81
+  },
+  {
+   "identifier": "45967C4E-D23D-4913-90A8-8B7363936241",
+   "kind": "wall",
+   "box": {
+    "cx": 4.325,
+    "cy": 9.6,
+    "angle_rad": 3.141592653589793,
+    "width": 1.3900000000000006,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "4BD52092-5752-473D-BD5B-D8C86B169DE7",
+   "kind": "wall",
+   "box": {
+    "cx": -1.3900000000000001,
+    "cy": 6.630000000000001,
+    "angle_rad": 1.5707963267948966,
+    "width": 6.040000000000001,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "C2163C91-D3D0-456A-B70B-D7B33686193B",
+   "kind": "wall",
+   "box": {
+    "cx": -3.4200000000000004,
+    "cy": 9.65,
+    "angle_rad": 3.141592653589793,
+    "width": 4.0600000000000005,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "280745C9-DE64-4BDF-809C-B090638ED34E",
+   "kind": "wall",
+   "box": {
+    "cx": -0.6000000000000001,
+    "cy": 9.65,
+    "angle_rad": 0.0,
+    "width": 1.58,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "5AB4F304-B80B-45F2-B2B4-66F6A614CA76",
+   "kind": "wall",
+   "box": {
+    "cx": 11.28,
+    "cy": 3.6850000000000005,
+    "angle_rad": -1.5707963267948966,
+    "width": 12.09,
+    "depth": 0.15
+   },
+   "height": 3.4264864999999998
+  },
+  {
+   "identifier": "D7F44687-6C35-46E2-AABE-502B5DC04760",
+   "kind": "sofa",
+   "box": {
+    "cx": 14.003124573703571,
+    "cy": -12.140543215412059,
+    "angle_rad": -1.623111930010893,
+    "width": 2.220703,
+    "depth": 0.9311840499999999
+   },
+   "height": 0.8752858600000001
+  },
+  {
+   "identifier": "3C5A747F-0D2C-436E-9FEA-E06A6B826A57",
+   "kind": "table",
+   "box": {
+    "cx": 12.293943800416653,
+    "cy": -12.376419017423055,
+    "angle_rad": -1.623111821535104,
+    "width": 1.1577146999999999,
+    "depth": 0.9245604000000001
+   },
+   "height": 0.36203646999999994
+  },
+  {
+   "identifier": "FC6C3CC4-5CAD-4C74-A6BA-52CAE7BF147A",
+   "kind": "chair",
+   "box": {
+    "cx": 12.001240176767181,
+    "cy": -4.64855929052026,
+    "angle_rad": 1.6819092380866167,
+    "width": 0.5878907,
+    "depth": 0.6398923400000001
+   },
+   "height": 1.0741014
+  },
+  {
+   "identifier": "856D1BC8-5227-4F19-9DAE-6FEEE1489C62",
+   "kind": "fridge",
+   "box": {
+    "cx": -0.9520731925000686,
+    "cy": 4.536168064333875,
+    "angle_rad": 1.5771957862852264,
+    "width": 0.80664074,
+    "depth": 0.8584429
+   },
+   "height": 1.7301233999999999
+  },
+  {
+   "identifier": "EACB049E-8632-45C6-A3C1-B398CA403831",
+   "kind": "chair",
+   "box": {
+    "cx": 3.5228285986024663,
+    "cy": 5.975386060996901,
+    "angle_rad": -2.2728101063488255,
+    "width": 0.55920404,
+    "depth": 0.5761718
+   },
+   "height": 1.0129795
+  },
+  {
+   "identifier": "18BDB775-12D3-4CD7-A727-D9335F96418E",
+   "kind": "chair",
+   "box": {
+    "cx": 13.226693479627244,
+    "cy": 11.595142168773025,
+    "angle_rad": 3.144243005307399,
+    "width": 0.79028296,
+    "depth": 0.6850583
+   },
+   "height": 0.8365848699999999
+  },
+  {
+   "identifier": "ED993840-4749-41BD-AB56-0BB1B1571085",
+   "kind": "table",
+   "box": {
+    "cx": 10.104390789375914,
+    "cy": -11.471653537985045,
+    "angle_rad": 1.518480901084739,
+    "width": 1.8271948,
+    "depth": 0.8400504599999999
+   },
+   "height": 0.7716427400000001
+  },
+  {
+   "identifier": "C94F799B-B1AF-46FC-B1C2-D5233EEAA5C0",
+   "kind": "chair",
+   "box": {
+    "cx": 12.396809723881816,
+    "cy": 11.774975955297869,
+    "angle_rad": 2.9023319997376147,
+    "width": 0.64062506,
+    "depth": 0.6186519
+   },
+   "height": 0.81246805
+  },
+  {
+   "identifier": "C0B7AAFD-2FA0-473C-8ECC-B61C524FD6A6",
+   "kind": "chair",
+   "box": {
+    "cx": 11.568512278042274,
+    "cy": -9.561658272751215,
+    "angle_rad": 0.23127607036925552,
+    "width": 0.54443383,
+    "depth": 0.6022952
+   },
+   "height": 0.74547124
+  },
+  {
+   "identifier": "B2A6BB10-701C-4014-8054-422C05766B4C",
+   "kind": "storage",
+   "box": {
+    "cx": -1.2319702582893666,
+    "cy": 7.4909412298627185,
+    "angle_rad": 1.5771957307731717,
+    "width": 4.0845966,
+    "depth": 0.33648091999999996
+   },
+   "height": 1.0224848
+  },
+  {
+   "identifier": "F2FC8DCD-D0E0-4BB1-8DC3-18ED00D65AC4",
+   "kind": "table",
+   "box": {
+    "cx": 11.182631087808907,
+    "cy": 13.073672712565372,
+    "angle_rad": 1.5771960199173019,
+    "width": 1.8598639,
+    "depth": 0.6723551000000001
+   },
+   "height": 0.813116
+  },
+  {
+   "identifier": "8ED7DD87-12FB-43B7-8711-4CF5B4A43578",
+   "kind": "table",
+   "box": {
+    "cx": 13.05494449706658,
+    "cy": 13.053586315528866,
+    "angle_rad": -1.5643968134569182,
+    "width": 1.1659085,
+    "depth": 0.70493746
+   },
+   "height": 0.48704479999999994
+  },
+  {
+   "identifier": "37E1241F-9A82-4E76-9B81-16432CB4A62E",
+   "kind": "table",
+   "box": {
+    "cx": 13.605699243703949,
+    "cy": -6.3208989446845365,
+    "angle_rad": -1.6231122704609555,
+    "width": 1.3099361999999999,
+    "depth": 0.59351677
+   },
+   "height": 1.0282886
+  },
+  {
+   "identifier": "50B499F2-A794-4F47-AFD3-9E1CBBF4B328",
+   "kind": "sink_b",
+   "box": {
+    "cx": -1.1270938603154552,
+    "cy": 7.215792799721797,
+    "angle_rad": 1.577197034812145,
+    "width": 0.4895024,
+    "depth": 0.44142333
+   },
+   "height": 0.25588142999999997
+  },
+  {
+   "identifier": "69861593-5C4D-4DB1-BDA6-8486330C786C",
+   "kind": "storage",
+   "box": {
+    "cx": -1.1433111474214308,
+    "cy": 8.136868998895622,
+    "angle_rad": 1.5771956539717154,
+    "width": 3.0506907,
+    "depth": 0.52206343
+   },
+   "height": 0.9556966
+  },
+  {
+   "identifier": "95159643-D094-4538-918C-9CDD9BD7A08E",
+   "kind": "storage",
+   "box": {
+    "cx": -1.1274397434133605,
+    "cy": 5.798953353814959,
+    "angle_rad": 1.577195760598545,
+    "width": 0.46704742000000005,
+    "depth": 0.52387863
+   },
+   "height": 0.9556966
+  },
+  {
+   "identifier": "D2DF97A0-870F-417D-BB52-B6BE217B51F5",
+   "kind": "sofa",
+   "box": {
+    "cx": 14.136814829011128,
+    "cy": -4.544894118057982,
+    "angle_rad": -1.6231116227396374,
+    "width": 1.1479486,
+    "depth": 1.0251453
+   },
+   "height": 0.7497604
+  },
+  {
+   "identifier": "D9492428-CA33-4FDC-9C5F-6F10EDA606FB",
+   "kind": "sofa",
+   "box": {
+    "cx": 12.883425796565174,
+    "cy": 15.135626266584396,
+    "angle_rad": 0.0063997419991845385,
+    "width": 1.6728512,
+    "depth": 0.9175544999999999
+   },
+   "height": 0.86652225
+  },
+  {
+   "identifier": "5D280A79-99A2-4CBE-A317-423878126164",
+   "kind": "sofa",
+   "box": {
+    "cx": 14.455066882429444,
+    "cy": 13.259269404796806,
+    "angle_rad": -1.5643969658159873,
+    "width": 1.8901365,
+    "depth": 0.9947436999999999
+   },
+   "height": 0.79784274
+  },
+  {
+   "identifier": "F720B776-1C38-4B68-8ADC-BB296B61FAF6",
+   "kind": "chair",
+   "box": {
+    "cx": 11.76347023104951,
+    "cy": -10.737248538900722,
+    "angle_rad": 2.615345328822755,
+    "width": 0.61181694,
+    "depth": 0.7136232
+   },
+   "height": 0.7264767999999999
+  },
+  {
+   "identifier": "2BE70546-9C0F-48CE-8E30-F318319CC4A9",
+   "kind": "storage",
+   "box": {
+    "cx": 9.862184384366499,
+    "cy": 15.338234084125451,
+    "angle_rad": 0.006399693954585462,
+    "width": 1.4550902,
+    "depth": 0.4736693
+   },
+   "height": 1.5473089999999998
+  },
+  {
+   "identifier": "EBFF8CB8-7A56-4BD8-8797-5A9418789816",
+   "kind": "chair",
+   "box": {
+    "cx": 12.178839677275976,
+    "cy": -9.339760824715817,
+    "angle_rad": 0.18298761960174117,
+    "width": 0.6142577,
+    "depth": 0.6027835
+   },
+   "height": 0.766593
+  },
+  {
+   "identifier": "86678718-A6E3-4D8A-86C3-593FBABB4E8C",
+   "kind": "chair",
+   "box": {
+    "cx": 0.952298157552171,
+    "cy": 1.0863629451220345,
+    "angle_rad": 1.26788388178077,
+    "width": 0.5560303,
+    "depth": 0.61962885
+   },
+   "height": 1.0152679999999998
+  },
+  {
+   "identifier": "2CD44F50-66F2-4CBC-AA39-751AFE354F2E",
+   "kind": "dishwasher",
+   "box": {
+    "cx": -1.1309945108858137,
+    "cy": 6.32201472214501,
+    "angle_rad": 1.5771957076573888,
+    "width": 0.579101,
+    "depth": 0.52346444
+   },
+   "height": 0.95266867
+  },
+  {
+   "identifier": "00B3AA4C-EDCF-4789-B5ED-3913578A17E3",
+   "kind": "table",
+   "box": {
+    "cx": 13.446587650647576,
+    "cy": -8.258749117767083,
+    "angle_rad": 1.518480565519293,
+    "width": 1.7347227,
+    "depth": 0.84814686
+   },
+   "height": 0.7481749000000001
+  },
+  {
+   "identifier": "59551206-9F93-4BED-97E8-5FCEF33B44AC",
+   "kind": "sofa",
+   "box": {
+    "cx": 12.99726322508039,
+    "cy": -10.72965377658917,
+    "angle_rad": -2.5888293958345625,
+    "width": 0.7229005,
+    "depth": 0.8247065499999999
+   },
+   "height": 0.8124075999999999
+  },
+  {
+   "identifier": "BC8172B9-8239-4B8F-94A6-EB79DACD7B43",
+   "kind": "table",
+   "box": {
+    "cx": 12.927183879816344,
+    "cy": -4.564042345795474,
+    "angle_rad": -0.05231564109500494,
+    "width": 0.9155745500000001,
+    "depth": 0.67566055
+   },
+   "height": 0.5816455
+  },
+  {
+   "identifier": "32735F2D-CA58-4B10-B5F9-ED4E34E65B3C",
+   "kind": "chair",
+   "box": {
+    "cx": 13.770535665415876,
+    "cy": -8.275711456422991,
+    "angle_rad": -1.6227676323035878,
+    "width": 0.5469959,
+    "depth": 0.6645502000000001
+   },
+   "height": 1.0018072
+  },
+  {
+   "identifier": "6A15035A-45A4-47E4-BD0C-8654AB4D0869",
+   "kind": "chair",
+   "box": {
+    "cx": 14.256931506215196,
+    "cy": -7.505371865723459,
+    "angle_rad": -0.01820857250476113,
+    "width": 0.5031732,
+    "depth": 0.56567395
+   },
+   "height": 1.0118586999999999
+  },
+  {
+   "identifier": "70DC55CC-3887-4486-8C04-22041B978AA3",
+   "kind": "sofa",
+   "box": {
+    "cx": 12.870541416376582,
+    "cy": -3.3413502868805054,
+    "angle_rad": 0.006399178461570016,
+    "width": 0.95312506,
+    "depth": 0.8876954
+   },
+   "height": 0.77992725
+  },
+  {
+   "identifier": "5C7A54DF-B5FC-4C5A-9546-9EF73030208B",
+   "kind": "chair",
+   "box": {
+    "cx": 11.951308724751852,
+    "cy": 12.98397396032319,
+    "angle_rad": -1.3411655547466068,
+    "width": 0.57714933,
+    "depth": 0.6093753000000001
+   },
+   "height": 0.7904795400000001
+  }
+ ],
+ "results": {
+  "clear": {
+   "fly": {
+    "cause": "arrival",
+    "end_ms": 9050,
+    "receiver_reason": "stop_override",
+    "motion_before": "forward",
+    "motion_at_cutoff": "stop",
+    "nearest_id": "69861593-5C4D-4DB1-BDA6-8486330C786C",
+    "initial_clearance_m": 0.874980875385622,
+    "cutoff_clearance_m": 1.0451130899820735,
+    "cutoff_pose_xyzyaw": [
+     0.1701448882701544,
+     6.998563925024267,
+     0.05436655792381162,
+     0.34367871448595005
+    ],
+    "target_distance_m": 0.0698698715193118,
+    "first_observed_target": {
+     "timestamp_ms": 500,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -60,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": 7.572038633966489e-08,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "last_observed_target": {
+     "timestamp_ms": 9000,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -51,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": 0.31940681211258964,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "tail_min_clearance_m": 1.0452229875423322,
+    "tail_max_excursion_m": 0.022815961500456547,
+    "tail_path_m": 0.04173920421356381,
+    "path_at_cutoff_m": 0.6236911661097944,
+    "scan_geometry_contact_point_samples": 0,
+    "target_preselected": true,
+    "wall_seconds_excluding_scene_build_and_initial_settle": 0.35423747100048786
+   },
+   "probe": {
+    "cause": "arrival",
+    "end_ms": 9050,
+    "receiver_reason": "stop_override",
+    "motion_before": "forward",
+    "motion_at_cutoff": "stop",
+    "nearest_id": "69861593-5C4D-4DB1-BDA6-8486330C786C",
+    "initial_clearance_m": 0.874980875385622,
+    "cutoff_clearance_m": 1.0451130899820735,
+    "cutoff_pose_xyzyaw": [
+     0.1701448882701544,
+     6.998563925024267,
+     0.05436655792381162,
+     0.34367871448595005
+    ],
+    "target_distance_m": 0.0698698715193118,
+    "first_observed_target": {
+     "timestamp_ms": 500,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -60,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": 7.572038633966489e-08,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "last_observed_target": {
+     "timestamp_ms": 9000,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -51,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": 0.31940681211258964,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "tail_min_clearance_m": 1.0452229875423322,
+    "tail_max_excursion_m": 0.022815961500456547,
+    "tail_path_m": 0.04173920421356381,
+    "path_at_cutoff_m": 0.6236911661097944,
+    "scan_geometry_contact_point_samples": 0,
+    "target_preselected": true,
+    "wall_seconds_excluding_scene_build_and_initial_settle": 0.3409285350007849
+   }
+  },
+  "wall": {
+   "fly": {
+    "cause": "obstacle",
+    "end_ms": 2162,
+    "receiver_reason": "obstacle",
+    "motion_before": "forward",
+    "motion_at_cutoff": "stop",
+    "nearest_id": "DC8E173A-7C70-4F85-BF78-CFCF1F6666B1",
+    "initial_clearance_m": 0.19500000000000045,
+    "cutoff_clearance_m": 0.1599734303326638,
+    "cutoff_pose_xyzyaw": [
+     4.785026569667337,
+     7.011297917938279,
+     0.04666529028858157,
+     -0.09557736878624215
+    ],
+    "target_distance_m": 0.4151271983763507,
+    "first_observed_target": {
+     "timestamp_ms": 500,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -65,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": 7.572038633966489e-08,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "last_observed_target": {
+     "timestamp_ms": 2000,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -65,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": -0.047365436508374215,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "tail_min_clearance_m": 0.14985876746829002,
+    "tail_max_excursion_m": 0.010390919463407453,
+    "tail_path_m": 0.020552610543324606,
+    "path_at_cutoff_m": 0.09010609182141815,
+    "scan_geometry_contact_point_samples": 0,
+    "target_preselected": true,
+    "wall_seconds_excluding_scene_build_and_initial_settle": 0.10522396499982278
+   },
+   "probe": {
+    "cause": "obstacle",
+    "end_ms": 2162,
+    "receiver_reason": "obstacle",
+    "motion_before": "forward",
+    "motion_at_cutoff": "stop",
+    "nearest_id": "DC8E173A-7C70-4F85-BF78-CFCF1F6666B1",
+    "initial_clearance_m": 0.19500000000000045,
+    "cutoff_clearance_m": 0.1599734303326638,
+    "cutoff_pose_xyzyaw": [
+     4.785026569667337,
+     7.011297917938279,
+     0.04666529028858157,
+     -0.09557736878624215
+    ],
+    "target_distance_m": 0.4151271983763507,
+    "first_observed_target": {
+     "timestamp_ms": 500,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -65,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": 7.572038633966489e-08,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "last_observed_target": {
+     "timestamp_ms": 2000,
+     "target_id": "00000000-0000-4000-8000-000000000001",
+     "median_rssi_dbm": -65,
+     "packet_count": 5,
+     "window_ms": 500,
+     "last_packet_age_ms": 50,
+     "heading_rad": -0.047365436508374215,
+     "heading_valid": true,
+     "obstacle": false,
+     "stop": false
+    },
+    "tail_min_clearance_m": 0.14985876746829002,
+    "tail_max_excursion_m": 0.010390919463407453,
+    "tail_path_m": 0.020552610543324606,
+    "path_at_cutoff_m": 0.09010609182141815,
+    "scan_geometry_contact_point_samples": 0,
+    "target_preselected": true,
+    "wall_seconds_excluding_scene_build_and_initial_settle": 0.1012548369999422
+   }
+  }
+ }
+}

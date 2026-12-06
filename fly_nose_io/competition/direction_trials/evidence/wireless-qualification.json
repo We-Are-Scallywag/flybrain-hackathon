@@ -1,0 +1,219 @@
+{
+  "unit": "Bittle X B10_250717",
+  "installation": {
+    "new_application_sha256": "f954988da65a8fa57c293b852dcc87d77bc5c7c7884e9a553b455ef2d03f649e",
+    "flash_offset": "0x10000",
+    "flash_verified": true,
+    "candidate_secret": "provisioned locally, excluded"
+  },
+  "usb_connected_ble_status": {
+    "status": {
+      "state": "idle",
+      "reason": "none"
+    },
+    "power": {
+      "rail_mV": 7853,
+      "rail_age_ms": 254,
+      "stock_low_battery": false,
+      "stock_flag_age_ms": 40
+    }
+  },
+  "wireless_setup": "Operator confirmed USB disconnected, four feet clear and switch attended.",
+  "attempts": [
+    {
+      "label": "wireless-target-01.txt",
+      "records": [
+        {
+          "preflight": {
+            "rail_mV": 7817,
+            "rail_age_ms": 100,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 386
+          }
+        },
+        {
+          "elapsed_s": 0.56,
+          "state": "motion",
+          "motion_phase": 2,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 0.9,
+          "state": "motion",
+          "motion_phase": 3,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 1.241,
+          "state": "motion",
+          "motion_phase": 10,
+          "motion_outcome": 4
+        },
+        {
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
+    },
+    {
+      "label": "wireless-target-03.txt",
+      "records": [
+        {
+          "preflight": {
+            "rail_mV": 7836,
+            "rail_age_ms": 244,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 350
+          }
+        },
+        {
+          "elapsed_s": 0.224,
+          "state": "motion",
+          "motion_phase": 2,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 0.357,
+          "state": "motion",
+          "motion_phase": 3,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.386,
+          "state": "motion",
+          "motion_phase": 4,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.536,
+          "state": "motion",
+          "motion_phase": 10,
+          "motion_outcome": 3
+        },
+        {
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
+    },
+    {
+      "label": "wireless-target-04.txt",
+      "records": [
+        {
+          "preflight": {
+            "rail_mV": 7834,
+            "rail_age_ms": 218,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 606
+          }
+        },
+        {
+          "elapsed_s": 0.319,
+          "state": "motion",
+          "motion_phase": 2,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 0.47,
+          "state": "motion",
+          "motion_phase": 3,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.427,
+          "state": "motion",
+          "motion_phase": 4,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.613,
+          "state": "motion",
+          "motion_phase": 5,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.764,
+          "state": "motion",
+          "motion_phase": 10,
+          "motion_outcome": 2
+        },
+        {
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
+    },
+    {
+      "label": "firm support, legs free",
+      "records": [
+        {
+          "preflight": {
+            "rail_mV": 7834,
+            "rail_age_ms": 11,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 363
+          }
+        },
+        {
+          "elapsed_s": 0.264,
+          "state": "motion",
+          "motion_phase": 2,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 0.375,
+          "state": "motion",
+          "motion_phase": 3,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.483,
+          "state": "motion",
+          "motion_phase": 4,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.595,
+          "state": "motion",
+          "motion_phase": 5,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.724,
+          "state": "motion",
+          "motion_phase": 10,
+          "motion_outcome": 3
+        },
+        {
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
+    }
+  ],
+  "outcomes": [
+    "heartbeat expired during leveling",
+    "power interlock during transition to stand",
+    "IMU interlock during transition to stand",
+    "power interlock on standing after successful four-second qualification; operator reported firm level support"
+  ],
+  "gait_mode_entered": false,
+  "physical_arrival": null,
+  "under_load_rail": "Voltage telemetry went stale during the owner-controlled motion loop. Terminal power fault does not establish a measured minimum voltage.",
+  "battery_only_sniff": {
+    "logged_complete_windows": 12,
+    "teach": 1,
+    "target": 11,
+    "stronger_decoy_windows_still_selected_target": 1,
+    "stop_state": "stopped",
+    "motor_mode": "stationary sniff"
+  }
+}

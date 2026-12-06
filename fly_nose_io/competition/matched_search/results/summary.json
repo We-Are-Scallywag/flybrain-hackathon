@@ -1,0 +1,107 @@
+{
+  "fields": 75,
+  "by_arm": {
+    "rssi_filtered": {
+      "success": 16,
+      "wrong_target": 27,
+      "decoy_touched": 12,
+      "collisions": 752,
+      "stop_ticks": 0,
+      "rejected": null,
+      "heard": null,
+      "success_by_layout": {
+        "open": 10,
+        "partial": 6,
+        "office": 0,
+        "two_walls": 0,
+        "venue": 0
+      }
+    },
+    "spatial": {
+      "success": 25,
+      "wrong_target": 20,
+      "decoy_touched": 9,
+      "collisions": 1562,
+      "stop_ticks": 378,
+      "rejected": 0,
+      "heard": 23521,
+      "success_by_layout": {
+        "open": 13,
+        "partial": 4,
+        "office": 3,
+        "two_walls": 0,
+        "venue": 5
+      }
+    },
+    "spatial_fly": {
+      "success": 25,
+      "wrong_target": 20,
+      "decoy_touched": 9,
+      "collisions": 1562,
+      "stop_ticks": 378,
+      "rejected": 0,
+      "heard": 23521,
+      "success_by_layout": {
+        "open": 13,
+        "partial": 4,
+        "office": 3,
+        "two_walls": 0,
+        "venue": 5
+      }
+    },
+    "spatial_rewired": {
+      "success": 25,
+      "wrong_target": 20,
+      "decoy_touched": 9,
+      "collisions": 1562,
+      "stop_ticks": 378,
+      "rejected": 0,
+      "heard": 23521,
+      "success_by_layout": {
+        "open": 13,
+        "partial": 4,
+        "office": 3,
+        "two_walls": 0,
+        "venue": 5
+      }
+    }
+  },
+  "contrasts": {
+    "spatial_minus_rssi_filtered": {
+      "wins": 15,
+      "ties": 54,
+      "losses": 6,
+      "difference_pp": 12.0,
+      "ci95_pp": [
+        1.3333333333333333,
+        24.0
+      ],
+      "exact_p": 0.0783538818359375,
+      "identical_commands": 0
+    },
+    "spatial_fly_minus_spatial": {
+      "wins": 0,
+      "ties": 75,
+      "losses": 0,
+      "difference_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "identical_commands": 75
+    },
+    "spatial_fly_minus_spatial_rewired": {
+      "wins": 0,
+      "ties": 75,
+      "losses": 0,
+      "difference_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "identical_commands": 75
+    }
+  }
+}

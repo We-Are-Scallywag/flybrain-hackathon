@@ -1,0 +1,5 @@
+# Stationary Bittle between the two enrolled phones
+
+Brett positioned the Bittle between the phones and reported its starting heading as unknown. The observer queried stock identity over the previously authorized USB link, obtained 2.27 V, and requested the sensor-only mode. The firmware reported lowBattery=1. The dog heard 349 enrolled target reports and 247 decoy reports through 14 completed windows with both roles present. After one teaching window, the 13 decisions all selected the target. The target was also stronger throughout. The median packet levels were −62 dBm (target) and −79 dBm (decoy).
+
+The observer lost the USB connection during the session. The original observer recorded the intent to send a final rest before attempting the write; that write failed. There is no final rest acknowledgment. The sensor-only path issued no gait commands. This is a recognition measurement at one position. No heading, physical travel or Bluetooth operator command was measured. See the enrolled-only serial events and independent replay summary in this folder.
