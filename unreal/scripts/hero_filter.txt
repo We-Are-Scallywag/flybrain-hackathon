@@ -1,0 +1,3 @@
+[0:v]scale=960:540,tpad=stop_mode=clone:stop_duration=180,drawtext=text='Fly circuit (real wiring) - reached target 77.5 s':fontcolor=white:fontsize=22:box=1:boxcolor=black@0.75:boxborderw=6:x=20:y=h-50[c];
+[1:v]scale=960:540,tpad=stop_mode=clone:stop_duration=180,drawtext=text='Filtered-signal baseline - failed at 180 s':fontcolor=white:fontsize=22:box=1:boxcolor=black@0.75:boxborderw=6:x=20:y=h-50[b];
+[c][b]hstack=inputs=2,trim=duration=180,setpts=PTS-STARTPTS,drawtext=text='Fly Nose - one hand-picked example field (not representative)':fontcolor=white:fontsize=28:box=1:boxcolor=black@0.75:boxborderw=8:x=(w-tw)/2:y=16

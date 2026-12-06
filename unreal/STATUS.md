@@ -81,3 +81,20 @@ Not committed (`unreal/.gitignore`): `unreal/FlyNoseSim/Content/`, `Intermediate
 - Sidecar `<name>.json`: `{"controller": ..., "target": [x,z], "decoy": [x,z], "success": bool, ...}`.
 
 FIRST GOOD FRAME: `unreal/renders/shots/showcase_2x2_frame40s.png` (also `shots/venue5045_connectome_frame30s.png` for the solo clip).
+
+## REAL PATHS RENDERED (2:14 PM PT)
+
+Final deliverables are the venue-5014 random-draw clips (not venue5045 — that was a pipeline check only):
+
+- `unreal/renders/venue-5014_connectome.mp4` (180.5 s, 1920x1080)
+- `unreal/renders/venue-5014_baseline.mp4` (180.5 s, 1920x1080)
+- `unreal/renders/venue-5014_shuffled.mp4` (148.0 s, 1920x1080)
+- `unreal/renders/venue-5014_random.mp4` (180.5 s, 1920x1080)
+- `unreal/renders/labeled/venue-5014_*.mp4` - same four with the required per-controller caption burned in: `<controller>: Simulated. One randomly drawn test room. Across 75 test rooms: baseline 25 percent, fly circuit 18 percent.` (Spelled "percent" in words because `%` is a drawtext expansion specifier and both `\%` and `%%` tripped ffmpeg's parser in our runs.)
+- `unreal/renders/showcase_2x2.mp4` (180 s, 1920x1080) - 2x2 grid of the four labelled clips with top banner `Fly Nose - one randomly drawn test room` / subtitle with the across-75-rooms numbers.
+
+In this room **only the shuffled wiring finds the phone**, shown as-is per orchestrator instructions. The fly circuit does NOT beat the baseline overall (18.2% vs 25.3% across 75 held-out rooms, see `unreal/trajectories/RESULTS-CARD.md`).
+
+The earlier venue5045 clips are still on disk (`unreal/renders/venue5045_*.mp4`, `showcase_hero.mp4`) as a pipeline-reference artefact but must not be used for the submission.
+
+Fake trajectories (`connectome.csv`, `baseline.csv`) were deleted at 2:00 PM PT per orchestrator instruction.
