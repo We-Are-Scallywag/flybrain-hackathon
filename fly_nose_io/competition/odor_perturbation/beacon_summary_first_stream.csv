@@ -1,0 +1,13 @@
+assay,teach_dbm,query_dbm,shared_channels,cases,distinct_foil_uuids,unable_to_teach,target,decoy,tie,neither,mean_target_score,mean_decoy_score,decoy_score_at_least_half
+paired_beacons,-60,-60,3,64,64,1,0,0,63,0,1.0,1.0,63
+paired_beacons,-60,-60,2,64,58,1,63,0,0,0,1.0,0.6213927475460062,39
+paired_beacons,-60,-60,1,64,21,1,63,0,0,0,1.0,0.321220149244839,18
+paired_beacons,-60,-60,0,64,2,1,63,0,0,0,1.0,0.06536547464884856,0
+paired_beacons,-60,-70,3,64,64,1,0,0,60,3,0.7649484451652584,0.7649484451652584,60
+paired_beacons,-60,-70,2,64,58,1,53,7,0,3,0.7649484451652584,0.5060455797291682,34
+paired_beacons,-60,-70,1,64,21,1,58,2,0,3,0.7649484451652584,0.2923321190110753,17
+paired_beacons,-60,-70,0,64,2,1,60,0,0,3,0.7649484451652584,0.06123874179201977,0
+single_uuid_bit_flip,,,0,6510,,,,,,,,,
+single_uuid_bit_flip,,,1,1245,,,,,,,,,
+single_uuid_bit_flip,,,2,53,,,,,,,,,
+single_uuid_bit_flip,,,3,0,,,,,,,,,

@@ -1,0 +1,3 @@
+# Generalization to a slightly altered odor
+
+Secondary readout specified after the discrimination curve was seen. Leave the original task, noise, seed, mask and features unchanged. Use A and unperturbed B as the two references (from fraction 0 and 1). For each query C(f), count the fraction of times the nearest reference is A. At .5 the two receptor patterns receive equal interpolation weight; the readout reports a choice, with no assigned correct chemical identity. A may remain the most similar known odor even when a recognizer trained on A and C(f) can distinguish them. Save every choice and signed similarity margin. Near-zero accuracy changes are descriptive.
