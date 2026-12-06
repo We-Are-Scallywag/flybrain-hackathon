@@ -16,6 +16,7 @@ class Receiver:
         self.ops = []
         self.fault = fault
         self.search_page = search_page
+        self.search_reads = []
 
     async def read_gatt_char(self, uuid):
         if uuid == search.radio.STATUS:
@@ -23,6 +24,7 @@ class Receiver:
             return struct.pack("<4BI2H2B3H", 1, 7, search.PHASE.index(self.phase),
                                search.OUTCOME.index(why), 4500, 9, 7, 2, 2, 3, 0, 0)
         if uuid == search.SEARCH:
+            self.search_reads.append((self.phase, self.ops[-1]))
             if not self.search_page:
                 raise RuntimeError("characteristic unavailable")
             step = search.STEPS.index("done" if self.phase == "done" else "idle")
@@ -33,6 +35,8 @@ class Receiver:
 
     async def write(self, client, key, op):
         self.ops.append(op)
+        if op == 6:
+            return
         self.phase = {3: "rest", 4: "qualified", 13: "ready", 14: "fault" if self.fault else "done", 2: "off"}[op]
 
 
@@ -54,19 +58,20 @@ class ClientTest(unittest.IsolatedAsyncioTestCase):
     async def test_report_and_stop(self):
         receiver = Receiver()
         result = await self.run_client(receiver)
-        self.assertEqual(receiver.ops, [3, 4, 13, 14, 2])
+        self.assertEqual(receiver.ops, [3, 6, 4, 6, 13, 6, 14, 2])
         self.assertEqual(result["last_target_dBm"], [-65.0, -67.5])
         self.assertEqual(result["last_difference_dB"], [2.0, -3.5])
         self.assertEqual(result["reason"], "ambiguous")
+        self.assertEqual(receiver.search_reads, [("rest", 6), ("done", 14)])
 
     async def test_unknown_profile_stops_before_posture(self):
         receiver = Receiver(search_page=False)
         with self.assertRaisesRegex(RuntimeError, "unavailable"):
             await self.run_client(receiver)
-        self.assertEqual(receiver.ops, [3, 2])
+        self.assertEqual(receiver.ops, [3, 6, 2])
 
     async def test_runtime_trip_stops(self):
         receiver = Receiver(fault=True)
         with self.assertRaisesRegex(RuntimeError, "power"):
             await self.run_client(receiver)
-        self.assertEqual(receiver.ops, [3, 4, 13, 14, 2])
+        self.assertEqual(receiver.ops, [3, 6, 4, 6, 13, 6, 14, 2])

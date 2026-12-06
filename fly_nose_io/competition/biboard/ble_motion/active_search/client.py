@@ -33,21 +33,33 @@ async def commission(client, key, *, confirmed_clear):
     started = time.monotonic()
     print(json.dumps({"preflight": await radio.read_power(client)}), flush=True)
 
-    async def poll():
+    async def read_phase():
         raw = await client.read_gatt_char(radio.STATUS)
         if len(raw) != 20 or bytes(raw[:2]) != bytes((1,7)):
             raise RuntimeError("receiver does not own the authenticated motion session")
         _, _, phase, why, end, tc, dc, selection, wins, windows, ts, ds = struct.unpack("<4BI2H2B3H",raw)
-        page = decode_search(bytes(await client.read_gatt_char(SEARCH)))
         return dict(phase=PHASE[phase], outcome=OUTCOME[why], window_end_ms=end,
                     target_count=tc, decoy_count=dc, role=radio.SELECTIONS[selection],
-                    target_wins=wins, windows=windows, scores=[ts/10000,ds/10000], **page)
+                    target_wins=wins, windows=windows, scores=[ts/10000,ds/10000])
 
     async def wait(expected, transient, timeout):
         deadline = time.monotonic()+timeout
         last = None
         while time.monotonic() < deadline:
-            row = await poll()
+            row = await read_phase()
+            # The receiver only renews its 450 ms lease on opcode 6. Give it
+            # priority over optional ATT telemetry and over moving to the next phase.
+            if row["phase"] in transient | {expected} and row["phase"] != "done":
+                try:
+                    await radio.signed_write(client, key, 6)
+                except Exception:
+                    if not client.is_connected:
+                        raise
+                    row = await read_phase()
+                    if row["phase"] != "done" or expected != "done":
+                        raise RuntimeError(f"heartbeat refused: {row}")
+            if row["phase"] in {"rest", "pulse", "done", "fault"}:
+                row.update(decode_search(bytes(await client.read_gatt_char(SEARCH))))
             if row != last:
                 print(json.dumps({"elapsed_s":round(time.monotonic()-started,3), **row}),flush=True)
                 last = row
@@ -55,15 +67,7 @@ async def commission(client, key, *, confirmed_clear):
                 return row
             if row["phase"] not in transient:
                 raise RuntimeError(f"receiver stopped: {row}")
-            try:
-                await radio.signed_write(client,key,6)
-            except Exception:
-                if client.is_connected:
-                    row = await poll()
-                    if row["phase"] == expected:
-                        return row
-                raise
-            await asyncio.sleep(.06)
+            await asyncio.sleep(.01)
         raise TimeoutError(f"no {expected} response")
 
     try:

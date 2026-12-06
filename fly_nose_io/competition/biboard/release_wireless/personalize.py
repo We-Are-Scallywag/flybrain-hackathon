@@ -16,6 +16,9 @@ PROFILES = {
     "active-search": (PACK.with_name("bittle-b10-active-search.fnpack"),
                       "515decee3bc17737f106409c64826997a44c76f776bd0b73f85dd72655b328fa",
                       389324, 1613023),
+    "stand-trace": (PACK.with_name("bittle-b10-stand-trace.fnpack"),
+                    "8b39c6c68a8d5c71943c2c6b2d9f18d0dfbd72518786ddc81aa5e9600b5bd5ac",
+                    389360, 1613535),
 }
 MAGIC = b"FLYNOSE-WIRELESS-PACK-1\n"
 

@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-05",
+  "profile": "active-search",
+  "application_sha256": "918e328dbf027bfcb3407f1729ba2bb2aaf086266fe12253618ac1ba0cc18dce",
+  "setup": "Operator confirmed dog on clear level floor, battery-powered, USB disconnected, switch attended, both iPhones foreground-advertising.",
+  "host_short_link": {
+    "interval_requested_ms": [
+      15,
+      20
+    ],
+    "latency_events": 0,
+    "supervision_timeout_ms": 4000,
+    "idle_att_round_trips_ms": [
+      31,
+      34,
+      54,
+      35,
+      35,
+      53,
+      34,
+      37,
+      33,
+      36
+    ]
+  },
+  "attempts": [
+    {
+      "configuration": "original operator",
+      "telemetry": [
+        {
+          "preflight": {
+            "rail_mV": 7710,
+            "rail_age_ms": 2,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 787
+          }
+        },
+        {
+          "elapsed_s": 0.487,
+          "phase": "rest",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target_count": 0,
+          "decoy_count": 0,
+          "role": "none",
+          "target_wins": 0,
+          "windows": 0,
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "step": "idle",
+          "reason": "none",
+          "issued_moves": 0,
+          "tumbles": 0,
+          "dwell_target_counts": [
+            0,
+            0
+          ],
+          "dwell_decoy_counts": [
+            0,
+            0
+          ],
+          "last_target_dBm": [
+            null,
+            null
+          ],
+          "last_difference_dB": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "elapsed_s": 0.877,
+          "phase": "fault",
+          "outcome": "heartbeat",
+          "window_end_ms": 0,
+          "target_count": 0,
+          "decoy_count": 0,
+          "role": "none",
+          "target_wins": 0,
+          "windows": 0,
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "step": "idle",
+          "reason": "none",
+          "issued_moves": 0,
+          "tumbles": 0,
+          "dwell_target_counts": [
+            0,
+            0
+          ],
+          "dwell_decoy_counts": [
+            0,
+            0
+          ],
+          "last_target_dBm": [
+            null,
+            null
+          ],
+          "last_difference_dB": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "first_trip": {
+            "receiver_ms": 29432,
+            "phase": "leveling",
+            "outcome": "heartbeat",
+            "gait_opcode": 0,
+            "adc_count": 3006,
+            "minimum_adc_count": 2946,
+            "estimated_rail_mV": 7737,
+            "rail_age_ms": 1,
+            "stock_low_at_guard": false,
+            "imu_age_ms": 5,
+            "heartbeat_age_ms": 450,
+            "qualification_samples": 8,
+            "pitch_deg": -3.5,
+            "roll_deg": 3.69,
+            "acceleration_m_s2": 10.093,
+            "stock_imu_exception": 0,
+            "fifo_update_gap_ms": 7,
+            "callback_delivery_ms": 0,
+            "imu_flags": [],
+            "local_flags": []
+          },
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
+    },
+    {
+      "configuration": "priority heartbeat",
+      "telemetry": [
+        {
+          "preflight": {
+            "rail_mV": 7739,
+            "rail_age_ms": 303,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 66
+          }
+        },
+        {
+          "elapsed_s": 0.682,
+          "phase": "rest",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target_count": 0,
+          "decoy_count": 0,
+          "role": "none",
+          "target_wins": 0,
+          "windows": 0,
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "step": "idle",
+          "reason": "none",
+          "issued_moves": 0,
+          "tumbles": 0,
+          "dwell_target_counts": [
+            0,
+            0
+          ],
+          "dwell_decoy_counts": [
+            0,
+            0
+          ],
+          "last_target_dBm": [
+            null,
+            null
+          ],
+          "last_difference_dB": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "first_trip": {
+            "receiver_ms": 91005,
+            "phase": "leveling",
+            "outcome": "heartbeat",
+            "gait_opcode": 0,
+            "adc_count": 2989,
+            "minimum_adc_count": 2942,
+            "estimated_rail_mV": 7704,
+            "rail_age_ms": 1,
+            "stock_low_at_guard": false,
+            "imu_age_ms": 1,
+            "heartbeat_age_ms": 450,
+            "qualification_samples": 22,
+            "pitch_deg": -3.6,
+            "roll_deg": 3.46,
+            "acceleration_m_s2": 10.039,
+            "stock_imu_exception": 0,
+            "fifo_update_gap_ms": 7,
+            "callback_delivery_ms": 0,
+            "imu_flags": [],
+            "local_flags": []
+          },
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
+    },
+    {
+      "configuration": "priority heartbeat and low-latency link",
+      "telemetry": [
+        {
+          "preflight": {
+            "rail_mV": 7737,
+            "rail_age_ms": 434,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 464
+          }
+        },
+        {
+          "elapsed_s": 0.244,
+          "phase": "rest",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target_count": 0,
+          "decoy_count": 0,
+          "role": "none",
+          "target_wins": 0,
+          "windows": 0,
+          "scores": [
+            0.0,
+            0.0
+          ],
+          "step": "idle",
+          "reason": "none",
+          "issued_moves": 0,
+          "tumbles": 0,
+          "dwell_target_counts": [
+            0,
+            0
+          ],
+          "dwell_decoy_counts": [
+            0,
+            0
+          ],
+          "last_target_dBm": [
+            null,
+            null
+          ],
+          "last_difference_dB": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "elapsed_s": 0.421,
+          "phase": "leveling",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target_count": 0,
+          "decoy_count": 0,
+          "role": "none",
+          "target_wins": 0,
+          "windows": 0,
+          "scores": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "elapsed_s": 4.408,
+          "phase": "qualified",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target_count": 0,
+          "decoy_count": 0,
+          "role": "none",
+          "target_wins": 0,
+          "windows": 0,
+          "scores": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "first_trip": {
+            "receiver_ms": 161997,
+            "phase": "standing",
+            "outcome": "imu",
+            "gait_opcode": 0,
+            "adc_count": 2753,
+            "minimum_adc_count": 2726,
+            "estimated_rail_mV": 7246,
+            "rail_age_ms": 1,
+            "stock_low_at_guard": false,
+            "imu_age_ms": 0,
+            "heartbeat_age_ms": 157,
+            "qualification_samples": 531,
+            "pitch_deg": -3.35,
+            "roll_deg": 2.44,
+            "acceleration_m_s2": 12.591,
+            "stock_imu_exception": 0,
+            "fifo_update_gap_ms": 8,
+            "callback_delivery_ms": 0,
+            "imu_flags": [
+              "acceleration"
+            ],
+            "local_flags": []
+          },
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
+    }
+  ],
+  "physical_observation": "The operator saw no movement during the last attempt. The receiver passed leveling but tripped in the stand routine before any search gait command.",
+  "arrival": false
+}

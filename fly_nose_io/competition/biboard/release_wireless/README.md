@@ -17,6 +17,8 @@ For the supported-rig V2 profile, use a fresh directory and add `--profile v2` t
 
 The experimental onboard search profile uses `--profile active-search` with both scripts. Its application is 1,613,056 bytes. On the replacement Bittle the image passed USB flash verification, booted idle and answered an authenticated Bluetooth search-status check. The check ended at rest with zero moves issued. Physical selection of a heading and arrival from that heading are still unverified. [Installation record](../../direction_trials/evidence/active-search-install.json) · [Search behavior and trials](../ble_motion/active_search/README.md)
 
+Use `--profile stand-trace` on both scripts to provision the instrumented 1,613,568-byte search application. The recorder captures a short IMU history at the first stand event after boot. [Recorder and supported test procedure](../ble_motion/active_search/stand_trace/README.md) · [Floor result](../../direction_trials/evidence/stand-trace-floor.json)
+
 Install only on a separately verified matching Bittle X BiBoard V1, calibrated B10_250717, with the exact active app0 layout and stock security settings documented in the [installation guide](../JUDGE-INSTALL.md). Complete steps 1 and 2 of that guide first, including the physical identity, hardware profile, eFuse review, individual double backup and comparison. For step 3 use the following guard in the same shell. It checks both saved dumps, stock partition and active-slot records, the rollback slot, the personalized application and its local key together. Keep the operator at the switch with the dog supported during reset. After the guard passes, the two commands below write and verify only app0.
 
 ```bash

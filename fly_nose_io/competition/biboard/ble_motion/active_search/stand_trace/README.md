@@ -1,0 +1,11 @@
+# Observe a Bittle stand
+
+This diagnostic adds a single IMU capture to the search application. The Spark verified the application bytes on the robot, then requested a supported stand over Bluetooth. All 49 observed samples were in range. The next floor test returned to idle before a gait started. [Measurements](../../../../direction_trials/evidence/stand-trace-floor.json)
+
+Build with the same pinned OpenCat checkout, framework and PlatformIO environment as the [search build](../README.md). Substitute `fly_nose_io.competition.biboard.ble_motion.active_search.stand_trace.stage` for the staging module. The standalone personalizer also supports `--profile stand-trace`. Keep the per-device key private.
+
+With the robot supported, connect the USB data port. Start a passive 115200-baud serial capture before the BLE command. USB line-state changes can reset the chip. For a stand-only test use the [V2 client's soft-stand command](../../v2/README.md). This command ends with STOP. The first stand fault or first observed ready sample after boot triggers the recorder. The IMU task retains the preceding 16 samples, the trigger sample and the following 32. Output drains over USB once the receiver exits its motion session. A fresh boot arms a new capture.
+
+Each `FN stand_trace` line contains signed index relative to the trigger, trigger code (1 fault or 2 ready), receiver time in milliseconds, pitch and roll in hundredths of a degree, acceleration magnitude in thousandths of m/s² and the IMU flags. The trigger for a fault identified between IMU callbacks is the next observed sample. A ready trigger marks the firmware phase, which tracks commanded joint angles. An independent observer scores physical movement. A radio-only floor run provides the first-trip Bluetooth fields. The USB history from a preceding supported stand belongs to that stand.
+
+The recorder has no dependency on motor commands or acceptance thresholds. Compile and run `c++ -std=c++11 -Wall -Wextra -Werror -fsanitize=undefined test.cpp -o /tmp/flynose-stand-trace-test && /tmp/flynose-stand-trace-test` from this directory. The test checks startup, ring wrap, single triggering and readout ordering, and reproduces the 12.591 m/s² trip with the deployed IMU check.
