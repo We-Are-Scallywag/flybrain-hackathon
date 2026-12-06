@@ -24,6 +24,8 @@ The default RF field sets −70 dBm at 1 m, exponent 2.5, integer dBm, 25 report
 
 A first run against the earlier short eligibility lease opened the search at 5,502 ms and stopped at 6,500 ms with zero gait writes. Its first 1,100 ms sensing dwell outlasted the available classification. The reported 30-run set uses the revised search-specific deadline anchored to the captured window. The first complete run now reaches a forward write at 6,602 ms and stops on simulated IMU at 6,608 ms. The raw radio age and ambiguous-evidence checks stay active.
 
+I reran all 30 cases with the additional two-half interquartile-separation requirement. The complete JSONL was byte-identical (SHA-256 `43b4a506967d55735ac83566aa063e45fa9f9f98356bb0004250a00321fee28b`). The final staged search plan SHA-256 was `85879c7241f5e7a49f190c65d910423592f2283d86a356deb89e2e024663133e`; the staged servo-write implementation was `c3d437e415844e1db187a2fbe75ed43327edce0e991c22fd051434021b132b14`.
+
 ## Reproduce
 
 Stage the active-search profile using its documented build command and a new private key. Use the Bittle X model revision `e00a6ab1495c421c0ed522cdf4eb1d3fc436c249`. From the repository root:
