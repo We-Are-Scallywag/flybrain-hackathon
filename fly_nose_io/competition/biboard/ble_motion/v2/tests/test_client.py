@@ -22,10 +22,10 @@ class Peer(BasePeer):
         return await super().read_gatt_char(uuid)
 
     async def write_gatt_char(self, uuid, packet, response):
-        if packet[0] not in (12, 13):
+        if packet[0] not in (9, 10, 12, 13):
             return await super().write_gatt_char(uuid, packet, response)
         self.ops.append(packet[0])
-        self.phase = {12: 9, 13: 6}[packet[0]]
+        self.phase = {9: 9, 10: 9, 12: 9, 13: 6}[packet[0]]
         if self.fail_walk and packet[0] == 12:
             raise RuntimeError("ambiguous ATT write")
 
@@ -34,6 +34,9 @@ class ClientTests(unittest.IsolatedAsyncioTestCase):
     async def test_sequences(self):
         for mode, ops in (
             ("soft-stand", [3, 4, 13, 2]),
+            ("disconnect-at-stand", [3, 4, 13]),
+            ("left", [3, 4, 13, 9, 2]),
+            ("right", [3, 4, 13, 10, 2]),
             ("target-walk", [3, 4, 13, 12, 2]),
         ):
             peer = Peer()

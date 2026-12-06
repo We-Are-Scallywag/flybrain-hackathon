@@ -2,10 +2,10 @@
 import argparse
 import hashlib
 from pathlib import Path
-from personalize import application, PACK
+from personalize import application, PROFILES
 
 
-def check(backup, private):
+def check(backup, private, profile="v1"):
     first = (backup / "first.bin").read_bytes()
     second = (backup / "second.bin").read_bytes()
     def require(condition, name):
@@ -21,8 +21,8 @@ def check(backup, private):
     slot = first[0x10000:0x1f0000]
     require(slot[:4] == bytes.fromhex("e905022f") and
             b"FN contact start" not in slot and b"FN bench accepted" not in slot, "stock app0 profile mismatch")
-    expected = application(PACK.read_bytes(), (private / "control.key").read_bytes())
-    require(len(expected) == 1608576 and len(expected) <= len(slot) and
+    expected = application(PROFILES[profile][0].read_bytes(), (private / "control.key").read_bytes(), profile)
+    require(len(expected) <= len(slot) and
             (private / "firmware.bin").read_bytes() == expected, "incorrect personalized application")
     path = backup / "stock-app0.bin"
     if path.exists():
@@ -37,5 +37,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("backup", type=Path)
     parser.add_argument("private", type=Path)
+    parser.add_argument("--profile", choices=PROFILES, default="v1")
     args = parser.parse_args()
-    check(args.backup, args.private)
+    check(args.backup, args.private, args.profile)

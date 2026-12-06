@@ -9,17 +9,23 @@ import zlib
 
 PACK = Path(__file__).with_name("bittle-b10-profile.fnpack")
 PACK_SHA = "4d55086297f1f2b9c38f08caa4d90cda71734d252f0e8e6185f47d88d6f9c7cf"
+PROFILES = {
+    "v1": (PACK, PACK_SHA, 389284, 1608543),
+    "v2": (PACK.with_name("bittle-b10-soft-stand.fnpack"),
+           "56e9e8f010304b9696070b5ef2c86a6a2a7a3aee1f575b883b5e057482d9415c", 389292, 1610527),
+}
 MAGIC = b"FLYNOSE-WIRELESS-PACK-1\n"
 
 
-def application(pack, key):
+def application(pack, key, profile="v1"):
+    _, digest, key_offset, checksum_offset = PROFILES[profile]
     if len(key) != 32 or len(set(key)) < 2:
         raise ValueError("expected a provisioned 256-bit key")
-    if hashlib.sha256(pack).hexdigest() != PACK_SHA or not pack.startswith(MAGIC):
+    if hashlib.sha256(pack).hexdigest() != digest or not pack.startswith(MAGIC):
         raise ValueError("release pack digest mismatch")
     offset, checksum_at = struct.unpack_from("<II", pack, len(MAGIC))
     body = zlib.decompress(pack[len(MAGIC)+8:])
-    if len(body) + 32 != checksum_at or (offset, checksum_at) != (389284, 1608543):
+    if len(body) + 32 != checksum_at or (offset, checksum_at) != (key_offset, checksum_offset):
         raise ValueError("unexpected release layout")
     image = bytearray(body[:offset] + key + body[offset:])
     if image[0] != 0xe9 or image[23] != 1 or not 1 <= image[1] <= 16:
@@ -47,10 +53,11 @@ def application(pack, key):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destination", type=Path, help="new private directory, must not already exist")
+    parser.add_argument("--profile", choices=PROFILES, default="v1")
     args = parser.parse_args()
     os.umask(0o077)
     key = secrets.token_bytes(32)
-    image = application(PACK.read_bytes(), key)
+    image = application(PROFILES[args.profile][0].read_bytes(), key, args.profile)
     args.destination.mkdir(mode=0o700, exist_ok=False)
     for name, value in (("control.key", key), ("firmware.bin", image),
                         ("SHA256SUMS", (hashlib.sha256(image).hexdigest()+"  firmware.bin\n").encode())):

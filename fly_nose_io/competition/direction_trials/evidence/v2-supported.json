@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-05",
+  "hardware": "Replacement Bittle X, identified ESP32-U4WDH v3.1",
+  "firmware_source": "3167d48eec7c939f5ae15ace91b263668f2f68d2",
+  "verified_application_sha256": "217b1615ea215e4353d33c6f169831505739b6acf116e19fd77d73a0488e5b8d",
+  "install": {
+    "slot": "app0",
+    "offset": 65536,
+    "size_bytes": 1610560,
+    "previous_image_digest_checked": true,
+    "write_readback_verified": true
+  },
+  "conditions": "Supported with feet free, USB data attached. Operator commands were sent over authenticated BLE. After the first qualification trip the operator reported the rig was level and steady.",
+  "measurement_limits": "Voltage is the stock on-board ADC estimate. Tilt is onboard IMU. Firmware phases and measured samples do not establish movement distance, physical release latency, yaw, or arrival. These tests did not start the phone scanner.",
+  "runs": {
+    "supported_initial_level": [
+      {
+        "preflight": {
+          "rail_mV": 7762,
+          "rail_age_ms": 417,
+          "stock_low_battery": false,
+          "stock_flag_age_ms": 217
+        }
+      },
+      {
+        "phase": "rest",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "leveling",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "fault",
+        "outcome": "imu",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "first_trip": {
+          "receiver_ms": 33334,
+          "phase": "leveling",
+          "outcome": "imu",
+          "gait_opcode": 0,
+          "adc_count": 3027,
+          "minimum_adc_count": 2960,
+          "estimated_rail_mV": 7778,
+          "rail_age_ms": 0,
+          "stock_low_at_guard": false,
+          "imu_age_ms": 0,
+          "heartbeat_age_ms": 160,
+          "qualification_samples": 513,
+          "pitch_deg": -15.19,
+          "roll_deg": 11.93,
+          "acceleration_m_s2": 9.439,
+          "stock_imu_exception": 0,
+          "fifo_update_gap_ms": 7,
+          "callback_delivery_ms": 0,
+          "imu_flags": [
+            "tilt"
+          ],
+          "local_flags": []
+        },
+        "latest_power": {
+          "rail_mV": 7770,
+          "rail_age_ms": 111,
+          "stock_low_battery": false,
+          "stock_flag_age_ms": 111
+        }
+      }
+    ],
+    "supported_releveled_stand": [
+      {
+        "preflight": {
+          "rail_mV": 7770,
+          "rail_age_ms": 324,
+          "stock_low_battery": false,
+          "stock_flag_age_ms": 298
+        }
+      },
+      {
+        "phase": "rest",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "leveling",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "qualified",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "standing",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "ready",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "first_trip": null,
+        "latest_power": {
+          "rail_mV": 7745,
+          "rail_age_ms": 112,
+          "stock_low_battery": false,
+          "stock_flag_age_ms": 112
+        }
+      },
+      {
+        "terminal_status": {
+          "state": "idle",
+          "reason": "none"
+        }
+      }
+    ],
+    "supported_left_pulse": [
+      {
+        "preflight": {
+          "rail_mV": 7733,
+          "rail_age_ms": 462,
+          "stock_low_battery": false,
+          "stock_flag_age_ms": 186
+        }
+      },
+      {
+        "phase": "rest",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "leveling",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "qualified",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "standing",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "ready",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "pulse",
+        "outcome": "none",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "phase": "fault",
+        "outcome": "power",
+        "window_end_ms": 0,
+        "counts": [
+          0,
+          0
+        ],
+        "selected": "none",
+        "target_wins": 0,
+        "windows": 0,
+        "scores": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "first_trip": {
+          "receiver_ms": 144099,
+          "phase": "pulse",
+          "outcome": "power",
+          "gait_opcode": 9,
+          "adc_count": 2613,
+          "minimum_adc_count": 2613,
+          "estimated_rail_mV": 6974,
+          "rail_age_ms": 0,
+          "stock_low_at_guard": false,
+          "imu_age_ms": 1,
+          "heartbeat_age_ms": 56,
+          "qualification_samples": 539,
+          "pitch_deg": 5.86,
+          "roll_deg": -4.72,
+          "acceleration_m_s2": 9.493,
+          "stock_imu_exception": 0,
+          "fifo_update_gap_ms": 7,
+          "callback_delivery_ms": 0,
+          "imu_flags": [],
+          "local_flags": []
+        },
+        "latest_power": {
+          "rail_mV": 7727,
+          "rail_age_ms": 112,
+          "stock_low_battery": false,
+          "stock_flag_age_ms": 112
+        }
+      },
+      {
+        "terminal_status": {
+          "state": "idle",
+          "reason": "none"
+        }
+      }
+    ]
+  }
+}
