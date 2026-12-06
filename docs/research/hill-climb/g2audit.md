@@ -1,6 +1,6 @@
 # Lane 1 audit of the g2 replication (DEV only)
 
-Dec 5 2026, about 3:40 to 4:50 PM PT. Audits branch `hill-climb-g2rep` fa13f23
+Dec 5 2026, about 3:40 to 4:40 PM PT. Audits branch `hill-climb-g2rep` fa13f23
 (`docs/research/hill-climb/g2rep.md`). Nothing here touches a CONFIRM seed and nothing here is a
 claim beyond DEV. Branch: `hill-climb-g2rep-main` (fa13f23 cherry-picked onto main, `model.py`
 resolved by hand so `FlyNose(pack, seed, lane3=..., g2=...)` keeps both flag sets; then
