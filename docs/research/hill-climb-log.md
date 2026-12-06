@@ -57,6 +57,10 @@ What C2 does not show, kept with the result:
   write-ups in `hill-climb/lane3.md`, `lane3-dose.md`, `lane1-audit.md`. The model changes are
   flag-gated (`FlyNose(..., lane3=...)`); the default model is unchanged (checked after the merge:
   `selftest.evaluate` on seed 63000 reproduces the C1 rows exactly).
+- Reproducing C2: it ran on epyc01-dev (x86_64, Python 3.13.18, numpy 2.5.4, scipy 1.18.1). This
+  Mac's environment (arm64, numpy 2.4.6, scipy 1.17.1) gives different bit-level outputs for the
+  same command (found by lane 1), so a rerun elsewhere will match statistically, not row for
+  row. C1 ran on the Mac. DEV runs on the two boxes are likewise not bit-comparable.
 
 What C1 does and does not show (refuter's weaknesses, kept with the result):
 - The target score is exactly 1.0 in all 90 rows, so the ratio is just 1 / decoy score. The only
