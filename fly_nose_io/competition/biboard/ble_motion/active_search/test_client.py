@@ -37,17 +37,17 @@ class Receiver:
         self.ops.append(op)
         if op == 6:
             return
-        self.phase = {3: "rest", 4: "qualified", 13: "ready", 14: "fault" if self.fault else "done", 2: "off"}[op]
+        self.phase = {3: "rest", 4: "qualified", 15: "qualified", 13: "ready", 14: "fault" if self.fault else "done", 2: "off"}[op]
 
 
 class ClientTest(unittest.IsolatedAsyncioTestCase):
-    async def run_client(self, receiver, clear=True):
+    async def run_client(self, receiver, clear=True, demo=False, cue=None):
         with contextlib.ExitStack() as stack:
             stack.enter_context(patch.object(search.radio, "read_status", AsyncMock(return_value={"state": "idle"})))
             stack.enter_context(patch.object(search.radio, "read_power", AsyncMock(return_value={})))
             stack.enter_context(patch.object(search.radio, "signed_write", receiver.write))
             stack.enter_context(contextlib.redirect_stdout(io.StringIO()))
-            return await search.commission(receiver, bytes(32), confirmed_clear=clear)
+            return await search.commission(receiver, bytes(32), confirmed_clear=clear, demo=demo, cue=cue)
 
     async def test_consent_precedes_all_commands(self):
         receiver = Receiver()
@@ -63,6 +63,21 @@ class ClientTest(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(result["last_difference_dB"], [2.0, -3.5])
         self.assertEqual(result["reason"], "ambiguous")
         self.assertEqual(receiver.search_reads, [("rest", 6), ("done", 14)])
+
+    async def test_demo_prepares_sensing_before_stand(self):
+        receiver = Receiver()
+        await self.run_client(receiver, demo=True)
+        self.assertEqual(receiver.ops, [3, 6, 15, 6, 13, 6, 14, 2])
+
+    async def test_expired_cue_stops_before_search(self):
+        receiver = Receiver()
+        async def timeout(keep_ready):
+            await keep_ready()
+            raise TimeoutError
+        with self.assertRaises(TimeoutError):
+            await self.run_client(receiver, demo=True, cue=timeout)
+        self.assertNotIn(14, receiver.ops)
+        self.assertEqual(receiver.ops[-1], 2)
 
     async def test_unknown_profile_stops_before_posture(self):
         receiver = Receiver(search_page=False)

@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-05",
+  "setup": "Operator-supported replacement Bittle, feet clear, USB for installation, Bluetooth for signed commissioning. All three image writes were independently verified at app0 offset 65536. Operator did not authorize a gait during these supported startup checks.",
+  "supported_runs": [
+    {
+      "profile": "overlap and upper acceleration adjustment",
+      "application_sha256": "6fe925bf814c79494105059a7615f8430a38ce1372ee8eb1fe3f88ff1c4fa959",
+      "bytes": 1613536,
+      "stopped_at_idle": true,
+      "telemetry": [
+        {
+          "discovered_s": 1.015
+        },
+        {
+          "connected_s": 5.08,
+          "initial": {
+            "state": "idle",
+            "reason": "none"
+          },
+          "power": {
+            "rail_mV": 7688,
+            "rail_age_ms": 197,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 993
+          }
+        },
+        {
+          "elapsed_s": 5.376,
+          "phase": "rest",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target": 0,
+          "decoy": 0,
+          "role": "none",
+          "windows": 0,
+          "wins": 0
+        },
+        {
+          "step": "idle",
+          "reason": "none",
+          "issued_moves": 0,
+          "tumbles": 0,
+          "dwell_target_counts": [
+            0,
+            0
+          ],
+          "dwell_decoy_counts": [
+            0,
+            0
+          ],
+          "last_target_dBm": [
+            null,
+            null
+          ],
+          "last_difference_dB": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "elapsed_s": 5.586,
+          "phase": "leveling",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target": 0,
+          "decoy": 0,
+          "role": "none",
+          "windows": 0,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 9.382,
+          "phase": "leveling",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 26,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 9.592,
+          "phase": "qualified",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 26,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 9.768,
+          "phase": "standing",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 26,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 9.977,
+          "phase": "fault",
+          "outcome": "imu",
+          "window_end_ms": 1500,
+          "target": 26,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "done_s": 10.047,
+          "status": {
+            "state": "idle",
+            "reason": "none"
+          },
+          "trip": {
+            "receiver_ms": 24697,
+            "phase": "standing",
+            "outcome": "imu",
+            "gait_opcode": 0,
+            "adc_count": 2830,
+            "minimum_adc_count": 2669,
+            "estimated_rail_mV": 7395,
+            "rail_age_ms": 0,
+            "stock_low_at_guard": false,
+            "imu_age_ms": 0,
+            "heartbeat_age_ms": 31,
+            "qualification_samples": 325,
+            "pitch_deg": 5.3,
+            "roll_deg": 7.19,
+            "acceleration_m_s2": 6.178,
+            "stock_imu_exception": 0,
+            "fifo_update_gap_ms": 7,
+            "callback_delivery_ms": 0,
+            "imu_flags": [
+              "acceleration"
+            ],
+            "local_flags": []
+          }
+        }
+      ]
+    },
+    {
+      "profile": "dynamic stand envelope",
+      "application_sha256": "d6b201768cbe1b7b0fe484ae0a22efab7849e6203cee7842d87385dc4fcd4c09",
+      "bytes": 1613568,
+      "stopped_at_idle": true,
+      "telemetry": [
+        {
+          "discovered_s": 1.409
+        },
+        {
+          "connected_s": 4.472,
+          "initial": {
+            "state": "idle",
+            "reason": "none"
+          },
+          "power": {
+            "rail_mV": 7667,
+            "rail_age_ms": 108,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 906
+          }
+        },
+        {
+          "elapsed_s": 4.747,
+          "phase": "rest",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target": 0,
+          "decoy": 0,
+          "role": "none",
+          "windows": 0,
+          "wins": 0
+        },
+        {
+          "step": "idle",
+          "reason": "none",
+          "issued_moves": 0,
+          "tumbles": 0,
+          "dwell_target_counts": [
+            0,
+            0
+          ],
+          "dwell_decoy_counts": [
+            0,
+            0
+          ],
+          "last_target_dBm": [
+            null,
+            null
+          ],
+          "last_difference_dB": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "elapsed_s": 4.956,
+          "phase": "leveling",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target": 0,
+          "decoy": 0,
+          "role": "none",
+          "windows": 0,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 8.771,
+          "phase": "leveling",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 24,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 8.981,
+          "phase": "qualified",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 24,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 9.156,
+          "phase": "standing",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 24,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "done_s": 9.296,
+          "status": {
+            "state": "idle",
+            "reason": "none"
+          },
+          "trip": {
+            "receiver_ms": 19483,
+            "phase": "standing",
+            "outcome": "power",
+            "gait_opcode": 0,
+            "adc_count": 2626,
+            "minimum_adc_count": 2626,
+            "estimated_rail_mV": 6999,
+            "rail_age_ms": 0,
+            "stock_low_at_guard": false,
+            "imu_age_ms": 8,
+            "heartbeat_age_ms": 166,
+            "qualification_samples": 322,
+            "pitch_deg": -3.72,
+            "roll_deg": -0.26,
+            "acceleration_m_s2": 12.479,
+            "stock_imu_exception": 0,
+            "fifo_update_gap_ms": 7,
+            "callback_delivery_ms": 0,
+            "imu_flags": [],
+            "local_flags": []
+          }
+        }
+      ]
+    },
+    {
+      "profile": "dynamic stand and rail remeasurement",
+      "application_sha256": "1f9d47b225838de118828318d4f9ca5f2aee5e107f00eb29eb1c59beaa272c27",
+      "bytes": 1613760,
+      "stopped_at_idle": true,
+      "telemetry": [
+        {
+          "discovered_s": 1.096
+        },
+        {
+          "connected_s": 4.406,
+          "initial": {
+            "state": "idle",
+            "reason": "none"
+          },
+          "power": {
+            "rail_mV": 7690,
+            "rail_age_ms": 470,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 752
+          }
+        },
+        {
+          "elapsed_s": 4.682,
+          "phase": "rest",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target": 0,
+          "decoy": 0,
+          "role": "none",
+          "windows": 0,
+          "wins": 0
+        },
+        {
+          "step": "idle",
+          "reason": "none",
+          "issued_moves": 0,
+          "tumbles": 0,
+          "dwell_target_counts": [
+            0,
+            0
+          ],
+          "dwell_decoy_counts": [
+            0,
+            0
+          ],
+          "last_target_dBm": [
+            null,
+            null
+          ],
+          "last_difference_dB": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "elapsed_s": 4.891,
+          "phase": "leveling",
+          "outcome": "none",
+          "window_end_ms": 0,
+          "target": 0,
+          "decoy": 0,
+          "role": "none",
+          "windows": 0,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 8.655,
+          "phase": "leveling",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 29,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 8.969,
+          "phase": "qualified",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 29,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 9.144,
+          "phase": "standing",
+          "outcome": "none",
+          "window_end_ms": 1500,
+          "target": 29,
+          "decoy": 0,
+          "role": "teaching",
+          "windows": 1,
+          "wins": 0
+        },
+        {
+          "elapsed_s": 10.124,
+          "phase": "standing",
+          "outcome": "none",
+          "window_end_ms": 3000,
+          "target": 20,
+          "decoy": 0,
+          "role": "target",
+          "windows": 2,
+          "wins": 1
+        },
+        {
+          "elapsed_s": 11.647,
+          "phase": "standing",
+          "outcome": "none",
+          "window_end_ms": 4500,
+          "target": 22,
+          "decoy": 0,
+          "role": "target",
+          "windows": 3,
+          "wins": 2
+        },
+        {
+          "elapsed_s": 11.89,
+          "phase": "ready",
+          "outcome": "none",
+          "window_end_ms": 4500,
+          "target": 22,
+          "decoy": 0,
+          "role": "target",
+          "windows": 3,
+          "wins": 2
+        },
+        {
+          "done_s": 12.03,
+          "status": {
+            "state": "idle",
+            "reason": "none"
+          },
+          "trip": null
+        }
+      ]
+    }
+  ],
+  "final_image_observations": {
+    "first_advertisement_s": 1.096,
+    "connected_s": 4.406,
+    "target_teaching_while_leveling_s": 8.655,
+    "stand_ready_s": 11.89,
+    "ready_after_connection_s": 7.484,
+    "target_reports_in_observed_complete_windows": [
+      29,
+      20,
+      22
+    ],
+    "decoy_reports_in_observed_complete_windows": [
+      0,
+      0,
+      0
+    ],
+    "target_selections_after_teach": 2,
+    "gaits_requested": 0,
+    "stop_acknowledged_s": 12.03
+  },
+  "limits": "Single supported timing measurement. The serial readback verifies application bytes. Firmware ready describes the commanded stance. Physical gait latency and arrival need a floor trial."
+}

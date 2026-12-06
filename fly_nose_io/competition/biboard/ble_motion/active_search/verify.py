@@ -6,7 +6,7 @@ import tempfile
 
 HERE=Path(__file__).resolve().parent
 
-def check(stage):
+def check(stage, demo=False):
     src=stage/"src"
     fixed=HERE.parent/"v2"/"tests"
     with tempfile.TemporaryDirectory() as scratch:
@@ -26,7 +26,11 @@ def check(stage):
             ('return 0;', 'return;'),
         ]:
             fixture=fixture.replace(old,new)
-        (tmp/"receiver.cpp").write_text(fixture+"\n"+(HERE/"receiver.inc").read_text())
+        cases = (HERE/"receiver.inc").read_text()
+        if demo:
+            fixture = fixture.replace('static uint32_t clockMs = 10000;', 'static uint32_t clockMs = 10000;\nstatic void delayMicroseconds(unsigned us) { clockMs += us/1000; }')
+            cases = (HERE/"demo"/"receiver.inc").read_text() + cases.replace("    v2_cases();", "    v2_cases();\n    demoCases();")
+        (tmp/"receiver.cpp").write_text(fixture+"\n"+cases)
         subprocess.run(flags+["-DFLYNOSE_DOG_WINDOW_MS=1500","-I",fixed,"-I",src/"competition/edge/src",
                                "-I",src,tmp/"receiver.cpp","-o",tmp/"receiver"],check=True)
         subprocess.run([tmp/"receiver"],check=True)
@@ -34,4 +38,6 @@ def check(stage):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("stage",type=Path)
-    check(p.parse_args().stage)
+    p.add_argument("--demo",action="store_true")
+    args=p.parse_args()
+    check(args.stage,args.demo)

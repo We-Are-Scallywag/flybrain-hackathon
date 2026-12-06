@@ -3,6 +3,7 @@ import argparse
 import asyncio
 import json
 import struct
+import sys
 import time
 from pathlib import Path
 
@@ -25,7 +26,28 @@ def decode_search(page):
                 last_difference_dB=[x/2 for x in values[2:]])
 
 
-async def commission(client, key, *, confirmed_clear):
+async def presentation_cue(keep_ready):
+    if not sys.stdin.isatty():
+        raise RuntimeError("the presentation cue needs an attended terminal")
+    loop = asyncio.get_running_loop()
+    cue = loop.create_future()
+    def entered():
+        if not cue.done():
+            cue.set_result(sys.stdin.readline() == "\n")
+    print("Standing. Press Enter now to begin the search.", flush=True)
+    loop.add_reader(sys.stdin.fileno(), entered)
+    try:
+        async with asyncio.timeout(4):
+            while not cue.done():
+                await keep_ready()
+                await asyncio.wait({cue}, timeout=.05)
+        if not cue.result():
+            raise RuntimeError("search cue cancelled")
+    finally:
+        loop.remove_reader(sys.stdin.fileno())
+
+
+async def commission(client, key, *, confirmed_clear, demo=False, cue=None):
     if confirmed_clear is not True:
         raise PermissionError("requires an attended, independently cleared space")
     if (await radio.read_status(client))["state"] != "idle":
@@ -74,10 +96,12 @@ async def commission(client, key, *, confirmed_clear):
         await radio.signed_write(client,key,3)
         # Read the authenticated search-specific page before requesting any posture.
         await wait("rest",{"claiming"},2)
-        await radio.signed_write(client,key,4)
+        await radio.signed_write(client,key,15 if demo else 4)
         await wait("qualified",{"leveling"},6)
         await radio.signed_write(client,key,13)
         await wait("ready",{"standing"},4.5)
+        if cue is not None:
+            await cue(lambda: wait("ready", set(), 1))
         await radio.signed_write(client,key,14)  # separate open-floor search authorization
         row = await wait("done",{"waiting_target","pulse"},18)
         if row["step"] != "done" or row["reason"] not in {"ambiguous","budget"}:
@@ -96,9 +120,19 @@ async def commission(client, key, *, confirmed_clear):
 async def main(args):
     from bleak import BleakClient
     key = radio.load_key(args.key)
-    dog = await radio.discover(args.address)
+    if args.demo:
+        from bleak import BleakScanner
+        dog = await BleakScanner.find_device_by_filter(
+            lambda device, adv: device.address.lower() == args.address.lower()
+            and radio.SERVICE in adv.service_uuids,
+            timeout=8, service_uuids=[radio.SERVICE])
+        if dog is None:
+            raise RuntimeError("enrolled Bittle control service unavailable")
+    else:
+        dog = await radio.discover(args.address)
     async with BleakClient(dog) as client:
-        await commission(client,key,confirmed_clear=args.attended_clear_open_floor)
+        await commission(client,key,confirmed_clear=args.attended_clear_open_floor, demo=args.demo,
+                         cue=presentation_cue if args.on_cue else None)
 
 
 if __name__ == "__main__":
@@ -106,4 +140,9 @@ if __name__ == "__main__":
     p.add_argument("--address",required=True)
     p.add_argument("--key",type=Path,required=True)
     p.add_argument("--attended-clear-open-floor",action="store_true",required=True)
-    asyncio.run(main(p.parse_args()))
+    p.add_argument("--demo", action="store_true", help="match the first advertisement and prepare sensing during leveling; requires the demo profile")
+    p.add_argument("--on-cue", action="store_true", help="pause at stand for Enter in an attended terminal; expires in four seconds")
+    args = p.parse_args()
+    if args.on_cue and not args.demo:
+        p.error("--on-cue requires --demo")
+    asyncio.run(main(args))
