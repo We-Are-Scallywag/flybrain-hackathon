@@ -1,0 +1,14 @@
+{
+  "connectome/0": 0.687414646,
+  "connectome/1": 0.827601373,
+  "connectome/2": 0.747491658,
+  "encoder_cosine": 0.790569415,
+  "exact_uuid": 1.0,
+  "random/0": 0.510423362,
+  "random/1": 0.469839454,
+  "random/2": 0.65059334,
+  "rewired/0": 0.695902586,
+  "rewired/1": 0.607425809,
+  "rewired/2": 0.542984009,
+  "template_jaccard": 0.666666667
+}

@@ -1,0 +1,216 @@
+{
+  "arms": {
+    "flynose_connectome": {
+      "correct": 7912,
+      "trials": 8400,
+      "accuracy_pc": 94.19047619047619,
+      "ci95_pc": [
+        91.27809683203476,
+        96.65954226719565
+      ],
+      "by_network": {
+        "63070": 1130,
+        "63071": 1131,
+        "63072": 1130,
+        "63073": 1130,
+        "63074": 1130,
+        "63075": 1131,
+        "63076": 1130
+      }
+    },
+    "flynose_rewired": {
+      "correct": 725,
+      "trials": 8400,
+      "accuracy_pc": 8.630952380952381,
+      "ci95_pc": [
+        6.167622845706549,
+        11.548551197025231
+      ],
+      "by_network": {
+        "63070": 92,
+        "63071": 112,
+        "63072": 98,
+        "63073": 82,
+        "63074": 116,
+        "63075": 123,
+        "63076": 102
+      }
+    },
+    "flynose_random": {
+      "correct": 738,
+      "trials": 8400,
+      "accuracy_pc": 8.785714285714285,
+      "ci95_pc": [
+        7.229624061525647,
+        10.498745624537323
+      ],
+      "by_network": {
+        "63070": 99,
+        "63071": 105,
+        "63072": 91,
+        "63073": 134,
+        "63074": 101,
+        "63075": 106,
+        "63076": 102
+      }
+    },
+    "class_mean": {
+      "correct": 8281,
+      "trials": 8400,
+      "accuracy_pc": 98.58333333333333,
+      "ci95_pc": [
+        97.20359313210751,
+        99.59101034054062
+      ],
+      "by_network": {
+        "63070": 1183,
+        "63071": 1183,
+        "63072": 1183,
+        "63073": 1183,
+        "63074": 1183,
+        "63075": 1183,
+        "63076": 1183
+      }
+    },
+    "mlp_paired@0": {
+      "correct": 731,
+      "trials": 8400,
+      "accuracy_pc": 8.702380952380953,
+      "ci95_pc": [
+        6.934571686911208,
+        10.64273229438694
+      ],
+      "by_network": {
+        "63070": 92,
+        "63071": 98,
+        "63072": 94,
+        "63073": 141,
+        "63074": 109,
+        "63075": 98,
+        "63076": 99
+      }
+    },
+    "mlp_paired@256": {
+      "correct": 7258,
+      "trials": 8400,
+      "accuracy_pc": 86.40476190476191,
+      "ci95_pc": [
+        81.91607644226099,
+        90.18324994972609
+      ],
+      "by_network": {
+        "63070": 1032,
+        "63071": 1048,
+        "63072": 1031,
+        "63073": 1050,
+        "63074": 1043,
+        "63075": 1051,
+        "63076": 1003
+      }
+    },
+    "mlp_permuted@256": {
+      "correct": 1106,
+      "trials": 8400,
+      "accuracy_pc": 13.166666666666666,
+      "ci95_pc": [
+        10.228369782744272,
+        16.311883317881552
+      ],
+      "by_network": {
+        "63070": 154,
+        "63071": 147,
+        "63072": 207,
+        "63073": 178,
+        "63074": 137,
+        "63075": 132,
+        "63076": 151
+      }
+    }
+  },
+  "contrasts": {
+    "flynose_connectome - mlp_paired@256": {
+      "diff_pp": 7.7857142857142865,
+      "paired_ci95_pp": [
+        4.018052256532054,
+        12.165146469615195
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    },
+    "flynose_connectome - flynose_rewired": {
+      "diff_pp": 85.55952380952381,
+      "paired_ci95_pp": [
+        81.32517342589848,
+        89.28590746889314
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    },
+    "flynose_connectome - flynose_random": {
+      "diff_pp": 85.40476190476191,
+      "paired_ci95_pp": [
+        82.10601022965551,
+        88.49122133642385
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    },
+    "mlp_paired@256 - mlp_paired@0": {
+      "diff_pp": 77.70238095238096,
+      "paired_ci95_pp": [
+        73.13144434973537,
+        81.76425064728019
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    },
+    "mlp_paired@256 - mlp_permuted@256": {
+      "diff_pp": 73.23809523809524,
+      "paired_ci95_pp": [
+        67.23444806183504,
+        78.78470184850437
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    },
+    "class_mean - flynose_connectome": {
+      "diff_pp": 4.392857142857142,
+      "paired_ci95_pp": [
+        2.1301856589655017,
+        7.0177485803362645
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    },
+    "class_mean - mlp_paired@256": {
+      "diff_pp": 12.178571428571429,
+      "paired_ci95_pp": [
+        8.489095105477581,
+        16.656658918553994
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    },
+    "mlp_permuted@256 - mlp_paired@0": {
+      "diff_pp": 4.464285714285714,
+      "paired_ci95_pp": [
+        1.2029255479203207,
+        8.108223126915208
+      ],
+      "excludes_zero_positive": true,
+      "excludes_zero_negative": false
+    }
+  },
+  "verdict": {
+    "label": "CONFIRMED: FlyNose connectome > 256-step ANN, > degree-rewired, > random",
+    "primary": {
+      "flynose_connectome - mlp_paired@256": true,
+      "flynose_connectome - flynose_rewired": true,
+      "flynose_connectome - flynose_random": true
+    },
+    "validity": {
+      "mlp_paired@256 - mlp_paired@0": true,
+      "mlp_paired@256 - mlp_permuted@256": true
+    }
+  }
+}

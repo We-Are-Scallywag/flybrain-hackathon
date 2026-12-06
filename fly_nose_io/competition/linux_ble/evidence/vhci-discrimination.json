@@ -1,0 +1,369 @@
+{
+  "roles": [
+    "target",
+    "decoy"
+  ],
+  "window_ms": 500,
+  "teaching_end_ms": 500,
+  "threshold": 0.5,
+  "summary": {
+    "fly": {
+      "target_selections": 5,
+      "decoy_selections": 0,
+      "abstentions": 10,
+      "ties": 0
+    },
+    "strongest": {
+      "target_selections": 0,
+      "decoy_selections": 10,
+      "abstentions": 0,
+      "ties": 5
+    },
+    "exact": {
+      "target_selections": 5,
+      "decoy_selections": 0,
+      "abstentions": 10,
+      "ties": 0
+    }
+  },
+  "windows": [
+    {
+      "end_ms": 500,
+      "counts": [
+        5,
+        5
+      ],
+      "median_rssi_dbm": [
+        -50,
+        -50
+      ],
+      "fly_similarity": [
+        1.0,
+        0.09646520018577576
+      ],
+      "scored": false,
+      "selected": {
+        "fly": "target",
+        "strongest": "tie",
+        "exact": "target"
+      }
+    },
+    {
+      "end_ms": 1000,
+      "counts": [
+        5,
+        5
+      ],
+      "median_rssi_dbm": [
+        -50,
+        -50
+      ],
+      "fly_similarity": [
+        1.0,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "target",
+        "strongest": "tie",
+        "exact": "target"
+      }
+    },
+    {
+      "end_ms": 1500,
+      "counts": [
+        5,
+        5
+      ],
+      "median_rssi_dbm": [
+        -50,
+        -50
+      ],
+      "fly_similarity": [
+        1.0,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "target",
+        "strongest": "tie",
+        "exact": "target"
+      }
+    },
+    {
+      "end_ms": 2000,
+      "counts": [
+        5,
+        5
+      ],
+      "median_rssi_dbm": [
+        -50,
+        -50
+      ],
+      "fly_similarity": [
+        1.0,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "target",
+        "strongest": "tie",
+        "exact": "target"
+      }
+    },
+    {
+      "end_ms": 2500,
+      "counts": [
+        5,
+        5
+      ],
+      "median_rssi_dbm": [
+        -50,
+        -50
+      ],
+      "fly_similarity": [
+        1.0,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "target",
+        "strongest": "tie",
+        "exact": "target"
+      }
+    },
+    {
+      "end_ms": 3000,
+      "counts": [
+        4,
+        5
+      ],
+      "median_rssi_dbm": [
+        -50.0,
+        -50
+      ],
+      "fly_similarity": [
+        1.0,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "target",
+        "strongest": "tie",
+        "exact": "target"
+      }
+    },
+    {
+      "end_ms": 3500,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 4000,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 4500,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 5000,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 5500,
+      "counts": [
+        0,
+        4
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50.0
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 6000,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 6500,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 7000,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 7500,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    },
+    {
+      "end_ms": 8000,
+      "counts": [
+        0,
+        5
+      ],
+      "median_rssi_dbm": [
+        null,
+        -50
+      ],
+      "fly_similarity": [
+        null,
+        0.09646520018577576
+      ],
+      "scored": true,
+      "selected": {
+        "fly": "abstain",
+        "strongest": "decoy",
+        "exact": "abstain"
+      }
+    }
+  ],
+  "source": "virtual-hci",
+  "sha256": "e31825aad9e8d7e2b6866030101de4c6449f055019b63542a784ba67b3f5b52c"
+}

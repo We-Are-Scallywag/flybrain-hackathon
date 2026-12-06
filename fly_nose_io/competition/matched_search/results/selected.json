@@ -1,0 +1,22 @@
+{
+  "rssi_filtered": [
+    8,
+    1.0
+  ],
+  "spatial": [
+    1.3,
+    0.5
+  ],
+  "spatial_fly": [
+    1.3,
+    0.5
+  ],
+  "spatial_rewired": [
+    1.3,
+    0.5
+  ],
+  "recounted_filtered_train_winner": [
+    8,
+    1.0
+  ]
+}

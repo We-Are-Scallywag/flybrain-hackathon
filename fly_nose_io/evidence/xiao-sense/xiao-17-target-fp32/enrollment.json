@@ -1,0 +1,10 @@
+{
+  "target": "d86f5d29-2062-4dfb-9200-540987c7829c",
+  "decoy": "69f6aee6-9264-4773-b277-e8c8d79f6db5",
+  "verified_device_reply": "FLYNOSE USB-ENROLL/1 ACCEPTED d86f5d29-2062-4dfb-9200-540987c7829c 69f6aee6-9264-4773-b277-e8c8d79f6db5 22,2,7 51,3,10",
+  "role_order": [
+    "target",
+    "decoy"
+  ],
+  "intent_output": "XIAO LED"
+}

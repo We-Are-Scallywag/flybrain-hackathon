@@ -1,0 +1,118 @@
+{
+  "unique_episodes": 100,
+  "shared_trials_per_grid": 1200,
+  "network_seeds": 3,
+  "grid_cells_recounted": 144,
+  "rows_recounted": 518400,
+  "prediction_array_sha256": "af145c6eb5b2df69465415230cbf1171991b7c622e74cc5c1a73d9c254755b02",
+  "dev_descriptive": {
+    "native": {
+      "linear": {
+        "accuracy_pc": 52.63194444444444,
+        "native_minus_pp": 0.0,
+        "paired_exploratory_interval_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "saturating": {
+        "accuracy_pc": 56.048611111111114,
+        "native_minus_pp": 0.0,
+        "paired_exploratory_interval_pp": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "degree_shuffle": {
+      "linear": {
+        "accuracy_pc": 33.97453703703704,
+        "native_minus_pp": 18.657407407407405,
+        "paired_exploratory_interval_pp": [
+          16.068139491422748,
+          21.40821648651314
+        ]
+      },
+      "saturating": {
+        "accuracy_pc": 37.675925925925924,
+        "native_minus_pp": 18.37268518518519,
+        "paired_exploratory_interval_pp": [
+          15.520975855484908,
+          21.14848255873378
+        ]
+      }
+    },
+    "glomerular_shuffle": {
+      "linear": {
+        "accuracy_pc": 52.28935185185185,
+        "native_minus_pp": 0.3425925925925952,
+        "paired_exploratory_interval_pp": [
+          -0.5426050041561598,
+          1.2629809394524862
+        ]
+      },
+      "saturating": {
+        "accuracy_pc": 55.77546296296296,
+        "native_minus_pp": 0.27314814814815236,
+        "paired_exploratory_interval_pp": [
+          -0.522435549875895,
+          1.065974940255049
+        ]
+      }
+    },
+    "random": {
+      "linear": {
+        "accuracy_pc": 44.09027777777778,
+        "native_minus_pp": 8.541666666666664,
+        "paired_exploratory_interval_pp": [
+          5.789388658525967,
+          11.392525736640964
+        ]
+      },
+      "saturating": {
+        "accuracy_pc": 43.71990740740741,
+        "native_minus_pp": 12.328703703703702,
+        "paired_exploratory_interval_pp": [
+          9.18409999269517,
+          15.48727594472558
+        ]
+      }
+    },
+    "class_mean": {
+      "linear": {
+        "accuracy_pc": 66.59027777777777,
+        "native_minus_pp": -13.958333333333329,
+        "paired_exploratory_interval_pp": [
+          -16.44923583172037,
+          -11.608760721762104
+        ]
+      },
+      "saturating": {
+        "accuracy_pc": 73.75,
+        "native_minus_pp": -17.701388888888886,
+        "paired_exploratory_interval_pp": [
+          -20.886672523122904,
+          -14.570581967530705
+        ]
+      }
+    },
+    "positive_mean": {
+      "linear": {
+        "accuracy_pc": 70.90972222222223,
+        "native_minus_pp": -18.277777777777786,
+        "paired_exploratory_interval_pp": [
+          -20.66582957513847,
+          -15.8952820649712
+        ]
+      },
+      "saturating": {
+        "accuracy_pc": 75.59027777777779,
+        "native_minus_pp": -19.54166666666667,
+        "paired_exploratory_interval_pp": [
+          -22.699680375503927,
+          -16.463689968741118
+        ]
+      }
+    }
+  }
+}

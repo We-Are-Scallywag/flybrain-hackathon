@@ -1,0 +1,5 @@
+# Secondary single-window decision
+
+Frozen before opening the held-out split. The primary ranking metric assumes that one of a pair is the target. An actual detector has to accept or reject one candidate independently. We therefore evaluate thresholded target acceptance on the very same raw scores as a secondary endpoint. The original ranking evaluation and its predefined splits remain unchanged.
+
+For each method and neural calibration seed, choose one scalar threshold on the development set. Targets and decoys have equal weight. Pool the four identifiable regimes at equal weight for fitting and exclude the shared-only collision stress from tuning. Consider the unique observed development scores and an all-negative sentinel greater than 1; a score equal to the threshold is accepted. Select highest balanced accuracy, then lowest number of false positives, then highest threshold. Freeze the selected thresholds before running held-out inference. Report TP, TN, FP, FN and balanced accuracy per regime for holdout; preserve per-network-seed rows. This diagnostic has a 1:1 synthetic prior, uses no temporal smoothing, and does not estimate real-world false alarms.

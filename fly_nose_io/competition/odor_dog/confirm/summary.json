@@ -1,0 +1,610 @@
+{
+  "nominal_trajectories": 1920,
+  "negative_trajectories": 48,
+  "networks": [
+    63093,
+    63094,
+    63095,
+    63096,
+    63097,
+    63098
+  ],
+  "episode_count": 40,
+  "host_seconds": 48.79329520200008,
+  "workers": 12,
+  "methods": {
+    "connectome": {
+      "correct": 468,
+      "n": 480,
+      "counts": {
+        "correct_target_stop": 468,
+        "timeout": 12
+      },
+      "accepted_forward_ms": {
+        "sum": 2175480.0,
+        "min": 2180.0,
+        "median": 6400.0,
+        "max": 9500.0
+      },
+      "cutoff_ms": {
+        "sum": 2175480.0,
+        "min": 2180.0,
+        "median": 6400.0,
+        "max": 9500.0
+      },
+      "target_distance_at_rest_m": {
+        "sum": 14.83019719909314,
+        "min": 0.018947698171338373,
+        "median": 0.027393480651698998,
+        "max": 0.2516196445387608
+      },
+      "scan_contact_samples": 0,
+      "correct_by_network": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78
+      ],
+      "negative_counts": {
+        "no_emission timeout": 6,
+        "offline sensor_offline": 6
+      },
+      "negative_trials": [
+        {
+          "network_seed": 63093,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63093,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63094,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63094,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63095,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63095,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63096,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63096,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63097,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63097,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63098,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63098,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        }
+      ],
+      "real_minus_pp": 0.0,
+      "paired_ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "rewired": {
+      "correct": 25,
+      "n": 480,
+      "counts": {
+        "timeout": 430,
+        "correct_target_stop": 25,
+        "wrong_decoy_stop": 25
+      },
+      "accepted_forward_ms": {
+        "sum": 4266140.0,
+        "min": 2180.0,
+        "median": 9500.0,
+        "max": 9500.0
+      },
+      "cutoff_ms": {
+        "sum": 4266140.0,
+        "min": 2180.0,
+        "median": 9500.0,
+        "max": 9500.0
+      },
+      "target_distance_at_rest_m": {
+        "sum": 78.65601700953539,
+        "min": 0.01974767121668688,
+        "median": 0.11339992652774188,
+        "max": 0.2524864376592172
+      },
+      "scan_contact_samples": 0,
+      "correct_by_network": [
+        2,
+        2,
+        2,
+        3,
+        5,
+        11
+      ],
+      "negative_counts": {
+        "no_emission timeout": 6,
+        "offline sensor_offline": 6
+      },
+      "negative_trials": [
+        {
+          "network_seed": 63093,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63093,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63094,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63094,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63095,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63095,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63096,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63096,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63097,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63097,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63098,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63098,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        }
+      ],
+      "real_minus_pp": 92.29166666666667,
+      "paired_ci95_pp": [
+        83.54166666666666,
+        98.75
+      ]
+    },
+    "random": {
+      "correct": 37,
+      "n": 480,
+      "counts": {
+        "timeout": 404,
+        "correct_target_stop": 37,
+        "wrong_decoy_stop": 39
+      },
+      "accepted_forward_ms": {
+        "sum": 4142900.0,
+        "min": 2180.0,
+        "median": 9500.0,
+        "max": 9500.0
+      },
+      "cutoff_ms": {
+        "sum": 4142900.0,
+        "min": 2180.0,
+        "median": 9500.0,
+        "max": 9500.0
+      },
+      "target_distance_at_rest_m": {
+        "sum": 76.56031905210261,
+        "min": 0.018947698171338373,
+        "median": 0.11970909905242172,
+        "max": 0.2524864376592172
+      },
+      "scan_contact_samples": 0,
+      "correct_by_network": [
+        8,
+        2,
+        6,
+        4,
+        8,
+        9
+      ],
+      "negative_counts": {
+        "no_emission timeout": 6,
+        "offline sensor_offline": 6
+      },
+      "negative_trials": [
+        {
+          "network_seed": 63093,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63093,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63094,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63094,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63095,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63095,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63096,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63096,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63097,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63097,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63098,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63098,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        }
+      ],
+      "real_minus_pp": 89.79166666666667,
+      "paired_ci95_pp": [
+        82.5,
+        95.83333333333334
+      ]
+    },
+    "class_mean": {
+      "correct": 480,
+      "n": 480,
+      "counts": {
+        "correct_target_stop": 480
+      },
+      "accepted_forward_ms": {
+        "sum": 2114280.0,
+        "min": 2180.0,
+        "median": 4370.0,
+        "max": 6640.0
+      },
+      "cutoff_ms": {
+        "sum": 2114280.0,
+        "min": 2180.0,
+        "median": 4370.0,
+        "max": 6640.0
+      },
+      "target_distance_at_rest_m": {
+        "sum": 13.118254586759603,
+        "min": 0.018947698171338373,
+        "median": 0.027393480651698998,
+        "max": 0.033351053732437436
+      },
+      "scan_contact_samples": 0,
+      "correct_by_network": [
+        80,
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "negative_counts": {
+        "no_emission timeout": 6,
+        "offline sensor_offline": 6
+      },
+      "negative_trials": [
+        {
+          "network_seed": 63093,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63093,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63094,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63094,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63095,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63095,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63096,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63096,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63097,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63097,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        },
+        {
+          "network_seed": 63098,
+          "condition": "no_emission",
+          "visited": [
+            0,
+            1
+          ],
+          "active_walk_ms": 9500,
+          "accepted_forward": 38
+        },
+        {
+          "network_seed": 63098,
+          "condition": "offline",
+          "visited": [],
+          "active_walk_ms": 0,
+          "accepted_forward": 0
+        }
+      ],
+      "real_minus_pp": -2.5,
+      "paired_ci95_pp": [
+        -7.499999999999996,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "uuid_only": {
+    "exact_uuid/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "template_jaccard/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "exact_uuid/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "template_jaccard/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "connectome/raw": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "connectome/normalized": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "rewired/raw": {
+      "correct": 94,
+      "ties": 0,
+      "wrong": 2,
+      "half_tie_accuracy": 0.9791666666666666
+    },
+    "rewired/normalized": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "random/raw": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "random/normalized": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    }
+  },
+  "full_features": {
+    "exact_uuid/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "template_jaccard/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "exact_uuid/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "template_jaccard/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "connectome/raw": {
+      "correct": 87,
+      "ties": 0,
+      "wrong": 9,
+      "half_tie_accuracy": 0.90625
+    },
+    "connectome/normalized": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "rewired/raw": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "rewired/normalized": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "random/raw": {
+      "correct": 88,
+      "ties": 0,
+      "wrong": 8,
+      "half_tie_accuracy": 0.9166666666666666
+    },
+    "random/normalized": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    }
+  },
+  "name_omitted": {
+    "exact_uuid/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "template_jaccard/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "exact_uuid/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "template_jaccard/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "connectome/raw": {
+      "correct": 89,
+      "ties": 0,
+      "wrong": 7,
+      "half_tie_accuracy": 0.9270833333333334
+    },
+    "connectome/normalized": {
+      "correct": 91,
+      "ties": 0,
+      "wrong": 5,
+      "half_tie_accuracy": 0.9479166666666666
+    },
+    "rewired/raw": {
+      "correct": 92,
+      "ties": 0,
+      "wrong": 4,
+      "half_tie_accuracy": 0.9583333333333334
+    },
+    "rewired/normalized": {
+      "correct": 92,
+      "ties": 0,
+      "wrong": 4,
+      "half_tie_accuracy": 0.9583333333333334
+    },
+    "random/raw": {
+      "correct": 78,
+      "ties": 0,
+      "wrong": 18,
+      "half_tie_accuracy": 0.8125
+    },
+    "random/normalized": {
+      "correct": 93,
+      "ties": 0,
+      "wrong": 3,
+      "half_tie_accuracy": 0.96875
+    }
+  },
+  "session_omitted": {
+    "exact_uuid/raw": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "template_jaccard/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/raw": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "exact_uuid/normalized": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "template_jaccard/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "encoder_cosine/normalized": {
+      "correct": 32,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    },
+    "connectome/raw": {
+      "correct": 65,
+      "ties": 0,
+      "wrong": 31,
+      "half_tie_accuracy": 0.6770833333333334
+    },
+    "connectome/normalized": {
+      "correct": 87,
+      "ties": 0,
+      "wrong": 9,
+      "half_tie_accuracy": 0.90625
+    },
+    "rewired/raw": {
+      "correct": 88,
+      "ties": 0,
+      "wrong": 8,
+      "half_tie_accuracy": 0.9166666666666666
+    },
+    "rewired/normalized": {
+      "correct": 87,
+      "ties": 0,
+      "wrong": 9,
+      "half_tie_accuracy": 0.90625
+    },
+    "random/raw": {
+      "correct": 74,
+      "ties": 0,
+      "wrong": 22,
+      "half_tie_accuracy": 0.7708333333333334
+    },
+    "random/normalized": {
+      "correct": 96,
+      "ties": 0,
+      "wrong": 0,
+      "half_tie_accuracy": 1.0
+    }
+  },
+  "shared_only": {
+    "exact_uuid/raw": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "template_jaccard/raw": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "encoder_cosine/raw": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "exact_uuid/normalized": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "template_jaccard/normalized": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "encoder_cosine/normalized": {
+      "correct": 0,
+      "ties": 32,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "connectome/raw": {
+      "correct": 0,
+      "ties": 96,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "connectome/normalized": {
+      "correct": 0,
+      "ties": 96,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "rewired/raw": {
+      "correct": 0,
+      "ties": 96,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "rewired/normalized": {
+      "correct": 0,
+      "ties": 96,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "random/raw": {
+      "correct": 0,
+      "ties": 96,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    },
+    "random/normalized": {
+      "correct": 0,
+      "ties": 96,
+      "wrong": 0,
+      "half_tie_accuracy": 0.5
+    }
+  }
+}

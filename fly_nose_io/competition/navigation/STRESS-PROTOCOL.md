@@ -1,0 +1,7 @@
+# Second-round transfer test
+
+The initial 48 held-out fields favored a multi-position log-distance fit. They were generated with the same broad mean path-loss law used by that fit. Freeze the following before opening seeds **2000–2047**. Each fresh seed receives both a mild radio field from the original family and a stressed copy sharing its geometry, packet schedule and nominal propagation.
+
+- Add strong small-scale spatial ripple (3 dB + 2 dB amplitudes in two nonparallel directions), periodic time-varying shadow (up to 7 dB), and deterministic packet outages lasting two seconds per 19-second period with a seed-specific phase. Use observable packets only. These are synthetic sensitivity conditions, uncalibrated for this room.
+- Keep the primary methods' frozen configuration. Add a comparator which infers a local ascent direction by weighted linear regression of dBm on the receiver's *estimated* relative displacement. This algorithm has no path-loss exponent or target distance model. Use the same survey and motor policy as the fitted-source method. Gaussian spatial width 0.5 m, regression regularizer 0.01, projected step 0.6 m. Do not adjust its parameters after scoring.
+- Re-run the conventional probe, stock fly, RSS fit, fly-gated fit and local gradient on both conditions. Analyze all 48 paired seeds in each condition plus the between-condition outcomes for each method. Score successes within the original 7 cm radius / 45 s budget. Hold all real-world claims open.

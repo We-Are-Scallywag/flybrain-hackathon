@@ -1,0 +1,52 @@
+[
+  {
+    "scene": "open",
+    "start_s": 0.0,
+    "end_s": 9.44
+  },
+  {
+    "scene": "profiles",
+    "start_s": 9.44,
+    "end_s": 22.52
+  },
+  {
+    "scene": "body",
+    "start_s": 22.52,
+    "end_s": 34.48
+  },
+  {
+    "scene": "worlds",
+    "start_s": 34.48,
+    "end_s": 52.88
+  },
+  {
+    "scene": "holdout",
+    "start_s": 52.88,
+    "end_s": 64.84
+  },
+  {
+    "scene": "learned",
+    "start_s": 64.84,
+    "end_s": 76.12
+  },
+  {
+    "scene": "gpu",
+    "start_s": 76.12,
+    "end_s": 90.68
+  },
+  {
+    "scene": "chip",
+    "start_s": 90.68,
+    "end_s": 104.84
+  },
+  {
+    "scene": "pair",
+    "start_s": 104.84,
+    "end_s": 117.84
+  },
+  {
+    "scene": "motor",
+    "start_s": 117.84,
+    "end_s": 134.48
+  }
+]

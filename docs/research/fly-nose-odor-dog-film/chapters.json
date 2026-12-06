@@ -1,0 +1,27 @@
+[
+  {
+    "scene": "open",
+    "start_s": 0.0,
+    "end_s": 8.64
+  },
+  {
+    "scene": "holdout",
+    "start_s": 8.64,
+    "end_s": 20.32
+  },
+  {
+    "scene": "body",
+    "start_s": 20.32,
+    "end_s": 38.44
+  },
+  {
+    "scene": "gpu",
+    "start_s": 38.44,
+    "end_s": 49.08
+  },
+  {
+    "scene": "chip",
+    "start_s": 49.08,
+    "end_s": 60.32
+  }
+]

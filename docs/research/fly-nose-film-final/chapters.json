@@ -1,0 +1,62 @@
+[
+  {
+    "scene": "open",
+    "start_s": 0.0,
+    "end_s": 7.416666666666667
+  },
+  {
+    "scene": "circuit",
+    "start_s": 7.416666666666667,
+    "end_s": 18.875
+  },
+  {
+    "scene": "duel",
+    "start_s": 18.875,
+    "end_s": 41.083333333333336
+  },
+  {
+    "scene": "cells",
+    "start_s": 41.083333333333336,
+    "end_s": 52.541666666666664
+  },
+  {
+    "scene": "recognition",
+    "start_s": 52.541666666666664,
+    "end_s": 70.875
+  },
+  {
+    "scene": "team_benchmark",
+    "start_s": 70.875,
+    "end_s": 87.91666666666667
+  },
+  {
+    "scene": "hero",
+    "start_s": 87.91666666666667,
+    "end_s": 97.45833333333333
+  },
+  {
+    "scene": "matched",
+    "start_s": 97.45833333333333,
+    "end_s": 114.25
+  },
+  {
+    "scene": "venue_wall",
+    "start_s": 114.25,
+    "end_s": 129.625
+  },
+  {
+    "scene": "embodied",
+    "start_s": 129.625,
+    "end_s": 144.625
+  },
+  {
+    "scene": "phone",
+    "start_s": 144.625,
+    "end_s": 171.5
+  },
+  {
+    "scene": "close",
+    "start_s": 171.5,
+    "end_s": 177.41666666666666
+  }
+]

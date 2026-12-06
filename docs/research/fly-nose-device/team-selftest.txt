@@ -1,0 +1,22 @@
+variant    seed KCactive    T/D T/D decoy decoy>=T T/D same  invar  appr T  appr D
+                   %           louder (louder)      mfrmin/max
+connectome    0    10.5%   5.10      4.49     0.0%     2.34   0.18    1.00    0.21
+connectome    1    11.0%   4.06      3.80     0.0%     2.69   0.35    1.00    0.25
+connectome    2    10.6%   4.82      4.13     0.0%     2.40   0.24    1.00    0.22
+rewired       0    10.5%   2.18      2.18     0.0%     1.88   0.73    1.00    0.46
+rewired       1     9.5%   2.62      2.61     0.0%     2.73   0.73    1.00    0.39
+rewired       2     9.5%   2.33      2.32     0.0%     1.87   0.56    1.00    0.43
+random        0    12.3%   3.97      2.78     0.0%     2.00   0.21    1.00    0.26
+random        1    11.4%   4.02      3.25     0.0%     2.42   0.15    1.00    0.26
+random        2    12.3%   3.96      3.34     0.0%     2.11   0.21    1.00    0.26
+
+mean over seeds
+connectome         10.7%   4.66      4.14     0.0%     2.48   0.26    1.00    0.23
+rewired             9.9%   2.38      2.37     0.0%     2.16   0.67    1.00    0.43
+random             12.0%   3.98      3.12     0.0%     2.18   0.19    1.00    0.26
+
+T/D: approach to the learned target / mean approach to 40 random decoys (same loudness).
+T/D decoy louder: target at -70 dBm vs decoys at -50 dBm. decoy>=T: share of those decoys
+scoring at least the target. T/D mfr: decoys sharing the target's manufacturer token.
+invar: min/max of the target's approach at -90..-50 dBm (1 = fully concentration-invariant).
+10 targets x 40 decoys per row; 75s

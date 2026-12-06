@@ -1,0 +1,85 @@
+[
+  {
+    "id": "open",
+    "lines": [
+      "In our simulation, two phones are transmitting. Can a robot use a fly’s smell circuit to reach the one we taught it?"
+    ]
+  },
+  {
+    "id": "circuit",
+    "lines": [
+      "We extracted four thousand, three hundred thirty-seven neurons from the right-side fly smell circuit.",
+      "Bluetooth identifiers drive receptor inputs. Signal strength sets their intensity."
+    ]
+  },
+  {
+    "id": "duel",
+    "lines": [
+      "In this simulated room, both robots share a movement algorithm. The fly selects its taught phone. The loudest signal leads to the decoy.",
+      "Across forty-eight fields, the fly reached twenty-seven targets and zero decoys. Loudest signal reached five targets and twenty-six decoys. Exact matching and shuffled wiring tied or beat the fly."
+    ]
+  },
+  {
+    "id": "cells",
+    "lines": [
+      "One teaching window stores a pattern of active Kenyon cells.",
+      "Much of that pattern survives when the target gets weaker.",
+      "A louder decoy produces a different pattern. These packets are synthetic."
+    ]
+  },
+  {
+    "id": "recognition",
+    "lines": [
+      "What if the identity itself is uncertain? We taught one noisy synthetic advert, then asked each method to pick the target from ten.",
+      "The fly picked correctly twenty-seven percent of the time. Shuffled wiring scored thirty-seven percent. A plain field-overlap matcher scored fifty-nine."
+    ]
+  },
+  {
+    "id": "team_benchmark",
+    "lines": [
+      "On seventy-five simulated fields, fly wiring reached eighteen percent of targets. Shuffled wiring reached nineteen percent. Filtered signal strength reached twenty-five.",
+      "The intended learning control learned an unrelated odor. The benefit of learning remains unknown."
+    ]
+  },
+  {
+    "id": "hero",
+    "lines": [
+      "In our captured room, this replay follows logged poses. The robot samples radio strength as it moves. Only the viewer sees the target."
+    ]
+  },
+  {
+    "id": "matched",
+    "lines": [
+      "On seventy-five fresh matched fields, spatial search reached twenty-five targets. Filtered signal strength reached sixteen. Spatial search also hit walls more often.",
+      "Adding the fly or shuffled gate changed no commands. These gains belong to the search algorithm."
+    ]
+  },
+  {
+    "id": "venue_wall",
+    "lines": [
+      "In physics simulation, the scanned wall triggers a stop when the torso comes within sixteen centimeters. Target and decoy packets are still arriving.",
+      "Remove only that wall, and the signal-strength probe keeps walking through the same pose."
+    ]
+  },
+  {
+    "id": "embodied",
+    "lines": [
+      "In physics simulation, a target starts twenty-four centimeters ahead. Both bodies run the fly circuit.",
+      "Restarting the gait times out. Resuming it reaches the target in nine seconds. The signal-strength control tied that time."
+    ]
+  },
+  {
+    "id": "phone",
+    "lines": [
+      "On battery power, a manual quarter-second gait cycled the supported feet. An early reply triggered a backup stand.",
+      "For a separate three-second wireless floor command, the operator reported, “Center entered the circle and dog stopped upright.” Physical stop latency remains unmeasured.",
+      "In a separate test, our receiver heard Brian’s iPhone twenty-eight times in twenty-five seconds. Replaying those signals, the fly and both controls tied."
+    ]
+  },
+  {
+    "id": "close",
+    "lines": [
+      "The original wiring underperformed on recognition. Its steering advantage remains unproven."
+    ]
+  }
+]

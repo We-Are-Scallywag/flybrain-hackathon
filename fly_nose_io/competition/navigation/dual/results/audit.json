@@ -1,0 +1,33 @@
+{
+  "source_trials": 192,
+  "max_sampled_dense_score_error": 1.862645149230957e-09,
+  "counts": {
+    "exact_uuid": {
+      "windows": 2604,
+      "accepted_motion_requests": 2452,
+      "trials": 48
+    },
+    "strongest_rssi": {
+      "windows": 2703,
+      "accepted_motion_requests": 2547,
+      "trials": 48,
+      "simultaneous_wrong_choice": 1913,
+      "simultaneous_equal_score": 21
+    },
+    "connectome": {
+      "windows": 2704,
+      "accepted_motion_requests": 2330,
+      "trials": 48,
+      "simultaneous_both_above_threshold": 203,
+      "simultaneous_decoy_above_threshold": 203,
+      "simultaneous_wrong_choice": 72
+    },
+    "rewired": {
+      "windows": 2708,
+      "accepted_motion_requests": 2530,
+      "trials": 48,
+      "simultaneous_both_above_threshold": 518,
+      "simultaneous_decoy_above_threshold": 518
+    }
+  }
+}

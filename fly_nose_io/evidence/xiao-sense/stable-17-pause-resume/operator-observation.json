@@ -1,0 +1,14 @@
+{
+  "operator": "Brett",
+  "method": "Visual observation during the second XIAO USB capture",
+  "instruction": "Pause advertising on the iPhone 17 Pro Max for five seconds, then restart it with the same UUID, leaving Refresh untouched. Observe the XIAO indicator.",
+  "operator_response_verbatim": "Paused and restarted; saw the light go off and on",
+  "timing": "The operator did not timestamp the taps. Device-clock intervals in the raw log measure observation windows, not tap-to-LED latency.",
+  "receiver": "XIAO ESP32-S3",
+  "transmitters": [
+    "iPhone 17 Pro Max in foreground"
+  ],
+  "second_selector": "Locally generated negative-control UUID, not advertised by the team",
+  "physical_output": "XIAO diagnostic LED",
+  "robot_connected": false
+}

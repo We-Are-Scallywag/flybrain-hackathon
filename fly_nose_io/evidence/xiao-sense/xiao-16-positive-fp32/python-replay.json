@@ -1,0 +1,1183 @@
+{
+  "status": "match",
+  "scope": "LED diagnostic intent only; supplied UUID roles, no motion or image attestation",
+  "pack_sha256": "9596f0404a6b78f2d0e4b749bf3c67ecfaa30af256e995c9d850637cc53fdf23",
+  "reference_source_sha256": {
+    "model": "572d580d9900a5fc0edfecb2306324032bee1a14b3d1649b63055b8660bd1eca",
+    "encoder": "284eda3bb6a53dd466e0b323099790601fd6dcd7ec5b7cd17c9c21f06e640cbf"
+  },
+  "reference_seed": 0,
+  "uuid_roles": {
+    "target": "69f6aee6-9264-4773-b277-e8c8d79f6db5",
+    "decoy": "d86f5d29-2062-4dfb-9200-540987c7829c"
+  },
+  "window_ms": 500,
+  "score_printed_decimals": 4,
+  "max_score_absolute_tolerance": 5.02e-05,
+  "max_observed_absolute_error": 4.84915733337532e-05,
+  "diagnostic_windows": 60,
+  "checked_windows": 60,
+  "checked_scores": 120,
+  "teaching_end_ms": 500,
+  "first_checked_end_ms": 500,
+  "last_checked_end_ms": 30000,
+  "scan_prefix_verified": true,
+  "skipped_before_interval": 0,
+  "skipped_after_interval": 0,
+  "interval_end_reason": null,
+  "last_partial_host_line": false,
+  "trailing_unparsed_line": false,
+  "coverage": "Only raw-verified closed windows in the stated interval were scored.",
+  "raw_without_diagnostic": [],
+  "usb_drops_at_first": 0,
+  "usb_drops_at_last": 0,
+  "missing_internal_diagnostics": 0,
+  "selection_counts": {
+    "teaching": 1,
+    "target": 59
+  },
+  "mismatches": [],
+  "windows": [
+    {
+      "end_ms": 500,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        0.0,
+        0.0
+      ],
+      "device_scores": [
+        0.0,
+        0.0
+      ],
+      "python_selected": "teaching",
+      "device_selected": "teaching",
+      "python_intent": "stop",
+      "device_intent": "stop"
+    },
+    {
+      "end_ms": 1000,
+      "median_dbm": [
+        -51,
+        null
+      ],
+      "python_scores": [
+        0.91256183385849,
+        0.0
+      ],
+      "device_scores": [
+        0.9126,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 1500,
+      "median_dbm": [
+        -51.0,
+        null
+      ],
+      "python_scores": [
+        0.91256183385849,
+        0.0
+      ],
+      "device_scores": [
+        0.9126,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 2000,
+      "median_dbm": [
+        -51,
+        null
+      ],
+      "python_scores": [
+        0.91256183385849,
+        0.0
+      ],
+      "device_scores": [
+        0.9126,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 2500,
+      "median_dbm": [
+        -53.5,
+        null
+      ],
+      "python_scores": [
+        0.9259213209152222,
+        0.0
+      ],
+      "device_scores": [
+        0.9259,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 3000,
+      "median_dbm": [
+        -56.5,
+        null
+      ],
+      "python_scores": [
+        0.9962298274040222,
+        0.0
+      ],
+      "device_scores": [
+        0.9962,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 3500,
+      "median_dbm": [
+        -62.0,
+        null
+      ],
+      "python_scores": [
+        0.8768724799156189,
+        0.0
+      ],
+      "device_scores": [
+        0.8769,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 4000,
+      "median_dbm": [
+        -62.0,
+        null
+      ],
+      "python_scores": [
+        0.8768724799156189,
+        0.0
+      ],
+      "device_scores": [
+        0.8769,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 4500,
+      "median_dbm": [
+        -56.0,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 5000,
+      "median_dbm": [
+        -53,
+        null
+      ],
+      "python_scores": [
+        0.9259213209152222,
+        0.0
+      ],
+      "device_scores": [
+        0.9259,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 5500,
+      "median_dbm": [
+        -56.0,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 6000,
+      "median_dbm": [
+        -65,
+        null
+      ],
+      "python_scores": [
+        0.8321207165718079,
+        0.0
+      ],
+      "device_scores": [
+        0.8321,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 6500,
+      "median_dbm": [
+        -52,
+        null
+      ],
+      "python_scores": [
+        0.9140338897705078,
+        0.0
+      ],
+      "device_scores": [
+        0.914,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 7000,
+      "median_dbm": [
+        -66,
+        null
+      ],
+      "python_scores": [
+        0.8321207165718079,
+        0.0
+      ],
+      "device_scores": [
+        0.8321,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 7500,
+      "median_dbm": [
+        -61.0,
+        null
+      ],
+      "python_scores": [
+        0.9151387214660645,
+        0.0
+      ],
+      "device_scores": [
+        0.9151,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 8000,
+      "median_dbm": [
+        -55.0,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 8500,
+      "median_dbm": [
+        -64,
+        null
+      ],
+      "python_scores": [
+        0.8422039747238159,
+        0.0
+      ],
+      "device_scores": [
+        0.8422,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 9000,
+      "median_dbm": [
+        -56.5,
+        null
+      ],
+      "python_scores": [
+        0.9962298274040222,
+        0.0
+      ],
+      "device_scores": [
+        0.9962,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 9500,
+      "median_dbm": [
+        -57,
+        null
+      ],
+      "python_scores": [
+        0.9962298274040222,
+        0.0
+      ],
+      "device_scores": [
+        0.9962,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 10000,
+      "median_dbm": [
+        -57,
+        null
+      ],
+      "python_scores": [
+        0.9962298274040222,
+        0.0
+      ],
+      "device_scores": [
+        0.9962,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 10500,
+      "median_dbm": [
+        -54,
+        null
+      ],
+      "python_scores": [
+        0.9445533156394958,
+        0.0
+      ],
+      "device_scores": [
+        0.9446,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 11000,
+      "median_dbm": [
+        -59.0,
+        null
+      ],
+      "python_scores": [
+        0.9253065586090088,
+        0.0
+      ],
+      "device_scores": [
+        0.9253,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 11500,
+      "median_dbm": [
+        -56.0,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 12000,
+      "median_dbm": [
+        -55,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 12500,
+      "median_dbm": [
+        -55,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 13000,
+      "median_dbm": [
+        -62.5,
+        null
+      ],
+      "python_scores": [
+        0.8605998158454895,
+        0.0
+      ],
+      "device_scores": [
+        0.8606,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 13500,
+      "median_dbm": [
+        -54.5,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 14000,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 14500,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 15000,
+      "median_dbm": [
+        -55.5,
+        null
+      ],
+      "python_scores": [
+        0.9670251607894897,
+        0.0
+      ],
+      "device_scores": [
+        0.967,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 15500,
+      "median_dbm": [
+        -52,
+        null
+      ],
+      "python_scores": [
+        0.9140338897705078,
+        0.0
+      ],
+      "device_scores": [
+        0.914,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 16000,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 16500,
+      "median_dbm": [
+        -52.0,
+        null
+      ],
+      "python_scores": [
+        0.9140338897705078,
+        0.0
+      ],
+      "device_scores": [
+        0.914,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 17000,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 17500,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 18000,
+      "median_dbm": [
+        -57,
+        null
+      ],
+      "python_scores": [
+        0.9962298274040222,
+        0.0
+      ],
+      "device_scores": [
+        0.9962,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 18500,
+      "median_dbm": [
+        -60.5,
+        null
+      ],
+      "python_scores": [
+        0.9151387214660645,
+        0.0
+      ],
+      "device_scores": [
+        0.9151,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 19000,
+      "median_dbm": [
+        -55.0,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 19500,
+      "median_dbm": [
+        -56.0,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 20000,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 20500,
+      "median_dbm": [
+        -53.0,
+        null
+      ],
+      "python_scores": [
+        0.9259213209152222,
+        0.0
+      ],
+      "device_scores": [
+        0.9259,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 21000,
+      "median_dbm": [
+        -55.5,
+        null
+      ],
+      "python_scores": [
+        0.9670251607894897,
+        0.0
+      ],
+      "device_scores": [
+        0.967,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 21500,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 22000,
+      "median_dbm": [
+        -55,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 22500,
+      "median_dbm": [
+        -55,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 23000,
+      "median_dbm": [
+        -54.5,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 23500,
+      "median_dbm": [
+        -53,
+        null
+      ],
+      "python_scores": [
+        0.9259213209152222,
+        0.0
+      ],
+      "device_scores": [
+        0.9259,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 24000,
+      "median_dbm": [
+        -54.0,
+        null
+      ],
+      "python_scores": [
+        0.9445533156394958,
+        0.0
+      ],
+      "device_scores": [
+        0.9446,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 24500,
+      "median_dbm": [
+        -53.5,
+        null
+      ],
+      "python_scores": [
+        0.9259213209152222,
+        0.0
+      ],
+      "device_scores": [
+        0.9259,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 25000,
+      "median_dbm": [
+        -53,
+        null
+      ],
+      "python_scores": [
+        0.9259213209152222,
+        0.0
+      ],
+      "device_scores": [
+        0.9259,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 25500,
+      "median_dbm": [
+        -44,
+        null
+      ],
+      "python_scores": [
+        0.91256183385849,
+        0.0
+      ],
+      "device_scores": [
+        0.9126,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 26000,
+      "median_dbm": [
+        -55,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 26500,
+      "median_dbm": [
+        -41,
+        null
+      ],
+      "python_scores": [
+        0.91256183385849,
+        0.0
+      ],
+      "device_scores": [
+        0.9126,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 27000,
+      "median_dbm": [
+        -53.5,
+        null
+      ],
+      "python_scores": [
+        0.9259213209152222,
+        0.0
+      ],
+      "device_scores": [
+        0.9259,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 27500,
+      "median_dbm": [
+        -55,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 28000,
+      "median_dbm": [
+        -59.0,
+        null
+      ],
+      "python_scores": [
+        0.9253065586090088,
+        0.0
+      ],
+      "device_scores": [
+        0.9253,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 28500,
+      "median_dbm": [
+        -57,
+        null
+      ],
+      "python_scores": [
+        0.9962298274040222,
+        0.0
+      ],
+      "device_scores": [
+        0.9962,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 29000,
+      "median_dbm": [
+        -46.0,
+        null
+      ],
+      "python_scores": [
+        0.91256183385849,
+        0.0
+      ],
+      "device_scores": [
+        0.9126,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 29500,
+      "median_dbm": [
+        -56,
+        null
+      ],
+      "python_scores": [
+        1.0,
+        0.0
+      ],
+      "device_scores": [
+        1.0,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    },
+    {
+      "end_ms": 30000,
+      "median_dbm": [
+        -55.0,
+        null
+      ],
+      "python_scores": [
+        0.9645515084266663,
+        0.0
+      ],
+      "device_scores": [
+        0.9646,
+        0.0
+      ],
+      "python_selected": "target",
+      "device_selected": "target",
+      "python_intent": "forward",
+      "device_intent": "forward"
+    }
+  ],
+  "input_sha256": "c43343b9789631f6e3234e45180b7471bf9b9756f98f4169f126acad17216736"
+}

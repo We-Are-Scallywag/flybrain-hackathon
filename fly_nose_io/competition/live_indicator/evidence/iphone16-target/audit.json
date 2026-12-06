@@ -1,0 +1,54 @@
+{
+  "windows": 40,
+  "raw_sha256": "24534ca0534cf1515f932227edd4e988c39c00f5ac239dd482cf8a07773ba60c",
+  "identity": "operator-enrolled service UUIDs",
+  "enrolled_reports": [
+    20,
+    0
+  ],
+  "empty_windows": [
+    20,
+    40
+  ],
+  "teaching_end_ms": 1000,
+  "selected_after_teaching": {
+    "fly": {
+      "target_selections": 19,
+      "decoy_selections": 0,
+      "abstentions": 19,
+      "ties": 0
+    },
+    "strongest": {
+      "target_selections": 19,
+      "decoy_selections": 0,
+      "abstentions": 19,
+      "ties": 0
+    },
+    "exact": {
+      "target_selections": 19,
+      "decoy_selections": 0,
+      "abstentions": 19,
+      "ties": 0
+    }
+  },
+  "online_replay_max_abs_score_error": 0.0,
+  "computed_before_capture_return": 40,
+  "callback_to_decision_ms": {
+    "n": 40,
+    "p50": 1.3838705,
+    "p95": 5.891924199999999,
+    "maximum": 6.98108
+  },
+  "signal_present_callback_to_decision_ms": {
+    "n": 20,
+    "p50": 4.387442999999999,
+    "p95": 6.138924950000001,
+    "maximum": 6.98108
+  },
+  "nominal_window_end_to_decision_ms": {
+    "n": 40,
+    "p50": 43.835043499999756,
+    "p95": 97.56692279999969,
+    "maximum": 101.28820300000007
+  }
+}

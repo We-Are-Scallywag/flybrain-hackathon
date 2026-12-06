@@ -1,0 +1,2 @@
+trial,controller,target_source,target_reports,decoy_reports,found,arrival_s,elapsed_s,wrong_phone_selected,selections_scored,motion_commands,outcome
+supervised-search-01,live clear-lane fly circuit,physical Spark HCI,0,0,no,,30.222,,0,0,no_recent_teachable_target

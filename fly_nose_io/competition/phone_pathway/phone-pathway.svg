@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1080pt" height="648pt" viewBox="0 0 1080 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648
+L 1080 648
+L 1080 0
+L 0 0
+z
+" style="fill: #10202c"/>
+  </g>
+  <g id="axes_1">
+   <g clip-path="url(#pf22dc07742)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAALYAAACoCAYAAABNLBTvAAAEpklEQVR4nO3dy3HbMBQFUDvjXlJEGkgdriPL1JFqkiJSTbLJQtZENAQD4MPVOTuPLZKi7zw+Avw8v/7++efpn1+v3596fPnx7c3Prcu5/Fzvunudue7Zqny33ly0LvNoeZ8+vCYoSLCJ9Pz5y9c/7/9ZvxGHxRmHtCrrrvLd0toxFZtIgk2kw1bk+jB5STtQV5X/W6t79r9RER6aYBNJsIn03DrzWLUPPXN2a7aj7WjdxhH7Z8TMcu+6e6nYRBJsIjUP9/UeCm995p7P3WN0G3G0zVValkpm75PWoUwVm0iCTSTBJtKbHru1n7z+Xa8Z/djsHvvS7B5+xDIr9f4rt0vFJpJgE2n6jQYzrBzS212lKyNXDgWq2EQSbCIJNpGae+zVfejRMNvs7ag4XFbpPGCHO3RUbCIJNpG6h/tGX/k3at0rl9G7/NbfXapyiH9PlTZOxSaSYBNJsIk0pccebfa07Q5DaatvtN7tPOl6OSo2kQSbSN038+6marux+3490rrPZ/xvVGwiCTaRXo5+ufuowojtP/PFUTMeY7ayDTpzVljFJpJgE0mwiTRkuK9Sjz3bWTOuO75xrZXhPmgk2EQa8tawM2eYHkXVIb17eMQZfJBgE0mwibT02X0JfWKrKkOlvc8AOfNm7VvruubNvDwcwSbS4dV9I/QetnqvsNttZnD1FZQj9snK1tDVfXBBsIkk2EQq86qOHR5Ne4/Zw2W9y5j93JUzn+viVR3EE2wiPb/+/nmzFdnxZt4eu2//DLu3hio2kQSbSEsfcTbj7PeeC4x61l31SaZVLhKr2sap2EQSbCIJNpHeDPfNuCB+h15w9Xereu5ya5lnfrdeKjaRBJtI3cN9K++Jm3Hf3ohtWXmoHXUh0m4XYPVSsYkk2EQSbCKVudEA/ufo/OqaF5gST7CJpBUhkopNJMEmkmATSbCJJNhEEmwiTX+MMIzUeoWgik0kwSaSmUciqdhEEmwiCTaRBJtIgk0kwSaSYBNJsIkk2EQSbCK5uo/Seh+RrGITSbCJtPStYbCKik0kwSaSYBPJHTSBnBup2IQSbCJpRTYx4yWluzvaJyo2kQSbSIJNJD32BxhWq0vFJpJgE+lNK2JIiRQqNpEEm0jdoyJGBPrN3net7x9vXfeMFnX2PlCxiSTYRBJsIg2ZeeztwY56wTP7P45VOb9ydR8PR7CJ1NyKVDrkVzkUnmnHfTB6m7UiPBzBJpJgE+nU4b4kq/fBjj32CK3fW8UmkmATaft7HrVB/ZLbGRWbSIJNJMEm0vThvhF93CP10Ul975n/NxWbSIJNJMN9g5ax2ugW73oZu7dEKjaRBJtIXmBaWHKrcGTEd1OxiSTYRBJsIm15M++R5N5zB1X2v4pNJMEm0kvrHxpu6v+70dt0vb7ZbeI9y6+yXSo2kQSbSIJNpOlX9z3qtDDnUrGJJNhE2uIRZ/csX3vD05OKTSjBJpJgE6l5Sv3a6GG8UX366GeajHDmdPhsvW9+a/1c7/5RsYkk2ETa/rkiVcxoKc6ctT2zjXMzL9wg2ETaYubxvfWtXPctVUc3Wrerd/srfe/LbVGxiSTYRBJsIv0FttwKd+9SBE8AAAAASUVORK5CYII=" id="imagee3235e0ac6" transform="scale(1 -1) translate(0 -120.96)" x="366.48" y="-135.36" width="131.04" height="120.96"/>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g clip-path="url(#p5da5417810)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAALYAAACoCAYAAABNLBTvAAAEu0lEQVR4nO3dwXHdNhQFUCuTQrxLekgDKcVVZJG+3IeX7kTZeb5+hjQ+/EAAl+dsLYE0dQd8BAji7Y+//n7/FOrbv58P/+3Pf77/cputbTyfx+Pvnf3blV45x6OfG6H3+vxWfyown2AT6W2VUmTV23Xvsatv36uULLvQYxNJsIm0TCny7Gz0oWdkovVYVW32Svq/zTy2HptIgk0kwSbS77NP4MiV9diIY/U+I/QMJ579zpUzrCvRYxNJsIlUMtw3Ylhn9K1w5os9Kzq7Hs92uD56bCIJNpEEm0jLTqk/unpqdvehrlX0PsdUXH89NpEEm0jLzjyeSS4VWv9vOwxX9p5HxWypHptIgk0kwSbSFsN9aVqnr0cPiV3tynPWYxNJsIk0tRTpHdqquEXveCtfxcxr13psPTaRBJtIgk2kS2vs0Sttqtrc+TxeceVHiVrP45m3++CBYBMpeuaxYoavtf1X2ph5m6/+bslodjSAB4JNpA+lyI7fB7n62NWbK62i6hxXKWH02EQSbCIJNpFOh/taZ6aeJdWQO9THrxi9FcgjNTYUE2wibTnzWHE7XWVYyufb/q9iRlePTSTBJpJgE2nLb/e1emX7iVmu3rFsRSOeM/TYRBJsIr29f/3yY7ivYujsuZ2ZX7U/au/qY/eqmNW7Yp1pdfsV9NhEEmwiCTaRtv+uyGimvPdhSp14gk2kLd/uq5B0y0/7zLINTOGAYBOpuRS5erbpyuNVzI6emXkrP7PKuk8vQUEjwSaSYBOp+7siRz/3s5/taWOHt8lm2rEGHn1sPTaRBJtIHxYaPFvlJfuZG/9UWLWUmnleo/+GemwiCTaRBJtIt327j2x6bCIJNpEEm0iCTSTBJpJgE0mwiSTYRBJsIjXvaLDjZ3jpV70z26+000OPTSTBJtJtX4Kq2CRz1TLLOeqxCSXYRBJsIg2psY/qJ7sDvGb38+/lM8JwQLCJdNvhvlXsuOHUaEoROCDYRBJsIjW/3beSuw6D7aDib1Px5qgem0iCTSTDfYtRZtXQYxNJsIkk2EQq2TWMbL3T/hbzQjHBJlLzcJ+30NiJHptIgk0kwSaSKfVNrTIUW/HsNeL5TY9NJMEmklKESHpsIgk2kS5d82j2sk71jgMzP6X8nItHvisCDwSbSIJNpGWH+1aZWRtt5nPHzGtsqw7oINhEWqYUObslX/2izV3KoBFGDwW2tqnHJpJgE0mwibRMjb2S3WrsVZ8fWp+bKl4JeG5Hj00kwSbSbUuR3cqNXYy+rnY04NYEm0iCTaTTFTTq0Ll6V5bMXF0z+rxMqXNrgk2k7uG+s9vko91LmNELAUbPzo024vpULDLWYxNJsIlkR4NPc8uNEW303MpHLPRo/b0Rx9ZjE0mwiSTYRPpQY8+s46qsel5Hx0t6VulVdf0N9xFPsIk0ZKGBW+1cq1x/e6lDMcEmkmAT6baLeR8lvy5QoWrK+8raX49NJMEm0rKlSMXL5q1ab5+vnktrm0eURP302EQSbCIJNpFKFvPeddp2hFWu6+702EQSbCK9vX/98qMUSdjE8qjNtJLlTOt1XWUD02etfzc7GnA7gk2kqTOPq3z9fqUyRSnVz5pH4gk2kQSbSP8BQv7oT1RbykwAAAAASUVORK5CYII=" id="image6590b2a652" transform="scale(1 -1) translate(0 -120.96)" x="887.04" y="-135.36" width="131.04" height="120.96"/>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_2">
+    <path d="M 223.56 442.421047
+L 397.00897 442.421047
+L 397.00897 431.006718
+L 223.56 431.006718
+z
+" clip-path="url(#p194b08a238)" style="fill: #76d5c5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 397.00897 442.421047
+L 430.957928 442.421047
+L 430.957928 431.006718
+L 397.00897 431.006718
+z
+" clip-path="url(#p194b08a238)" style="fill: #65859f"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 430.957928 442.421047
+L 565.92 442.421047
+L 565.92 431.006718
+L 430.957928 431.006718
+z
+" clip-path="url(#p194b08a238)" style="fill: #3d4d5b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 223.56 459.004129
+L 320.594624 459.004129
+L 320.594624 447.5898
+L 223.56 447.5898
+z
+" clip-path="url(#p194b08a238)" style="fill: #76d5c5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 320.594624 459.004129
+L 413.313794 459.004129
+L 413.313794 447.5898
+L 320.594624 447.5898
+z
+" clip-path="url(#p194b08a238)" style="fill: #65859f"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 413.313794 459.004129
+L 565.92 459.004129
+L 565.92 447.5898
+L 413.313794 447.5898
+z
+" clip-path="url(#p194b08a238)" style="fill: #3d4d5b"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 223.56 488.724459
+L 232.568172 488.724459
+L 232.568172 477.310129
+L 223.56 477.310129
+z
+" clip-path="url(#p194b08a238)" style="fill: #76d5c5"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 232.568172 488.724459
+L 403.52328 488.724459
+L 403.52328 477.310129
+L 232.568172 477.310129
+z
+" clip-path="url(#p194b08a238)" style="fill: #65859f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 403.52328 488.724459
+L 565.92 488.724459
+L 565.92 477.310129
+L 403.52328 477.310129
+z
+" clip-path="url(#p194b08a238)" style="fill: #3d4d5b"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 223.56 505.307541
+L 230.786547 505.307541
+L 230.786547 493.893212
+L 223.56 493.893212
+z
+" clip-path="url(#p194b08a238)" style="fill: #76d5c5"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 230.786547 505.307541
+L 439.429172 505.307541
+L 439.429172 493.893212
+L 230.786547 493.893212
+z
+" clip-path="url(#p194b08a238)" style="fill: #65859f"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 439.429172 505.307541
+L 565.92 505.307541
+L 565.92 493.893212
+L 439.429172 493.893212
+z
+" clip-path="url(#p194b08a238)" style="fill: #3d4d5b"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 223.56 535.027871
+L 223.589953 535.027871
+L 223.589953 523.613541
+L 223.56 523.613541
+z
+" clip-path="url(#p194b08a238)" style="fill: #76d5c5"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 223.589953 535.027871
+L 422.138349 535.027871
+L 422.138349 523.613541
+L 223.589953 523.613541
+z
+" clip-path="url(#p194b08a238)" style="fill: #65859f"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 422.138349 535.027871
+L 565.92 535.027871
+L 565.92 523.613541
+L 422.138349 523.613541
+z
+" clip-path="url(#p194b08a238)" style="fill: #3d4d5b"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 223.56 551.610953
+L 232.92693 551.610953
+L 232.92693 540.196624
+L 223.56 540.196624
+z
+" clip-path="url(#p194b08a238)" style="fill: #76d5c5"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 232.92693 551.610953
+L 349.760821 551.610953
+L 349.760821 540.196624
+L 232.92693 540.196624
+z
+" clip-path="url(#p194b08a238)" style="fill: #65859f"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 349.760821 551.610953
+L 565.92 551.610953
+L 565.92 540.196624
+L 349.760821 540.196624
+z
+" clip-path="url(#p194b08a238)" style="fill: #3d4d5b"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.9564" y="439.441832" transform="rotate(-0 48.9564 439.441832)">FlyWire · 16</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #76d5c5" x="574.13664" y="439.259585" transform="rotate(-0 574.13664 439.259585)">50.7%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.9564" y="456.024914" transform="rotate(-0 48.9564 456.024914)">FlyWire · 17</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #76d5c5" x="574.13664" y="455.842668" transform="rotate(-0 574.13664 455.842668)">28.3%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.9564" y="485.745243" transform="rotate(-0 48.9564 485.745243)">Rewired · 16</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #76d5c5" x="574.13664" y="485.562997" transform="rotate(-0 574.13664 485.562997)">2.6%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.9564" y="502.328326" transform="rotate(-0 48.9564 502.328326)">Rewired · 17</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #76d5c5" x="574.13664" y="502.14608" transform="rotate(-0 574.13664 502.14608)">2.1%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.9564" y="532.048655" transform="rotate(-0 48.9564 532.048655)">Random · 16</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #76d5c5" x="574.13664" y="531.866409" transform="rotate(-0 574.13664 531.866409)">&lt;0.1%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.9564" y="548.631737" transform="rotate(-0 48.9564 548.631737)">Random · 17</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #76d5c5" x="574.13664" y="548.449491" transform="rotate(-0 574.13664 548.449491)">2.7%</text>
+   </g>
+  </g>
+  <g id="line2d_1">
+   <path d="M 48.6 97.2
+L 1031.4 97.2
+" style="fill: none; stroke: #49616a; stroke-width: 0.9; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_2">
+   <path d="M 48.6 329.832
+L 1031.4 329.832
+" style="fill: none; stroke: #49616a; stroke-width: 0.9; stroke-linecap: square"/>
+  </g>
+  <g id="line2d_3">
+   <path d="M 48.6 601.992
+L 1031.4 601.992
+" style="fill: none; stroke: #49616a; stroke-width: 0.9; stroke-linecap: square"/>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.6" y="44.082141" transform="rotate(-0 48.6 44.082141)">How two phone signals activate a fly circuit</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="48.6" y="75.565266" transform="rotate(-0 48.6 75.565266)">Same input strength (−54 dBm)  ·  Different session UUIDs  ·  4,337 simulated neurons from the right hemisphere</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.6" y="127.148484" transform="rotate(-0 48.6 127.148484)">iPhone 16 Pro</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62d9c4" x="48.6" y="150.861656" transform="rotate(-0 48.6 150.861656)">Measured RSSI replay</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="48.6" y="168.304184" transform="rotate(-0 48.6 168.304184)">Three input glomeruli selected by the session UUID</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.6" y="190.132875" transform="rotate(-0 48.6 190.132875)">VM7d  ·  DA3  ·  DL1</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="48.6" y="212.939754" transform="rotate(-0 48.6 212.939754)">67 receptor neurons at 0.92 drive</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.6" y="248.321461" transform="rotate(-0 48.6 248.321461)">266 / 2,597 Kenyon cells active</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="48.6" y="273.669891" transform="rotate(-0 48.6 273.669891)">35 / 48 mushroom-body output neurons active</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="569.16" y="127.148484" transform="rotate(-0 569.16 127.148484)">iPhone 17 Pro Max</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffbd68" x="569.16" y="150.861656" transform="rotate(-0 569.16 150.861656)">Counterfactual RSSI input</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 9.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="569.16" y="168.304184" transform="rotate(-0 569.16 168.304184)">Three input glomeruli selected by the session UUID</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="569.16" y="190.132875" transform="rotate(-0 569.16 190.132875)">DP1l  ·  DA2  ·  DC2</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="569.16" y="212.939754" transform="rotate(-0 569.16 212.939754)">46 receptor neurons at 0.92 drive</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="569.16" y="248.321461" transform="rotate(-0 569.16 248.321461)">274 / 2,597 Kenyon cells active</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="569.16" y="273.669891" transform="rotate(-0 569.16 273.669891)">39 / 48 mushroom-body output neurons active</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 12.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.6" y="310.321617" transform="rotate(-0 48.6 310.321617)">Each square is one Kenyon cell in the same array order.  28 cells respond to both.  Weighted pattern similarity is 0.089 on a 0–1 scale.</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="48.6" y="361.204875" transform="rotate(-0 48.6 361.204875)">Which projection neurons respond?</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="48.6" y="383.881852" transform="rotate(-0 48.6 383.881852)">Share of the summed rates of all 344 projection neurons (PNs)</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #76d5c5" x="48.6" y="412.784484" transform="rotate(-0 48.6 412.784484)">■</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="66.96" y="411.615949" transform="rotate(-0 66.96 411.615949)">Input glomeruli</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #65859f" x="195.48" y="412.784484" transform="rotate(-0 195.48 412.784484)">■</text>
+  </g>
+  <g id="text_35">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="213.84" y="411.615949" transform="rotate(-0 213.84 411.615949)">Other labelled</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #3d4d5b" x="335.88" y="412.784484" transform="rotate(-0 335.88 412.784484)">■</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="354.24" y="411.615949" transform="rotate(-0 354.24 411.615949)">Unassigned</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="48.6" y="586.990125" transform="rotate(-0 48.6 586.990125)">139 PNs have a glomerulus label; the other 205 remain in each denominator.</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="649.08" y="361.204875" transform="rotate(-0 649.08 361.204875)">Cut the direct receptor → PN route</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 10.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="649.08" y="387.66593" transform="rotate(-0 649.08 387.66593)">Same calibration and input; 2,100 direct connections removed.</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="649.08" y="427.037656" transform="rotate(-0 649.08 427.037656)">Input</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="758.16" y="427.038047" transform="rotate(-0 758.16 427.038047)">Total PN rate</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="922.32" y="427.038047" transform="rotate(-0 922.32 427.038047)">Active KCs</text>
+  </g>
+  <g id="text_44">
+   <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #62d9c4" x="649.08" y="456.509375" transform="rotate(-0 649.08 456.509375)">16 Pro</text>
+  </g>
+  <g id="text_45">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="758.16" y="456.976953" transform="rotate(-0 758.16 456.976953)">23.02  →  1.04</text>
+  </g>
+  <g id="text_46">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="922.32" y="456.976953" transform="rotate(-0 922.32 456.976953)">266  →  0</text>
+  </g>
+  <g id="text_47">
+   <text style="font-weight: 700; font-size: 11.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ffbd68" x="649.08" y="488.261375" transform="rotate(-0 649.08 488.261375)">17 Pro Max</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="758.16" y="488.728953" transform="rotate(-0 758.16 488.728953)">27.93  →  1.49</text>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="922.32" y="488.728953" transform="rotate(-0 922.32 488.728953)">274  →  0</text>
+  </g>
+  <g id="text_50">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="649.08" y="532.403754" transform="rotate(-0 649.08 532.403754)">Other routes still carry a small PN response.</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #f3f6f4" x="649.08" y="557.675754" transform="rotate(-0 649.08 557.675754)">Both Kenyon-cell patterns disappear after this cut.</text>
+  </g>
+  <g id="text_52">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bdcbd0" x="48.6" y="626.751949" transform="rotate(-0 48.6 626.751949)">Circuit replay • Rates in model units • Rewired and random controls use seed 0 • Neural activity and routing are simulated.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf22dc07742">
+   <rect x="366.466041" y="135.432" width="131.067918" height="121.176"/>
+  </clipPath>
+  <clipPath id="p5da5417810">
+   <rect x="887.026041" y="135.432" width="131.067918" height="121.176"/>
+  </clipPath>
+  <clipPath id="p194b08a238">
+   <rect x="223.56" y="423.792" width="342.36" height="146.448"/>
+  </clipPath>
+ </defs>
+</svg>
