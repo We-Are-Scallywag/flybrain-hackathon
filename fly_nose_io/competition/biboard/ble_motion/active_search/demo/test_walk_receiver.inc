@@ -1,5 +1,5 @@
 enum class Trial { walk, targetSilent, wrongWinner, near, localStop, tilt, lowRail,
-                   noHeartbeats, disconnected, noTarget };
+                   noHeartbeats, disconnected, noTarget, entryLowRail };
 
 static void driveTrial(Trial trial) {
     using namespace motionlink;
@@ -17,9 +17,12 @@ static void driveTrial(Trial trial) {
     const uint32_t start = clockMs;
     unsigned firstFrame = 0, lastTarget = 0, injectedAt = 0, frames = 0, nearWindows = 0;
     unsigned framesAtWinner = 0, admittedAt = 0;
+    unsigned entryWrites = 0, lastEntryAt = 0;
+    constexpr uint8_t unused = 0xe7;
     for (unsigned elapsed = 1; elapsed <= 20500; ++elapsed) {
         clockMs = start + elapsed;
-        const bool inject = firstFrame && elapsed >= firstFrame + 40;
+        const bool inject = trial == Trial::entryLowRail ? entryWrites == 12 :
+                            firstFrame && elapsed >= firstFrame + 40;
         if (inject && !injectedAt) injectedAt = elapsed;
         if (inject && trial == Trial::tilt) observe(clockMs, 25, 0, 9.81f * 9.81f, 0);
         else imu();
@@ -59,29 +62,53 @@ static void driveTrial(Trial trial) {
         if (snapshot().phase == qualified) assert(cmd(13));
         if (snapshot().phase == ready) assert(cmd(14));
         if (inject && injectedAt == elapsed) {
-            if (trial == Trial::lowRail) rawAdc = 2200;
+            if (trial == Trial::lowRail || trial == Trial::entryLowRail) rawAdc = 2200;
             if (trial == Trial::localStop) q.tripOnce = true;
             if (trial == Trial::disconnected) killAt = writes + 3;
         }
+        const unsigned before = writes;
+        int previous[8];
+        std::copy(currentAng + 8, currentAng + 16, previous);
         wirelessMotionTick();
         const auto gate = snapshot();
-        uint8_t page[19];
+        uint8_t page[21];
+        std::fill(page, page + sizeof(page), unused);
         encodeSearch(page);
         frames = page[17] | (unsigned(page[18]) << 8);
-        assert(page[0] == 2);
+        assert(page[0] == (FLY_TEST_SLEW ? 3 : 2) && page[20] == unused);
+        if (!FLY_TEST_SLEW) assert(page[19] == unused);
+        if (FLY_TEST_SLEW && page[19] != entryWrites) {
+            assert(page[19] == entryWrites + 1 && writes == before + 1 && !frames);
+            assert(!lastEntryAt || elapsed - lastEntryAt >= 4);
+            int totalChange = 0;
+            for (unsigned j = 0; j < 8; ++j) totalChange += std::abs(currentAng[8+j] - previous[j]);
+            assert(totalChange >= 1 && totalChange <= 2);
+            entryWrites = page[19];
+            lastEntryAt = elapsed;
+        }
         if (gate.phase == pulse && !admittedAt) admittedAt = elapsed;
-        if (frames && !firstFrame) firstFrame = elapsed;
+        if (frames && !firstFrame) {
+            firstFrame = elapsed;
+            if (FLY_TEST_SLEW) {
+                assert(entryWrites == 82 && elapsed - lastEntryAt >= 10);
+                for (unsigned j = 0; j < 8; ++j)
+                    assert(currentAng[8+j] == wkF[4 + 15*8 + j]); // continues after frame 14
+            }
+        }
         if (!gate.working()) {
             wirelessMotionTick();
             assert(!powered);
             if (trial == Trial::noTarget) {
-                assert(!admittedAt && !frames && gate.outcome == session_timeout);
+                assert(!admittedAt && !frames && !entryWrites && gate.outcome == session_timeout);
+            } else if (trial == Trial::entryLowRail) {
+                assert(admittedAt && injectedAt && gate.outcome == power && !firstFrame);
+                assert(!frames && entryWrites == 12 && elapsed == injectedAt && writes == before);
             } else {
                 assert(admittedAt && firstFrame >= admittedAt + active_search::dwellMs);
                 assert(!pairs.eligible(clockMs)); // the former packet-power rule would reject
                 if (trial == Trial::walk) {
                     assert(gate.phase == done && page[2] == active_search::ambiguous);
-                    assert(page[3] == 1 && frames == 150);
+                    assert(page[3] == 1 && frames == (FLY_TEST_SLEW ? 167U : 150U));
                 } else if (trial == Trial::near) {
                     assert(gate.phase == done && page[2] == active_search::near && nearWindows >= 2);
                     assert(frames > 0 && frames < 150);
@@ -105,8 +132,9 @@ static void driveTrial(Trial trial) {
             for (unsigned wait = 0; wait < 800; ++wait, ++clockMs) wirelessMotionTick();
             encodeSearch(page);
             assert(writes == atStop && (page[17] | (unsigned(page[18]) << 8)) == frames);
-            std::printf("trial %u: first_frame=%u elapsed=%u forward_frames=%u outcome=%u reason=%u\n",
-                        unsigned(trial), firstFrame, elapsed, frames, unsigned(gate.outcome), page[2]);
+            assert(page[19] == (FLY_TEST_SLEW ? entryWrites : unused));
+            std::printf("trial %u: first_frame=%u elapsed=%u entry_writes=%u forward_frames=%u outcome=%u reason=%u\n",
+                        unsigned(trial), firstFrame, elapsed, entryWrites, frames, unsigned(gate.outcome), page[2]);
             return;
         }
     }
@@ -118,5 +146,6 @@ int main() {
                        Trial::localStop, Trial::tilt, Trial::lowRail, Trial::noHeartbeats,
                        Trial::disconnected, Trial::noTarget})
         driveTrial(trial);
+    if (FLY_TEST_SLEW) driveTrial(Trial::entryLowRail);
     std::puts("PASS: staged receiver, model, real OpenCat gait and terminal evidence");
 }

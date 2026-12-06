@@ -49,3 +49,9 @@ The first forward probe follows the dog's initial heading. After each probe, the
 To reproduce the native verification, stage the open-source Petoi revision with the `active_search.demo.walk_stage` module. Then run `python fly_nose_io/competition/biboard/ble_motion/active_search/demo/verify_walk.py STAGED_DIRECTORY`. The verification uses synthetic radio input, the real circuit weights and Petoi gait tables, and intercepted servo writes. [Decoy-only hardware test](../../../../direction_trials/evidence/demo-walk-decoy-only.json) · [Near-target hardware test](../../../../direction_trials/evidence/demo-walk-near.json)
 
 With the 17 across the room, the supported dog scored the 17 twice, issued one forward move and counted two completed gait frames. Its rail estimate fell to 6.651 V under servo load. It tripped the 7.0 V power cutoff and acknowledged idle. The receiver had a fresh heartbeat and no IMU or local interlock flags. A complete physical gait cycle and floor travel with this firmware await a powered trial. [Supported hardware trace](../../../../direction_trials/evidence/demo-walk-far.json)
+
+### Optional staggered gait entry
+
+The `demo-slew` candidate addresses the transition that produced the supported 6.651 V trip. Its entry moves one joint by up to 2° per update and waits at least 4 ms between entry writes. It selects the stock walking frame closest to the current pose, then plays the cyclic gait. The forward probe, including entry, expires after two seconds. Count initial joint writes in `entry_joint_writes` and completed dynamic frames in `completed_forward_frames`.
+
+The installed robot ran `demo-walk`. The staggered entry has been built and tested on the host with the real Petoi table. Its effect on servo voltage and floor travel requires a physical trial with a charged pack. The 7.0 V cutoff applies to both profiles. [Native verification](../../../../direction_trials/evidence/demo-slew-native.json)

@@ -144,6 +144,17 @@ class ClientTest(unittest.IsolatedAsyncioTestCase):
 
     def test_version_length_reason(self):
         for page in (b"", bytes([1]) + bytes(18), bytes([2]) + bytes(16),
+                     bytes([2]) + bytes(19), bytes([3]) + bytes(18), bytes([3]) + bytes(20),
                      bytes([1, 0, 7]) + bytes(14), bytes([2, 0, 8]) + bytes(16)):
             with self.subTest(page=page), self.assertRaises(ValueError):
                 search.decode_search(page)
+
+    def test_v3_entry_writes_and_forward_frames(self):
+        v2 = struct.pack("<9B4hH", 2, 2, 0, 1, 0, 3, 4, 2, 2, -140, -144, -2, 4, 381)
+        earlier = search.decode_search(v2)
+        self.assertNotIn("entry_joint_writes", earlier)
+        self.assertEqual(earlier["completed_forward_frames"], 381)
+        for writes in (0, 1, 254, 255):
+            with self.subTest(writes=writes):
+                page = bytes([3]) + v2[1:] + bytes([writes])
+                self.assertEqual(search.decode_search(page), dict(earlier, entry_joint_writes=writes))

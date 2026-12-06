@@ -18,6 +18,7 @@ def section(source, start, end):
 
 def run(stage):
     src = Path(stage) / "src"
+    slew = (src / "entry_slew.h").exists()
     model = (src / "module/fly_nose.cpp").read_text()
     queries = section(model, "bool searchContinuing()", "bool trailEligible()")
     publish = section(model, "const auto contactPair = ", '        if (!accepted) {')
@@ -68,6 +69,7 @@ static_assert(sizeof(wkF) == 4 + 116 * 8, "expected real pinned gait table");
             "c++", "-std=c++11", "-O2", "-fno-fast-math", "-ffp-contract=off",
             "-Wall", "-Wextra", "-Werror", "-fsanitize=undefined",
             "-fno-sanitize-recover=all", "-DFLYNOSE_DOG_WINDOW_MS=1500",
+            f"-DFLY_TEST_SLEW={int(slew)}",
             "-I", NATIVE, "-I", src / "competition/edge/src", "-I", src,
             cpp, "-o", exe,
         ], check=True)

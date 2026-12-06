@@ -17,7 +17,7 @@ REASONS = ("none", "ambiguous", "missing", "excessive", "deadline", "budget", "i
 
 
 def decode_search(page):
-    if not page or (page[0], len(page)) not in ((1, 17), (2, 19)):
+    if not page or (page[0], len(page)) not in ((1, 17), (2, 19), (3, 20)):
         raise ValueError("unknown search page version or length")
     version, step, reason, moves, turns, t0, t1, d0, d1, *values = struct.unpack_from("<9B4h", page)
     if step >= len(STEPS) or reason >= len(REASONS) or (version == 1 and reason == 7):
@@ -26,8 +26,10 @@ def decode_search(page):
                 dwell_target_counts=[t0,t1], dwell_decoy_counts=[d0,d1],
                 last_target_dBm=[x/2 if x else None for x in values[:2]],
                 last_difference_dB=[x/2 for x in values[2:]])
-    if version == 2:
+    if version >= 2:
         result["completed_forward_frames"] = struct.unpack_from("<H", page, 17)[0]
+    if version == 3:
+        result["entry_joint_writes"] = page[19]
     return result
 
 

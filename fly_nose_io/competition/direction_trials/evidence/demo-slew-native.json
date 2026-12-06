@@ -1,0 +1,50 @@
+{
+  "profile": "demo-slew",
+  "physical_installation": false,
+  "basis": "Compiled ESP32 image and host replay; stock Petoi stand and forward tables. Angle differences are commands in degrees.",
+  "build": {
+    "board": "bittle_v1",
+    "platformio": "6.1.18",
+    "personalized_image_sha256": "9a0294ec619b4c07704fab613fdb3570350271b712b654149cf4c11416ee97c3"
+  },
+  "stock_pose_entry": {
+    "legacy_first_frame": 0,
+    "maximum_leg_excursion_deg": 37,
+    "sum_leg_excursions_deg": 206,
+    "first_update_sum_deg": 32,
+    "first_update_joints": 8
+  },
+  "staggered_entry": {
+    "frame": 14,
+    "maximum_leg_excursion_deg": 33,
+    "sum_leg_excursions_deg": 158,
+    "max_update_deg": 2,
+    "max_joints_per_entry_update": 1,
+    "minimum_write_spacing_ms": 4,
+    "writes_from_stock_stand": 82,
+    "native_elapsed_ms": 328,
+    "first_dynamic_frame": 15,
+    "forward_lease_including_entry_ms": 2000,
+    "rail_cutoff_volts": 7.0
+  },
+  "verification": {
+    "native": "demo/test_entry_slew.cpp; demo/verify_walk.py",
+    "bench_conditions": "Mock monotonic clock and intercepted servo writes.",
+    "voltage_under_load_V": null,
+    "floor_displacement_m": null,
+    "receiver_replay_stdout": [
+      "trial 0: first_frame=8185 elapsed=11037 entry_writes=82 forward_frames=167 outcome=7 reason=1",
+      "trial 1: first_frame=8185 elapsed=8915 entry_writes=82 forward_frames=73 outcome=9 reason=0",
+      "trial 2: first_frame=8185 elapsed=9000 entry_writes=82 forward_frames=82 outcome=9 reason=0",
+      "trial 3: first_frame=8185 elapsed=9000 entry_writes=82 forward_frames=82 outcome=7 reason=7",
+      "trial 4: first_frame=8185 elapsed=8225 entry_writes=82 forward_frames=4 outcome=1 reason=0",
+      "trial 5: first_frame=8185 elapsed=8225 entry_writes=82 forward_frames=4 outcome=2 reason=0",
+      "trial 6: first_frame=8185 elapsed=8225 entry_writes=82 forward_frames=4 outcome=3 reason=0",
+      "trial 7: first_frame=8185 elapsed=8650 entry_writes=82 forward_frames=47 outcome=4 reason=0",
+      "trial 8: first_frame=8185 elapsed=8225 entry_writes=82 forward_frames=4 outcome=8 reason=0",
+      "trial 9: first_frame=0 elapsed=20000 entry_writes=0 forward_frames=0 outcome=5 reason=0",
+      "trial 10: first_frame=0 elapsed=7892 entry_writes=12 forward_frames=0 outcome=3 reason=0",
+      "PASS: staged receiver, model, real OpenCat gait and terminal evidence"
+    ]
+  }
+}
