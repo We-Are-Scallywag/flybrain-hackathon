@@ -148,14 +148,72 @@
           }
         }
       ]
+    },
+    {
+      "label": "firm support, legs free",
+      "records": [
+        {
+          "preflight": {
+            "rail_mV": 7834,
+            "rail_age_ms": 11,
+            "stock_low_battery": false,
+            "stock_flag_age_ms": 363
+          }
+        },
+        {
+          "elapsed_s": 0.264,
+          "state": "motion",
+          "motion_phase": 2,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 0.375,
+          "state": "motion",
+          "motion_phase": 3,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.483,
+          "state": "motion",
+          "motion_phase": 4,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.595,
+          "state": "motion",
+          "motion_phase": 5,
+          "motion_outcome": 0
+        },
+        {
+          "elapsed_s": 4.724,
+          "state": "motion",
+          "motion_phase": 10,
+          "motion_outcome": 3
+        },
+        {
+          "after_stop": {
+            "state": "idle",
+            "reason": "none"
+          }
+        }
+      ]
     }
   ],
   "outcomes": [
     "heartbeat expired during leveling",
     "power interlock during transition to stand",
-    "IMU interlock during transition to stand"
+    "IMU interlock during transition to stand",
+    "power interlock on standing after successful four-second qualification; operator reported firm level support"
   ],
   "gait_mode_entered": false,
   "physical_arrival": null,
-  "under_load_rail": "Voltage telemetry went stale during the owner-controlled motion loop. Terminal power fault does not establish a measured minimum voltage."
+  "under_load_rail": "Voltage telemetry went stale during the owner-controlled motion loop. Terminal power fault does not establish a measured minimum voltage.",
+  "battery_only_sniff": {
+    "logged_complete_windows": 12,
+    "teach": 1,
+    "target": 11,
+    "stronger_decoy_windows_still_selected_target": 1,
+    "stop_state": "stopped",
+    "motor_mode": "stationary sniff"
+  }
 }
