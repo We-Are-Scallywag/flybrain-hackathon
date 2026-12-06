@@ -1,0 +1,246 @@
+{
+  "date_utc": "2026-12-06",
+  "profile": "demo-walk",
+  "application_sha256": "961bc2ff40b9a8e8ee09c1a50035670d316c1684b31f091f5fe5a2adf69a6e69",
+  "setup": "supported_bench",
+  "observation": "Supported robot. Operator confirmed foreground advertising on the 17. Both scored windows reached the configured near threshold. The dog returned near with zero forward frames. Physical distance was not measured.",
+  "windows_polled": 3,
+  "enrolled_reports_in_polled_windows": {
+    "target_17": 48,
+    "decoy_16": 56
+  },
+  "target_wins_reported": 2,
+  "final": {
+    "after_stop": {
+      "state": "idle",
+      "reason": "none"
+    },
+    "final_search": {
+      "step": "done",
+      "reason": "near",
+      "issued_moves": 0,
+      "tumbles": 0,
+      "dwell_target_counts": [
+        0,
+        0
+      ],
+      "dwell_decoy_counts": [
+        0,
+        0
+      ],
+      "last_target_dBm": [
+        null,
+        null
+      ],
+      "last_difference_dB": [
+        0.0,
+        0.0
+      ],
+      "completed_forward_frames": 0
+    },
+    "first_trip": null
+  },
+  "telemetry": [
+    {
+      "setup": "supported_bench",
+      "preflight": {
+        "rail_mV": 7618,
+        "rail_age_ms": 182,
+        "stock_low_battery": false,
+        "stock_flag_age_ms": 462
+      }
+    },
+    {
+      "elapsed_s": 0.246,
+      "phase": "rest",
+      "outcome": "none",
+      "window_end_ms": 0,
+      "target_count": 0,
+      "decoy_count": 0,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 0,
+      "scores": [
+        0.0,
+        0.0
+      ],
+      "step": "idle",
+      "reason": "none",
+      "issued_moves": 0,
+      "tumbles": 0,
+      "dwell_target_counts": [
+        0,
+        0
+      ],
+      "dwell_decoy_counts": [
+        0,
+        0
+      ],
+      "last_target_dBm": [
+        null,
+        null
+      ],
+      "last_difference_dB": [
+        0.0,
+        0.0
+      ],
+      "completed_forward_frames": 0
+    },
+    {
+      "elapsed_s": 0.42,
+      "phase": "leveling",
+      "outcome": "none",
+      "window_end_ms": 0,
+      "target_count": 0,
+      "decoy_count": 0,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 0,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 4.131,
+      "phase": "leveling",
+      "outcome": "none",
+      "window_end_ms": 1500,
+      "target_count": 17,
+      "decoy_count": 19,
+      "role": "teaching",
+      "target_wins": 0,
+      "windows": 1,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 4.463,
+      "phase": "qualified",
+      "outcome": "none",
+      "window_end_ms": 1500,
+      "target_count": 17,
+      "decoy_count": 19,
+      "role": "teaching",
+      "target_wins": 0,
+      "windows": 1,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 4.638,
+      "phase": "standing",
+      "outcome": "none",
+      "window_end_ms": 1500,
+      "target_count": 17,
+      "decoy_count": 19,
+      "role": "teaching",
+      "target_wins": 0,
+      "windows": 1,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 6.09,
+      "phase": "standing",
+      "outcome": "none",
+      "window_end_ms": 3000,
+      "target_count": 17,
+      "decoy_count": 17,
+      "role": "target",
+      "target_wins": 1,
+      "windows": 2,
+      "scores": [
+        1.0,
+        0.0045
+      ]
+    },
+    {
+      "elapsed_s": 7.368,
+      "phase": "ready",
+      "outcome": "none",
+      "window_end_ms": 3000,
+      "target_count": 17,
+      "decoy_count": 17,
+      "role": "target",
+      "target_wins": 1,
+      "windows": 2,
+      "scores": [
+        1.0,
+        0.0045
+      ]
+    },
+    {
+      "elapsed_s": 7.509,
+      "phase": "done",
+      "outcome": "complete",
+      "window_end_ms": 4500,
+      "target_count": 14,
+      "decoy_count": 20,
+      "role": "target",
+      "target_wins": 2,
+      "windows": 3,
+      "scores": [
+        1.0,
+        0.0045
+      ],
+      "step": "done",
+      "reason": "near",
+      "issued_moves": 0,
+      "tumbles": 0,
+      "dwell_target_counts": [
+        0,
+        0
+      ],
+      "dwell_decoy_counts": [
+        0,
+        0
+      ],
+      "last_target_dBm": [
+        null,
+        null
+      ],
+      "last_difference_dB": [
+        0.0,
+        0.0
+      ],
+      "completed_forward_frames": 0
+    },
+    {
+      "after_stop": {
+        "state": "idle",
+        "reason": "none"
+      },
+      "final_search": {
+        "step": "done",
+        "reason": "near",
+        "issued_moves": 0,
+        "tumbles": 0,
+        "dwell_target_counts": [
+          0,
+          0
+        ],
+        "dwell_decoy_counts": [
+          0,
+          0
+        ],
+        "last_target_dBm": [
+          null,
+          null
+        ],
+        "last_difference_dB": [
+          0.0,
+          0.0
+        ],
+        "completed_forward_frames": 0
+      },
+      "first_trip": null
+    }
+  ]
+}

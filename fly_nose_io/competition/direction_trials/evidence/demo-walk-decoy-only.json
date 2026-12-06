@@ -1,0 +1,438 @@
+{
+  "date_utc": "2026-12-06",
+  "profile": "demo-walk",
+  "application_sha256": "961bc2ff40b9a8e8ee09c1a50035670d316c1684b31f091f5fe5a2adf69a6e69",
+  "setup": "supported_bench",
+  "observation": "Supported robot. The switch operator had not yet reconfirmed the 17 foreground advertiser. The terminal counter recorded zero completed forward frames.",
+  "windows_polled": 11,
+  "enrolled_reports_in_polled_windows": {
+    "target_17": 0,
+    "decoy_16": 221
+  },
+  "target_wins_reported": 0,
+  "final": {
+    "after_stop": {
+      "state": "idle",
+      "reason": "none"
+    },
+    "final_search": {
+      "step": "idle",
+      "reason": "none",
+      "issued_moves": 0,
+      "tumbles": 0,
+      "dwell_target_counts": [
+        0,
+        0
+      ],
+      "dwell_decoy_counts": [
+        0,
+        0
+      ],
+      "last_target_dBm": [
+        null,
+        null
+      ],
+      "last_difference_dB": [
+        0.0,
+        0.0
+      ],
+      "completed_forward_frames": 0
+    },
+    "first_trip": {
+      "receiver_ms": 32716,
+      "phase": "waiting_target",
+      "outcome": "session_timeout",
+      "gait_opcode": 14,
+      "adc_count": 2942,
+      "minimum_adc_count": 2691,
+      "estimated_rail_mV": 7613,
+      "rail_age_ms": 1,
+      "stock_low_at_guard": false,
+      "imu_age_ms": 7,
+      "heartbeat_age_ms": 103,
+      "qualification_samples": 369,
+      "pitch_deg": 4.05,
+      "roll_deg": -2.28,
+      "acceleration_m_s2": 10.17,
+      "stock_imu_exception": 0,
+      "fifo_update_gap_ms": 8,
+      "callback_delivery_ms": 0,
+      "imu_flags": [],
+      "local_flags": []
+    }
+  },
+  "telemetry": [
+    {
+      "setup": "supported_bench",
+      "preflight": {
+        "rail_mV": 7651,
+        "rail_age_ms": 280,
+        "stock_low_battery": false,
+        "stock_flag_age_ms": 593
+      }
+    },
+    {
+      "elapsed_s": 0.299,
+      "phase": "rest",
+      "outcome": "none",
+      "window_end_ms": 0,
+      "target_count": 0,
+      "decoy_count": 0,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 0,
+      "scores": [
+        0.0,
+        0.0
+      ],
+      "step": "idle",
+      "reason": "none",
+      "issued_moves": 0,
+      "tumbles": 0,
+      "dwell_target_counts": [
+        0,
+        0
+      ],
+      "dwell_decoy_counts": [
+        0,
+        0
+      ],
+      "last_target_dBm": [
+        null,
+        null
+      ],
+      "last_difference_dB": [
+        0.0,
+        0.0
+      ],
+      "completed_forward_frames": 0
+    },
+    {
+      "elapsed_s": 0.472,
+      "phase": "leveling",
+      "outcome": "none",
+      "window_end_ms": 0,
+      "target_count": 0,
+      "decoy_count": 0,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 0,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 3.85,
+      "phase": "leveling",
+      "outcome": "none",
+      "window_end_ms": 1500,
+      "target_count": 0,
+      "decoy_count": 20,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 1,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 4.497,
+      "phase": "qualified",
+      "outcome": "none",
+      "window_end_ms": 1500,
+      "target_count": 0,
+      "decoy_count": 20,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 1,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 4.673,
+      "phase": "standing",
+      "outcome": "none",
+      "window_end_ms": 1500,
+      "target_count": 0,
+      "decoy_count": 20,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 1,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 5.303,
+      "phase": "standing",
+      "outcome": "none",
+      "window_end_ms": 3000,
+      "target_count": 0,
+      "decoy_count": 27,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 2,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 6.79,
+      "phase": "standing",
+      "outcome": "none",
+      "window_end_ms": 4500,
+      "target_count": 0,
+      "decoy_count": 16,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 3,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 7.42,
+      "phase": "ready",
+      "outcome": "none",
+      "window_end_ms": 4500,
+      "target_count": 0,
+      "decoy_count": 16,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 3,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 7.594,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 4500,
+      "target_count": 0,
+      "decoy_count": 16,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 3,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 8.329,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 6000,
+      "target_count": 0,
+      "decoy_count": 19,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 4,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 9.749,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 7500,
+      "target_count": 0,
+      "decoy_count": 24,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 5,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 11.235,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 9000,
+      "target_count": 0,
+      "decoy_count": 21,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 6,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 12.812,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 10500,
+      "target_count": 0,
+      "decoy_count": 20,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 7,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 14.332,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 12000,
+      "target_count": 0,
+      "decoy_count": 19,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 8,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 15.82,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 13500,
+      "target_count": 0,
+      "decoy_count": 21,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 9,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 17.29,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 15000,
+      "target_count": 0,
+      "decoy_count": 17,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 10,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 18.778,
+      "phase": "waiting_target",
+      "outcome": "none",
+      "window_end_ms": 16500,
+      "target_count": 0,
+      "decoy_count": 17,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 11,
+      "scores": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "elapsed_s": 20.23,
+      "phase": "fault",
+      "outcome": "session_timeout",
+      "window_end_ms": 16500,
+      "target_count": 0,
+      "decoy_count": 17,
+      "role": "none",
+      "target_wins": 0,
+      "windows": 11,
+      "scores": [
+        0.0,
+        0.0
+      ],
+      "step": "idle",
+      "reason": "none",
+      "issued_moves": 0,
+      "tumbles": 0,
+      "dwell_target_counts": [
+        0,
+        0
+      ],
+      "dwell_decoy_counts": [
+        0,
+        0
+      ],
+      "last_target_dBm": [
+        null,
+        null
+      ],
+      "last_difference_dB": [
+        0.0,
+        0.0
+      ],
+      "completed_forward_frames": 0
+    },
+    {
+      "after_stop": {
+        "state": "idle",
+        "reason": "none"
+      },
+      "final_search": {
+        "step": "idle",
+        "reason": "none",
+        "issued_moves": 0,
+        "tumbles": 0,
+        "dwell_target_counts": [
+          0,
+          0
+        ],
+        "dwell_decoy_counts": [
+          0,
+          0
+        ],
+        "last_target_dBm": [
+          null,
+          null
+        ],
+        "last_difference_dB": [
+          0.0,
+          0.0
+        ],
+        "completed_forward_frames": 0
+      },
+      "first_trip": {
+        "receiver_ms": 32716,
+        "phase": "waiting_target",
+        "outcome": "session_timeout",
+        "gait_opcode": 14,
+        "adc_count": 2942,
+        "minimum_adc_count": 2691,
+        "estimated_rail_mV": 7613,
+        "rail_age_ms": 1,
+        "stock_low_at_guard": false,
+        "imu_age_ms": 7,
+        "heartbeat_age_ms": 103,
+        "qualification_samples": 369,
+        "pitch_deg": 4.05,
+        "roll_deg": -2.28,
+        "acceleration_m_s2": 10.17,
+        "stock_imu_exception": 0,
+        "fifo_update_gap_ms": 8,
+        "callback_delivery_ms": 0,
+        "imu_flags": [],
+        "local_flags": []
+      }
+    }
+  ]
+}

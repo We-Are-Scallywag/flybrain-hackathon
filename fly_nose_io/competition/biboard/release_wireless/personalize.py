@@ -21,6 +21,8 @@ PROFILES = {
                     389360, 1613535),
     "demo": (PACK.with_name("bittle-b10-demo.fnpack"),
              "468c56f67462de1a41dd094eb7eebf25e5b718504d407b3a81dfa9de790dac90", 389324, 1613727),
+    "demo-walk": (PACK.with_name("bittle-b10-demo-walk.fnpack"),
+                  "b14676212141c08b1aa9736225c87e74f2332a87dffd8d9558e3e2963d9a5bef", 389292, 1614623),
 }
 MAGIC = b"FLYNOSE-WIRELESS-PACK-1\n"
 
