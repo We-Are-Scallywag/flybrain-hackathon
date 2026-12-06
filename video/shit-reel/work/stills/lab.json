@@ -1,0 +1,39 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:13.980716Z",
+    "display_name": "Nano Banana Pro",
+    "id": "422dcc46-38c0-4763-a4a3-a5c428934958",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235013_422dcc46-38c0-4763-a4a3-a5c428934958_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [
+        {
+          "id": "0f7e2dc7-66a9-444f-877c-55313c8c55fa",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/0f7e2dc7-66a9-444f-877c-55313c8c55fa.png"
+        },
+        {
+          "id": "1b6c5814-0009-47cd-b75e-e43bdaa941d4",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/1b6c5814-0009-47cd-b75e-e43bdaa941d4.png"
+        },
+        {
+          "id": "11cdde67-b187-4e01-904c-52a1709c3778",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/11cdde67-b187-4e01-904c-52a1709c3778.jpg"
+        }
+      ],
+      "prompt": "Wide establishing shot of a gleaming 1950s 'laboratory of tomorrow'. Four anonymous generic scientists in white lab coats, seen from a distance, gather around a workbench on which a small robot dog stands still. Wall of dials, vacuum tubes, oscilloscopes and blinking lamp panels behind them. No text or lettering anywhere in the image. The robot dog must exactly match the robot in the reference images (a small palm-sized Petoi Bittle quadruped): flat matte black rectangular body, golden-yellow upper legs with black lower legs, visible round servo joints, a golden-yellow dog head with two pointed ears and a ribbed snout, and a thin curved black tail. Keep its real proportions and colours; do not restyle it as chrome. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235013_422dcc46-38c0-4763-a4a3-a5c428934958.png",
+    "status": "completed"
+  }
+]

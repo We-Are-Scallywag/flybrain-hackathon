@@ -2,3 +2,5 @@
 in/
 out5014/cap_*.png
 out/
+# the retro reel keeps its outputs
+!shit-reel/out/

@@ -1,0 +1,39 @@
+[
+  {
+    "created_at": "2026-12-05T23:52:26.592484Z",
+    "display_name": "Nano Banana Pro",
+    "id": "a18c8244-cae8-4f65-9e02-61ba207fa8b0",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235226_a18c8244-cae8-4f65-9e02-61ba207fa8b0_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [
+        {
+          "id": "de5a82d7-d386-4ecb-9e2f-de8fa126792c",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/de5a82d7-d386-4ecb-9e2f-de8fa126792c.png"
+        },
+        {
+          "id": "e622d18e-642d-471c-a39d-ce51f5b7ab44",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/e622d18e-642d-471c-a39d-ce51f5b7ab44.png"
+        },
+        {
+          "id": "ab5d9c67-6dfc-4c5d-a982-40e0bb359d21",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/ab5d9c67-6dfc-4c5d-a982-40e0bb359d21.jpg"
+        }
+      ],
+      "prompt": "Close view of a 1950s laboratory workbench. The small robot dog stands still on the bench in side view, all four feet planted. Its head is a smooth golden-yellow plastic robot head with a ribbed snout and two pointed ears, clearly a toy-like robot part, not a real animal face, no fur. Beside it on the bench, a magnifying glass on a stand, some vacuum tubes and a soldering iron. Plain unlabelled dials softly out of focus behind. No people. Absolutely no text, letters, labels or numbers anywhere. The robot dog must exactly match the robot in the reference images (a small palm-sized Petoi Bittle quadruped): flat matte black rectangular body, golden-yellow upper legs with black lower legs, visible round servo joints, a golden-yellow dog head with two pointed ears and a ribbed snout, and a thin curved black tail. Keep its real proportions and colours; do not restyle it as chrome. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235226_a18c8244-cae8-4f65-9e02-61ba207fa8b0.png",
+    "status": "completed"
+  }
+]

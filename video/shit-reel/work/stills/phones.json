@@ -1,0 +1,39 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:13.576288Z",
+    "display_name": "Nano Banana Pro",
+    "id": "41492d3c-14c8-4566-9bc9-3b1c50f7a562",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235013_41492d3c-14c8-4566-9bc9-3b1c50f7a562_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [
+        {
+          "id": "2a90ae60-5e6a-4bd9-bc0e-75bdeae6ebfd",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/2a90ae60-5e6a-4bd9-bc0e-75bdeae6ebfd.png"
+        },
+        {
+          "id": "8f914ad0-710f-4bee-bbf4-b21ebd78ffca",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/8f914ad0-710f-4bee-bbf4-b21ebd78ffca.png"
+        },
+        {
+          "id": "1235f0ad-becc-4a75-8986-af0d911307c2",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/1235f0ad-becc-4a75-8986-af0d911307c2.jpg"
+        }
+      ],
+      "prompt": "A 1950s laboratory linoleum floor, low camera angle. The small robot dog stands still in the middle, head raised as if sniffing the air. To its left and to its right, a few feet away, stand two plain modern black smartphones with blank dark screens, each upright on a small chrome lab stand. A hand-painted wooden sign above the left phone reads exactly 'TARGET' and a hand-painted sign above the right phone reads exactly 'DECOY'. Hand-drawn cartoon wavy radio-wave lines radiate from both phones toward the dog. Lab benches and dial panels in the soft background. No other text, no logos on the phones. The robot dog must exactly match the robot in the reference images (a small palm-sized Petoi Bittle quadruped): flat matte black rectangular body, golden-yellow upper legs with black lower legs, visible round servo joints, a golden-yellow dog head with two pointed ears and a ribbed snout, and a thin curved black tail. Keep its real proportions and colours; do not restyle it as chrome. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235013_41492d3c-14c8-4566-9bc9-3b1c50f7a562.png",
+    "status": "completed"
+  }
+]

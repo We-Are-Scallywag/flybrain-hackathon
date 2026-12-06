@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:07.946208Z",
+    "display_name": "Nano Banana Pro",
+    "id": "029c17f4-8329-46a2-be4a-ea4c73312d40",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_029c17f4-8329-46a2-be4a-ea4c73312d40_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A hand-painted 1950s film end card. Hand-lettered text, exactly, first line large: 'Scallywags' Hound In Training' and below it smaller: 'Fly Brain & Tiny Machines, Dec 5 2026'. Cream background with muted teal border, atomic starbursts, a tiny painted fruit fly in one corner. Flat gouache sign-painter lettering. Spell every word exactly as given, no other text. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_029c17f4-8329-46a2-be4a-ea4c73312d40.png",
+    "status": "completed"
+  }
+]

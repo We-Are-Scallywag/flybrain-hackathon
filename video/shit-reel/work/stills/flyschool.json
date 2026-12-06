@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:07.812608Z",
+    "display_name": "Nano Banana Pro",
+    "id": "eb5f732b-0dd3-4df4-a7bb-357ec4c357c8",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_eb5f732b-0dd3-4df4-a7bb-357ec4c357c8_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A friendly cartoon-ish fruit fly character with big red eyes and feathery antennae, hovering happily in close-up in front of a tiny empty 1950s wooden school desk and a blank dusty green chalkboard, as if skipping school. Warm, charming, storybook science-film feeling. No text, letters or numbers anywhere; the chalkboard is blank. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_eb5f732b-0dd3-4df4-a7bb-357ec4c357c8.png",
+    "status": "completed"
+  }
+]

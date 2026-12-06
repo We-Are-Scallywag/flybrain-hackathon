@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:07.848183Z",
+    "display_name": "Nano Banana Pro",
+    "id": "b3aefdfd-e5e4-47fc-9803-3d78cb1cbbaa",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_b3aefdfd-e5e4-47fc-9803-3d78cb1cbbaa_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "Extreme close-up of a hand-painted 1950s school wall chart, flat gouache diagram on cream paper. On the left, three groups of small sensor cells: a group of red dots, a group of blue dots, a group of yellow dots. From each dot a thin wire of the same colour runs to the right; all red wires bundle neatly into one red round relay knob, all blue wires into one blue relay knob, all yellow wires into one yellow relay knob. Clear, tidy, easy to read. At the top a hand-lettered caption, exactly: 'PRE-WIRED'. No other text. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_b3aefdfd-e5e4-47fc-9803-3d78cb1cbbaa.png",
+    "status": "completed"
+  }
+]
