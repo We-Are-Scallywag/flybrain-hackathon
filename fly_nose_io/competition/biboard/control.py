@@ -55,9 +55,16 @@ def session(port, log, mode):
         record("state", "level verified")
 
     def send(command):
-        record("tx", command.rstrip("\n"))
-        port.write(command.encode("ascii"))
-        port.flush()
+        frame = command.encode("ascii")
+        label = command.rstrip("\n")
+        try:
+            if port.write(frame) != len(frame):
+                raise OSError("Incomplete serial write")
+            port.flush()
+        except OSError as exc:
+            record("tx_unconfirmed", f"{label}: {exc}")
+            raise
+        record("tx", label)
 
     def expect(pattern, timeout):
         deadline = time.monotonic() + timeout
@@ -108,9 +115,15 @@ def session(port, log, mode):
             raise RuntimeError(ack)
         expect(r"FN (?:ended=|trail ended=|follow ended=|contact ended=).*", 70)
     finally:
-        send("d\n")
-        if mode != "sniff":
-            expect("d", 6)
+        previous_failure = sys.exc_info()[1]
+        try:
+            send("d\n")
+            if mode != "sniff":
+                expect("d", 6)
+        except (OSError, RuntimeError) as exc:
+            if previous_failure is None:
+                raise
+            record("state", f"Rest unconfirmed after interruption: {exc}")
 
 
 def main():
@@ -132,5 +145,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (KeyboardInterrupt, RuntimeError) as error:
+    except (KeyboardInterrupt, OSError, RuntimeError) as error:
         sys.exit(str(error) or "Interrupted")
