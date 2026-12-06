@@ -1,0 +1,243 @@
+{
+  "gait": null,
+  "stationary_imu_checks": [],
+  "source_sha256": "3d5f265b157fe10f6bf0b0b655df21e4fc9454c7e87826cfc59a6c4c43f09c9f",
+  "enrolled_reports": [
+    349,
+    247
+  ],
+  "median_packet_rssi_dbm": [
+    -62,
+    -79
+  ],
+  "closed_windows": 14,
+  "simultaneous_windows": 14,
+  "device_choices": {
+    "teaching": 1,
+    "target": 13
+  },
+  "both_present_post_teach_comparison_with_stronger_median_rssi": {
+    "circuit_target_stronger_target": 13
+  },
+  "post_teach_comparison_with_known_exact_target_selector": {
+    "circuit_target_exact_target": 13
+  },
+  "compute_median_us_by_choice": {
+    "teaching": 441557,
+    "target": 816732
+  },
+  "motion_events": [
+    {
+      "elapsed_ms": 5679,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 12729,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 13902,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 14244,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 15402,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 15730,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 16903,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 17242,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 18403,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 18762,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 19903,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 20250,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21044,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21264,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21403,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21718,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 22905,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 23341,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 24085,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 24269,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 24403,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 24729,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 25122,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 25184,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 25902,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 26227,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 26563,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 26634,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 27403,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 27722,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 28311,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 28590,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 28902,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29186,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29289,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29290,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29302,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29333,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29344,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29367,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29658,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29728,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 29944,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 30014,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 30272,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 30348,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 30403,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    }
+  ],
+  "last_host_command": {
+    "elapsed_ms": 30622,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 30403,
+    "rx": "FN shadow eligible=0 motor_writes=0"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "window_ms": 1500,
+    "checked_windows": 14,
+    "counts_by_choice": {
+      "teaching": 1,
+      "target": 13
+    },
+    "reports": [
+      349,
+      247
+    ],
+    "max_absolute_score_error": 4.829235076908578e-05,
+    "reported_joint0_requests": [],
+    "scope": "Logged software joint requests; physical movement requires observation."
+  }
+}
