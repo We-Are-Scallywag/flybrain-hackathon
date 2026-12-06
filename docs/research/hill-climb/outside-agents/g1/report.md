@@ -1,0 +1,40 @@
+I'm running an anatomy and calibration diagnostic on the olfactory circuit pack and its controls; waiting for it to finish before analyzing the mechanisms.
+Caching the three DEV control packs (seeds 61000–61002) and profiling PN/LN/KC/APL firing dynamics across RSSI levels for connectome, rewired, and random. Waiting for completion.
+Running pre-stated neuroscience experiments H1 (per-ORN independent noise), H2 (target + loud background mixture in one window), and H3 (recognition matched vs. unequal loudness) on unmodified `model.py` with DEV seeds 61000–61001. Waiting for completion.
+Running Experiments 4 & 5 on DEV seeds 61000–61001: comparing unmodified `model.py` against the PN-only divisive-normalization fix across per-ORN noise + loudness spread, `recognition.py`, and `selftest`. Waiting for completion.
+Running Experiment 6 (low individual-ORN SNR: Gaussian noise $\sigma=1.5, 2.0$ and 85% ORN dropout + 5% spontaneous firing, across matched and unequal loudness) on unmodified `model.py` across all 3 DEV seeds (61000–61002, 300 trials/variant). Waiting for completion.
+Running Experiment 7 (independent per-ORN Gaussian noise at **both** learning and test, $\sigma \in \{1.0, 1.5\}$, matched and unequal loudness) on unmodified `model.py` across DEV seeds 61000–61002. Waiting for completion.
+Verifying the standalone reproduction script `orn_noise_bench.py` on DEV seed 61000 (connectome already matched at 42.0% in 3.0s) and checking `git status` / `git diff`. Waiting for completion.
+Running the full 3-seed DEV verification (`61000 61001 61002`) of `orn_noise_bench.py`. Waiting for completion.
+### (a) Neuroscience Findings (Ranked by Importance)
+
+1. **ORN→PN glomerular convergence is intact in FlyWire but unused by noiseless input.** 96.3% of ORN→uniglomerular-PN synapses (35,657/37,036) pool sister ORNs from the same glomerulus (mean 1.28 gloms/PN vs. 10.02 in `rewired`, [model.py:37-40](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/model.py#L37-L40), [controls.py:82-98](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/packages/flybrain-data/src/flybrain_data/controls.py#L82-L98)). Yet [encoder.py:51-59](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/encoder.py#L51-L59) copies one noiseless scalar to all 5–66 ORNs per glomerulus, giving convergence zero independent per-ORN noise to average, while creating 13× uneven fan-in and hashing onto glomeruli with 0 uniglomerular PNs ([encoder.py:41-48](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/encoder.py#L41-L48)).
+2. **Low-SNR per-ORN noise defeats both `rewired` and `random`'s ORN→KC shortcuts.** `random` ([controls.py:113-145](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/packages/flybrain-data/src/flybrain_data/controls.py#L113-L145)) creates direct ORN→KC edges (absent in fly/`rewired`) that win under mild noise, but lacks sister-ORN pooling (~2.8 ORNs/KC). When individual-ORN SNR ≤ 1, only real intra-glomerular convergence averages out noise; both controls collapse near 10% chance.
+3. **APL divisive-norm and `pn_ref` bugs cripple real wiring at low RSSI.** [model.py:88-90](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/model.py#L88-L90) scales all `inp[KC]` (including negative `APL->KC`), and [model.py:130](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/model.py#L130) sets `pn_ref=162.0` before `APL->PN` (-1,732 syn) reduces mean calibration PN sum to `57.1`. Restricting normalization to `PN->KC` doubled connectome `selftest` invariance (`0.23→0.46`).
+4. **Antennal-lobe LN inhibition is disabled/inverted.** [model.py:92](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/model.py#L92) clamps `pre[ORN]=drive`, deleting all 2,104 `LN->ORN` synapses (-16,573 syn, primary presynaptic gain control). Meanwhile `LN->PN` is net excitatory (+52,198 vs. -43,757 syn) because 45 ACh + 24 serotonin/dopamine LNs map to `+1` ([build.py:135](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/build.py#L135)).
+5. **PN→KC and MBON topology cannot drive an advantage here.** Degree-matched `rewired` preserves PN→KC and APL star degrees; [model.py:71-73,179-188](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/model.py#L71-L73) collapses `KC->MBON` to a static 1D weight vector without simulating MBONs.
+
+### (b) Every DEV Experiment Run (Real / Shuffled / Random)
+
+All used DEV seeds only; metric = K=10 top-1 accuracy (chance 10%) unless noted. Unmodified [model.py](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/model.py) except H5:
+
+- **H1 (test-only mild ORN noise, -60 dBm; net 61000–61001, trials 610000–611099, n=200):** `gauss0.5`: **73.5 / 66.5 / 86.5%**; `drop0.5+spont0.15`: **69.0 / 48.0 / 76.5%** (beat rewired, lost random).
+- **H2 (target+loud -50 dBm bg mixture in one window; net 61000–61001, trials 611000–612099, n=200):** cand -60: **84.5 / 96.0 / 100.0%**; cand -70: **81.5 / 92.0 / 93.0%** (failed).
+- **H3 (`recognition.py` protocol; net 61000–61001, trials 612000–613099, n=200):** matched -60: **30.5 / 38.5 / 47.0%**; unequal RSSI: **28.0 / 38.0 / 14.5%** (failed).
+- **H4 (test-only noise + unequal RSSI; net 61000–61001, trials 613000–615099, n=200):** `drop0.5+sp0.15` (-75..-65 vs -60..-50): **42.5 / 32.5 / 49.5%**; `gauss0.5`: **48.5 / 50.0 / 71.5%**; `drop+sp` (-80..-70): **31.5 / 25.0 / 31.5%**; `drop+sp` (-60): **66.5 / 47.5 / 75.5%**; `selftest (tdr/tdr_hi/inv)`: **4.84,4.07,0.23 / 2.35,2.35,0.69 / 3.92,3.08,0.22**.
+- **H5 (PN-only divisive-norm fix, same tasks/seeds as H4+H3):** **41.5/32.0/48.0%**, **44.0/53.0/74.5%**, **31.0/26.0/37.0%**, **65.5/45.5/74.0%**, `rec_unequal` **29.0/38.5/22.5%**, `selftest` **5.02,4.61,0.46 / 2.35,2.35,0.84 / 3.55,3.02,0.42** (fixed inv 2×, still lost top-1).
+- **H6 (high test-only ORN noise; net 61000–61002, trials 618000–618299, n=300):** `gauss1.5 -60`: **41.7 / 28.0 / 27.7%** (win); `drop85+sp05 -60`: **34.7 / 27.3 / 37.3%**; `gauss2.0 -60`: **26.3 / 22.7 / 19.0%**; `drop85+sp05 -70/-60`: **17.3 / 23.0 / 18.7%**; `gauss1.5 -70/-60`: **30.7 / 17.7 / 19.7%** (win).
+- **H7 (ORN Gaussian noise on BOTH learn+test; net 61000–61002, trials 619000–619299, n=300):** `σ=1.5 -60`: **25.0 / 10.7 / 13.0%** (win); `σ=1.5 -70/-60`: **25.0 / 8.3 / 13.0%** (win); `σ=1.0 -60`: **43.0 / 12.7 / 19.7%** (best win: **+30.3 pp [+23.7,+37.3]** vs. rewired, **+23.3 pp [+16.3,+30.3]** vs. random; wins 3/3 seeds).
+
+### (c) Single Best Candidate
+
+- **Task:** One-shot K=10 phone recognition (1 target + 3 same-mfr + 6 other, -60 dBm) on unmodified `FlyNose` with identical independent per-ORN Gaussian noise `max(0, drive + N(0, 1.0))` on learn and test sniffs ([orn_noise_bench.py](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/orn_noise_bench.py)).
+- **Metric:** Top-1 accuracy (DEV 300 trials: **43.0% real vs. 12.7% rewired vs. 19.7% random**).
+- **Reproduce (~48 s):**
+```bash
+PYTHONPATH="$PWD/flybrain/demos/fly-nose/src" nice -n 10 /Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-hackathon/flybrain/.venv/bin/python -m fly_nose.orn_noise_bench --seeds 61000 61001 61002 --trials 100 --sigma 1.0
+```
+
+### (d) `git diff` Summary
+
+Zero tracked files modified (`git diff --stat` empty). Added one standalone DEV benchmark script: [orn_noise_bench.py](file:///Users/brianburkett/Projects/we-are-scallywag/scallywag-labs/flybrain-x-g1/flybrain/demos/fly-nose/src/fly_nose/orn_noise_bench.py).

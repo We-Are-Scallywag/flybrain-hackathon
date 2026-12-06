@@ -1,0 +1,166 @@
+diff --git a/flybrain/demos/fly-nose/src/fly_nose/model.py b/flybrain/demos/fly-nose/src/fly_nose/model.py
+index 4c66c27..10d2e64 100644
+--- a/flybrain/demos/fly-nose/src/fly_nose/model.py
++++ b/flybrain/demos/fly-nose/src/fly_nose/model.py
+@@ -24,7 +24,7 @@ KC_ACTIVE_TARGET = 0.10  # fraction of KCs active on a typical odor, set through
+ APL_FEEDBACK = 0.2  # mean APL inhibition of a KC, as a fraction of the KC threshold
+ N_CAL_ODORS = 40
+ RATE_MAX = 5.0  # saturation, keeps the recurrent antennal-lobe loops from running away
+-NORM_MAX = 20.0
++NORM_MAX = 1e4  # cap for divisive normalisation; 20 clipped quiet odors at step 1
+ MBON_FLOOR = 0.1  # KCs without MBON output keep this fraction of the mean KC->MBON weight
+ 
+ 
+@@ -57,9 +57,23 @@ class FlyNose:
+         self.glomeruli = sorted({g for g in glom[self.idx["ORN"]] if g})
+         g_of = {g: i for i, g in enumerate(self.glomeruli)}
+         self.orn_glom = np.array([g_of.get(g, -1) for g in glom[self.idx["ORN"]]])
+-        self.W = pack.W  # dense copy: used only for the weight slices below and the equality test
++        W = pack.W.copy()
++        # Homeostatic fractional-input scaling: each neuron's incoming weights sum in L1 to 1.0
++        # (same convention as flybrain_data.build pursuit input_total; removes 205x ORN->PN gain skew).
++        in_tot = np.abs(W).sum(axis=1, keepdims=True)
++        W = np.divide(W, in_tot, out=np.zeros_like(W), where=in_tot > 0)
++        self.W = W  # dense copy: used only for the weight slices below and the equality test
+         n = pack.n_neurons
+         self.Wsp = sp.csr_matrix(self.W)  # 46k edges: the stepping loop uses this
++        kc, pn = self.idx["KC"], self.idx["PN"]
++        W_pn_kc = np.zeros((len(kc), n), dtype=np.float32)
++        W_pn_kc[:, pn] = self.W[np.ix_(kc, pn)]
++        self.W_pn_kc = W_pn_kc
++        self.W_pn_kc_sp = sp.csr_matrix(W_pn_kc)
++        W_other_kc = self.W[kc].copy()
++        W_other_kc[:, pn] = 0.0
++        self.W_other_kc = W_other_kc
++        self.W_other_kc_sp = sp.csr_matrix(W_other_kc)
+         self.use_sparse = True
+         self.role_of = np.zeros(n, dtype=np.int8)
+         for i, r in enumerate(ROLES):
+@@ -73,7 +87,9 @@ class FlyNose:
+         self.kc_weight = np.maximum(wk, floor)
+         self.calibration: dict = {}
+         self._calibrate()
+-        self.W = None  # free the dense matrix (75 MB); the dense path is only for tests
++        self.W = None  # free the dense matrices; the dense path is only for tests
++        self.W_pn_kc = None
++        self.W_other_kc = None
+ 
+     # ---- dynamics -----------------------------------------------------------------------
+     def _run(self, drive: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+@@ -83,16 +99,28 @@ class FlyNose:
+         ext[self.idx["ORN"]] = drive
+         r = ext.copy()
+         pre = ext.copy()
++        kc, pn = self.idx["KC"], self.idx["PN"]
+         for _ in range(STEPS):
+             inp = self.Wsp @ r if self.use_sparse else self.W @ r
+-            if self.pn_ref > 0:  # divisive normalisation of Kenyon-cell input by total PN activity
+-                total = r[self.idx["PN"]].sum(0)
+-                inp[self.idx["KC"]] *= np.minimum(self.pn_ref / np.maximum(total, 1e-6), NORM_MAX)
++            if self.pn_ref > 0:  # divisive normalisation of PN->KC input only (do not scale APL->KC)
++                total = r[pn].sum(0)
++                scale = np.where(
++                    total > 1e-6, np.minimum(self.pn_ref / np.maximum(total, 1e-6), NORM_MAX), 0.0
++                )
++                if self.use_sparse:
++                    inp[kc] = (self.W_pn_kc_sp @ r) * scale + (self.W_other_kc_sp @ r)
++                else:
++                    inp[kc] = (self.W_pn_kc @ r) * scale + (self.W_other_kc @ r)
+             pre = self.gain[:, None] * inp
+             pre[self.idx["ORN"]] = drive
+             r = (1 - LEAK) * r + LEAK * np.clip(pre - self.theta[:, None], 0.0, RATE_MAX)
+         return r, pre
+ 
++    def _kc_signal(self, pre: np.ndarray) -> np.ndarray:
++        """Steady-state above-threshold KC drive (avoids leaky step-1 zombie r[KC] > 0)."""
++        kc = self.idx["KC"]
++        return np.maximum(pre[kc] - self.theta[kc, None], 0.0).astype(np.float32)
++
+     def _drive(self, adverts_batch: list[list[Advert]]) -> np.ndarray:
+         cols = [orn_drive(a, self.orn_glom, len(self.glomeruli)) for a in adverts_batch]
+         return np.stack(cols, axis=1).astype(np.float32)
+@@ -123,15 +151,15 @@ class FlyNose:
+             m = mean_positive(role, pre)
+             self.gain[self.idx[role]] = target / m if m > 0 else 0.0
+ 
+-        for role in ("PN", "LN"):
+-            set_gain(role, 1.0)
+-            set_gain(role, 1.0)  # again: the first pass saw the recurrent loops saturated
++        for _ in range(3):  # jointly calibrate PN and LN so PN gain sees LN feedback
++            set_gain("PN", 1.0)
++            set_gain("LN", 1.0)
+         r, _ = self._run(drive)
+         self.pn_ref = float(r[self.idx["PN"]].sum(0).mean())
+         set_gain("KC", 1.0)
+         self._set_theta(drive)
+         # APL: scaled so its mean inhibition of a KC is APL_FEEDBACK of the feedback-free
+-        # threshold; the threshold is then set again with the feedback on.
++        # threshold; pn_ref and threshold are then refreshed with APL and MBON feedback on.
+         theta0 = float(self.theta[kc[0]])
+         w_ak = np.abs(self.W[np.ix_(kc, apl)][:, 0])
+         set_gain("APL", 1.0)
+@@ -140,11 +168,13 @@ class FlyNose:
+             mean_inh = float((self.gain[kc][:, None] * w_ak[:, None] * r[apl]).mean())
+             if mean_inh > 0:
+                 self.gain[apl] *= APL_FEEDBACK * theta0 / mean_inh
+-        self._set_theta(drive)
+         set_gain("MBON", 1.0)
+         r, _ = self._run(drive)
++        self.pn_ref = float(r[self.idx["PN"]].sum(0).mean())
++        self._set_theta(drive)
++        _, pre = self._run(drive)
+         self.calibration.update(
+-            kc_active_fraction=float((r[kc] > 0).mean()),
++            kc_active_fraction=float((self._kc_signal(pre) > 0).mean()),
+             gain={
+                 k: float(self.gain[self.idx[k]].mean()) for k in ("PN", "LN", "KC", "APL", "MBON")
+             },
+@@ -158,8 +188,8 @@ class FlyNose:
+ 
+         def active(theta: float) -> float:
+             self.theta[kc] = theta
+-            r, _ = self._run(drive)
+-            return float((r[kc] > 0).mean())
++            _, pre = self._run(drive)
++            return float((self._kc_signal(pre) > 0).mean())
+ 
+         lo, hi = 0.0, 1.0
+         while active(hi) > KC_ACTIVE_TARGET and hi < 1e6:
+@@ -173,22 +203,23 @@ class FlyNose:
+ 
+     # ---- use ----------------------------------------------------------------------------
+     def _sniff_batch(self, batch: list[list[Advert]]) -> tuple[np.ndarray, np.ndarray]:
+-        r, _ = self._run(self._drive(batch))
+-        return r[self.idx["KC"]] > 0, r[self.idx["PN"]].sum(0)
++        r, pre = self._run(self._drive(batch))
++        return self._kc_signal(pre), r[self.idx["PN"]].sum(0)
+ 
+-    def _approach(self, kc_active: np.ndarray) -> np.ndarray:
+-        """Weighted cosine between the active KCs and the learned pattern, weights = how much
++    def _approach(self, kc_sig: np.ndarray) -> np.ndarray:
++        """Weighted cosine between steady-state KC drive and the learned pattern, weights = how much
+         each KC drives the MBONs in the connectome (|KC->MBON| summed over MBONs). 1.0 for the
+         learned odor itself; high activity alone does not raise it."""
+         if self.pattern is None:
+-            return np.zeros(kc_active.shape[1])
++            return np.zeros(kc_sig.shape[1])
+         w = self.kc_weight[:, None]
+-        overlap = (w * (kc_active & self.pattern[:, None])).sum(0)
+-        norm = np.sqrt((w * kc_active).sum(0) * (self.kc_weight * self.pattern).sum())
++        p = self.pattern[:, None]
++        overlap = (w * kc_sig * p).sum(0)
++        norm = np.sqrt((w * kc_sig * kc_sig).sum(0) * (w * p * p).sum(0))
+         return np.divide(overlap, norm, out=np.zeros_like(overlap), where=norm > 0)
+ 
+     def learn(self, target_adverts: list[Advert]) -> None:
+-        """One shot: store which KCs the target makes fire."""
++        """One shot: store steady-state KC drive for the target."""
+         kc, _ = self._sniff_batch([list(target_adverts)])
+         self.pattern = kc[:, 0].copy()
+ 
+@@ -198,4 +229,4 @@ class FlyNose:
+     def sniff_many(self, batch: list[list[Advert]]) -> list[Smell]:
+         kc, intensity = self._sniff_batch(batch)
+         app = self._approach(kc)
+-        return [Smell(kc[:, i], float(intensity[i]), float(app[i])) for i in range(len(batch))]
++        return [Smell(kc[:, i] > 0, float(intensity[i]), float(app[i])) for i in range(len(batch))]
