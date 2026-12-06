@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fly Nose · Unknown-heading replay</title>
+<style>
+:root{color-scheme:light;--bg:#eff1ed;--paper:#fafbf7;--ink:#182c23;--sub:#495e53;--line:#c8d0c4;--green:#10664d;--orange:#9e441d;font:16px/1.45 "DM Sans",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0}main{max-width:1220px;margin:auto;padding:28px 36px}header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:15px}h1,h2,h3,p{margin:0}h1{font-size:clamp(33px,5vw,64px);font-weight:720;line-height:1;letter-spacing:-.07em}h2{font-size:19px;letter-spacing:-.035em}header p{color:var(--sub);font-size:15px}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:22px;margin-top:22px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:9px;overflow:hidden}.plothead,.controls,.inside{padding:15px 18px}.plothead{display:flex;justify-content:space-between;align-items:center;gap:8px}.plothead small{color:var(--sub)}canvas{width:100%;height:clamp(320px,49vh,545px);display:block;background:#f3f5ef}.controls{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center}.controls input{width:100%;accent-color:var(--green)}button,select{font:inherit;color:var(--ink);border:1px solid #909f91;background:#fff;border-radius:5px;padding:6px 10px}button{cursor:pointer;min-width:83px;background:var(--ink);color:white}label{color:var(--sub);font-size:13px;display:grid;gap:3px}.selectors{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}select{width:100%;font-size:15px}.sub{color:var(--sub);font-size:14px}.result{margin-top:15px;padding-top:15px;border-top:1px solid var(--line)}#choices{font-size:clamp(24px,3vw,38px);line-height:1.2;letter-spacing:-.055em;font-weight:bold;margin:5px 0 8px;color:var(--green)}.metric{font-size:23px;letter-spacing:-.06em;font-weight:bold}.samples{display:grid;grid-template-columns:repeat(4,1fr);column-gap:3px;padding:9px 0 0}.samples div{padding:5px;border-top:1px solid var(--line);font-size:13px}.samples b{display:block;margin-top:3px;font-variant-numeric:tabular-nums}.key{margin:0 18px 12px;color:var(--sub);font-size:13px}.tag{font-weight:700;color:var(--green)}.orange{color:var(--orange)}#time{font-size:13px;font-variant-numeric:tabular-nums}.note{margin-top:16px;color:var(--sub);font-size:13px;max-width:1000px}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #df944a;outline-offset:2px}@media(max-width:760px){main{padding:18px 12px}.layout{grid-template-columns:1fr;gap:12px;margin-top:12px}header{align-items:flex-end}header p{max-width:120px;text-align:right}canvas{height:365px}.inside{padding:14px}}
+</style>
+<main>
+<header><h1>Fly Nose</h1><p>Recorded simulation · final-round demo</p></header>
+<div class="layout"><section class="panel">
+<div class="plothead"><h2>Bittle’s route</h2><small>Start faces up · scale in cm</small></div>
+<canvas id="plot" aria-label="Measured route of the articulated Bittle relative to its starting heading"></canvas>
+<div class="controls"><button id="play">Play</button><input aria-label="Simulated time" type="range" min="0" max="1000" value="0" id="slider"><span id="time"></span></div>
+<p class="key"><span class="tag">●</span> iPhone 17 target &nbsp; <span class="orange">◆</span> iPhone 16 decoy &nbsp; ○ First survey positions</p>
+</section><section class="panel inside"><div class="selectors"><label>Starting target bearing<select id="bearing"></select></label><label>Radio condition<select id="field"><option value="clear">Clear</option><option value="noisy">Ripple and loss</option><option value="flat">Flat strength</option><option value="silent">Silent target</option></select></label></div>
+<h2>Guest ESP32 decisions</h2><p id="choices"></p><p id="explain" class="sub"></p>
+<div class="result"><h2>First survey</h2><p class="sub">Median target strength by sampling position, dBm</p><div id="samples" class="samples"></div></div>
+<div class="result"><h2>Recorded finish</h2><div class="metric" id="range"></div><p class="sub">Torso-to-target range after settling</p></div>
+<div class="result"><p class="sub">The simulated dog used pose feedback to reach each sampling position. The fly circuit classified the enrolled signals. A virtual ESP32 compared the target samples and chose the next direction.</p></div></section></div>
+<p class="note">Playback runs at 24× simulated time. Source coordinates are shown for scoring. The ESP32 received only the sampled radio values. This offline page replays saved outputs; the companion live command reruns decisions on the ESP32 emulator.</p>
+</main>
+<script id="data" type="application/json">@@RECORDS@@</script>
+<script>
+'use strict';
+const records=JSON.parse(document.getElementById('data').textContent);
+const el=id=>document.getElementById(id), dirs=['Forward','Left','Back','Right'], names={0:'Ahead',90:'Left',180:'Behind','-90':'Right'};
+for(const r of records.filter(x=>x.field==='clear')){const o=document.createElement('option');o.value=r.bearing;o.textContent=(names[r.bearing]||'Diagonal')+' ('+r.bearing+'°)';el('bearing').appendChild(o)}
+el('bearing').value=180;
+let rec,at=0,playing=false,prev=0;
+function status(){el('play').textContent=playing?'Pause':at>=rec.seconds?'Replay':'Play';el('slider').value=Math.round(1000*at/rec.seconds);el('time').textContent=Math.round(at)+' / '+Math.round(rec.seconds)+' s'}
+function choose(){rec=records.find(r=>r.bearing===Number(el('bearing').value)&&r.field===el('field').value);playing=false;at=0;
+const first=rec.rounds[0];el('choices').textContent=rec.rounds.length?rec.rounds.map(r=>r.choice===-1?'Abstain':dirs[r.choice]).join(' → '):'Stayed still';
+el('explain').textContent=!first?'The target was absent at the recognition gate. No walking command was issued.':first.choice===-1?'The target was audible. Its strength did not differ consistently across positions.':'Each arrow separates one survey decision from the next.';
+el('range').textContent='55.0 cm → '+rec.end.toFixed(1)+' cm';el('samples').replaceChildren(...dirs.map((name,i)=>{const box=document.createElement('div');box.textContent=name;const n=document.createElement('b');n.textContent=first&&first.strengths[i]!=null?first.strengths[i].toFixed(1):'—';box.appendChild(n);return box}));status();draw()}
+function draw(){if(!rec)return;const c=el('plot'),w=c.clientWidth,h=c.clientHeight,dpr=Math.min(devicePixelRatio||1,2);c.width=w*dpr;c.height=h*dpr;const g=c.getContext('2d');g.scale(dpr,dpr);
+const sx=(w-54)/160,sy=(h-32)/135,scale=Math.min(sx,sy),px=x=>w/2-x*scale,py=y=>h/2-y*scale;
+g.font='12px Arial';g.strokeStyle='#dce3d6';g.fillStyle='#728171';g.lineWidth=1;
+for(let i=-60;i<=60;i+=20){g.beginPath();g.moveTo(px(i),py(-65));g.lineTo(px(i),py(65));g.moveTo(px(-75),py(i));g.lineTo(px(75),py(i));g.stroke();g.fillText(String(i),px(73),py(i)-3)}
+const tr=rec.trace, i=Math.min(tr.length-1,Math.floor(at*2));g.beginPath();g.setLineDash([2,4]);g.strokeStyle='#b1b9ae';for(let j=0;j<tr.length;j++){const q=tr[j];j?g.lineTo(px(q[1]),py(q[2])):g.moveTo(px(q[1]),py(q[2]))}g.stroke();g.setLineDash([]);
+g.beginPath();g.lineWidth=2.1;g.strokeStyle='#375d51';for(let j=0;j<=i;j++){const q=tr[j];j?g.lineTo(px(q[1]),py(q[2])):g.moveTo(px(q[1]),py(q[2]))}g.stroke();
+g.lineWidth=1;g.strokeStyle='#778f78';for(const p of rec.rounds[0]?.probes||[]){g.beginPath();g.arc(px(p[0]),py(p[1]),4,0,2*Math.PI);g.stroke()}
+function marker(pos,color,label,diamond){const x=px(pos[0]),y=py(pos[1]);g.fillStyle=color;g.beginPath();if(diamond){g.moveTo(x,y-6);g.lineTo(x+6,y);g.lineTo(x,y+6);g.lineTo(x-6,y);g.closePath()}else g.arc(x,y,6,0,Math.PI*2);g.fill();g.font='bold 13px Arial';const labelw=g.measureText(label).width;g.fillText(label,x+10+labelw<w?x+10:x-labelw-10,y+4)}
+marker(rec.target,'#12674e','17 · target',false);marker(rec.decoy,'#a04a23','16 · decoy',true);
+const q=tr[i];g.save();g.translate(px(q[1]),py(q[2]));g.rotate(-q[3]);g.fillStyle='#142921';g.beginPath();g.moveTo(0,-9);g.lineTo(6,7);g.lineTo(0,4);g.lineTo(-6,7);g.closePath();g.fill();g.restore()}
+el('bearing').onchange=choose;el('field').onchange=choose;el('slider').oninput=()=>{playing=false;at=Number(el('slider').value)*rec.seconds/1000;status();draw()};el('play').onclick=()=>{if(at>=rec.seconds)at=0;playing=!playing;prev=performance.now();status();draw()};
+function frame(now){if(playing){at=Math.min(rec.seconds,at+24*(now-prev)/1000);if(at>=rec.seconds)playing=false;status();draw()}prev=now;requestAnimationFrame(frame)}
+choose();window.addEventListener('resize',draw);requestAnimationFrame(frame);
+</script>
+</html>
