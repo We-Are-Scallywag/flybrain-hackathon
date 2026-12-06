@@ -1,0 +1,34 @@
+[
+  {
+    "created_at": "2026-12-05T23:15:38.840041Z",
+    "display_name": "Nano Banana Pro",
+    "id": "92e1da6b-93b7-4848-b262-6ee0e9a9df40",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231538_92e1da6b-93b7-4848-b262-6ee0e9a9df40_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [
+        {
+          "id": "cdda9ae9-a931-4ebc-8a14-1fbefe969022",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/cdda9ae9-a931-4ebc-8a14-1fbefe969022.png"
+        },
+        {
+          "id": "c4f51264-0df2-4c01-957a-55a3117691b6",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/c4f51264-0df2-4c01-957a-55a3117691b6.png"
+        }
+      ],
+      "prompt": "A chrome laboratory on the moon. Scientists in white lab coats and horn-rimmed glasses stand around a small palm-sized four-legged robot dog that exactly matches the robot in the reference images: flat matte black rectangular body, golden-yellow upper legs with black lower legs and visible round servo joints, a golden-yellow dog head with two pointed ears and a ribbed snout, and a thin curved black tail. Keep its real proportions and colours; do not restyle it as chrome, standing on a pedestal. Reel-to-reel computers, blinking control panels, planet Earth visible through the window. 1960s industrial educational film still, retro-futuristic World's Fair space-age design, googie architecture, atomic starbursts, faded Technicolor palette of teal, orange, cream and chrome, 16mm film grain, slight gate weave and dust, soft studio lighting, 16:9.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231538_92e1da6b-93b7-4848-b262-6ee0e9a9df40.png",
+    "status": "completed"
+  }
+]

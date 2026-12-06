@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:07.835614Z",
+    "display_name": "Nano Banana Pro",
+    "id": "65908bae-d3e0-4537-a3e2-f6df164df542",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_65908bae-d3e0-4537-a3e2-f6df164df542_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A 1950s classroom-style science lab. On the left, a friendly cartoon-ish fruit fly character with big red eyes and feathery antennae perched on a brass stand, smiling. Beside it hangs a large hand-painted 1950s school wall chart showing a diagram of a fly's head: antennae with small coloured sensor dots, with coloured wires running into round relay knobs inside the brain. Two anonymous generic scientists in white lab coats, seen partly from behind, point at the chart with a wooden pointer. The chart has no words, letters or numbers on it at all. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_65908bae-d3e0-4537-a3e2-f6df164df542.png",
+    "status": "completed"
+  }
+]

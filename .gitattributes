@@ -5,3 +5,7 @@ scans/**/*.ply filter=lfs diff=lfs merge=lfs -text
 scans/**/*.bin filter=lfs diff=lfs merge=lfs -text
 scans/**/*.usdz filter=lfs diff=lfs merge=lfs -text
 video/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+video/shit-reel/**/*.png filter=lfs diff=lfs merge=lfs -text
+video/shit-reel/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+video/shit-reel/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
+video/shit-reel/**/*.wav filter=lfs diff=lfs merge=lfs -text

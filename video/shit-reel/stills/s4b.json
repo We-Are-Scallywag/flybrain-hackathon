@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:10:52.273012Z",
+    "display_name": "Nano Banana Pro",
+    "id": "de2d3b7a-0e26-4c0d-bec5-354aebd8011f",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231052_de2d3b7a-0e26-4c0d-bec5-354aebd8011f_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A chrome laboratory on the moon. Scientists in white lab coats and horn-rimmed glasses stand around a small four-legged robot dog standing on a pedestal: a compact boxy chrome and orange quadruped robot with a simple sensor nose and a small antenna. Reel-to-reel computers, blinking control panels, planet Earth visible through the window. 1960s industrial educational film still, retro-futuristic World's Fair space-age design, googie architecture, atomic starbursts, faded Technicolor palette of teal, orange, cream and chrome, 16mm film grain, slight gate weave and dust, soft studio lighting, 16:9.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231052_de2d3b7a-0e26-4c0d-bec5-354aebd8011f.png",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,39 @@
+[
+  {
+    "created_at": "2026-12-05T23:52:31.68276Z",
+    "display_name": "Nano Banana Pro",
+    "id": "a60d71bf-7ff3-4105-9b4f-ebe3db8dff91",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235231_a60d71bf-7ff3-4105-9b4f-ebe3db8dff91_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [
+        {
+          "id": "bdbaed9d-2f4b-4bdd-93ac-94ff1e4c5eb1",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/bdbaed9d-2f4b-4bdd-93ac-94ff1e4c5eb1.png"
+        },
+        {
+          "id": "a141564d-6be4-492f-ad61-b69d288fd25c",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/a141564d-6be4-492f-ad61-b69d288fd25c.png"
+        },
+        {
+          "id": "d63c22ae-cd0f-494d-935c-b9182ad9d906",
+          "type": "media_input",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/d63c22ae-cd0f-494d-935c-b9182ad9d906.jpg"
+        }
+      ],
+      "prompt": "A hand-painted 1950s film title card. Large hand-lettered text, exactly: top line 'SCALLYWAGS'' (with a trailing apostrophe), second line 'HOUND IN TRAINING', then very big bold letters with a period after every letter including the last one: 'S.H.I.T.' (four letters, four periods) in the centre, and on a painted ribbon banner below: 'Presented in SMELL-O-VISION'. A cartoon version of the robot dog stands at lower right sniffing the big letters, with little wavy scent lines. Atomic starbursts, laboratory flasks, painted cream and teal background. Flat gouache sign-painter lettering, no chrome. Spell every word exactly as given, no other text. The robot dog must exactly match the robot in the reference images (a small palm-sized Petoi Bittle quadruped): flat matte black rectangular body, golden-yellow upper legs with black lower legs, visible round servo joints, a golden-yellow dog head with two pointed ears and a ribbed snout, and a thin curved black tail. Keep its real proportions and colours; do not restyle it as chrome. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235231_a60d71bf-7ff3-4105-9b4f-ebe3db8dff91.png",
+    "status": "completed"
+  }
+]

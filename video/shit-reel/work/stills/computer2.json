@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:52:20.556634Z",
+    "display_name": "Nano Banana Pro",
+    "id": "7650a87f-7abb-4863-b159-af27f45a8d0d",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235220_7650a87f-7abb-4863-b159-af27f45a8d0d_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "Two anonymous scientists in white lab coats, both seen entirely from behind so no faces are visible, stand at a room-sized 1950s computer with spinning tape reels, vacuum tubes and rows of blinking lamps. One feeds a long paper chart, covered in a diagram of coloured dots joined by coloured wiring lines, into a slot in the machine. No hats. No text, letters or numbers anywhere in the image. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235220_7650a87f-7abb-4863-b159-af27f45a8d0d.png",
+    "status": "completed"
+  }
+]
