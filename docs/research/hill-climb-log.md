@@ -15,13 +15,14 @@ The connectome did not help steering or recognition.
 
 | | count |
 |---|---|
-| hypotheses logged | 38 |
-| DEV losses or ties (real does not beat both) | 23 |
+| hypotheses logged | 40 |
+| DEV losses or ties (real does not beat both) | 24 |
+| audit checks (not a real-vs-control hypothesis) | 1 (g2 audit: shuffled is fairly calibrated) |
 | untestable with the control used | 2 |
 | DEV wins | 9 (lane 3 x2, replication, dose-response, g1: one mechanism, confirmed as C2; g2 and its replication x3: not confirmed) |
 | DEV wins on a metric that does not mean better picking | 2 (lane 1 H1, lane 2 H1) |
 | CONFIRM runs | 2 (C1 narrow ratio: PASS; C2 recognition under per-ORN noise: PASS; both narrow, see below) |
-| still running | nothing; g2 replication awaits a second-agent audit |
+| still running | nothing; the g2 audit is in (below), no refuter pass on it yet |
 
 ## CONFIRM runs
 
@@ -168,7 +169,7 @@ shuffled on the original model +2.8 (+0.6, +5.1) at test noise, a tie at low noi
 shuffling, so it is not a control-handling trick; but a constant per-role rescale does as much,
 and results track weight scale, so it is not a principled fix either. Token matchers on the same
 trials: 51.7 / 91.7 and 55.8 / 95.0, above every circuit config. Loudness invariance is a loss
-in all configs. Not audited by a second agent yet; not pre-registered; the clean CONFIRM pool is
+in all configs. Audited by lane 1 afterwards (next section); not pre-registered; the clean CONFIRM pool is
 nearly used up (7 untouched control seeds left).
 
 LN claims checked in code: both true. 69 of 213 LNs are signed +1 and `pre[ORN] = drive`
@@ -179,6 +180,32 @@ the literature and not verified here.
 Model issues the outside audits raised, all variants, not yet settled: `pre[ORN] = drive` drops
 all 2,104 LN->ORN synapses; serotonin, dopamine and ACh local neurons are signed +1 in
 `build.py`; `pn_ref` is set before APL->PN inhibition (162 vs 57).
+
+### g2 audit (lane 1; branch `hill-climb-g2rep-main` f522b31, `hill-climb/g2audit.md`; DEV 61080-61099, 20 seeds, run once on epyc01-dev)
+
+Second-agent audit of the g2 replication, with the glomerulus-preserving shuffle added as a
+control. Top-1 pooled over both noise regimes, paired per seed, bootstrap 95%, pp.
+
+| id | question | result | verdict |
+|---|---|---|---|
+| g2.A1 | Is the shuffled control's collapse under all four changes a calibration failure? | No. At test time shuffled hits the same targets as real (KC active 0.110 vs 0.108, PN level 1.02 vs 1.01 of reference, nothing at a cap); recalibrating on test-like adverts moves nothing (shuffled 0.338 -> 0.335, real - shuffled +23.5 -> +23.7) | Shuffled is fairly calibrated; its collapse is the wiring (no glomerular convergence). Brian's gate for a new confirm seed block is met |
+| g2.A2 | Does real beat the glomerulus-preserving shuffle under the g2 changes? | All four: real 0.573 vs glom_shuffle 0.576, -0.3 (-2.8, +2.2); low noise +3.9 (+0.4, +7.6), high noise -4.5 (-7.4, -1.5). (a) only: -9.4 (-10.8, -7.9) | TIE under all four, LOSS under (a). Same convergence story as lane 3 |
+
+g2's result replicates a third time on these seeds (all four: real - shuffled +23.5 (+19.9,
++26.9)). But a network that keeps only which glomerulus feeds which PN and shuffles the rest does
+as well as the real wiring. So a confirm of "real beats shuffled" under the g2 model would be
+expected to pass and would not show that the rest of the fly's wiring helps. Whether to spend a
+new sealed seed block on it is Brian's call; none has been opened.
+
+Limits: the random control is not sensibly calibrated in any config (APL gain 5.8e7 under all
+four), so real - random is weaker evidence. The LN fix configs were hash-checked only; the
+fairness variants of (a) were not rerun. Side lead, not a result: in the original model it is
+real that is off at test time (PN level 0.57 of reference); after recalibration real -
+glom_shuffle goes from -6.0 to -0.4. No refuter has checked this audit yet.
+
+Merged to main with the default model unchanged: `fly_nose.selftest.evaluate(v, 63000)` for
+connectome / rewired / random is repr-equal to `confirm_tdr_seeds.csv` on every column, and the
+49 fly-nose tests pass (run on the Mac, Dec 5 2026 about 4:50 PM PT).
 
 ### Brett's lane (bbopen/sim-competition; prereg 8ad1168, audit 927532d; not ours, listed for context)
 

@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:07.870771Z",
+    "display_name": "Nano Banana Pro",
+    "id": "539cde6e-1fa3-4eb3-9267-fba838c7569d",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_539cde6e-1fa3-4eb3-9267-fba838c7569d_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A 1950s television quiz-show scoreboard on a studio stage with curtains and round light bulbs around its frame. The scoreboard has two big panels side by side. Left panel, hand-lettered, exactly: 'FLY WIRING' with a huge '94%' below it. Right panel, exactly: 'TRAINED NEURAL NET' with a huge '86%' below it. A small sign hung below the board reads exactly: 'SIMULATED ODOR TEST'. A small cartoon fruit fly sits on top of the left panel. No people. No other text or numbers anywhere. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_539cde6e-1fa3-4eb3-9267-fba838c7569d.png",
+    "status": "completed"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:10:51.835762Z",
+    "display_name": "Nano Banana Pro",
+    "id": "9619e17b-770d-4630-9ca2-b4d50f1ba723",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231051_9619e17b-770d-4630-9ca2-b4d50f1ba723_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A 1960s television quiz show set with two podiums labelled \"REAL WIRING\" and \"SCRAMBLED WIRING\", and a mechanical flip-number scoreboard showing 95 under REAL WIRING and 8 under SCRAMBLED WIRING. A grinning host in a plaid jacket holds a ribbon microphone. 1960s industrial educational film still, retro-futuristic World's Fair space-age design, googie architecture, atomic starbursts, faded Technicolor palette of teal, orange, cream and chrome, 16mm film grain, slight gate weave and dust, soft studio lighting, 16:9.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231051_9619e17b-770d-4630-9ca2-b4d50f1ba723.png",
+    "status": "completed"
+  }
+]

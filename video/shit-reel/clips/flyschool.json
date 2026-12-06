@@ -1,0 +1,33 @@
+[
+  {
+    "created_at": "2026-12-05T23:54:22.231557Z",
+    "display_name": "Kling 4.0 Flash",
+    "id": "a2572ada-074b-418e-b819-f8c561bcc60b",
+    "job_type": "kling_4_0_flash",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "duration": 5,
+      "height": 720,
+      "kling_element_ids": [],
+      "medias": [
+        {
+          "data": {
+            "id": "3c109fba-8b5c-4391-8d85-31e909c15762",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/3c109fba-8b5c-4391-8d85-31e909c15762_resize.jpg"
+          },
+          "role": "start_image"
+        }
+      ],
+      "mode": "image-to-video",
+      "prompt": "The cheerful fruit fly hovers and bobs gently in the air with its wings buzzing in a blur, antennae twitching, swinging its little satchel, as it drifts slowly away from the empty school desk. The chalkboard stays blank. Camera almost still. Early-1950s educational film footage, faded Technicolor, 16mm grain. Keep every object's design, colours and proportions exactly as in the first frame. No new objects, no text appears.",
+      "resolution": "720p",
+      "width": 1280
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235422_a2572ada-074b-418e-b819-f8c561bcc60b.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235422_a2572ada-074b-418e-b819-f8c561bcc60b_thumbnail.webp"
+  }
+]

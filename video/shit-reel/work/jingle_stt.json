@@ -1,0 +1,618 @@
+{
+  "audio_duration_secs": 30.8,
+  "language_code": "eng",
+  "language_probability": 0.92212975025177,
+  "text": "Science marches on. S-H-I-T. Scallywags hound in training. We borrowed a nose from a fruit fly's brain. It comes pre-wired, no need to train. 94% on smells brand new. The neural net got 86. Boo-hoo. Simulated smells, folks, but the phones are real. S-H-I-T.",
+  "transcription_id": "eidPSX8bgkmPib7dTWY9",
+  "words": [
+    {
+      "end": 1.18,
+      "logprob": -0.5232406854629517,
+      "start": 0.76,
+      "text": "Science",
+      "type": "word"
+    },
+    {
+      "end": 1.28,
+      "logprob": -0.014755051583051682,
+      "start": 1.18,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 1.68,
+      "logprob": -0.014755051583051682,
+      "start": 1.28,
+      "text": "marches",
+      "type": "word"
+    },
+    {
+      "end": 1.8,
+      "logprob": -2.0265558760002023e-6,
+      "start": 1.68,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 2.16,
+      "logprob": -0.00020771789771364033,
+      "start": 1.8,
+      "text": "on.",
+      "type": "word"
+    },
+    {
+      "end": 2.16,
+      "logprob": -0.0034671451430767775,
+      "start": 2.16,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 5.22,
+      "logprob": -0.004217516604420268,
+      "start": 3.68,
+      "text": "S-H-I-T.",
+      "type": "word"
+    },
+    {
+      "end": 5.52,
+      "logprob": -0.164535790681839,
+      "start": 5.22,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 7.68,
+      "logprob": -0.03461925728770439,
+      "start": 6.82,
+      "text": "Scallywags",
+      "type": "word"
+    },
+    {
+      "end": 7.76,
+      "logprob": -0.15320882201194763,
+      "start": 7.68,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 8.16,
+      "logprob": -0.15320882201194763,
+      "start": 7.76,
+      "text": "hound",
+      "type": "word"
+    },
+    {
+      "end": 8.24,
+      "logprob": -0.00031513971043750644,
+      "start": 8.16,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 8.4,
+      "logprob": -0.00031513971043750644,
+      "start": 8.24,
+      "text": "in",
+      "type": "word"
+    },
+    {
+      "end": 8.52,
+      "logprob": -0.00007486063259420916,
+      "start": 8.4,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 9.56,
+      "logprob": -0.00006809249447946463,
+      "start": 8.52,
+      "text": "training.",
+      "type": "word"
+    },
+    {
+      "end": 10.02,
+      "logprob": -0.000021457441107486375,
+      "start": 9.56,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 10.12,
+      "logprob": -0.000021457441107486375,
+      "start": 10.02,
+      "text": "We",
+      "type": "word"
+    },
+    {
+      "end": 10.18,
+      "logprob": -0.00024732868769206107,
+      "start": 10.12,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 10.58,
+      "logprob": -0.00024732868769206107,
+      "start": 10.18,
+      "text": "borrowed",
+      "type": "word"
+    },
+    {
+      "end": 10.64,
+      "logprob": -5.960462772236497e-7,
+      "start": 10.58,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 10.7,
+      "logprob": -5.960462772236497e-7,
+      "start": 10.64,
+      "text": "a",
+      "type": "word"
+    },
+    {
+      "end": 10.86,
+      "logprob": -0.000056622808187967166,
+      "start": 10.7,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 11.34,
+      "logprob": -0.000056622808187967166,
+      "start": 10.86,
+      "text": "nose",
+      "type": "word"
+    },
+    {
+      "end": 11.4,
+      "logprob": -2.3841830625315197e-6,
+      "start": 11.34,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 11.62,
+      "logprob": -2.3841830625315197e-6,
+      "start": 11.4,
+      "text": "from",
+      "type": "word"
+    },
+    {
+      "end": 11.68,
+      "logprob": -1.1920928244535389e-7,
+      "start": 11.62,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 11.74,
+      "logprob": -1.1920928244535389e-7,
+      "start": 11.68,
+      "text": "a",
+      "type": "word"
+    },
+    {
+      "end": 11.78,
+      "logprob": -0.00004827859811484814,
+      "start": 11.74,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 11.98,
+      "logprob": -0.00004827859811484814,
+      "start": 11.78,
+      "text": "fruit",
+      "type": "word"
+    },
+    {
+      "end": 12.04,
+      "logprob": -0.0002007282892009243,
+      "start": 11.98,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 12.4,
+      "logprob": -0.00013135625695213094,
+      "start": 12.04,
+      "text": "fly's",
+      "type": "word"
+    },
+    {
+      "end": 12.44,
+      "logprob": -0.00002062299427052494,
+      "start": 12.4,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 12.84,
+      "logprob": -0.00005626202588852417,
+      "start": 12.44,
+      "text": "brain.",
+      "type": "word"
+    },
+    {
+      "end": 13.26,
+      "logprob": -3.099436753473128e-6,
+      "start": 12.84,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 13.34,
+      "logprob": -3.099436753473128e-6,
+      "start": 13.26,
+      "text": "It",
+      "type": "word"
+    },
+    {
+      "end": 13.4,
+      "logprob": -0.000014066597032069694,
+      "start": 13.34,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 13.7,
+      "logprob": -0.000014066597032069694,
+      "start": 13.4,
+      "text": "comes",
+      "type": "word"
+    },
+    {
+      "end": 13.78,
+      "logprob": -0.000071403817855753,
+      "start": 13.7,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 14.52,
+      "logprob": -0.0009074218934983948,
+      "start": 13.78,
+      "text": "pre-wired,",
+      "type": "word"
+    },
+    {
+      "end": 14.62,
+      "logprob": -1.549719513604941e-6,
+      "start": 14.52,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 14.76,
+      "logprob": -1.549719513604941e-6,
+      "start": 14.62,
+      "text": "no",
+      "type": "word"
+    },
+    {
+      "end": 14.88,
+      "logprob": -0.000011444026313256472,
+      "start": 14.76,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 15.18,
+      "logprob": -0.000011444026313256472,
+      "start": 14.88,
+      "text": "need",
+      "type": "word"
+    },
+    {
+      "end": 15.26,
+      "logprob": 0.0,
+      "start": 15.18,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 15.54,
+      "logprob": 0.0,
+      "start": 15.26,
+      "text": "to",
+      "type": "word"
+    },
+    {
+      "end": 15.62,
+      "logprob": -0.00004804019044968299,
+      "start": 15.54,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 16.16,
+      "logprob": -0.000042656075796306446,
+      "start": 15.62,
+      "text": "train.",
+      "type": "word"
+    },
+    {
+      "end": 16.16,
+      "logprob": -0.22588808834552765,
+      "start": 16.16,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 17.66,
+      "logprob": -0.0008614179431181886,
+      "start": 16.6,
+      "text": "94%",
+      "type": "word"
+    },
+    {
+      "end": 17.74,
+      "logprob": -0.0003334919747430831,
+      "start": 17.66,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 18.0,
+      "logprob": -0.0003334919747430831,
+      "start": 17.74,
+      "text": "on",
+      "type": "word"
+    },
+    {
+      "end": 18.14,
+      "logprob": -0.015024006366729736,
+      "start": 18.0,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 18.52,
+      "logprob": -0.015024006366729736,
+      "start": 18.16,
+      "text": "smells",
+      "type": "word"
+    },
+    {
+      "end": 18.58,
+      "logprob": -0.0006232702871784568,
+      "start": 18.52,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 18.84,
+      "logprob": -0.0006232702871784568,
+      "start": 18.58,
+      "text": "brand",
+      "type": "word"
+    },
+    {
+      "end": 18.9,
+      "logprob": -0.000734178873244673,
+      "start": 18.84,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 19.22,
+      "logprob": -0.0006251288577914238,
+      "start": 18.9,
+      "text": "new.",
+      "type": "word"
+    },
+    {
+      "end": 19.66,
+      "logprob": -2.622600959512056e-6,
+      "start": 19.22,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 19.76,
+      "logprob": -2.622600959512056e-6,
+      "start": 19.66,
+      "text": "The",
+      "type": "word"
+    },
+    {
+      "end": 19.82,
+      "logprob": -0.0004245333548169583,
+      "start": 19.76,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 20.16,
+      "logprob": -0.0004245333548169583,
+      "start": 19.82,
+      "text": "neural",
+      "type": "word"
+    },
+    {
+      "end": 20.22,
+      "logprob": -0.00037472377880476415,
+      "start": 20.16,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 20.42,
+      "logprob": -0.00037472377880476415,
+      "start": 20.22,
+      "text": "net",
+      "type": "word"
+    },
+    {
+      "end": 20.46,
+      "logprob": -6.079655122448457e-6,
+      "start": 20.42,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 20.6,
+      "logprob": -6.079655122448457e-6,
+      "start": 20.46,
+      "text": "got",
+      "type": "word"
+    },
+    {
+      "end": 20.66,
+      "logprob": -7.986990567587782e-6,
+      "start": 20.6,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 21.32,
+      "logprob": -0.08400766007919931,
+      "start": 20.66,
+      "text": "86.",
+      "type": "word"
+    },
+    {
+      "end": 21.68,
+      "logprob": -0.01374353375285864,
+      "start": 21.32,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 22.4,
+      "logprob": -0.03985526042492893,
+      "start": 21.68,
+      "text": "Boo-hoo.",
+      "type": "word"
+    },
+    {
+      "end": 22.54,
+      "logprob": -0.0008768765837885439,
+      "start": 22.4,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 23.08,
+      "logprob": -0.0008768765837885439,
+      "start": 22.54,
+      "text": "Simulated",
+      "type": "word"
+    },
+    {
+      "end": 23.18,
+      "logprob": -0.00009119095193454996,
+      "start": 23.08,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 23.5,
+      "logprob": -0.00010726480520263846,
+      "start": 23.18,
+      "text": "smells,",
+      "type": "word"
+    },
+    {
+      "end": 23.58,
+      "logprob": -6.079655122448457e-6,
+      "start": 23.5,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 23.9,
+      "logprob": -0.001273383448506138,
+      "start": 23.58,
+      "text": "folks,",
+      "type": "word"
+    },
+    {
+      "end": 24.18,
+      "logprob": -7.271740287251305e-6,
+      "start": 23.9,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 24.28,
+      "logprob": -7.271740287251305e-6,
+      "start": 24.18,
+      "text": "but",
+      "type": "word"
+    },
+    {
+      "end": 24.32,
+      "logprob": 0.0,
+      "start": 24.28,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 24.44,
+      "logprob": 0.0,
+      "start": 24.32,
+      "text": "the",
+      "type": "word"
+    },
+    {
+      "end": 24.5,
+      "logprob": -0.003389805555343628,
+      "start": 24.44,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 24.86,
+      "logprob": -0.003389805555343628,
+      "start": 24.5,
+      "text": "phones",
+      "type": "word"
+    },
+    {
+      "end": 24.9,
+      "logprob": -2.145764938177308e-6,
+      "start": 24.86,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 25.0,
+      "logprob": -2.145764938177308e-6,
+      "start": 24.9,
+      "text": "are",
+      "type": "word"
+    },
+    {
+      "end": 25.06,
+      "logprob": -0.000010251946150674485,
+      "start": 25.0,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 25.42,
+      "logprob": -0.000010251946150674485,
+      "start": 25.06,
+      "text": "real.",
+      "type": "word"
+    },
+    {
+      "end": 25.42,
+      "logprob": -0.00009893881360767408,
+      "start": 25.42,
+      "text": " ",
+      "type": "spacing"
+    },
+    {
+      "end": 27.36,
+      "logprob": -0.00004098958007503484,
+      "start": 25.86,
+      "text": "S-H-I-T.",
+      "type": "word"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:10:51.82661Z",
+    "display_name": "Nano Banana Pro",
+    "id": "d69b2ef6-d608-497a-94fd-461ac7f8bde9",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231051_d69b2ef6-d608-497a-94fd-461ac7f8bde9_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A cheerful 1960s family in a space-age living room with a large bubble window onto the stars. Dad comes in the front door, nose raised, smiling, with a wavy cartoon scent line drifting to him from the kitchen. 1960s industrial educational film still, retro-futuristic World's Fair space-age design, googie architecture, atomic starbursts, faded Technicolor palette of teal, orange, cream and chrome, 16mm film grain, slight gate weave and dust, soft studio lighting, 16:9.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231051_d69b2ef6-d608-497a-94fd-461ac7f8bde9.png",
+    "status": "completed"
+  }
+]

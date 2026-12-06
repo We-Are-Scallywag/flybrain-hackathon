@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:50:07.815897Z",
+    "display_name": "Nano Banana Pro",
+    "id": "e547d909-aabc-4b53-ad83-8df72627935c",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_e547d909-aabc-4b53-ad83-8df72627935c_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "A hand-painted 1950s film end-tag card. Huge bold hand-lettered letters, exactly: 'S.H.I.T.' filling the centre, painted in brick red with a mustard drop shadow on a cream and muted teal sunburst background, atomic starbursts in the corners. Flat gouache sign-painter lettering. No other text at all. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235007_e547d909-aabc-4b53-ad83-8df72627935c.png",
+    "status": "completed"
+  }
+]

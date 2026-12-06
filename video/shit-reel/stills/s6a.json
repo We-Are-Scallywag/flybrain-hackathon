@@ -1,0 +1,29 @@
+[
+  {
+    "created_at": "2026-12-05T23:12:08.133694Z",
+    "display_name": "Nano Banana Pro",
+    "id": "aea341f1-e787-41ec-9af6-7bf6b3ef45d5",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231208_aea341f1-e787-41ec-9af6-7bf6b3ef45d5_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [
+        {
+          "id": "a0346097-80f9-4455-8b78-30708c3cc01f",
+          "type": "image_job",
+          "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231051_a0346097-80f9-4455-8b78-30708c3cc01f.png"
+        }
+      ],
+      "prompt": "The same chrome and orange four-legged robot dog from the reference image in a 1960s department-store showroom aisle. It has walked past a perfume stand with a sign reading \"DECOY\" and now sits proudly in front of a second perfume stand with a sign reading \"TARGET\". Coloured cartoon scent clouds rise from both stands. 1960s industrial educational film still, retro-futuristic World's Fair space-age design, googie architecture, atomic starbursts, faded Technicolor palette of teal, orange, cream and chrome, 16mm film grain, slight gate weave and dust, soft studio lighting, 16:9.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_231208_aea341f1-e787-41ec-9af6-7bf6b3ef45d5.png",
+    "status": "completed"
+  }
+]

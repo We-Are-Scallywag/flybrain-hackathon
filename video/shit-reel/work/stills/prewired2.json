@@ -1,0 +1,23 @@
+[
+  {
+    "created_at": "2026-12-05T23:52:20.559133Z",
+    "display_name": "Nano Banana Pro",
+    "id": "7aa8d522-5349-4f18-bf40-57c438ff67b6",
+    "job_type": "nano_banana_pro",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235220_7aa8d522-5349-4f18-bf40-57c438ff67b6_min.webp",
+    "params": {
+      "application": null,
+      "aspect_ratio": "16:9",
+      "batch_size": 1,
+      "height": 1536,
+      "input_image": null,
+      "input_images": [],
+      "prompt": "Close-up of a hand-painted 1950s school wall chart, flat gouache diagram on cream paper, arranged as three separate horizontal rows that never touch each other. Top row: a cluster of red dots on the left, each with a thin red line running straight right into one single red round knob. Middle row: a cluster of blue dots on the left, each with a thin blue line running straight right into one single blue round knob. Bottom row: a cluster of yellow dots on the left, each with a thin yellow line running straight right into one single yellow round knob. Strict rule: lines never cross between rows; red lines only touch the red knob, blue lines only the blue knob, yellow lines only the yellow knob. At the top a hand-lettered caption with no quotation marks, exactly: PRE-WIRED. No other text or symbols. Style: a frame from an early-1950s American educational industrial film, retro-futuristic 'world of tomorrow' science laboratory, faded early Technicolor palette of warm cream, muted teal, brick red and mustard yellow, slightly soft focus, 16mm film grain, faint dust and scratches, soft tungsten studio lighting, 16:9. No logos, no brand names, no watermarks, no extra text beyond what is specified.",
+      "resolution": "2k",
+      "surface": null,
+      "width": 2752
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CxoVLDKPHQNslOCeFg0BSXbAAM/hf_20261205_235220_7aa8d522-5349-4f18-bf40-57c438ff67b6.png",
+    "status": "completed"
+  }
+]
