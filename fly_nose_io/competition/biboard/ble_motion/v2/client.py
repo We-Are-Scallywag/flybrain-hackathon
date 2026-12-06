@@ -8,7 +8,10 @@ import struct
 import time
 
 from ...ble_control import client as radio
-from ..client import PHASE, OUTCOME
+from ..client import PHASE, OUTCOME, OPS
+
+TURNS = {"left": OPS["left"], "right": OPS["right"]}
+MODES = ("soft-stand", "disconnect-at-stand", "target-walk", *TURNS)
 
 TRIP, IMU = (f"7656c40{i}-31e1-4a8e-baad-f15b17e00001" for i in (6, 7))
 IMU_FLAGS = (
@@ -75,7 +78,7 @@ def decode_trip(core, imu):
 
 
 async def commission(client, key, mode):
-    if mode not in ("soft-stand", "target-walk"):
+    if mode not in MODES:
         raise ValueError("unknown operation")
     if (await radio.read_status(client))["state"] != "idle":
         raise RuntimeError("expected an idle receiver")
@@ -137,6 +140,14 @@ async def commission(client, key, mode):
         await wait("qualified", {"leveling"}, 6)
         await radio.signed_write(client, key, 13)
         await wait("ready", {"standing"}, 4.5)
+        if mode == "disconnect-at-stand":
+            await client.disconnect()
+            return
+        if mode in TURNS:
+            await radio.signed_write(client, key, TURNS[mode])
+            outcome, _ = await wait("done", {"pulse"}, 1.5)
+            if outcome != 7:
+                raise RuntimeError("turn did not complete its bounded pulse")
         if mode == "target-walk":
             await radio.signed_write(client, key, 12)
             outcome, wins = await wait("done", {"waiting_target", "pulse"}, 18)
@@ -178,7 +189,7 @@ async def main(args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("mode", choices=["soft-stand", "target-walk"])
+    p.add_argument("mode", choices=MODES)
     p.add_argument("--address", required=True)
     p.add_argument("--key", type=Path, required=True)
     p.add_argument("--attended-supported-rig", action="store_true", required=True)

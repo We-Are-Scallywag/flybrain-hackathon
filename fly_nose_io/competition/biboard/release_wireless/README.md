@@ -13,6 +13,8 @@ uv run --no-project --with esptool==4.7.0 esptool.py --chip esp32 image_info "$H
 
 The resulting application is **1,608,576 bytes**. Both it and `control.key` contain your private operator credential. Keep both local. Use this key with the [BLE client](../ble_control/README.md). [Mutable session enrollment](../ble_enrollment/README.md) · [Motion admission and trial protocol](../ble_motion/README.md)
 
+For the supported-rig V2 profile, use a fresh directory and add `--profile v2` to **both** `personalize.py` and `check_stock.py`. Its application is 1,610,560 bytes. A supported Bittle reached stand over Bluetooth. During a separate supported turn, the onboard rail estimate fell below 7.0 V and the robot returned to idle. Six-second walking and direction finding on the floor have not been demonstrated with this profile. [V2 controls](../ble_motion/v2/README.md) · [Measured trial](../../direction_trials/evidence/v2-supported.json)
+
 Install only on a separately verified matching Bittle X BiBoard V1, calibrated B10_250717, with the exact active app0 layout and stock security settings documented in the [installation guide](../JUDGE-INSTALL.md). Complete steps 1 and 2 of that guide first, including the physical identity, hardware profile, eFuse review, individual double backup and comparison. For step 3 use the following guard in the same shell. It checks both saved dumps, stock partition and active-slot records, the rollback slot, the personalized application and its local key together. Keep the operator at the switch with the dog supported during reset. After the guard passes, the two commands below write and verify only app0.
 
 ```bash
