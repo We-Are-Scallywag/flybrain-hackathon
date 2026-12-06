@@ -1,0 +1,430 @@
+{
+  "build": {
+    "sha256": {
+      "harness.cpp": "a7796baeb7ee67499385a7e700e95a91a9e05493e69b654a63365c2d6c1c3ce6",
+      "plan.h": "85879c7241f5e7a49f190c65d910423592f2283d86a356deb89e2e024663133e",
+      "choose.h": "959ea12791c056a6e813711b08490f4452ae9f0ffddc5b0308fd288e4bd21d7f",
+      "firmware.elf": "93af24d9509175def8453c4369dc399f06e66b8b1c40beecbe009413b1c6ae79",
+      "firmware.bin": "85adf3d9a3b57c8fc09bb949485f2db3003ec28485a5136476156edd3367db27",
+      "native": "99fb9b7fed84b3443badd931174ce2bdb534bc2bab4e3ff9718b7ccd7c5f6ed2",
+      "flash.bin": "6bf6f11b1c35fedb70ed9522aedcd56db19a15d8e142738cde9f0d05ee8015cd"
+    },
+    "compiler": "xtensa-esp32-elf-g++ (crosstool-NG esp-2021r2-patch5) 8.4.0",
+    "elf": "ELF 32-bit LSB executable, Tensilica Xtensa, version 1 (SYSV), statically linked, with debug_info, not stripped",
+    "compiler_package": "8.4.0+2021r2-patch5",
+    "arduino_package": "3.20017.241212+sha.dcc1105b"
+  },
+  "qemu_version": "QEMU emulator version 9.2.2 (esp_develop_9.2.2_20261109)",
+  "qemu_binary_sha256": "3732fdd0cc870735f90ccbcd5c95a5cb1af80a982fe7d7625812a416fdd0d7c6",
+  "cases": {
+    "uart-challenge": {
+      "frames": 3,
+      "checked_states": 3,
+      "sha256_input": "c89a4cca27d7d5f3a0069e6155b0765d9b239187410bcb36de6d37c56a393898",
+      "sha256_output": "002188336fdd4322e8a933523459281e2b81756115bd49b12cb3cf52a0624a93"
+    },
+    "missing_target": {
+      "frames": 6,
+      "checked_states": 2,
+      "sha256_input": "2bd4ddafa640d92ebb137120c54e3a6393d5062b38ef1c343cacf49a53fb42d1",
+      "sha256_output": "993e3f461bef045843cec40d5095b57bdcaae9d81f0450fa15d115eb20dd4c3d"
+    },
+    "missing_decoy": {
+      "frames": 6,
+      "checked_states": 2,
+      "sha256_input": "30c345e4b9c227e441a06a4d7ffb38d1171e2f056f935d184e185185f6b3f096",
+      "sha256_output": "993e3f461bef045843cec40d5095b57bdcaae9d81f0450fa15d115eb20dd4c3d"
+    },
+    "overflow": {
+      "frames": 41,
+      "checked_states": 2,
+      "sha256_input": "fd82c59274266295e86eb63d59355c10987f767d60d72ff16e2b7711b1c29454",
+      "sha256_output": "664f5a5e43dd5eb4854eb7180b5a7c731bebbbe57a357b2dd0c6ff4905422f6f"
+    },
+    "bad_role": {
+      "frames": 11,
+      "checked_states": 2,
+      "sha256_input": "46cb49699babcb47fd74ae16f073f41c6f2a780dea4e82c76871a29cffd89054",
+      "sha256_output": "502655b309c7a37dfe04b7143afefcc5f9f1e778887a5ecb864398596895c2ac"
+    },
+    "bad_rssi": {
+      "frames": 11,
+      "checked_states": 2,
+      "sha256_input": "29f536bdef67f12d0caaf6c391e9dcbc1ad6f4d6f4c356bdf72a0aa0280d271b",
+      "sha256_output": "502655b309c7a37dfe04b7143afefcc5f9f1e778887a5ecb864398596895c2ac"
+    },
+    "stale": {
+      "frames": 10,
+      "checked_states": 2,
+      "sha256_input": "5c38add007ccba194a06d0d87f361270a2bb989c1f7f4a609ddc1043db84a7c6",
+      "sha256_output": "5af150ad78884358bf25613fabd67376304dbf541a99328f318ba073bfc6ed0c"
+    },
+    "total": {
+      "frames": 10,
+      "checked_states": 2,
+      "sha256_input": "e63412517da8aa3c58e9101c3ef6add4f244ce46f42284f99948cbf4263dab7c",
+      "sha256_output": "5af150ad78884358bf25613fabd67376304dbf541a99328f318ba073bfc6ed0c"
+    },
+    "restore-deadline": {
+      "frames": 14,
+      "checked_states": 6,
+      "sha256_input": "f18caade4c6bc4fc37d5efe6ca68d2bc4573a39efc355cc4430aa8bf9319faae",
+      "sha256_output": "d9ce61c84905de0bb591a2778acd1369d33513ebb63d34d05eb4554af5e947de"
+    },
+    "positive-medians-overlapping-quartiles": {
+      "frames": 21,
+      "checked_states": 4,
+      "sha256_input": "259f74e78758c135052eb53d094723b8c4c2edac2fc31306e5a2306af552e50b",
+      "sha256_output": "a6f09261ede20b5c7748cfeeb5f8af42baa9ddda7a76f566a920a93056535b46"
+    },
+    "increasing": {
+      "frames": 25,
+      "checked_states": 9,
+      "sha256_input": "41531a2175bd2557e6aec0c3814533d2e7f9dc8d58174152b1addc4544be8226",
+      "sha256_output": "3410bea96931cd6255f1fc208f30632e1f88497a696b93183656b2cd64434006"
+    },
+    "flat": {
+      "frames": 22,
+      "checked_states": 6,
+      "sha256_input": "1e9949a7c7975bc164bf5949e9758d3564f068fa1d282bf07c53a4cdcce680c9",
+      "sha256_output": "9615c5eb9e9560c99e73b76aa26d9bc9e8774a5e8e368ec384fbe9a545c23849"
+    },
+    "ambiguous-halves": {
+      "frames": 22,
+      "checked_states": 6,
+      "sha256_input": "22b0efaa72059d33619ce97a2552553eaf8e8078bbeca8eba149f75d31426cf8",
+      "sha256_output": "a7921acec87d70096036eeccd8f7ea278823a47e5ceca53cd3b86f624b3d298b"
+    },
+    "turn-schedule": {
+      "frames": 49,
+      "checked_states": 17,
+      "sha256_input": "e630356ba112a58086de9bbe3ea67820dd5ccd497c1b163e9e16aaa0951dfd6f",
+      "sha256_output": "ccc6e35fac1853c4c50784544ba1511401f2baba099670bf089c8ed9e5b8125b"
+    },
+    "move-limit": {
+      "frames": 58,
+      "checked_states": 18,
+      "sha256_input": "0469ce46e8271faa69c1bc25c9eb30390960e97b5894c9184ee6aac3349d3977",
+      "sha256_output": "07787eba312ef8af64436c2a688657992f8a0e4762f0b4d928147fadba0b3860"
+    },
+    "wrapping-clock": {
+      "frames": 25,
+      "checked_states": 9,
+      "sha256_input": "234934ef64f796fc6094f25d94dfb46bc6e6564d231d3963dd0ec0339d915b15",
+      "sha256_output": "3791a515a24b387dc4efd01aed5ac4ed28df9ce1fa67d267f7e6ea741292ce27"
+    },
+    "site-0": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "acc78796ecd738dee48e45482cf7833860d712a89962ecaf004498073f6c5c92",
+      "sha256_output": "022dfc371fbffe9315b3cc5f9651f21b3fe447dd5e06958f6bb593276bed58d5"
+    },
+    "site-1": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "1f9ac7ac8462565cc0c5f9e033cef0c4c06d2dba1969c550a47dbf826a553b1e",
+      "sha256_output": "0c67c26be55fd4c908ca2ae49b16029412c15b6337ad8b38115270c550436a0e"
+    },
+    "site-2": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "7b0b70098233323dc2c046bf0da0ccd685e368884393e7e1c98028ae1f3ae977",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "site-3": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "2375ac4c1b98cbc228b1335bf040de147e46933700d38183035fcdbeeab110ce",
+      "sha256_output": "04c6718bf884a593f42f3c2024f1a8dd6a6073435a0e3d8698e51e48644498fd"
+    },
+    "empty": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "201a16ce6bc18e52f594cfb794a306ec3791fe06fbc58dfd1977466da99d43d5",
+      "sha256_output": "549f24fe002aae3a230fb0609b3fa42c8df37dc31a803f36efc5c4fb267ed471"
+    },
+    "uniform": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "849f4ca03bd33ccfd4ec3d5066122e889b1d057727c5e8dd461a72916f83b09c",
+      "sha256_output": "549f24fe002aae3a230fb0609b3fa42c8df37dc31a803f36efc5c4fb267ed471"
+    },
+    "axis-tie": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "4f790f6b9c4b04bc397a4454dc6bd522b044e0cd539860b3824ffda58c6c42f7",
+      "sha256_output": "022dfc371fbffe9315b3cc5f9651f21b3fe447dd5e06958f6bb593276bed58d5"
+    },
+    "opposed-halves": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "00658e8952d7b9212e87ace3dac44a7c83cfdca2b31ce771ea5bc1665ad140a8",
+      "sha256_output": "549f24fe002aae3a230fb0609b3fa42c8df37dc31a803f36efc5c4fb267ed471"
+    },
+    "underfilled-half": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "e1f812a087a9bd8a47866be3396628d0459a8af53b2a8fff1f014fdeed4a0130",
+      "sha256_output": "549f24fe002aae3a230fb0609b3fa42c8df37dc31a803f36efc5c4fb267ed471"
+    },
+    "noisy-00": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "59eabe46b59146e794857008f86fbcce7b223ef10bf3145558436ee8d1f0e185",
+      "sha256_output": "0c67c26be55fd4c908ca2ae49b16029412c15b6337ad8b38115270c550436a0e"
+    },
+    "noisy-01": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "757ce0dc4ca8bf14ea1bdc05220b13f5af5b33e59c2a36c7637d274663b28b56",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-02": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "9ddf28da27172f84804d28b6fa04b8c04f4f7dee05112b3f569f52ab2503cc50",
+      "sha256_output": "0c67c26be55fd4c908ca2ae49b16029412c15b6337ad8b38115270c550436a0e"
+    },
+    "noisy-03": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "25d6da1d080e4d88007b9cd819889a979f634090855af0a757de607494d5d823",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-04": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "3848e6290c7a2cae552dd105693277c12da40c9414e2b00172f06a004b40ff3b",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-05": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "b24b35809211ad261f90fc57dbbe4d3b2f8210b7c1685008ae325fc9ab2068f2",
+      "sha256_output": "022dfc371fbffe9315b3cc5f9651f21b3fe447dd5e06958f6bb593276bed58d5"
+    },
+    "noisy-06": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "c93d6bd50baacc6e1c153b952565f7a3d16182c6f1f6cb379a9181e2ecc1eb9a",
+      "sha256_output": "04c6718bf884a593f42f3c2024f1a8dd6a6073435a0e3d8698e51e48644498fd"
+    },
+    "noisy-07": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "c75db3aec6e16c98194a3fba6b9cccd0fc99225c123900675e6c25a5b58c4496",
+      "sha256_output": "0c67c26be55fd4c908ca2ae49b16029412c15b6337ad8b38115270c550436a0e"
+    },
+    "noisy-08": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "5832213ec1fce8806d2fdb480aef15dd0432a9de2ee6f4f3ea24c91c2066e201",
+      "sha256_output": "0c67c26be55fd4c908ca2ae49b16029412c15b6337ad8b38115270c550436a0e"
+    },
+    "noisy-09": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "d70b6017debaad332dc306c6f98bc1384fca5848ad0c40387e0db06de2699c16",
+      "sha256_output": "04c6718bf884a593f42f3c2024f1a8dd6a6073435a0e3d8698e51e48644498fd"
+    },
+    "noisy-10": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "f2609b9d772eefd3b88167038347e27614a0d5f110d338d2b3639675dbdbf1ec",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-11": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "2a9fc46b58026237c211f03711987975408227fe0721d7e3aab9a4abf61a0096",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-12": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "890645fdf5d71085cbd1439bf1713dd36fe8346abfb60de3f1223df90893802b",
+      "sha256_output": "04c6718bf884a593f42f3c2024f1a8dd6a6073435a0e3d8698e51e48644498fd"
+    },
+    "noisy-13": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "35551a5c361101554577bf73d5e68fde9be2229988966054cf8549edd8874e23",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-14": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "8826a6eda9f7d2a752e6e4c7894de31ea3b07e7d748b1d48d070927172c4aea3",
+      "sha256_output": "022dfc371fbffe9315b3cc5f9651f21b3fe447dd5e06958f6bb593276bed58d5"
+    },
+    "noisy-15": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "d5f3937d494d490e84a7dbddb56998d52b9a89bccc31e13dc2203825529a5120",
+      "sha256_output": "04c6718bf884a593f42f3c2024f1a8dd6a6073435a0e3d8698e51e48644498fd"
+    },
+    "noisy-16": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "9a571620655acd0c85e708eefe9480f5f4d6174e045e173593a9c558aade7537",
+      "sha256_output": "0c67c26be55fd4c908ca2ae49b16029412c15b6337ad8b38115270c550436a0e"
+    },
+    "noisy-17": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "0613f420cdd99303188d208f8b25df3efefe59e06e2d428d8eec83e88f2e6424",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-18": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "5bfd8bd336eb627ff68aa716e7e03d0f9f58f84faa3a7da4a5d9965fb279dbf3",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-19": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "67d5b4999fde41981759ceb651a65a763df3fb4752ee2d5a6e126dcd7920685f",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "noisy-20": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "aba6e4d0b2eb2155b59271180932474e17b12385e9bbf62161e1f74c4466af93",
+      "sha256_output": "0c67c26be55fd4c908ca2ae49b16029412c15b6337ad8b38115270c550436a0e"
+    },
+    "noisy-21": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "c4ef60e33b2f557a95e1554ae9e1568aee48b4cc74235c03f54caa00a1e8494c",
+      "sha256_output": "022dfc371fbffe9315b3cc5f9651f21b3fe447dd5e06958f6bb593276bed58d5"
+    },
+    "noisy-22": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "41437af16d318587875b1747cb89aa75b5514533c360ecebc65c4d1d2ce7279e",
+      "sha256_output": "04c6718bf884a593f42f3c2024f1a8dd6a6073435a0e3d8698e51e48644498fd"
+    },
+    "noisy-23": {
+      "frames": 50,
+      "checked_states": 1,
+      "sha256_input": "c8af6e0b71ffb1ffbdb286b68d91641e2d67b7b90913c3eff98e2750af89a625",
+      "sha256_output": "ff9645cab5d0ef2f44d46575fe405caaea98d2a855cfe72c484e831c479f3069"
+    },
+    "room-fast.jsonl.gz": {
+      "frames": 612,
+      "checked_states": 555,
+      "sha256_input": "e4c67278b862a1f2f57305be4799f5a1393eea2deea090185ff96ec2476f1990",
+      "sha256_output": "018133c76f4a988463c015cc709ecbe3e21d2083804ce9efeb0f60742d5527e3"
+    },
+    "room-revised.jsonl.gz": {
+      "frames": 1563,
+      "checked_states": 1419,
+      "sha256_input": "ccc9650a8ed7a292b6d22454eee7755fe0b5277b7c1174b5c952901130c2787d",
+      "sha256_output": "4748e3b9a00e136e9a530c2745a093f28654096b1974ca02998a8ee69c901f17"
+    }
+  },
+  "rooms": {
+    "room-fast.jsonl.gz": {
+      "ticks_after_arm": 555,
+      "all_source_ticks": 2981,
+      "steps": [
+        [
+          4852,
+          1
+        ],
+        [
+          5952,
+          2
+        ]
+      ],
+      "terminal": true,
+      "end_ms": 5960,
+      "sha256": "03509c22e6c5bc020332fe1108a517da24667a2397e1729bb60e669be422656f"
+    },
+    "room-revised.jsonl.gz": {
+      "ticks_after_arm": 1419,
+      "all_source_ticks": 4170,
+      "steps": [
+        [
+          5502,
+          1
+        ],
+        [
+          6602,
+          2
+        ],
+        [
+          6922,
+          5
+        ],
+        [
+          7238,
+          1
+        ],
+        [
+          8338,
+          6
+        ]
+      ],
+      "terminal": true,
+      "end_ms": 8338,
+      "sha256": "8b5b27f76bf15cdc265bca251cb39bd6024d2a7a2e435a7945b782966ce300c1"
+    }
+  },
+  "boot": [
+    "ets Jul 29 2019 12:21:46",
+    "",
+    "rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)",
+    "configsip: 0, SPIWP:0xee",
+    "clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00",
+    "mode:DIO, clock div:2",
+    "load:0x3fff0030,len:1184",
+    "load:0x40078000,len:13232",
+    "load:0x40080400,len:3028",
+    "entry 0x400805e4",
+    "FLYNOSE-LX6-1"
+  ],
+  "xtensa_translated_instructions": {
+    "four_site::choose": {
+      "elf_address": "0x400d19a8",
+      "count_in_tcg_log": 79,
+      "sample": [
+        "0x400d19a8:  entry\ta1, 64",
+        "0x400d19ab:  movi\ta3, 0",
+        "0x400d19ae:  or\ta6, a3, a3",
+        "0x400d19b1:  movi.n\ta5, -1"
+      ]
+    },
+    "four_site::median4": {
+      "elf_address": "0x400d190c",
+      "count_in_tcg_log": 58,
+      "sample": [
+        "0x400d190c:  entry\ta1, 48",
+        "0x400d190f:  movi.n\ta4, 0",
+        "0x400d1911:  movi\ta10, 252",
+        "0x400d1914:  movi\ta11, 251"
+      ]
+    },
+    "selectFourSite": {
+      "elf_address": "0x400d1a38",
+      "count_in_tcg_log": 6,
+      "sample": [
+        "0x400d1a38:  entry\ta1, 32",
+        "0x400d1a3b:  l32r\ta10, 0x400d0030",
+        "0x400d1a3e:  call8\t0x400d19a8",
+        "0x400d1a41:  mov.n\ta2, a10"
+      ]
+    },
+    "tickPlan": {
+      "elf_address": "0x400d1580",
+      "count_in_tcg_log": 233,
+      "sample": [
+        "0x400d1580:  entry\ta1, 64",
+        "0x400d1583:  l32r\ta3, 0x400d0024",
+        "0x400d1586:  s32i.n\ta2, a1, 20",
+        "0x400d1588:  l8ui\ta5, a3, 0"
+      ]
+    }
+  }
+}
