@@ -5,6 +5,12 @@ SPM: wu_r6PYZvydsD. Event: https://luma.com/berkeley-1yw9
 
 Goal: fly connectivity must shape the model, beat a standard baseline with numbers, run on a device.
 
+## Fly Nose firmware
+
+[Download the wireless Bittle firmware pack](fly_nose_io/competition/biboard/release_wireless/bittle-b10-profile.fnpack) and [personalize it for your dog](fly_nose_io/competition/biboard/release_wireless/README.md). The pack contains the program installed on the team’s Bittle X. The personalizer creates a local control key and a ready-to-flash application. The [judge guide](AGENTS.md) covers the original target-contact demonstration, the iPhone advertiser and the XIAO beacon alternative.
+
+With the USB cable removed, the Bittle learned the target iPhone and selected it in all 11 subsequent observation windows. Both phones were present throughout. During separate wireless gait tests, it passed the level check and stopped during stand. The earlier physical nose touch used onboard Bluetooth sensing and USB arming. [Wireless sensing log](fly_nose_io/competition/direction_trials/evidence/battery-only-sniff.jsonl) · [Motion and installation record](fly_nose_io/competition/direction_trials/evidence/wireless-qualification.json)
+
 ## Start
 
 ```

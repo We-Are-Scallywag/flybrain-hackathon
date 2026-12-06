@@ -1,0 +1,45 @@
+{"elapsed_ms":4000,"tx":"?"}
+{"elapsed_ms":5131,"rx":"Bittle X"}
+{"elapsed_ms":5131,"rx":"B10_250717"}
+{"elapsed_ms":5131,"tx":"P~"}
+{"elapsed_ms":5132,"rx":"EXCEPTION: Knocked"}
+{"elapsed_ms":5132,"rx":"k"}
+{"elapsed_ms":5133,"rx":"up"}
+{"elapsed_ms":5363,"rx":"k"}
+{"elapsed_ms":5375,"rx":"EXCEPTION: Knocked"}
+{"elapsed_ms":5375,"rx":"k"}
+{"elapsed_ms":5375,"rx":"up"}
+{"elapsed_ms":5390,"rx":"k"}
+{"elapsed_ms":5402,"rx":"EXCEPTION: Knocked"}
+{"elapsed_ms":5403,"rx":"k"}
+{"elapsed_ms":5403,"rx":"up"}
+{"elapsed_ms":5425,"rx":"k"}
+{"elapsed_ms":5437,"rx":"EXCEPTION: Knocked"}
+{"elapsed_ms":5438,"rx":"k"}
+{"elapsed_ms":5438,"rx":"up"}
+{"elapsed_ms":5468,"rx":"k"}
+{"elapsed_ms":5480,"rx":"EXCEPTION: Knocked"}
+{"elapsed_ms":5480,"rx":"k"}
+{"elapsed_ms":5480,"rx":"up"}
+{"elapsed_ms":5512,"rx":"k"}
+{"elapsed_ms":5523,"rx":"EXCEPTION: Knocked"}
+{"elapsed_ms":5524,"rx":"k"}
+{"elapsed_ms":5524,"rx":"up"}
+{"elapsed_ms":5546,"rx":"k"}
+{"elapsed_ms":5549,"rx":"EXCEPTION: Fall over"}
+{"elapsed_ms":5968,"tx":"?bench"}
+{"elapsed_ms":5969,"rx":"EXCEPTION: Fall over"}
+{"elapsed_ms":6387,"rx":"FN bench accepted optional_inputs=off"}
+{"elapsed_ms":6387,"tx":"d"}
+{"elapsed_ms":6387,"rx":"EXCEPTION: Fall over"}
+{"elapsed_ms":7460,"rx":"d"}
+{"elapsed_ms":7460,"tx":"kup"}
+{"elapsed_ms":7470,"rx":"up"}
+{"elapsed_ms":8157,"rx":"k"}
+{"elapsed_ms":8157,"tx":"?trail"}
+{"elapsed_ms":8167,"rx":"FN trail accepted lowBattery=0 imu=0 prior=107 last=107 rest=0 up=1 queueClear=1"}
+{"elapsed_ms":8234,"rx":"EXCEPTION: Knocked"}
+{"elapsed_ms":8238,"rx":"FN override cmd=5 token=107 queued=1 lowBattery=0 imu=-3 bench=1"}
+{"elapsed_ms":8238,"rx":"FN trail ended=override frames=0 elapsed_ms=0"}
+{"elapsed_ms":8239,"tx":"d"}
+{"elapsed_ms":8959,"rx":"d"}

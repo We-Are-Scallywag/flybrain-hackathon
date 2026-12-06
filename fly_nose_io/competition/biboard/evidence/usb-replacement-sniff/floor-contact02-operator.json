@@ -1,0 +1,15 @@
+{
+  "capture": "floor-contact02",
+  "source": "Brett's direct on-site observations, relayed verbatim by the lead agent",
+  "operator_responses_verbatim": [
+    "Yes, I saw the nose touch the 17",
+    "I lifted and stopped the dog at first touch."
+  ],
+  "contact_observed": true,
+  "target": "iPhone 17 Pro Max",
+  "intervention": "Operator lifted and stopped the dog at first touch.",
+  "start_context": "Continuation after the prior run stopped approximately four inches short; operator kept the target phone in place.",
+  "physical_contact_time_ms": null,
+  "distance_travelled_m": null,
+  "firmware_evidence": "The board logged EXCEPTION: Fall over and then imu_stale_or_exception. Touch was independently observed by the operator. The robot did not report a contact sensor event."
+}

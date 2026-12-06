@@ -1,0 +1,81 @@
+{
+  "source_sha256": "4e896a99521118d9ff6f41b83b5d6607ec0f113e9c67759fa1a9296bdb02fdad",
+  "enrolled_reports": [
+    0,
+    0
+  ],
+  "median_packet_rssi_dbm": [
+    null,
+    null
+  ],
+  "closed_windows": 0,
+  "simultaneous_windows": 0,
+  "device_choices": {},
+  "compute_median_us_by_choice": {},
+  "motion_events": [
+    {
+      "elapsed_ms": 5132,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5375,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5402,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5437,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5480,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5523,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5549,
+      "rx": "EXCEPTION: Fall over"
+    },
+    {
+      "elapsed_ms": 5969,
+      "rx": "EXCEPTION: Fall over"
+    },
+    {
+      "elapsed_ms": 6387,
+      "rx": "EXCEPTION: Fall over"
+    },
+    {
+      "elapsed_ms": 8167,
+      "rx": "FN trail accepted lowBattery=0 imu=0 prior=107 last=107 rest=0 up=1 queueClear=1"
+    },
+    {
+      "elapsed_ms": 8234,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 8238,
+      "rx": "FN override cmd=5 token=107 queued=1 lowBattery=0 imu=-3 bench=1"
+    },
+    {
+      "elapsed_ms": 8238,
+      "rx": "FN trail ended=override frames=0 elapsed_ms=0"
+    }
+  ],
+  "last_host_command": {
+    "elapsed_ms": 8239,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 8959,
+    "rx": "d"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "status": "no_post_teaching_decision"
+  }
+}

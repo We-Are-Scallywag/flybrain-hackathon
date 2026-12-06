@@ -1,0 +1,16 @@
+{
+  "proof": "one admitted teaching window on the physical robot, then inference expired; no paired selection verified",
+  "scope": "sniff-only; motors inhibited",
+  "source_sha256": "ec9fe186264738742e73b60fc43aba8421cd12a49df188f7cd7bb67757784569",
+  "window_ms": 500,
+  "reports_in_complete_windows": [
+    4,
+    10
+  ],
+  "median_rssi_dbm_by_role": [
+    -66.5,
+    -51.5
+  ],
+  "complete_windows": 1,
+  "end": "FN ended=expired"
+}

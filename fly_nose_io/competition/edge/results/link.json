@@ -1,0 +1,20 @@
+{
+  "xiao_fixture": {
+    "static_ram_bytes": 81788,
+    "ram_link_budget_bytes": 327680,
+    "flash_sections_bytes": 1197189,
+    "app_partition_bytes": 3342336,
+    "image_bytes": 1197552,
+    "image_sha256": "3e7fecab1cf4234c73d416824e68cd165f7b1a4a5547ac4f2e8a7fdcfb9734fd",
+    "elf_sha256": "c22ed472b771f3fa60eff96b8438e949168bae8a14da0a592571ab85244e7b84"
+  },
+  "xiao": {
+    "static_ram_bytes": 81788,
+    "ram_link_budget_bytes": 327680,
+    "flash_sections_bytes": 1197189,
+    "app_partition_bytes": 3342336,
+    "image_bytes": 1197552,
+    "image_sha256": "593cba961d66d6a70c63df3fdf14abf70d8190a52ed713f9740e861d103f1af4",
+    "elf_sha256": "874da7b929544b4d54c6fe0e52067fb8bee6754c47e4ce7e9a133e01bf1373f2"
+  }
+}

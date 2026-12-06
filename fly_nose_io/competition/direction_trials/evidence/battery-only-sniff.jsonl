@@ -1,0 +1,15 @@
+{"before": {"state": "idle", "reason": "none"}, "power": {"rail_mV": 7834, "rail_age_ms": 264, "stock_low_battery": false, "stock_flag_age_ms": 854}}
+{"state": "running", "reason": "none"}
+{"state": "running", "reason": "none", "window_end_ms": 1500, "selected": "teaching", "counts": [19, 22], "scores": [0.0, 0.0], "median_rssi_dbm": [-68.0, -71.0]}
+{"state": "running", "reason": "none", "window_end_ms": 3000, "selected": "target", "counts": [15, 14], "scores": [0.6776, 0.0], "median_rssi_dbm": [-57.0, -74.0]}
+{"state": "running", "reason": "none", "window_end_ms": 4500, "selected": "target", "counts": [19, 18], "scores": [1.0, 0.0], "median_rssi_dbm": [-68.0, -76.5]}
+{"state": "running", "reason": "none", "window_end_ms": 6000, "selected": "target", "counts": [15, 11], "scores": [0.6776, 0.0], "median_rssi_dbm": [-57.0, -73.0]}
+{"state": "running", "reason": "none", "window_end_ms": 7500, "selected": "target", "counts": [17, 14], "scores": [0.625, 0.0], "median_rssi_dbm": [-56.0, -72.5]}
+{"state": "running", "reason": "none", "window_end_ms": 9000, "selected": "target", "counts": [18, 16], "scores": [0.7895, 0.0], "median_rssi_dbm": [-74.0, -73.0]}
+{"state": "running", "reason": "none", "window_end_ms": 10500, "selected": "target", "counts": [16, 11], "scores": [0.9518, 0.0], "median_rssi_dbm": [-70.0, -75.0]}
+{"state": "running", "reason": "none", "window_end_ms": 12000, "selected": "target", "counts": [16, 11], "scores": [0.777, 0.0], "median_rssi_dbm": [-62.5, -74.0]}
+{"state": "running", "reason": "none", "window_end_ms": 13500, "selected": "target", "counts": [17, 19], "scores": [0.6776, 0.0], "median_rssi_dbm": [-57.0, -74.0]}
+{"state": "running", "reason": "none", "window_end_ms": 15000, "selected": "target", "counts": [10, 20], "scores": [0.7871, 0.0], "median_rssi_dbm": [-63.0, -75.0]}
+{"state": "running", "reason": "none", "window_end_ms": 16500, "selected": "target", "counts": [23, 17], "scores": [0.9051, 0.0], "median_rssi_dbm": [-71.0, -75.0]}
+{"state": "running", "reason": "none", "window_end_ms": 18000, "selected": "target", "counts": [15, 21], "scores": [0.625, 0.0], "median_rssi_dbm": [-56.0, -74.0]}
+{"after": {"state": "stopped", "reason": "none", "window_end_ms": 18000, "selected": "target", "counts": [15, 21], "scores": [0.625, 0.0], "median_rssi_dbm": [-56.0, -74.0]}}

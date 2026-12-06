@@ -1,0 +1,124 @@
+{
+  "source_sha256": "64ad65d35ea3c553865a09ee4b60eb731b4ef24fb4d70f3c7ce7ec7c8e678077",
+  "enrolled_reports": [
+    994,
+    978
+  ],
+  "median_packet_rssi_dbm": [
+    -62.0,
+    -58.0
+  ],
+  "closed_windows": 57,
+  "simultaneous_windows": 57,
+  "device_choices": {
+    "teaching": 1,
+    "target": 51,
+    "none": 5
+  },
+  "both_present_post_teach_comparison_with_stronger_median_rssi": {
+    "circuit_target_stronger_target": 18,
+    "circuit_target_stronger_tie": 4,
+    "circuit_target_stronger_decoy": 29,
+    "circuit_none_stronger_decoy": 5
+  },
+  "post_teach_comparison_with_known_exact_target_selector": {
+    "circuit_target_exact_target": 51,
+    "circuit_none_exact_target": 5
+  },
+  "compute_median_us_by_choice": {
+    "teaching": 418713,
+    "target": 858545,
+    "none": 867533
+  },
+  "motion_events": [
+    {
+      "elapsed_ms": 5117,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5374,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5401,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5420,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5439,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5467,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5502,
+      "rx": "EXCEPTION: Knocked"
+    },
+    {
+      "elapsed_ms": 5520,
+      "rx": "EXCEPTION: Fall over"
+    },
+    {
+      "elapsed_ms": 5941,
+      "rx": "EXCEPTION: Fall over"
+    },
+    {
+      "elapsed_ms": 6360,
+      "rx": "EXCEPTION: Fall over"
+    },
+    {
+      "elapsed_ms": 7487,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21490,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21523,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21590,
+      "rx": "FN shadow eligible=1 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 21636,
+      "rx": "FN shadow eligible=0 motor_writes=0"
+    },
+    {
+      "elapsed_ms": 68191,
+      "rx": "FN rejected end=58000 compute_us=837690 lag_ms=838"
+    }
+  ],
+  "last_host_command": {
+    "elapsed_ms": 68191,
+    "tx": "d"
+  },
+  "last_rx_record": {
+    "elapsed_ms": 68191,
+    "rx": "FN ended=expired"
+  },
+  "outcome_scope": "Onboard software records. A motor write alone cannot establish physical displacement or stopping.",
+  "independent_replay": {
+    "window_ms": 1000,
+    "checked_windows": 57,
+    "counts_by_choice": {
+      "teaching": 1,
+      "target": 51,
+      "none": 5
+    },
+    "reports": [
+      994,
+      978
+    ],
+    "max_absolute_score_error": 4.841345548629861e-05,
+    "reported_joint0_requests": [],
+    "scope": "Logged software joint requests; physical movement requires observation."
+  }
+}
