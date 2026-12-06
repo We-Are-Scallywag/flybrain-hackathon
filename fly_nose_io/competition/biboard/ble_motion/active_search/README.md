@@ -39,7 +39,9 @@ The stationary sniff contains 596 enrolled packet events. Across five disjoint s
 
 Independent MuJoCo trials with the staged handler, gait tables and model provide a separate check on actuator authority. The raw simulated IMU tripped early in the first probe. With idealized IMU feedback for diagnosis, an isolated 320 ms forward prefix moved about 3.6 mm and rotated about 4.2°. The complete policy abstained after its first probe in the simulated clean, flat and four noisy field cases. The current profile has no demonstrated ability to find a phone from an unknown heading. [Firmware-in-physics experiment and limits](../../../direction_trials/firmware_room/README.md)
 
-## Physical qualification pending
+## On-device installation and remaining motion tests
+
+The replacement Bittle now runs this application. An independent USB verification checked all 1,613,056 application bytes against the build. After reboot, the ESP32 advertised its search service, reported idle at 7.758 V, returned its authenticated search page with zero moves and acknowledged STOP. [Installation record](../../../direction_trials/evidence/active-search-install.json)
 
 The previous V2 supported left-turn run reached READY, then reported an estimated 6,974 mV at its local power trip. This profile keeps the same cutoff. A charged, independently checked supply and safe behavior while loaded are prerequisites for further powered testing. [Prior physical evidence](../../../direction_trials/evidence/v2-supported.json)
 

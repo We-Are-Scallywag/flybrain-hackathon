@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-05",
+  "hardware": "Replacement Bittle X, ESP32-U4WDH revision 3.1",
+  "profile": "active-search",
+  "source_commit": "fbce318",
+  "program_bytes": 1613056,
+  "application_sha256": "918e328dbf027bfcb3407f1729ba2bb2aaf086266fe12253618ac1ba0cc18dce",
+  "flash": {
+    "offset_hex": "0x10000",
+    "previous_application_verified": true,
+    "stock_partition_table_and_ota_selection_verified": true,
+    "post_write_esptool_verify_flash": "digest matched",
+    "usb_serial_closed_after_reset": true
+  },
+  "bluetooth_check": {
+    "boot_status": {
+      "state": "idle",
+      "reason": "none"
+    },
+    "boot_rail": {
+      "rail_mV": 7758,
+      "rail_age_ms": 464,
+      "stock_low_battery": false,
+      "stock_flag_age_ms": 752
+    },
+    "search_characteristic": true,
+    "search_page_at_rest": {
+      "step": "idle",
+      "reason": "none",
+      "issued_moves": 0,
+      "tumbles": 0,
+      "dwell_target_counts": [
+        0,
+        0
+      ],
+      "dwell_decoy_counts": [
+        0,
+        0
+      ],
+      "last_target_dBm": [
+        null,
+        null
+      ],
+      "last_difference_dB": [
+        0.0,
+        0.0
+      ]
+    },
+    "after_stop": {
+      "state": "idle",
+      "reason": "none"
+    }
+  },
+  "stationary_sniff": {
+    "mode": "stationary sensing",
+    "start": {
+      "state": "idle",
+      "reason": "none"
+    },
+    "windows": [
+      {
+        "state": "running",
+        "reason": "none"
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 1500,
+        "selected": "teaching",
+        "counts": [
+          28,
+          0
+        ],
+        "scores": [
+          0.0,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -63.0,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 3000,
+        "selected": "target",
+        "counts": [
+          27,
+          0
+        ],
+        "scores": [
+          1.0,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -63.0,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 4500,
+        "selected": "target",
+        "counts": [
+          26,
+          0
+        ],
+        "scores": [
+          0.9872,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -62.5,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 6000,
+        "selected": "target",
+        "counts": [
+          25,
+          0
+        ],
+        "scores": [
+          0.932,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -64.0,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 7500,
+        "selected": "target",
+        "counts": [
+          22,
+          0
+        ],
+        "scores": [
+          0.8758,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -64.5,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 9000,
+        "selected": "target",
+        "counts": [
+          26,
+          0
+        ],
+        "scores": [
+          0.7795,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -69.0,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 10500,
+        "selected": "target",
+        "counts": [
+          24,
+          0
+        ],
+        "scores": [
+          0.7871,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -67.5,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 12000,
+        "selected": "target",
+        "counts": [
+          29,
+          0
+        ],
+        "scores": [
+          0.8122,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -66.0,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 13500,
+        "selected": "target",
+        "counts": [
+          19,
+          0
+        ],
+        "scores": [
+          0.8122,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -66.0,
+          null
+        ]
+      },
+      {
+        "state": "running",
+        "reason": "none",
+        "window_end_ms": 15000,
+        "selected": "target",
+        "counts": [
+          26,
+          0
+        ],
+        "scores": [
+          0.7124,
+          0.0
+        ],
+        "median_rssi_dbm": [
+          -71.0,
+          null
+        ]
+      }
+    ],
+    "after_stop": {
+      "state": "stopped",
+      "reason": "none",
+      "window_end_ms": 15000,
+      "selected": "target",
+      "counts": [
+        26,
+        0
+      ],
+      "scores": [
+        0.7124,
+        0.0
+      ],
+      "median_rssi_dbm": [
+        -71.0,
+        null
+      ]
+    }
+  },
+  "stationary_summary": {
+    "scored_target": 9,
+    "scored_decoy": 0,
+    "teaching_windows": 1,
+    "observed_completed_windows": 10,
+    "target_reports_across_observed_windows": 252,
+    "decoy_reports_across_observed_windows": 0
+  },
+  "physical_scope": "Supported robot. Bluetooth status attestation and stationary recognition only. No gait requested. Battery voltage is the onboard idle estimate."
+}
